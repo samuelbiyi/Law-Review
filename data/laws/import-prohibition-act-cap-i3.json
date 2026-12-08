@@ -1,0 +1,41 @@
+{
+ "id": "import-prohibition-act-cap-i3",
+ "title": "Import Prohibition Act",
+ "cap": "I3",
+ "collection": "LFN 2004",
+ "year": 1989,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/import-prohibition-act-cap-i3-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "a2b702661129e9db",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Prohibition of importation of certain goods",
+   "text": "Notwithstanding anything contained in the Customs, Excise Tariff, etc. (Consolidation) Act or in any Act or other enactment (including any statutory instrument or order), the goods specified in the Schedule to this Act shall be absolutely prohibited from being imported into Nigeria either by way of trade or otherwise.\n\n[Cap. C49. Schedule.]"
+  },
+  {
+   "num": "2",
+   "heading": "Offences, penalty, etc.",
+   "text": "(1) Any person who brings, causes to be brought, induces any other person to bring or attempts to bring into Nigeria any of the goods specified in the Schedule to this Act shall be guilty of an offence and liable on conviction to imprisonment as stipulated in section 2 of the Export (Prohibition) Act.\n\n[Cap. E22. Schedule.]\n\n(2) In addition to the penalty specified in subsection (1) of this section-\n\n(a) the goods, as well as any vehicle, vessel, aircraft or other thing whatsoever used in connection with the importation;\n\n(b) all the assets, movable or immovable, including motor vehicles, of any person convicted of the offence, shall be forfeited to the Federal Government.\n\n(3) Any customs officer or other person who aids, counsels, procures, or conspires with any other person to commit an offence under this section, shall be guilty of an offence and liable on conviction to the same punishment as prescribed for the offence under subsection (1) of this section.\n\n(4) An offence committed under this Act shall be triable by the Federal High Court."
+  },
+  {
+   "num": "3",
+   "heading": "Short title",
+   "text": "This Act may be cited as the Import (Prohibition) Act."
+  },
+  {
+   "num": "Sch.0",
+   "heading": "SCHEDULE",
+   "text": "[Sections 1 and 2.]\n\nGoods, the importation of which is absolutely prohibited -\n\nMeat (whether frozen or not).\n\nChicken (whether frozen or not).\n\nFish (whether frozen or not except those caught and landed by vessels licensed and authorised by the appropriate Nigerian Authority).\n\nExpired food products (whether in can or any other packages).\n\nAll imported foodstuff items (including fruits and vegetables) for which the Minister of Health or the Director-General of the Federal Environmental Agency has issued a certificate of contamination with any toxic or nuclear substance or any other harmful waste as defined in the Harmful Waste (Special Criminal Provisions, etc.) Act.\n\n[Cap. H1.]\n\nIMPORT (PROHIBITION) ACT\n\nSUBSIDIARY LEGISLATION\n\nNo Subsidiary Legislation\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/I/Import-%28Prohibition%29Act.php)"
+  }
+ ]
+}

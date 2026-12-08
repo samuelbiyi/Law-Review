@@ -1,0 +1,20 @@
+{
+ "id": "nigerian-railway-corporation-act-cap-n129",
+ "title": "Nigerian Railway Corporation Act",
+ "cap": "N129",
+ "collection": "LFN 2004",
+ "year": null,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/nigerian-railway-corporation-act-cap-n129-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "8582fedc166be866",
+ "sections": []
+}

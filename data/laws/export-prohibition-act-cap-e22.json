@@ -1,0 +1,76 @@
+{
+ "id": "export-prohibition-act-cap-e22",
+ "title": "Export Prohibition Act",
+ "cap": "E22",
+ "collection": "LFN 2004",
+ "year": 1989,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/export-prohibition-act-cap-e22-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "41e5eb947e4db3c5",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Prohibition of exportation of certain goods",
+   "text": "Notwithstanding anything contained in the Customs Excise Tariff, etc. (Consolidation) Act or in any Act or other enactment (including any statutory instrument or order), the goods specified in the Schedule to this Act shall be absolutely prohibited from being exported out of Nigeria."
+  },
+  {
+   "num": "2",
+   "heading": "Offences, penalty, etc.",
+   "text": "(1) Any person who takes, causes to be taken, induces any other person to take or attempts to take out of Nigeria any of the goods specified in the Schedule to this Act shall be guilty of an offence and liable on conviction to imprisonment for life.\n\n(2) In addition to the penalty specified in subsection (1) of this section-\n\n(a) the goods, as well as any vehicle, vessel, aircraft or other thing whatsoever used in connection with the exportation; and\n\n(b) all the assets, movable or immovable, including motor vehicles, of any person  convicted of the offence,\n\nshall be forfeited to the Federal Government.\n\n(3) Any customs officer or other person who aids, counsels, procures, or conspires with any person to commit an offence under this section, shall be guilty of an offence and liable on conviction to the same punishment as prescribed for the offence under subsection (1) of this section.\n\n(4) Any offence committed under this Act shall be triable by the Federal High Court."
+  },
+  {
+   "num": "3",
+   "heading": "Short title",
+   "text": "This Act may be cited as the Export (Prohibition) Act."
+  },
+  {
+   "num": "Sch.0",
+   "heading": "SCHEDULE",
+   "text": "Goods the exportation of which is absolutely prohibited, absolute prohibition (Trade)\n\n[Section 1.]"
+  },
+  {
+   "num": "Sch.1",
+   "heading": "Beans.",
+   "text": ""
+  },
+  {
+   "num": "Sch.2",
+   "heading": "Cassava tuber.",
+   "text": ""
+  },
+  {
+   "num": "Sch.3",
+   "heading": "Maize.",
+   "text": ""
+  },
+  {
+   "num": "Sch.4",
+   "heading": "Rice.",
+   "text": ""
+  },
+  {
+   "num": "Sch.5",
+   "heading": "Yam tuber.",
+   "text": ""
+  },
+  {
+   "num": "Sch.6",
+   "heading": "All products or derivatives of items 1 to 5.",
+   "text": ""
+  },
+  {
+   "num": "Sch.7",
+   "heading": "All imported food items.",
+   "text": "----------------------------------------------------------\n\nEXPORT (PROHIBITION) ACT\n\nSUBSIDIARY LEGISLATION\n\nNo Subsidiary Legislation\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/E/Export%28Prohibition%29Act.php)"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "national-parks-service-act-cap-n65",
+ "title": "National Parks Service Act",
+ "cap": "N65",
+ "collection": "LFN 2004",
+ "year": null,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/national-parks-service-act-cap-n65-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "6e590ae8376211a8",
+ "sections": []
+}

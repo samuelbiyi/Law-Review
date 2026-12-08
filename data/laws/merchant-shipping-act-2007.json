@@ -1,0 +1,20 @@
+{
+ "id": "merchant-shipping-act-2007",
+ "title": "Merchant Shipping Act",
+ "cap": null,
+ "collection": "Annual volume 2007",
+ "year": 2007,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2007/merchant-shipping-act-no-27-2007.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "d96852ace96dc520",
+ "sections": []
+}

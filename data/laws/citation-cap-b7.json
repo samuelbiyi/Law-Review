@@ -1,0 +1,31 @@
+{
+ "id": "citation-cap-b7",
+ "title": "Citation",
+ "cap": "B7",
+ "collection": "LFN 2004",
+ "year": 1975,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/bight-of-bonny-act-cap-b7-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "88ba345c27989845",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "The bight on the south-east coast of Nigeria hitherto known as the Bight of Biafra shall f…",
+   "text": "The bight on the south-east coast of Nigeria hitherto known as the Bight of Biafra shall from henceforth and for all purposes be known as the Bight of Bonny, and all references to the Bight of Biafra in any law however made having effect in Nigeria or in any instrument, map or document whatsoever shall be construed as references to the Bight of Bonny.\n\nShort title"
+  },
+  {
+   "num": "2",
+   "heading": "This Act may be cited as the Bight of Bonny Act.",
+   "text": "SUBSIDIARY LEGISLATION\n\nNo Subsidiary Legislation\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/B/Bight-of-Bonny-Act.php)"
+  }
+ ]
+}

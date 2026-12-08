@@ -1,0 +1,36 @@
+{
+ "id": "water-resources-amendment-act-2016-2016",
+ "title": "Water Resources (Amendment) Act, 2016",
+ "cap": null,
+ "collection": "Annual volume 2016",
+ "year": 2016,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2016/water-resources-amendment-act-2016.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "ee44cf36258b3fd7",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "The Water Resources Act Cap. W2, Laws of the Federation of Nigeria. 2004 (in this Act referred to as “the Principal Act” is amended as set out in this Act.",
+   "text": "Amendment of section 18 (1)"
+  },
+  {
+   "num": "2",
+   "heading": "Section 18 (1) of the Principal Act is amended by amended by substituting for—",
+   "text": "(a) the expression—\n\n(i) “N2,000” in line 3, the expression, “N500,000” and\n\n(ii) “N100”, in line 5. The expression. “N2,000”; and\n\n(b) the words. “six months”, the words, “one year”\n\nCitation."
+  },
+  {
+   "num": "3",
+   "heading": "This Act may be cited as the Water Resources (Amendment) Act. 2016.",
+   "text": "## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/W/Water-Resources%28Amendment%29Act.php)"
+  }
+ ]
+}

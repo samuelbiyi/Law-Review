@@ -1,0 +1,31 @@
+{
+ "id": "explosives-act-cap-e18",
+ "title": "Explosives Act",
+ "cap": "E18",
+ "collection": "LFN 2004",
+ "year": 1967,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/explosives-act-cap-e18-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "27f5f34e632d02c7",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Power to make regulations with respect to explosives",
+   "text": "(1) The Minister responsible for explosives may by regulations make such provision with respect to explosives as he considers expedient for the purpose of maintaining and securing public safety.\n\n(2) Without prejudice to the generality of the powers conferred by subsection (1) of this section, regulations made by virtue of that subsection may in particular include provision with respect to all or any of the following matters, that is to say-\n\n(a) the importation of explosives into Nigeria;\n\n(b) the manufacture, storage, transport or use of explosives;\n\n(c) the ownership or possession of explosives (including changes of ownership or              possession);\n\n(d) fees in respect of licences or other instruments issued in pursuance of the regulation;\n\n(e) penalties for offences against the regulations, not exceeding in the case of any particular offence, imprisonment for a term of two years or a fine of N1,000 or to both such imprisonment and fine;\n\n(f) the seizure of explosives in respect of which an offence is alleged to have been or has been committed and the forfeiture of explosives in respect of which such offence has  been committed."
+  },
+  {
+   "num": "2",
+   "heading": "Short title",
+   "text": "This Act may be cited as the Explosives Act.\n\nEXPLOSIVES ACT\n\nSUBSIDIARY LEGISLATION\n\nNo Subsidiary Legislation\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/E/Explosive-Act.php)"
+  }
+ ]
+}

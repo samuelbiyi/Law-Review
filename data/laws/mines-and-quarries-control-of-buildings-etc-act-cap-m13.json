@@ -1,0 +1,31 @@
+{
+ "id": "mines-and-quarries-control-of-buildings-etc-act-cap-m13",
+ "title": "Mines And Quarries (Control Of Buildings, Etc.) Act",
+ "cap": "M13",
+ "collection": "LFN 2004",
+ "year": 1970,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/mines-and-quarries-control-of-buildings-etc-act-cap-m13-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "f9611773e0d6b253",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Control of building or other structure used in connection with mines  or quarries",
+   "text": "(1) As from the commencement of this Act, any building or other structure used only in or in conjunction with the extraction of minerals from a mine or quarry shall be deemed not to be a factory for the purposes of the Factories Act and such building or other structure shall be subject to the direction and control of the Chief Inspector of Mines; and the Factories Act shall have effect as hereby amended.\n\n(2) In this section, unless the context otherwise requires-\n\n\"Mine\" has the like meaning as is assigned thereto by section 259 of the Minerals and Mining Act;\n\n\"Quarry\" has the like meaning as in section 232 of the Minerals and Mining Act."
+  },
+  {
+   "num": "2",
+   "heading": "Short title",
+   "text": "This Act may be cited as the Mines and Quarries (Control of Buildings, etc.) Act.\n\nMINES AND QUARRIES (CONTROL OF BUILDINGS, ETC.) ACT\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/M/Mines-and-Quaries-%28Control-of-Buildings-Etc%29Act.php)"
+  }
+ ]
+}

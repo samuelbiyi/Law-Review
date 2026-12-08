@@ -1,0 +1,41 @@
+{
+ "id": "federal-commission-privileges-and-immunities-act-cap-f9",
+ "title": "Federal Commission (Privileges And Immunities) Act",
+ "cap": "F9",
+ "collection": "LFN 2004",
+ "year": 1963,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/federal-commissions-privileges-and-immunities-act-cap-f9-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "86a7de68cd447222",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Protection of members of the Commission",
+   "text": "No member of a Commission shall be liable to be sued in any court of law for any act done or omitted to be done in the due exercise of his duties as such member."
+  },
+  {
+   "num": "2",
+   "heading": "Privilege of documents",
+   "text": "Any report, statement or other communication or record of any meeting, enquiry or proceedings which a Commission may make in the due exercise of its functions or which any member of a Commission may make in the due performance of his duties, shall be privileged in that its production may not be compelled in any legal proceedings if the Attorney-General of the Federation certifies that such production is not in the public interest."
+  },
+  {
+   "num": "3",
+   "heading": "Interpretation",
+   "text": "In this Act-\n\n\"Commission\" means the Federal Executive Bodies established by the Constitution of the Federal Republic of Nigeria 1999.\n\n[Cap. C23.]"
+  },
+  {
+   "num": "4",
+   "heading": "Short title and extent",
+   "text": "This Act may be cited as the Federal Commission (Privileges and Immunities) Act and shall apply, in so far as it relates to Federal Commissions established by the Constitution of the Federal Republic of Nigeria, throughout the Federation.\n\nFEDERAL COMMISSIONS (PRIVILEGES AND IMMUNITIES) ACT\n\nSUBSIDIARY LEGISLATION\n\nNo Subsidiary Legislation\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/F/Federal-Commissions%28Priviledges-and-Immunities%29Act.php)"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "loan-act-cap-l15",
+ "title": "Loan Act",
+ "cap": "L15",
+ "collection": "LFN 2004",
+ "year": 1960,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/loans-act-cap-l15-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "100d92cd7915bcdb",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Short title",
+   "text": "This Act may be cited as the Loans Act."
+  },
+  {
+   "num": "2",
+   "heading": "Interpretation",
+   "text": "In this Act-\n\n\"Federal statutory corporation\" means a statutory corporation incorporated directly by a law enacted by the National Assembly or having effect as if it had been so enacted;\n\n\"Minister\" means the Minister for the time being charged with responsibility for matters relating to finance."
+  },
+  {
+   "num": "3",
+   "heading": "Authority to raise loan",
+   "text": "(1) The Minister is hereby authorised to raise a loan or loans outside Nigeria not exceeding in the aggregate the sum of eighty million naira and such further sum or sums as may be necessary to defray expenses in connection with the raising thereof.\n\n(2) Such loan or loans shall be raised in any manner provided by-\n\n(a) the General Loan and Stock Act; or\n\n(b) the Government Promissory Notes Act\n\n(3) References in any of the Acts referred to in subsection (2) of this section to the general revenue and assets of the Colony shall, for the purposes of this Act, be construed as references to the general revenue and assets of the Federation."
+  },
+  {
+   "num": "4",
+   "heading": "Application of loan",
+   "text": "The sums raised under the provisions of this Act, shall, save in respect of the amount or amounts necessary to defray the expenses in connection with the raising thereof, be appropriated and applied in respect of the following purposes-\n\n(a) for the Economic Programme of the Government of the Federation as set out in Sessional Paper No. 2 of 1956 and approved by resolution of the House of Representatives on the 15th March 1956, as such may be amended from time to time;\n\n(b) for lending, in accordance with such terms and conditions as may be approved by the Minister, to the Government of any State, if a Law has been enacted by the House of Assembly of that State-\n\n(i) empowering the Government of that State to borrow money from the Government of the Federation;\n\n(ii) charging any such loan on the revenues of that State;\n\n(iii) providing that the purposes to which any such loan may be applied shall be limited to meeting in whole or in part capital expenditure comprising part of a development programme approved by the House of Assembly of that State;\n\n(c) lending to any Federal statutory corporation, which is empowered under the provisions of any law enacted by the National Assembly or having effect as if it had been so enacted to borrow money."
+  },
+  {
+   "num": "5",
+   "heading": "Repeal",
+   "text": "The Loans Act, 1954, is repealed.\n\n[No. 19 of 1954.]\n\nLOAN ACT\n\nSUBSIDIARY LEGISLATION\n\nNo Subsidiary Legislation\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/L/Loans-Act.php)"
+  }
+ ]
+}

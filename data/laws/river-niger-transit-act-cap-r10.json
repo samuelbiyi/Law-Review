@@ -1,0 +1,41 @@
+{
+ "id": "river-niger-transit-act-cap-r10",
+ "title": "River Niger Transit Act",
+ "cap": "R10",
+ "collection": "LFN 2004",
+ "year": 1924,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/river-niger-transit-act-cap-r10-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "1e5ef4b47209eb05",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Right of vessels and goods to pass through Nigeria in transit via the River Niger",
+   "text": "Vessels and goods may pass in transit between the sea and places beyond Nigeria via the River Niger or, in the case of goods, partly via the River Niger and partly by land, subject to such regulations as may for the time being be in force under this Act."
+  },
+  {
+   "num": "2",
+   "heading": "Power to make regulations",
+   "text": "The Minister may make regulations prescribing the conditions under which vessels and goods may pass in transit between the sea and places beyond Nigeria via the River Niger or, in the case of goods, partly via the River Niger and partly by land, and may impose a penalty not exceeding a fine of four hundred naira or imprisonment for a term of six months or both for any breach of such regulations."
+  },
+  {
+   "num": "3",
+   "heading": "Interpretation",
+   "text": "In this Act, unless the context otherwise requires-\n\n\"Minister\" means the Minister charged with responsibility for Transport;\n\n\"River Niger\" includes the River Niger and all its effluents, branches and outlets within Nigeria."
+  },
+  {
+   "num": "4",
+   "heading": "Short title",
+   "text": "This Act may be cited as the River Niger Transit Act.\n\nSUBSIDIARY LEGISLATION\n\nNo Subsidiary Legislation\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/R/River-Niger-Transit-Act.php)"
+  }
+ ]
+}

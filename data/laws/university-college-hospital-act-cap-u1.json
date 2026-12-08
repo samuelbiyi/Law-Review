@@ -1,0 +1,41 @@
+{
+ "id": "university-college-hospital-act-cap-u1",
+ "title": "University College Hospital Act",
+ "cap": "U1",
+ "collection": "LFN 2004",
+ "year": 1952,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/university-college-hospital-act-cap-u1-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "ba69a5627f9ff5d5",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Short title.",
+   "text": "This Act may be cited as the University College Hospital Act."
+  },
+  {
+   "num": "2",
+   "heading": "Establishment of the Hospital.",
+   "text": "There shall be established at Ibadan a teaching hospital to be known as the University College Hospital, which shall be capable of providing such facilities as are usually provided in medical schools forming part of a University for the instruction of medical students in such subjects as are usually taught in such schools."
+  },
+  {
+   "num": "3",
+   "heading": "Establishment of the Board.",
+   "text": "There shall be established for the management of the Hospital a Board of Management to be known as the University College Hospital Board of Management, which shall be a body corporate with perpetual succession and a common seal, and may in its corporate name sue and be sued and, for and in connection with the purposes of this Act, may acquire, hold and dispose of movable and immovable property."
+  },
+  {
+   "num": "4",
+   "heading": "Composition, functions, etc, of the Board.",
+   "text": "The composition, functions and powers of the Board established under section 3 of this Act shall be as provided for in the University Teaching Hospitals (Reconstitution of Board, etc.) Act.\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/U/University-College-Hospital-Act.php)"
+  }
+ ]
+}

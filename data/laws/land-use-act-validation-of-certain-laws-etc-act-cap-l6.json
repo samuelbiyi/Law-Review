@@ -1,0 +1,31 @@
+{
+ "id": "land-use-act-validation-of-certain-laws-etc-act-cap-l6",
+ "title": "Land Use Act Validation of Certain Laws etc. Act",
+ "cap": "L6",
+ "collection": "LFN 2004",
+ "year": 1979,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/land-use-act-validation-of-certain-laws-etc-act-cap-l6-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "c158f95c93a2d1e7",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Validation of certain laws, etc.",
+   "text": "(1) Notwithstanding anything to the contrary in the Land Use Act or any other enactment, all laws, and subsidiary legislation made at any time between the commencement of the Land Use Act and 30th September 1979 by a Military Administrator (or former Military Governor), the Executive Council, a Commissioner or any other authority or any public officer of a State shall be deemed to have been validly made and shall have effect as if they had been made under or pursuant to the Land Use Act and accordingly, shall hereafter continue to have effect according to their tenor and intendment as if they were regulations made under or pursuant to section 46 of that Act.\n\n[Cap. L5.]\n\n(2) For the purposes of subsection (1) of this section-\n\n(a) all contracts and all executive and judicial acts, including acts pertaining to the establishment, membership and functions of any Land Use and Allocation Committee or of any other authority or to the appointment of any person, shall be deemed to have been validly entered into or done and shall hereafter continue to have effect as provided in the said subsection; and\n\n(b) any instrument or other evidence relating to the allocation of any land, whether or not expressed to have been made under the Land Use Act, shall be deemed to have been validly issued or given under or pursuant to that Act and shall continue to have effect according to its tenor and intendment accordingly.\n\n[Cap. L5.]"
+  },
+  {
+   "num": "2",
+   "heading": "Short title",
+   "text": "This Act may be cited as the Land Use Act (Validation of Certain Laws, etc.) Act.\n\nLAND USE ACT (VALIDATION OF CERTIN LAWS, ETC.) ACT\n\nSUBSIDIARY LEGISLATION\n\nNo Subsidiary Legislation\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/L/LAND-Use-Act%28Validation-of-Certain-Laws-Etc%29Act.php)"
+  }
+ ]
+}

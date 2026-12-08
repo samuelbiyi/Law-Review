@@ -1,0 +1,46 @@
+{
+ "id": "school-year-variation-act-cap-s2",
+ "title": "School Year Variation Act",
+ "cap": "S2",
+ "collection": "LFN 2004",
+ "year": 1991,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/school-year-variation-act-cap-s2-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "64a4ee626f5ff77d",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "School year period for schools and colleges",
+   "text": "(1) As from 1991, all schools and colleges shall begin the school year in the month of September of each year and end in the month of June of the following year.\n\n(2) The provisions of subsection (1) of this section shall not apply to a higher educational institution established under any enactment or law."
+  },
+  {
+   "num": "2",
+   "heading": "Power of Minister to extend application of the provisions of this Act",
+   "text": "The Minister may, by an order published in the Gazette, extend the provisions of section I of this Act to any institution of learning if he is of the opinion that it is necessary to do so."
+  },
+  {
+   "num": "3",
+   "heading": "Power of Minister to give directions",
+   "text": "The Minister may give such directions as he may in his discretion consider necessary to any school or college, other than a university or other higher educational institution, to enable full effect to be given to the provisions of section 1 of this Act."
+  },
+  {
+   "num": "4",
+   "heading": "Interpretation",
+   "text": "In this Act, \"the Minister\" means the Minister charged with responsibility for matters relating to education."
+  },
+  {
+   "num": "5",
+   "heading": "Short title",
+   "text": "This Act may be cited as the School Year (Variation) Act.\n\nSUBSIDIARY LEGISLATION\n\nNo Subsidiary Legislation\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/S/School-Year%28Variation%29Act.php)"
+  }
+ ]
+}

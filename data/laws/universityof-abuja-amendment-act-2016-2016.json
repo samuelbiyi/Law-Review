@@ -1,0 +1,20 @@
+{
+ "id": "universityof-abuja-amendment-act-2016-2016",
+ "title": "Universityof Abuja (Amendment) Act, 2016",
+ "cap": null,
+ "collection": "Annual volume 2016",
+ "year": 2016,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2016/university-of-abuja-amendment-act-2016.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "123f9b998bf531aa",
+ "sections": []
+}

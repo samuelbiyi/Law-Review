@@ -1,0 +1,31 @@
+{
+ "id": "citation-cap-c40",
+ "title": "Citation",
+ "cap": "C40",
+ "collection": "LFN 2004",
+ "year": 1977,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/criminal-justice-release-from-custody-special-provisions-act-cap-c40-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "a7f00f8765b866f5",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Power of Chief Justice and Chief Judges to order release of persons detained in certain cases",
+   "text": "(1) Where, in respect of any person detained in any prison in Nigeria, not being a person detained in execution of a sentence of a court or tribunal duly constituted by law, the Chief Justice of Nigeria or the Chief Judge of a State is satisfied that the-\n\n(a) detention of that person is manifestly unlawful; or\n\n(b) person detained has been in custody, whether on remand or otherwise, for a period longer than the maximum period of imprisonment which the person detained could have served had he been convicted of the offence in respect of which he was detained, the Chief Justice or the Chief Judge may issue an order of release to the officer in charge of the prison and such officer shall on receipt of the order release the person named therein.\n\n(2) In this section \"prison\" has the same meaning as in the Prisons Act."
+  },
+  {
+   "num": "2",
+   "heading": "Short title",
+   "text": "This Act may be cited as the Criminal Justice (Release from Custody) (Special Provisions) Act.\n\nCRIMINALJUSTICE (RELEASE FROM CUSTODY) (SPECIAL PROVISIONS) ACT\n\nSUBSIDIARY LEGISLATION\n\nNoSubsidiary Legislation\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/C/Criminal-Justice%28Releases-from-Custody%28Special-Provisions%29Act.php)"
+  }
+ ]
+}

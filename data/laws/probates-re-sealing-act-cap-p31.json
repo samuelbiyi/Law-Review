@@ -1,0 +1,66 @@
+{
+ "id": "probates-re-sealing-act-cap-p31",
+ "title": "Probates Re Sealing Act",
+ "cap": "P31",
+ "collection": "LFN 2004",
+ "year": 1966,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/probates-re-sealing-act-cap-p31-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "ea0fa5c6bc86afff",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Re-sealing of probates and letters of administration granted in Commonwealth countries",
+   "text": "Where a court having jurisdiction in matters of probate in a Commonwealth country has, either before or after the commencement of this Act, granted probate or letters of administration in respect of the estate of a deceased person, the probate or letters so granted may, subject to the provisions of this Act, on being produced to, and a copy thereof deposited with, the High Court of a State, be re-sealed with the seal of that Court."
+  },
+  {
+   "num": "2",
+   "heading": "Re-sealing of pro bates and letters of administration granted in a State",
+   "text": "Where the High Court of a Stale has, either before or after the commencement of this Act, granted probate or letters of administration in respect of the estate of a deceased person, the probate or letters so granted may, subject to the provisions of this Act, on being produced to, and a copy thereof deposited with, the High Court of any other State, be resealed with the seal of that Court."
+  },
+  {
+   "num": "3",
+   "heading": "Conditions to be fulfilled before re-sealing",
+   "text": "The High Court of a State shall, before re sealing a probate or letters of administration under this Act, be satisfied-\n\n(a) that probate duty has been paid in respect of so much, if any, of the estate as is liable to probate duty in that State; and\n\n(b) in the case of letters of administration, that security has been given in a sum sufficient in amount to cover the property, if any, in that State to which the letters of administration relate,and may require such evidence, if any, as it thinks fit as to the domicile of the deceased person."
+  },
+  {
+   "num": "4",
+   "heading": "Duplicate or copy of probate, etc., admissible",
+   "text": "For the purposes of this Act, a duplicate of any probate or letters of administration sealed with the seal of the court by which the grant was made, or a copy thereof certified as correct by or under the authority of that court, shall be admissible in the proceedings before the High Court of any State."
+  },
+  {
+   "num": "5",
+   "heading": "Security for payment of debts",
+   "text": "The High Court of a State may, if it thinks fit, on the application of any creditor, require, before re-sealing, that adequate security be given for the payment of debts due from the estate to creditors residing in that State."
+  },
+  {
+   "num": "6",
+   "heading": "Effect of re-sealing",
+   "text": "A probate or letters of administration re-sealed by the High Court of any State under this Act, shall have the like force and effect and have the same operation in the State in which it is re-sealed as if granted by the High Court of that State."
+  },
+  {
+   "num": "7",
+   "heading": "Rules of court",
+   "text": "(1) The Chief Judge of the High Court of any State may make rules of court for regulating the procedure and practice, including fees and costs, in that Court, of and incidental to an application for the re-sealing of a probate or letters of administration under this Act.\n\n(2) Subject to any modifications and exceptions made by such rules, the enactments for the time being in force in relation to the payment of fees and probate duty shall apply as if the person who applies for re-sealing under this Act were a person applying for probate or letters of administration in Nigeria."
+  },
+  {
+   "num": "8",
+   "heading": "Interpretation  In this Act-",
+   "text": "\"Commonwealth country\" means a country which is a member of the Commonwealth of Nations;\n\n\"State\" includes the Federal Capital Territory, Abuja."
+  },
+  {
+   "num": "9",
+   "heading": "Short title",
+   "text": "This Act may be cited as the Probates (Re-sealing) Act.\n\nSUBSIDIARY LEGISLATION\n\nNo Subsidiary Legislation\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/P/Probates%28Re-Sealing%29Act.php)"
+  }
+ ]
+}

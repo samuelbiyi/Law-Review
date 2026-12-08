@@ -1,0 +1,56 @@
+{
+ "id": "citation-cap-a14",
+ "title": "Citation",
+ "cap": "A14",
+ "collection": "LFN 2004",
+ "year": null,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/ahmadu-bello-universitytransitional-provisions-act-cap-a14-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "2e969e3f240c31b9",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Dissolution of Council of the Ahmadu Bello University: (Omitted; see 1993 No. 11).",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "Establishment of Provisional Council for the University: (Omitted; see 1993 No. 11).",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "Powers of the Provisional Council: (Omitted; see 1993 No.11).",
+   "text": "Power to amend the principal Law"
+  },
+  {
+   "num": "4",
+   "heading": "The President may by order amend any provision of the principal Law.",
+   "text": "Modification of provisions of the principal Law, etc."
+  },
+  {
+   "num": "5",
+   "heading": "(1) Until other provisions are made in that behalf by the Federal Government-",
+   "text": "(1) Until other provisions are made in that behalf by the Federal Government-\n\n(a) all references in the principal Law to the Visitor shall be construed as references to the President; and\n\n(b) the power to appoint the Vice-Chancellor of the University shall vest in the President.\n\n(2) All the provisions of the principal Law shall be construed subject to this Act.\n\nInterpretation"
+  },
+  {
+   "num": "6",
+   "heading": "(1) In this Act, unless the context otherwise requires-",
+   "text": "(1) In this Act, unless the context otherwise requires-\n\n\"Council\" means the Council of the Ahmadu Bello University dissolved by this Act;\n\n\"Functions\" includes powers and duties;\n\n\"President\" means the President of the Federal Republic of Nigeria;\n\n\"Principal Law\" means the Ahmadu Bello University Law, as amended;\n\n\"University\" means the Ahmadu Bello University.\n\nShort title"
+  },
+  {
+   "num": "7",
+   "heading": "This Act may be cited as the Ahmadu Bello University (Transitional Provisions) Act.",
+   "text": "## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/A/Ahmadu-Bello-University%28Transitional-Provisons%29Act.php)"
+  }
+ ]
+}

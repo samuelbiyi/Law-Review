@@ -1,0 +1,20 @@
+{
+ "id": "personal-income-tax-act-cap-p8",
+ "title": "Personal Income Tax Act",
+ "cap": "P8",
+ "collection": "LFN 2004",
+ "year": null,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/personal-income-tax-act-cap-p8-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "2d5d11be4dccef4c",
+ "sections": []
+}

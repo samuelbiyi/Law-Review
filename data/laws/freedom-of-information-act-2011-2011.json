@@ -1,0 +1,20 @@
+{
+ "id": "freedom-of-information-act-2011-2011",
+ "title": "Freedom Of Information Act 2011",
+ "cap": null,
+ "collection": "Annual volume 2011",
+ "year": 2011,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2011/freedom-of-information-act-2011.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "36c11094b883eb4a",
+ "sections": []
+}

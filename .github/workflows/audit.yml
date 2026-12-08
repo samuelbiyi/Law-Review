@@ -1,0 +1,74 @@
+name: Audit
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # daily 02:17 UTC: fetch new Acts, review the next batch, rebuild site
+  workflow_dispatch:
+    inputs:
+      review_limit:
+        description: "Max new findings sent to the first reader this run"
+        default: "400"
+
+concurrency:
+  group: audit
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      REVIEW_LIMIT: ${{ github.event.inputs.review_limit || '400' }}
+      POLL_MINUTES: "280"
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils ocrmypdf tesseract-ocr >/dev/null
+          pip install -q -r requirements.txt
+
+      - name: Inflation data (World Bank)
+        continue-on-error: true
+        run: python pipeline/fetch_cpi.py
+
+      - name: New federal Acts (PLAC)
+        continue-on-error: true
+        run: python pipeline/fetch_plac.py
+
+      - name: Mechanical checks
+        run: python pipeline/checks.py
+
+      - name: Two-reader model review
+        if: env.ANTHROPIC_API_KEY != ''
+        continue-on-error: true
+        run: python pipeline/review.py
+
+      - name: Save progress
+        run: |
+          git config user.name "audit-bot"
+          git config user.email "audit-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Audit run $(date -u +%F)" && git push
+
+      - name: Build site
+        run: python pipeline/build_site.py
+
+      - name: Deploy to Netlify
+        if: env.NETLIFY_AUTH_TOKEN != ''
+        run: npx -y netlify-cli@17 deploy --prod --dir site --message "Audit $(date -u +%F)"
+
+      - name: Keep site as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: site
+          retention-days: 7

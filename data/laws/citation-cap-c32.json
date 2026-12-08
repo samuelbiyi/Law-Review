@@ -1,0 +1,31 @@
+{
+ "id": "citation-cap-c32",
+ "title": "Citation",
+ "cap": "C32",
+ "collection": "LFN 2004",
+ "year": 1965,
+ "status": "in force (per LFN 2004; verify against LFN 2025)",
+ "sources": [
+  {
+   "name": "Text used (LFN dataset on GitHub)",
+   "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/council-of-ministers-evidence-act-cap-c32-lfn-2004.md"
+  },
+  {
+   "name": "PLAC Laws of Nigeria compendium",
+   "url": "https://lawsofnigeria.placng.org/index.php"
+  }
+ ],
+ "text_hash": "1823d4fadb62ddc5",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Evidence of actions and decisions taken by Council of Ministers",
+   "text": "(1) Subject to this section, where any enactment, in whatever words expressed-\n\n(a) confers any power or imposes any duty on the Council of Ministers; or\n\n(b) authorises or requires anything to be done subject to the approval or consent of the Council of Ministers, or in any other way makes the validity of anything dependent on   the taking of some action or decision by the Council of Ministers,\n\na certificate of the Secretary or Deputy Secretary to the Government giving particulars of anything done or decided by the Council of Ministers under or for the purposes of that enactment shall be conclusive evidence of the matters stated in the certificate.\n\n(2) Any document purporting to be a certificate issued under this section and to be signed by the Secretary or Deputy Secretary to the Government shall be deemed to be such a certificate unless the contrary is shown.\n\n(3) A certificate shall not be issued under this section of this Act with respect to any matter except with the consent of the Council of Ministers; but in the case of any document purporting to be a certificate issued under this section of this Act, the question whether it was issued with the consent required by this subsection shall not be enquired into in any court of law.\n\n(4) The provisions of this section of this Act shall be without prejudice to any enactment which provides that where by the Constitution of the Federal Republic of Nigeria the Council of Ministers is required to act in accordance with the advice of any person or authority, the question whether he has in any case received, or acted in accordance with, such advice shall not be enquired into in any court of law, and no certificate shall be issued under this section with respect to anything done or decided by the Council of Ministers for the purposes of giving advice to the President.\n\n(5) In this section \"enactment\" has same meaning as in the Interpretation Act."
+  },
+  {
+   "num": "2",
+   "heading": "Short title, extent, etc.",
+   "text": "(1) This Act may be cited as the Council of Ministers (Evidence) Act.\n\n(2) This Act binds the State.\n\nCOUNCIL OF MINISTERS (EVIDENCE) ACT\n\nSUBSIDIARY LEGISLATION\n\nNo Subsidiary Legislation\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/C/Council-of-Ministers%28Evidence%29Act.php)"
+  }
+ ]
+}
