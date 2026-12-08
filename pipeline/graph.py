@@ -25,6 +25,7 @@ def run():
     for lid, v in reg.items():
         by_norm[norm(v["title"])].append(lid)
     edges, defs, unresolved = [], {}, defaultdict(set)
+    const_id = next((k for k, v in reg.items() if v["title"].lower().startswith("constitution of the federal republic")), None)
     for lid, meta in reg.items():
         law = load_json(LAWS / f"{lid}.json")
         secs = law["sections"]
@@ -58,6 +59,9 @@ def run():
                     edges.append([lid, s["num"], hit[0], None, "ref_external", 0.7])
                 elif not hit and norm(name):
                     unresolved[lid].add(name)
+            if const_id and const_id != lid:
+                for m in re.finditer(r"\bsections?\s+(\d{1,3}[A-Z]?)(?:\s*\(\w+\))*\s+of the Constitution|\bthe Constitution\b", t):
+                    edges.append([lid, s["num"], const_id, m.group(1) if m.group(1) else None, "ref_external", 0.8])
             for term, rx in terms:
                 if s["num"] != d[term] and rx.search(t):
                     edges.append([lid, s["num"], lid, d[term], "uses_term", 0.6])

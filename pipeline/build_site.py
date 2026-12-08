@@ -292,6 +292,18 @@ def news_list(arts, r, n=20, show_law=True, reg=None):
     return out
 
 
+
+def inventory_block(INV):
+    if not INV:
+        return '<p class="empty">The cross-checked list of known laws is built on the next pipeline run.</p>'
+    n = len(INV); a = sum(1 for i in INV.values() if i["acquired"])
+    by_src = Counter(s for i in INV.values() for s in i["sources"])
+    missing = sorted((i for i in INV.values() if not i["acquired"]), key=lambda i: i["title"])
+    rows = "".join(f'<tr><td>{e(i["title"])}</td><td>{e(i["jurisdiction"])}</td><td>{", ".join(f"<a href=\"{e(u)}\" rel=\"noopener\">{e(k)}</a>" if isinstance(u, str) and u.startswith("http") else e(k) for k, u in i["sources"].items())}</td></tr>' for i in missing[:600])
+    return f"""<p>{n:,} distinct laws are known from {len(by_src)} independent listings ({", ".join(f"{k}: {v:,}" for k, v in by_src.most_common())}). <b>{a:,}</b> have their text in the corpus; <b>{n - a:,}</b> are known to exist but not yet acquired.</p>
+<details><summary>Known but not yet acquired ({n - a:,})</summary><table><tr><th>Title</th><th>Jurisdiction</th><th>Listed by</th></tr>{rows}</table></details>"""
+
+
 def link_xrefs(text, law_id, nums, r):
     """Turn 'section 12' mentions into links to provision pages in the same Act."""
     def rep(m):
@@ -402,7 +414,7 @@ def main():
         cats = Counter(f["category"] for f in fs)
         overview = " · ".join(f"{n} {CATS[c][0].lower()}" for c, n in cats.most_common(4))
         lb = f"""<div class="crumbs"><a href="index.html">Laws</a> › {e(law['title'])}</div>
-<p class="kick">Federal · {e(law.get('collection') or '')}{f' · c. {law["year"]}' if law.get('year') else ''}</p><h1>{e(law['title'])}</h1>
+<p class="kick">{e(law.get('jurisdiction') or 'Federal')} · {e(law.get('collection') or '')}{f' · c. {law["year"]}' if law.get('year') else ''}</p><h1>{e(law['title'])}</h1>
 <p><span class="pill st-det">{e(meta['status'])}</span> <span class="cite">{e(cite)}</span></p>
 <p class="meta">Subjects: {", ".join(f'<a href="../subjects/{s}.html">{e(SUBJ_LABEL[s])}</a>' for s in subj[lid])} · {len(secs)} provisions · Last checked {TODAY}</p>
 <nav class="tabs"><a href="#findings">Findings ({len(fs)})</a><a href="#text">Full text</a><a href="#cases">Cases &amp; Enforcement</a><a href="#news">News</a><a href="#history">History</a><a href="#related">Related laws</a><a href="#sources">Sources</a></nav>
@@ -420,10 +432,10 @@ def main():
                     for s, l in [(a, b) for a, b, _ in SUBJECTS] + [("other", "Other")] if by_subj.get(s))
     rows = "".join(f"<tr><td><a href='{lid}.html'>{e(v['title'])}</a></td><td>{v.get('year') or ''}</td><td class='cite'>{e(v.get('cap') or '')}</td><td>{len(by_law.get(lid, []))}</td></tr>"
                    for lid, v in sorted(reg.items(), key=lambda kv: kv[1]["title"]))
-    (SITE / "laws" / "index.html").write_text(page("Explore laws", f"""<p class="kick">Explore laws</p><h1>Federal legislation</h1>
-<p class="lede">{len(reg)} federal Acts, {nsec:,} provisions. State laws and subsidiary legislation are being added; see <a href="../coverage.html">coverage</a>.</p>
+    (SITE / "laws" / "index.html").write_text(page("Explore laws", f"""<p class="kick">Explore laws</p><h1>Nigerian legislation</h1>
+<p class="lede">{len(reg)} laws, {nsec:,} provisions: {", ".join(f"{n} {j}" for j, n in Counter(v.get("jurisdiction", "Federal") for v in reg.values()).most_common())}. More are added with every run; see <a href="../coverage.html">coverage</a>.</p>
 <form class="search" role="search"><input id="q" type="search" placeholder="Search laws and provisions" aria-label="Search"><button>Search</button></form><div class="res" id="res"></div>
-<h2>By subject</h2><div class="grid4">{tiles}</div><h2>All federal Acts</h2><table><tr><th>Law</th><th>Year</th><th>Cap.</th><th>Findings</th></tr>{rows}</table>""", 1, "Explore Laws"))
+<h2>By subject</h2><div class="grid4">{tiles}</div><h2>All laws</h2><table><tr><th>Law</th><th>Year</th><th>Cap.</th><th>Findings</th></tr>{rows}</table>""", 1, "Explore Laws"))
     for s, ids in by_subj.items():
         lst = "".join(f'<div class="item"><div class="sc">{len(by_law.get(i, []))}</div><div><h3><a href="../laws/{i}.html">{e(reg[i]["title"])}</a></h3><div class="meta">{reg[i].get("year") or ""} · {reg[i]["sections"]} provisions</div></div></div>'
                       for i in sorted(ids, key=lambda i: -len(by_law.get(i, []))))
@@ -689,6 +701,13 @@ const q=new URLSearchParams(location.search);if(q.get('act')){{A.value=q.get('ac
 
     # ---------- coverage ----------
     ST = load_json(DATA / "states.json", {"jurisdictions": [], "topics": []})
+    INV = load_json(DATA / "inventory.json", {"items": {}})["items"]
+    jur_count = Counter(v.get("jurisdiction", "Federal") for v in reg.values())
+    for j in ST["jurisdictions"]:
+        n = jur_count.get(j["name"], 0)
+        j["laws_found"] = n
+        if n:
+            j["status"] = "Partly acquired"
     origins = Counter(v.get("origin", "seed") for v in reg.values())
     status_c = Counter(f["status"] for f in load_json(DATA / "findings.json", []))
     cov = f"""<p class="kick">Coverage</p><h1>What is in the corpus, and what is not</h1>
@@ -697,7 +716,7 @@ const q=new URLSearchParams(location.search);if(q.get('act')){{A.value=q.get('ac
 <tr><td>Federal Acts (LFN 2004 and annual volumes to 2017)</td><td>Parsed</td><td>{origins.get('seed', 0)}</td></tr>
 <tr><td>Federal Acts since 2002 from official PDFs</td><td>{'Parsed' if origins.get('plac') else 'Not yet acquired'}</td><td>{origins.get('plac', 0)}</td></tr>
 <tr><td>Provisions</td><td>Parsed, one page each</td><td>{nsec:,}</td></tr>
-<tr><td>Constitution of 1999 (as altered)</td><td>Not yet acquired</td><td>–</td></tr>
+<tr><td>Constitution of 1999 (as altered)</td><td>{'Parsed' if any(v["title"].lower().startswith("constitution of the federal republic") for v in reg.values()) else 'Not yet acquired'}</td><td>–</td></tr>
 <tr><td>Subsidiary legislation</td><td>Not yet acquired</td><td>–</td></tr>
 <tr><td>State laws (36 states + FCT)</td><td>Not yet verified</td><td>{sum(1 for j in ST["jurisdictions"] if j["laws_found"])} of 37</td></tr>
 <tr><td>Judgments (Supreme Court, Court of Appeal via NigeriaLII)</td><td>{'Linked to Acts by citation' if CASES else 'Not yet acquired'}</td><td>{len(CASES):,}</td></tr>
@@ -706,6 +725,7 @@ const q=new URLSearchParams(location.search);if(q.get('act')){{A.value=q.get('ac
 <tr><td>Issues machine cross-checked</td><td>Two AI readings agree</td><td>{status_c.get('cross_checked', 0) + status_c.get('verified', 0):,}</td></tr>
 <tr><td>Issues rejected as noise</td><td>Not published</td><td>{status_c.get('rejected', 0):,}</td></tr>
 <tr><td>Human legal review</td><td>Not started</td><td>0</td></tr></table>
+<h2>Master inventory</h2>{inventory_block(INV)}
 <h2>State and FCT coverage</h2><table><tr><th>Jurisdiction</th><th>Status</th><th>Laws found</th></tr>{"".join(f"<tr><td>{e(j['name'])}</td><td>{e(j['status'])}</td><td>{j['laws_found']}</td></tr>" for j in ST["jurisdictions"])}</table>
 <h2>Known gaps</h2><ul><li>Federal text comes mainly from a reproduction of the Laws of the Federation 2004; later amendments are not yet applied.</li>
 <li>The revised Laws of the Federation 2025 has not been published.</li><li>Many state laws are not online.</li></ul>"""

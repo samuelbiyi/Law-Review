@@ -8,4 +8,5 @@
 | B004 | Paid case-law databases (LawPavilion, Judy, NWLR) | Owner decision on licensing | Free sources first: NigeriaLII, Supreme Court portal |
 | B005 | Many state laws are not online | Physical or institutional acquisition | Coverage shows "Not yet verified" per state |
 | B006 | Human legal review | Qualified Nigerian lawyers | Findings carry AI-only statuses; no "human-reviewed" label is ever set by the pipeline |
+| B008 | Lagos State's full laws are published through LawPavilion's paid platform | Owner decision on licensing (same as B004) | Free MoJ official documents only |
 | B007 | LFN 2025 not yet published (sent to House 24 Nov 2026) | Publication | Track; re-baseline corpus when published |

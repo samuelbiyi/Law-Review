@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 2026-12-08 · Corpus slice
+- PLAC LFN compendium fetcher (69 index pages): fills empty seed texts, adds missing LFN Acts, links PLAC as a source.
+- Constitution of 1999 with the First to Fifth Alterations (PLAC edition, FAOLEX fallback); references to "the Constitution" linked in the graph.
+- Lagos State Ministry of Justice official documents fetcher; laws now carry a jurisdiction.
+- Master inventory from independent listings (corpus, PLAC compendium, PLAC Acts, NigeriaLII), shown on the coverage page as known vs acquired, with the not-yet-acquired list.
+
 ## 2026-12-08 · Slices 7–8 (partial)
 - Legislative Impact Simulator v1 (/reform/simulator.html): pick an Act and section, repeal, renumber or rewrite; lists direct consequences, dependencies, conflicts and matters for interpretation from the graph, re-scans new wording, downloadable impact assessment. Runs in the browser; no API spend.
 - State inventory for 36 states and the FCT on the coverage page, all marked Not yet verified; comparison topics listed.

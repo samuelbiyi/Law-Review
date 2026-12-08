@@ -14,7 +14,12 @@ Status: todo · doing · done · blocked. Owner = workstream (see mandate §3).
 | T008 | Provision pages | Frontend | T001 | Every section has a URL | done | build_site.py |
 | T009 | Clustered findings on home | Editorial | T003 | No flood of near-duplicates | done | build_site.py |
 | T010 | Coverage page | Orchestrator | T001 | Discovered/parsed/analysed/gaps shown | done | build_site.py |
-| T011 | Constitution + key post-2004 Acts (Police 2020, ACJA 2015, Cybercrimes 2015/2024, Evidence 2011, CAMA 2020, NDPA 2023, ISA 2025, tax Acts 2025) | Federal research | Action | Present with official source | todo | fetch_plac.py |
+| T011 | Constitution + key post-2004 Acts (Police 2020, ACJA 2015, Cybercrimes 2015/2024, Evidence 2011, CAMA 2020, NDPA 2023, ISA 2025, tax Acts 2025) | Federal research | Action | Present with official source | doing (Constitution fetcher + PLAC Acts fetcher built; awaiting run) | fetch_extra.py, fetch_plac.py |
+| T023 | PLAC LFN compendium: fill empty seed texts, add missing LFN Acts, add PLAC source links | Federal research | Action | All 69 index pages processed | doing (built; awaiting run) | fetch_plac_lfn.py |
+| T024 | Master inventory from independent listings (corpus, PLAC compendium, PLAC Acts, NigeriaLII) | Orchestrator | Action | Coverage page shows known vs acquired | doing (built; awaiting run) | inventory.py |
+| T025 | Add NATLEX, FAOLEX, WIPO Lex listings to inventory (also hold subsidiary and state laws) | Federal research | T024 | Listings parsed | todo | |
+| T026 | Regulators' instruments (CBN, SEC, NCC, NDPC, NERC, FCCPC) | Subsidiary | Action | Regulations with parent Act linked | todo | |
+| T027 | Lagos: official documents fetched; full Lagos e-laws are on LawPavilion (paid) | State research | B004 | Lagos laws with sources | doing (free MoJ documents only) | fetch_extra.py |
 | T012 | Knowledge graph v1: resolve cross-refs, definitions, institutions | Knowledge graph | T001 | graph.json with source + confidence per edge | done (7,105 edges) | pipeline/graph.py |
 | T013 | Statutory power extraction v1 (rules) | Discretion | T012 | powers.json, institution profiles, index page | done (178 powers, low recall) | pipeline/powers.py |
 | T013b | AI-assisted power extraction to raise recall (offence/enforcement sections first, within budget) | Discretion | T013 | Recall measured on 30 hand-checked Acts | todo | |
