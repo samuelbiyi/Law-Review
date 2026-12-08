@@ -6,7 +6,7 @@ from html import escape as e
 from common import DATA, LAWS, SITE, load_json, registry
 from checks import CATS
 
-NAME = "Nigeria Law Audit"
+NAME = "Nigeria Law Check"
 TODAY = date.today().strftime("%-d %b %Y")
 LIVE = ("verified", "r1_confirmed", "disputed", "candidate")
 BADGE = {"verified": ("Verified", "ok"), "r1_confirmed": ("Awaiting second reader", "mid"),

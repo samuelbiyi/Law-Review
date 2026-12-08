@@ -1,4 +1,4 @@
-# Nigeria Law Audit
+# Nigeria Law Check (nigerialawcheck.com)
 
 Section-by-section audit of Nigerian federal legislation for drafting defects, outdated provisions and powers open to abuse.
 
@@ -18,7 +18,7 @@ Section-by-section audit of Nigerian federal legislation for drafting defects, o
 ## Secrets (Settings → Secrets and variables → Actions)
 
 - `LAWREVIEW_API_KEY`: Anthropic key for model review. Without it the site publishes detected issues only.
-- `NETLIFY_AUTH_TOKEN`: deployment to Netlify site nigeria-law-review (site ID is in the workflow). Without them the built site is kept as a workflow artifact.
+- `NETLIFY_AUTH_TOKEN`: deployment to Netlify site nigerialawcheck (site ID is in the workflow). Without them the built site is kept as a workflow artifact.
 
 ## Spend control
 
