@@ -1,0 +1,281 @@
+{
+ "jurisdictions": [
+  {
+   "name": "Abia",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Adamawa",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Akwa Ibom",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Anambra",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Bauchi",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Bayelsa",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Benue",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Borno",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Cross River",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Delta",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Ebonyi",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Edo",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Ekiti",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Enugu",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Gombe",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Imo",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Jigawa",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Kaduna",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Kano",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Katsina",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Kebbi",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Kogi",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Kwara",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Lagos",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Nasarawa",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Niger",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Ogun",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Ondo",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Osun",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Oyo",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Plateau",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Rivers",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Sokoto",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Taraba",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Yobe",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Zamfara",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  },
+  {
+   "name": "Federal Capital Territory",
+   "status": "Not yet verified",
+   "laws_found": 0,
+   "sources_checked": [],
+   "notes": ""
+  }
+ ],
+ "topics": [
+  "Landlord and tenant",
+  "Land registration",
+  "Inheritance",
+  "Criminal offences",
+  "Criminal procedure (ACJ laws)",
+  "Police-related powers",
+  "Business permits",
+  "Taxation and levies",
+  "Marriage and family",
+  "Environment",
+  "Gambling",
+  "Alcohol",
+  "Public assembly",
+  "Employment",
+  "Consumer protection",
+  "Property rights"
+ ]
+}

@@ -30,8 +30,8 @@ Static-first. Everything that can be precomputed (law, provision, finding, power
 | 4 | Legal Time Machine (versions from amending Acts, provision-level validity) | done (v1) |
 | 5 | Case law ingestion (NigeriaLII, Supreme Court portal) + Law in Practice | done (v1, awaiting first run) |
 | 6 | News intelligence + Law in the News | done (v1, awaiting first run) |
-| 7 | Legislative Impact Simulator + bills tracker | next |
-| 8 | State inventories + One Country, Different Laws | |
+| 7 | Legislative Impact Simulator + bills tracker | simulator done (v1); bills source pending (T022) |
+| 8 | State inventories + One Country, Different Laws | started: inventory skeleton; acquisition next (T019b) |
 | 9 | Accounts, collections, submissions, expert review console, public API | |
 | 10 | Benchmarks, QA, accessibility, independent review | |
 

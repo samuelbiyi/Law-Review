@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2026-12-08 · Slices 7–8 (partial)
+- Legislative Impact Simulator v1 (/reform/simulator.html): pick an Act and section, repeal, renumber or rewrite; lists direct consequences, dependencies, conflicts and matters for interpretation from the graph, re-scans new wording, downloadable impact assessment. Runs in the browser; no API spend.
+- State inventory for 36 states and the FCT on the coverage page, all marked Not yet verified; comparison topics listed.
+- Bills tracker not built: no confirmed machine-readable source yet (T022).
+
 ## 2026-12-08 · Slice 6
 - News fetcher (Google News RSS and GDELT): headline, publisher, date and link only; a headline must name the Act to be linked; priority laws every run plus a rotation through the rest; keyword classes (enforcement, judicial, constitutional, reform, misuse).
 - Law in the news page, homepage section and a news tab on every law page.

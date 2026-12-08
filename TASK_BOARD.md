@@ -28,6 +28,9 @@ Status: todo · doing · done · blocked. Owner = workstream (see mandate §3).
 | T017b | Historical news (pre-2024) via publisher archives; provision-level linking | News | T017 | Dated back to enactment where reported | todo | |
 | T018 | Version records + Time Machine v1 | Versioning | T011 | Act timelines, provision amendment instructions, date mode | done (v1: 40 provisions linked; grows with PLAC Acts) | pipeline/versions.py |
 | T018b | Consolidated wording after amendment (apply instructions, labelled reconstruction) | Versioning | T018 | Each reconstruction links every amendment used | todo | |
-| T019 | State inventories (37 jurisdictions) | State research | Action | COVERAGE_REPORT per state | todo | |
-| T020 | Impact Simulator | Reform | T012 | Deterministic consequences listed | todo | |
+| T019 | State inventories (37 jurisdictions) | State research | Action | COVERAGE_REPORT per state | doing (inventory skeleton in data/states.json, all Not yet verified) | data/states.json |
+| T019b | Lagos and Ogun law acquisition (first two states) | State research | T019 | Laws with official sources | todo | |
+| T020 | Impact Simulator v1 (client-side: repeal, renumber, rewrite; graph consequences; re-scan of new wording; markdown export) | Reform | T012 | Deterministic consequences listed | done | build_site.py |
+| T020b | Drafting assistant and bill upload (needs server function + budget) | Reform | G2 | Suggestions cite sections | blocked (B002) | |
+| T022 | Bills tracker: find a reliable source (NASS, PLAC bills track) and build fetcher | Reform | Action | Bills with stage and dates | todo (source not yet confirmed) | |
 | T021 | Inflation data (World Bank CPI) | Economic | Action | data/cpi.json | doing (awaits run) | fetch_cpi.py |

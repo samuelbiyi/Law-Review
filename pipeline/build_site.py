@@ -492,7 +492,7 @@ def main():
     tools = [("Legal Time Machine", "See what a law said on any date and how it changed.", "intelligence/time-machine.html"),
              ("Discretion &amp; Safeguards Index", "Every statutory power, who holds it and what checks it.", "intelligence/powers.html"),
              ("Law in Practice", "How often a law is used in court and enforcement, and how cases end.", "cases.html"),
-             ("Legislative Impact Simulator", "Change a provision and see what else breaks.", "reform.html#simulator"),
+             ("Legislative Impact Simulator", "Change a provision and see what else breaks.", "reform/simulator.html"),
              ("One Country, Different Laws", "Compare how the 36 states and the FCT treat the same issue.", "intelligence.html#states")]
     home = f"""<div class="grid2" style="align-items:end"><div><p class="kick">Nigeria Law Check</p><h1>Understand Nigerian law.</h1>
 <p class="lede">Explore legislation, court decisions and the laws shaping everyday life, checked section by section for what is broken, outdated or open to abuse.</p></div><div></div></div>
@@ -576,13 +576,13 @@ f.addEventListener('submit',e=>{{e.preventDefault();const v=+yr.value;if(v>=1900
     (SITE / "intelligence.html").write_text(feature("Intelligence", "Intelligence", "Tools that read across the whole corpus.", [
         ("time", '<a href="intelligence/time-machine.html">Legal Time Machine</a>', "Pick a date and read the law as it stood then, with commencement, consolidation, amendments and replacement on a timeline.", "First version live. Older and later wording is added as amending Acts are acquired."),
         ("powers", '<a href="intelligence/powers.html">Discretion &amp; Safeguards Index</a>', f"A catalogue of statutory powers: who holds them, what triggers them, and whether notice, warrants, reasons, appeal or oversight apply. {len(P)} powers across {len(by_inst)} institutions so far.", "First version live. Coverage grows as extraction improves."),
-        ("states", "One Country, Different Laws", "Side-by-side comparison of state laws on the same issue, with a map of Nigeria.", "In build. State law inventories are being compiled.")], "Intelligence"))
+        ("states", "One Country, Different Laws", "Side-by-side comparison of state laws on the same issue, with a map of Nigeria. Planned topics: " + ", ".join(load_json(DATA / "states.json", {"topics": []})["topics"]) + ".", 'In build. All 37 jurisdictions are listed on the <a href="coverage.html">coverage page</a> as not yet verified until their laws are acquired.')], "Intelligence"))
     (SITE / "cases.html").write_text(feature("Cases &amp; Enforcement", "Law in Practice", "How laws are used: judgments, charges, arrests and outcomes, each count traceable to its records.", [
         ("cases", "Judgments", "Supreme Court and Court of Appeal decisions linked to the provisions they interpret or apply.", "No judgments linked yet."),
         ("enforcement", "Enforcement records", "Reported arrests, charges and regulatory actions, deduplicated and shown as observed minimum counts.", "No enforcement records linked yet.")], "Cases & Enforcement"))
     (SITE / "reform.html").write_text(feature("Bills &amp; Reform", "Bills &amp; Reform", "Bills before the National Assembly, reform priorities and a simulator for testing amendments.", [
         ("bills", "Bills tracker", "Bills with sponsor, stage and what they would change in existing law.", "No bills tracked yet."),
-        ("simulator", "Legislative Impact Simulator", "Edit a provision, change a penalty or repeal a section, and see which references, definitions and powers are affected.", "In build. Needs the cross-reference graph.")], "Bills & Reform"))
+        ("simulator", '<a href="reform/simulator.html">Legislative Impact Simulator</a>', "Edit a provision, change a penalty or repeal a section, and see which references, definitions and powers are affected.", "First version live.")], "Bills & Reform"))
     (SITE / "ask.html").write_text(page("Ask the Law", f"""<p class="kick">Ask the Law</p><h1>Ask a question about Nigerian law.</h1>
 <p class="lede">Answers will cite the exact sections they rely on. Until question answering goes live, search the corpus directly.</p>
 <form class="search" role="search"><input id="q" type="search" placeholder="Can the police search my phone without a warrant?" aria-label="Question"><button>Search</button></form><div class="res" id="res"></div>""", 0, None))
@@ -613,6 +613,73 @@ f.addEventListener('submit',e=>{{e.preventDefault();const v=+yr.value;if(v>=1900
 <h2>Judgments that may involve a constitutional challenge <span class="meta">({len(chal)})</span></h2><p class="meta">Flagged where the judgment uses words such as "unconstitutional" or "null and void" next to an Act. A flag is not a finding that the law was struck down.</p>{''.join(case_row(c, '') for c in sorted(chal, key=lambda c: c.get('date') or '', reverse=True)[:30])}
 <h2>Enforcement records</h2><p class="empty">Arrests, charges and regulatory actions are not yet linked.</p>"""
         (SITE / "cases.html").write_text(page("Cases & Enforcement", cbody, 0, "Cases & Enforcement"))
+
+    # ---------- Legislative Impact Simulator ----------
+    (SITE / "sim").mkdir()
+    (SITE / "reform").mkdir()
+    ext_in = defaultdict(list)
+    for fl, fp, tl, tp, typ, conf in G["edges"]:
+        if typ == "ref_external":
+            ext_in[tl].append([fl, fp])
+    for lid, law in laws.items():
+        inb = defaultdict(list)
+        for (tl, tp), lst in inbound.items():
+            if tl == lid:
+                inb[tp] = sorted({fp for _, fp in lst})
+        usesm = defaultdict(list)
+        for (fl, fp), tps in uses.items():
+            if fl == lid:
+                for tp in tps:
+                    usesm[tp].append(fp)
+        data = {"id": lid, "title": law["title"], "secs": [[x["num"], secl(x["num"], lid), x["heading"][:120], x["text"]] for x in law["sections"]],
+                "inbound": inb, "external_in": [[fl, reg[fl]["title"], fp] for fl, fp in ext_in.get(lid, []) if fl in reg],
+                "defs": G["defs"].get(lid, {}), "uses": usesm,
+                "powers": {p["section"]: [p["institution"], CAT_LABEL[p["category"]]] for p in P if p["law_id"] == lid},
+                "findings": {f["section"]: [f["label"], f["id"]] for f in by_law.get(lid, []) if f["section"]},
+                "amended": {k: len(v) for k, v in V.get(lid, {}).get("provisions", {}).items()}}
+        (SITE / "sim" / f"{lid}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+    opts = "".join(f'<option value="{lid}">{e(v["title"])}</option>' for lid, v in sorted(reg.items(), key=lambda kv: kv[1]["title"]))
+    simb = f"""<div class="crumbs"><a href="../reform.html">Bills &amp; Reform</a> › Legislative Impact Simulator</div><p class="kick">Legislative Impact Simulator</p>
+<h1>Change a provision. See what else moves.</h1><p class="lede">Pick an Act and a section, then repeal it, renumber it or rewrite it. The simulator lists what follows directly from the text and the links between laws, and checks your new wording for known problems.</p>
+<div class="grid2"><div><label class="kick" for="act">Act</label><select id="act" style="width:100%;padding:10px;font-size:15px"><option value="">Choose an Act…</option>{opts}</select>
+<label class="kick" for="sec" style="display:block;margin-top:14px">Section</label><select id="sec" style="width:100%;padding:10px;font-size:15px"></select>
+<label class="kick" style="display:block;margin-top:14px">Change</label><div style="font-size:15px"><label><input type="radio" name="op" value="edit" checked> Rewrite</label> &nbsp; <label><input type="radio" name="op" value="repeal"> Repeal</label> &nbsp; <label><input type="radio" name="op" value="renumber"> Renumber</label></div>
+<textarea id="txt" rows="12" style="width:100%;margin-top:10px;font:15px/1.6 var(--serif);padding:12px;background:var(--paper);color:var(--ink);border:1px solid var(--line2)"></textarea>
+<p><button id="run" class="askbtn" style="background:var(--ink);color:var(--bg);cursor:pointer">Run analysis</button> <button id="exp" class="copy">Download report</button></p></div>
+<div id="out"><p class="empty">Results appear here.</p></div></div>
+<p class="meta" style="margin-top:30px">Direct consequences come from cross-references, definitions and powers found in the corpus. Interpretive effects, policy outcomes and court reactions are not predicted. Links from laws not yet in the corpus (the Constitution, state laws, regulations) are not counted.</p>
+<script>
+(function(){{const A=document.getElementById('act'),S=document.getElementById('sec'),T=document.getElementById('txt'),O=document.getElementById('out');let D=null,report='';
+const P=[["Offence turns on an undefined, subjective word",/\\b(annoyance|annoy|insult|indecent|immoral|obscene|public morality|disaffection|ill[- ]will|hatred or contempt|prejudicial to|likely to cause a breach of the peace|false news|disrepute|ridicule)\\b/i],
+["Power without a warrant",/without (a )?warrant/i],["Ouster of the courts",/shall not be (called in question|questioned|inquired into) in any court/i],["Reversed burden of proof",/unless the contrary is proved|burden of proving[^.]{{0,80}}(on|upon) the (accused|person charged)/i],
+["Open-ended discretion",/absolute discretion|as (he|it) (may )?(thinks?|deems?) fit/i],["Immunity from suit",/no (suit|action|proceedings?)[^.]{{0,40}}shall (lie|be (instituted|commenced|brought))/i],["Military or colonial-era reference",/Military Govern|Supreme Military Council|Governor-General|Her Majesty|Region\\b/i],["Sum in pounds or shillings",/£|shillings?|pence/i]];
+function scan(t){{return P.filter(([n,r])=>r.test(t)).map(x=>x[0])}}
+const esc=s=>s.replace(/[&<>]/g,c=>({{'&':'&amp;','<':'&lt;','>':'&gt;'}})[c]);
+A.onchange=async()=>{{if(!A.value)return;D=await (await fetch('../sim/'+A.value+'.json')).json();S.innerHTML=D.secs.map((x,i)=>`<option value="${{i}}">${{x[1]}} ${{esc(x[2].slice(0,70))}}</option>`).join('');S.onchange();}};
+S.onchange=()=>{{T.value=D.secs[+S.value][3]}};
+document.getElementById('run').onclick=()=>{{if(!D)return;const s=D.secs[+S.value],num=s[0],op=document.querySelector('input[name=op]:checked').value;const L=[];
+const inb=D.inbound[num]||[],uses=Object.entries(D.defs).filter(([t,n])=>n===num),pw=D.powers[num],fd=D.findings[num],am=D.amended[num.replace(/^Sch\\./,'')];
+const direct=[],indirect=[],conf=[],interp=[];
+if(op!=='edit'&&inb.length)direct.push(`${{inb.length}} cross-reference${{inb.length>1?'s':''}} in this Act would point to a ${{op==='repeal'?'repealed':'renumbered'}} section: ${{inb.map(n=>D.secs.find(x=>x[0]===n)?.[1]||n).join(', ')}}. Consequential amendments needed.`);
+if(op==='edit'&&inb.length)indirect.push(`${{inb.length}} section${{inb.length>1?'s':''}} in this Act refer to this one and read differently if its wording changes: ${{inb.map(n=>D.secs.find(x=>x[0]===n)?.[1]||n).join(', ')}}.`);
+if(uses.length){{const users=[...new Set(uses.flatMap(([t])=>(D.uses[num]||[])))];direct.push(`Defines ${{uses.map(u=>'“'+u[0]+'”').join(', ')}}. ${{op==='repeal'?'Repeal leaves these terms undefined in':'Changing the definition changes the meaning of'}} ${{users.length}} other section${{users.length!==1?'s':''}}${{users.length?': '+users.map(n=>D.secs.find(x=>x[0]===n)?.[1]||n).join(', '):''}}.`)}}
+const ex=D.external_in.length;if(ex)indirect.push(`${{ex}} reference${{ex>1?'s':''}} from other Acts point to this Act (${{[...new Set(D.external_in.map(x=>x[1]))].slice(0,6).join('; ')}}). Check whether they rely on this section.`);
+if(pw)direct.push(`This section grants a power to ${{pw[0]}} (${{pw[1]}}). ${{op==='repeal'?'Repeal removes it.':'Changes alter its scope.'}}`);
+if(am)indirect.push(`This section has already been amended ${{am}} time${{am>1?'s':''}} by later Acts; draft against the amended wording.`);
+if(op==='edit'){{const before=scan(s[3]),after=scan(T.value);const added=after.filter(x=>!before.includes(x)),removed=before.filter(x=>!after.includes(x));
+if(added.length)conf.push('New wording introduces: '+added.join('; ')+'.');if(removed.length)direct.push('New wording removes: '+removed.join('; ')+'.');
+const ns=[...T.value.matchAll(/sections?\\s+(\\d{{1,4}}[A-Z]?)/gi)].map(m=>m[1]).filter(n=>!D.secs.some(x=>x[0]===n||x[0]==='Sch.'+n));if(ns.length)conf.push('New wording refers to section(s) that do not exist in this Act: '+[...new Set(ns)].join(', ')+'.');
+if(/\\bshall\\b/.test(T.value)&&!/\\bshall\\b/.test(s[3]))interp.push('New wording adds a duty (“shall”); check who must perform it and whether they have the power to.');
+if(/commits an offence|guilty of an offence|liable on conviction/i.test(T.value)&&!/commits an offence|guilty of an offence|liable on conviction/i.test(s[3]))conf.push('New wording creates criminal liability.')}}
+if(op==='repeal')interp.push('No transitional provision is included. Consider savings for pending proceedings, licences and appointments made under this section.');
+if(fd)interp.push(`An existing finding concerns this section: ${{fd[0]}}.`);
+const blk=(h,a)=>`<h3 class="rule">${{h}}</h3>`+(a.length?a.map(x=>`<p>${{esc(x)}}</p>`).join(''):'<p class="empty">None found.</p>');
+O.innerHTML=blk('Direct consequences',direct)+blk('Indirect dependencies',indirect)+blk('Potential conflicts',conf)+blk('Matters needing interpretation',interp);
+report=`# Impact assessment\\n\\n${{D.title}}, ${{s[1]}}: ${{op}}\\n\\n## Direct consequences\\n${{direct.map(x=>'- '+x).join('\\n')||'- None found'}}\\n\\n## Indirect dependencies\\n${{indirect.map(x=>'- '+x).join('\\n')||'- None found'}}\\n\\n## Potential conflicts\\n${{conf.map(x=>'- '+x).join('\\n')||'- None found'}}\\n\\n## Matters needing interpretation\\n${{interp.map(x=>'- '+x).join('\\n')||'- None'}}\\n\\n## Proposed wording\\n${{op==='edit'?T.value:'('+op+')'}}\\n\\nGenerated by Nigeria Law Check. Not legal advice.\\n`}};
+document.getElementById('exp').onclick=()=>{{if(!report)return;const b=new Blob([report],{{type:'text/markdown'}});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='impact-assessment.md';a.click()}};
+const q=new URLSearchParams(location.search);if(q.get('act')){{A.value=q.get('act');A.onchange().then?.(()=>{{}})}}}})();
+</script>"""
+    (SITE / "reform" / "simulator.html").write_text(page("Legislative Impact Simulator", simb, 1, "Bills & Reform"))
     # ---------- Law in the news ----------
     kinds = Counter(k for a in NEWS for k in a.get("kinds", []))
     nb = f"""<p class="kick">Law in the news</p><h1>The law behind the headlines</h1>
@@ -621,6 +688,7 @@ f.addEventListener('submit',e=>{{e.preventDefault();const v=+yr.value;if(v>=1900
     (SITE / "news.html").write_text(page("Law in the news", nb, 0, None))
 
     # ---------- coverage ----------
+    ST = load_json(DATA / "states.json", {"jurisdictions": [], "topics": []})
     origins = Counter(v.get("origin", "seed") for v in reg.values())
     status_c = Counter(f["status"] for f in load_json(DATA / "findings.json", []))
     cov = f"""<p class="kick">Coverage</p><h1>What is in the corpus, and what is not</h1>
@@ -631,13 +699,14 @@ f.addEventListener('submit',e=>{{e.preventDefault();const v=+yr.value;if(v>=1900
 <tr><td>Provisions</td><td>Parsed, one page each</td><td>{nsec:,}</td></tr>
 <tr><td>Constitution of 1999 (as altered)</td><td>Not yet acquired</td><td>–</td></tr>
 <tr><td>Subsidiary legislation</td><td>Not yet acquired</td><td>–</td></tr>
-<tr><td>State laws (36 states + FCT)</td><td>Not yet verified</td><td>0 of 37</td></tr>
+<tr><td>State laws (36 states + FCT)</td><td>Not yet verified</td><td>{sum(1 for j in ST["jurisdictions"] if j["laws_found"])} of 37</td></tr>
 <tr><td>Judgments (Supreme Court, Court of Appeal via NigeriaLII)</td><td>{'Linked to Acts by citation' if CASES else 'Not yet acquired'}</td><td>{len(CASES):,}</td></tr>
 <tr><td>News reports (headline-matched)</td><td>{'Linked to Acts' if NEWS else 'Not yet acquired'}</td><td>{len(NEWS):,}</td></tr>
 <tr><td>Issues machine-detected</td><td>Awaiting review</td><td>{status_c.get('candidate', 0):,}</td></tr>
 <tr><td>Issues machine cross-checked</td><td>Two AI readings agree</td><td>{status_c.get('cross_checked', 0) + status_c.get('verified', 0):,}</td></tr>
 <tr><td>Issues rejected as noise</td><td>Not published</td><td>{status_c.get('rejected', 0):,}</td></tr>
 <tr><td>Human legal review</td><td>Not started</td><td>0</td></tr></table>
+<h2>State and FCT coverage</h2><table><tr><th>Jurisdiction</th><th>Status</th><th>Laws found</th></tr>{"".join(f"<tr><td>{e(j['name'])}</td><td>{e(j['status'])}</td><td>{j['laws_found']}</td></tr>" for j in ST["jurisdictions"])}</table>
 <h2>Known gaps</h2><ul><li>Federal text comes mainly from a reproduction of the Laws of the Federation 2004; later amendments are not yet applied.</li>
 <li>The revised Laws of the Federation 2025 has not been published.</li><li>Many state laws are not online.</li></ul>"""
     (SITE / "coverage.html").write_text(page("Coverage", cov, 0, "Coverage"))
