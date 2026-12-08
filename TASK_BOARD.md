@@ -17,7 +17,8 @@ Status: todo · doing · done · blocked. Owner = workstream (see mandate §3).
 | T011 | Constitution + key post-2004 Acts (Police 2020, ACJA 2015, Cybercrimes 2015/2024, Evidence 2011, CAMA 2020, NDPA 2023, ISA 2025, tax Acts 2025) | Federal research | Action | Present with official source | doing (Constitution fetcher + PLAC Acts fetcher built; awaiting run) | fetch_extra.py, fetch_plac.py |
 | T023 | PLAC LFN compendium: fill empty seed texts, add missing LFN Acts, add PLAC source links | Federal research | Action | All 69 index pages processed | doing (built; awaiting run) | fetch_plac_lfn.py |
 | T024 | Master inventory from independent listings (corpus, PLAC compendium, PLAC Acts, NigeriaLII) | Orchestrator | Action | Coverage page shows known vs acquired | doing (built; awaiting run) | inventory.py |
-| T025 | Add NATLEX, FAOLEX, WIPO Lex listings to inventory (also hold subsidiary and state laws) | Federal research | T024 | Listings parsed | todo | |
+| T025 | Add FAOLEX (via UNEP LEAP) listing to inventory; acquire PDFs for known-but-missing laws, state laws first (150/run) | State research | T024 | Texts acquired with jurisdiction | doing (built; awaiting run) | inventory.py, fetch_inventory_texts.py |
+| T025b | NATLEX and WIPO Lex listings | Federal research | T024 | Listings parsed | todo | |
 | T026 | Regulators' instruments (CBN, SEC, NCC, NDPC, NERC, FCCPC) | Subsidiary | Action | Regulations with parent Act linked | todo | |
 | T027 | Lagos: official documents fetched; full Lagos e-laws are on LawPavilion (paid) | State research | B004 | Lagos laws with sources | doing (free MoJ documents only) | fetch_extra.py |
 | T012 | Knowledge graph v1: resolve cross-refs, definitions, institutions | Knowledge graph | T001 | graph.json with source + confidence per edge | done (7,105 edges) | pipeline/graph.py |

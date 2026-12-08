@@ -62,6 +62,11 @@ jobs:
         timeout-minutes: 40
         run: set -o pipefail; python pipeline/inventory.py 2>&1 | tee -a data/run_log.txt
 
+      - name: Texts for known laws (FAOLEX, PLAC)
+        continue-on-error: true
+        timeout-minutes: 60
+        run: set -o pipefail; python pipeline/fetch_inventory_texts.py 2>&1 | tee -a data/run_log.txt
+
       - name: Judgments (NigeriaLII)
         continue-on-error: true
         timeout-minutes: 90

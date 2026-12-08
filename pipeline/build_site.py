@@ -138,6 +138,10 @@ def page(title, body, depth=0, on=None, desc=""):
 CODE_LAWS = set()  # Acts whose substance is a Code in the Schedule (Criminal Code, Penal Code)
 
 
+def slugify_j(j):
+    return re.sub(r"[^a-z0-9]+", "-", j.lower()).strip("-")
+
+
 def secl(n, lid=None):
     n = str(n)
     if n == "Sch.0":
@@ -430,12 +434,20 @@ def main():
     # ---------- explore laws ----------
     tiles = "".join(f'<div class="card"><h3><a href="../subjects/{s}.html">{e(l)}</a></h3><div class="meta">{len(by_subj.get(s, []))} laws</div></div>'
                     for s, l in [(a, b) for a, b, _ in SUBJECTS] + [("other", "Other")] if by_subj.get(s))
+    (SITE / "jurisdictions").mkdir(exist_ok=True)
+    by_jur = defaultdict(list)
+    for lid, v in reg.items():
+        by_jur[v.get("jurisdiction", "Federal")].append(lid)
+    jur_tiles = "".join(f'<div class="card"><h3><a href="../jurisdictions/{slugify_j(j)}.html">{e(j)}</a></h3><div class="meta">{len(ids)} laws</div></div>' for j, ids in sorted(by_jur.items(), key=lambda kv: (kv[0] != "Federal", kv[0])))
+    for j, ids in by_jur.items():
+        lst = "".join(f'<div class="item"><div class="sc">{len(by_law.get(i, []))}</div><div><h3><a href="../laws/{i}.html">{e(reg[i]["title"])}</a></h3><div class="meta">{reg[i].get("year") or ""} · {e(reg[i]["status"])} · {reg[i]["sections"]} provisions</div></div></div>' for i in sorted(ids, key=lambda i: reg[i]["title"]))
+        (SITE / "jurisdictions" / f"{slugify_j(j)}.html").write_text(page(j, f'<div class="crumbs"><a href="../laws/index.html">Laws</a> › Jurisdiction</div><h1>{e(j)}</h1><p class="meta">{len(ids)} laws in the corpus · number shows findings detected</p>{lst}', 1, "Explore Laws"))
     rows = "".join(f"<tr><td><a href='{lid}.html'>{e(v['title'])}</a></td><td>{v.get('year') or ''}</td><td class='cite'>{e(v.get('cap') or '')}</td><td>{len(by_law.get(lid, []))}</td></tr>"
                    for lid, v in sorted(reg.items(), key=lambda kv: kv[1]["title"]))
     (SITE / "laws" / "index.html").write_text(page("Explore laws", f"""<p class="kick">Explore laws</p><h1>Nigerian legislation</h1>
 <p class="lede">{len(reg)} laws, {nsec:,} provisions: {", ".join(f"{n} {j}" for j, n in Counter(v.get("jurisdiction", "Federal") for v in reg.values()).most_common())}. More are added with every run; see <a href="../coverage.html">coverage</a>.</p>
 <form class="search" role="search"><input id="q" type="search" placeholder="Search laws and provisions" aria-label="Search"><button>Search</button></form><div class="res" id="res"></div>
-<h2>By subject</h2><div class="grid4">{tiles}</div><h2>All laws</h2><table><tr><th>Law</th><th>Year</th><th>Cap.</th><th>Findings</th></tr>{rows}</table>""", 1, "Explore Laws"))
+<h2>By jurisdiction</h2><div class="grid4">{jur_tiles}</div><h2>By subject</h2><div class="grid4">{tiles}</div><h2>All laws</h2><table><tr><th>Law</th><th>Year</th><th>Cap.</th><th>Findings</th></tr>{rows}</table>""", 1, "Explore Laws"))
     for s, ids in by_subj.items():
         lst = "".join(f'<div class="item"><div class="sc">{len(by_law.get(i, []))}</div><div><h3><a href="../laws/{i}.html">{e(reg[i]["title"])}</a></h3><div class="meta">{reg[i].get("year") or ""} · {reg[i]["sections"]} provisions</div></div></div>'
                       for i in sorted(ids, key=lambda i: -len(by_law.get(i, []))))
@@ -726,7 +738,7 @@ const q=new URLSearchParams(location.search);if(q.get('act')){{A.value=q.get('ac
 <tr><td>Issues rejected as noise</td><td>Not published</td><td>{status_c.get('rejected', 0):,}</td></tr>
 <tr><td>Human legal review</td><td>Not started</td><td>0</td></tr></table>
 <h2>Master inventory</h2>{inventory_block(INV)}
-<h2>State and FCT coverage</h2><table><tr><th>Jurisdiction</th><th>Status</th><th>Laws found</th></tr>{"".join(f"<tr><td>{e(j['name'])}</td><td>{e(j['status'])}</td><td>{j['laws_found']}</td></tr>" for j in ST["jurisdictions"])}</table>
+<h2>State and FCT coverage</h2><table><tr><th>Jurisdiction</th><th>Status</th><th>Laws in corpus</th></tr>{"".join(f"<tr><td>{e(j['name'])}</td><td>{e(j['status'])}</td><td>{j['laws_found']}</td></tr>" for j in ST["jurisdictions"])}<tr><td>State laws, state not identified from title</td><td>Acquired</td><td>{jur_count.get("State (not identified)", 0)}</td></tr></table><p class="meta">A low count means few laws have been found online for that state so far, not that the state has few laws.</p>
 <h2>Known gaps</h2><ul><li>Federal text comes mainly from a reproduction of the Laws of the Federation 2004; later amendments are not yet applied.</li>
 <li>The revised Laws of the Federation 2025 has not been published.</li><li>Many state laws are not online.</li></ul>"""
     (SITE / "coverage.html").write_text(page("Coverage", cov, 0, "Coverage"))

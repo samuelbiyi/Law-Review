@@ -9,6 +9,9 @@
 | LawPavilion Supreme Court portal | SC judgments 1961–date, summaries | Commercial, free portal | Open (summaries) | HTML | Planned (T016) |
 | Federal Ministry of Justice / LFN 2025 | Revised LFN | Official | Not yet published | – | Watching (B007) |
 | National Assembly / PLAC bills track | Bills | Official / secondary | Open | HTML | Planned (bills tracker) |
+| UNEP LEAP (mirror of FAOLEX) leap.unep.org/en/countries/ng/national-legislation | Federal and state laws, regulations (environment, land, agriculture, health and more) with PDFs | FAO database of official texts | Open | HTML listing + PDF | Built (T025) |
+| WIPO Lex | 43 Nigerian IP laws | WIPO | Open | HTML | Planned (T025b) |
+| NATLEX (ILO) | Labour, social security, constitutional texts with amendment links | ILO | Open | HTML | Planned (T025b) |
 | World Bank API FP.CPI.TOTL | Nigeria CPI | Official statistics | Open | JSON | Fetcher built (T021) |
 | LawNigeria lawnigeria.com | Federal + state laws, rules | Secondary | Copying restricted | Link-out only | Reference |
 | State gazettes / Houses of Assembly | State laws | Official | Mostly offline | Per-state research | Planned (T019) |

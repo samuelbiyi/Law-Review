@@ -1,6 +1,8 @@
 # CHANGELOG
 
 ## 2026-12-08 · Corpus slice
+- FAOLEX listing (via UNEP LEAP) added to the master inventory; texts for known-but-missing laws downloaded 150 per run, state laws first; jurisdiction inferred from titles (Acts and Decrees federal, Laws and Edicts state).
+- Jurisdiction pages and per-state counts on the coverage page.
 - PLAC LFN compendium fetcher (69 index pages): fills empty seed texts, adds missing LFN Acts, links PLAC as a source.
 - Constitution of 1999 with the First to Fifth Alterations (PLAC edition, FAOLEX fallback); references to "the Constitution" linked in the graph.
 - Lagos State Ministry of Justice official documents fetcher; laws now carry a jurisdiction.
