@@ -115,7 +115,7 @@ el.innerHTML=`<p class="empty" style="border-color:var(--amb);color:var(--ink)">
 
 SEARCH_JS = """<script>
 (function(){let idx=null;const q=document.getElementById('q'),res=document.getElementById('res'),root=document.body.dataset.root;
-async function load(){if(!idx){idx=await (await fetch(root+'search.json')).json()}return idx}
+let prov=null,pl=false;async function load(){if(!idx){idx=await (await fetch(root+'search.json')).json()}if(!pl){pl=true;fetch(root+'search-prov.json').then(r=>r.json()).then(p=>{prov=p;idx=idx.concat(p);run()})}return idx}
 function norm(s){return s.toLowerCase().replace(/[^a-z0-9 ]/g,' ')}
 async function run(){const t=norm(q.value).trim();if(t.length<2){res.innerHTML='';return}const d=await load();const ws=t.split(/\\s+/);
 const hits=[];for(const x of d){const h=x.n||(x.n=norm(x.t+' '+(x.s||'')));let ok=true,sc=0;for(const w of ws){const i=h.indexOf(w);if(i<0){ok=false;break}sc+=i<40?2:1}if(ok){hits.push([sc+(x.k==='Law'?3:0),x]);if(hits.length>400)break}}
@@ -328,6 +328,8 @@ def main():
     for lid in reg:
         pass
     laws = {lid: load_json(LAWS / f"{lid}.json") for lid in reg}
+    for law in laws.values():  # drop empty headings (e.g. bare schedule titles) from pages and navigation
+        law["sections"] = [x for x in law["sections"] if x["text"].strip()]
     for lid, law in laws.items():
         n_sch = sum(1 for x in law["sections"] if x["num"].startswith("Sch."))
         if "code" in law["title"].lower() and n_sch > 50 and n_sch > 5 * (len(law["sections"]) - n_sch):
@@ -485,7 +487,7 @@ def main():
 
     for f in F:
         (SITE / "findings" / f"{f['id']}.html").write_text(fpage(f))
-        search.append({"t": headline(f) + f" — {f['law_title']}", "u": f"findings/{f['id']}.html", "k": "Finding", "s": f["quote"][:120]})
+        search.append({"t": headline(f) + f" — {f['law_title']}", "u": f"findings/{f['id']}.html", "k": "Finding", "s": f["quote"][:50]})
     # clusters: category x law
     clusters = defaultdict(list)
     for f in F:
@@ -750,7 +752,10 @@ const q=new URLSearchParams(location.search);if(q.get('act')){{A.value=q.get('ac
 <p><b>Human review.</b> No finding is marked human-reviewed until a qualified Nigerian lawyer has approved it. AI checks are never described as legal review.</p>
 <p><b>Priority.</b> Provisional reform priority = 35% practical impact + 35% abuse potential + 15% vagueness + 15% obsolescence. Rights impact, enforcement evidence and safeguards are added as they are measured; until then pages say they are not assessed.</p>
 <p class="meta">Not legal advice. The linked source is authoritative.</p>""", 0, None))
-    (SITE / "search.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")))
+    core = [x for x in search if x["k"] != "Provision"]
+    prov = [{"t": x["t"], "u": x["u"], "k": x["k"], "s": x["s"][:70]} for x in search if x["k"] == "Provision"]
+    (SITE / "search.json").write_text(json.dumps(core, ensure_ascii=False, separators=(",", ":")))
+    (SITE / "search-prov.json").write_text(json.dumps(prov, ensure_ascii=False, separators=(",", ":")))
     print(f"site: {len(reg)} laws, {nsec} provisions, {len(F)} findings ({len(checked)} cross-checked), {len(search)} search entries")
 
 
