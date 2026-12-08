@@ -258,6 +258,28 @@ def history_block(lid, s, law, v, meta, reg):
     return out
 
 
+
+def case_row(c, r, snip=None):
+    flag = '<span class="pill st-warn">Possible constitutional challenge</span>' if c.get("possible_challenge") else ""
+    sn = f'<div class="statute" style="font-size:14.5px;margin-top:8px">…{e(snip[:240])}…</div>' if snip else ""
+    return f"""<div class="item"><div class="sc">{(c.get('date') or '')[:4] or '–'}</div><div><h3><a href="{r}cases/{c['id']}.html">{e(c['title'][:160])}</a></h3>
+<div class="meta">{flag}{e(c['court'])}{' · ' + e(c['citation']) if c.get('citation') else ''} · <a href="{e(c['url'])}" rel="noopener">Read judgment</a></div>{sn}</div></div>"""
+
+
+def courts_block(pairs, r):
+    if not pairs:
+        return '<p class="empty">No judgments linked yet.</p>'
+    pairs = sorted(pairs, key=lambda x: x[0].get("date") or "", reverse=True)
+    return f'<p class="meta">At least {len(pairs)} published judgment{"s" if len(pairs) != 1 else ""} cite this provision. Actual use in courts is higher; most judgments are unpublished.</p>' + "".join(case_row(c, r, sn) for c, sn in pairs[:25])
+
+
+def law_cases(cs, r):
+    if not cs:
+        return '<p class="empty">No judgments linked yet.</p>'
+    cs = sorted(cs, key=lambda c: c.get("date") or "", reverse=True)
+    return f'<p class="meta">At least {len(cs)} published judgment{"s" if len(cs) != 1 else ""} on NigeriaLII refer to this Act. Enforcement records are not yet linked.</p>' + "".join(case_row(c, r) for c in cs[:30])
+
+
 def link_xrefs(text, law_id, nums, r):
     """Turn 'section 12' mentions into links to provision pages in the same Act."""
     def rep(m):
@@ -308,6 +330,16 @@ def main():
         for term, num in d.items():
             terms_at[(lid, num)].append(term)
     V = load_json(DATA / "versions.json", {"laws": {}})["laws"]
+    CASES = load_json(DATA / "cases.json", {"cases": {}})["cases"]
+    cases_by_law, cases_by_sec = defaultdict(list), defaultdict(list)
+    for c in CASES.values():
+        for l in c["acts"]:
+            if l in reg:
+                cases_by_law[l].append(c)
+        for k, snip in c["sections"].items():
+            l, n = k.split("|", 1)
+            if l in reg:
+                cases_by_sec[(l, n)].append((c, snip))
     p_by_sec = defaultdict(list)
     for p in P:
         p_by_sec[(p["law_id"], p["section"])].append(p)
@@ -344,7 +376,7 @@ def main():
 {history_block(lid, s, law, V.get(lid, {}), meta, reg)}
 {power_block(p_by_sec.get((lid, s["num"]), []), "../../")}
 {rel_block(lid, s, inbound, outbound_ext, uses, terms_at, G["defs"].get(lid, {}), reg)}
-<h2>What the courts said</h2><p class="empty">No judgments linked yet.</p>
+<h2>What the courts said</h2>{courts_block(cases_by_sec.get((lid, re.sub(r"^Sch\.", "", s["num"]) if (lid in CODE_LAWS or not s["num"].startswith("Sch.")) else "_"), []), "../../")}
 <div class="pn"><span>{f'<a href="{slug_sec(prev["num"])}.html">← {e(secl(prev["num"], lid))}</a>' if prev else ''}</span><span>{f'<a href="{slug_sec(nxt["num"])}.html">{e(secl(nxt["num"], lid))} →</a>' if nxt else ''}</span></div>"""
             (SITE / "laws" / lid / f"{slug_sec(s['num'])}.html").write_text(page(f"{law['title']} {secl(s['num'], lid)}", body, 2, "Explore Laws", s["heading"][:150]))
             if s["heading"] and not s["num"].endswith(".0"):
@@ -359,7 +391,7 @@ def main():
 <nav class="tabs"><a href="#findings">Findings ({len(fs)})</a><a href="#text">Full text</a><a href="#cases">Cases &amp; Enforcement</a><a href="#news">News</a><a href="#history">History</a><a href="#related">Related laws</a><a href="#sources">Sources</a></nav>
 <h2 id="findings">Findings</h2>{f'<p class="meta">{e(overview)}</p>' if overview else ''}{''.join(item(f, '../') for f in fs[:40]) or '<p class="empty">None detected.</p>'}
 <h2 id="text">Full text</h2><div class="toc">{toc}</div>
-<h2 id="cases">Cases &amp; Enforcement</h2><p class="empty">No judgments or enforcement records linked yet.</p>
+<h2 id="cases">Cases &amp; Enforcement</h2>{law_cases(cases_by_law.get(lid, []), "../")}
 <h2 id="news">Law in the news</h2><p class="empty">No reporting linked yet.</p>
 <h2 id="history">History</h2>{timeline(V.get(lid, {}), reg)}
 <h2 id="related">Related laws</h2>{related_laws(lid, law_out, law_in, reg)}
@@ -402,7 +434,7 @@ def main():
 <h2>What the law says</h2><div class="statute">{e(f['quote'])}</div>
 {f'<h2>Suggested intervention</h2><p>{e(rv["suggested_fix"])}</p><p class="meta">A proposal, not settled drafting.</p>' if rv.get('suggested_fix') else ''}
 {f'<h2>Counter-view</h2><p>{e(r2.get("reason",""))}</p>' if r2 and f["status"] == "disputed" else ''}
-<h2>How it has been used</h2><p class="empty">No judgments or enforcement records linked yet.</p>
+<h2>How it has been used</h2>{courts_block(cases_by_sec.get((law["id"], re.sub(r"^Sch\.", "", f["section"] or "_")), []), "../")}
 </div><aside><h3 class="rule">Assessment</h3>{''.join(f'<div style="display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:7px 0;font-size:14px"><span>{n}</span><b>{v:g}/10</b></div>' for n, v in dims)}
 <div style="display:flex;justify-content:space-between;padding:7px 0;font-size:14px;color:var(--mut)"><span>Rights impact · Enforcement evidence · Safeguards</span><span>not assessed</span></div>
 <h3 class="rule">How sure we are</h3><div class="checks">{chks}</div>
@@ -537,6 +569,32 @@ f.addEventListener('submit',e=>{{e.preventDefault();const v=+yr.value;if(v>=1900
 <p class="lede">Answers will cite the exact sections they rely on. Until question answering goes live, search the corpus directly.</p>
 <form class="search" role="search"><input id="q" type="search" placeholder="Can the police search my phone without a warrant?" aria-label="Question"><button>Search</button></form><div class="res" id="res"></div>""", 0, None))
 
+
+    # ---------- Cases & Enforcement ----------
+    (SITE / "cases").mkdir()
+    for c in CASES.values():
+        refs = "".join(f'<li><a href="../laws/{l}.html">{e(reg[l]["title"])}</a> ({n} mention{"s" if n != 1 else ""})</li>' for l, n in sorted(c["acts"].items(), key=lambda kv: -kv[1]) if l in reg)
+        secs = "".join(f'<div class="item"><div class="sc">s. {e(k.split("|")[1])}</div><div><h3><a href="../laws/{k.split("|")[0]}.html">{e(reg[k.split("|")[0]]["title"])}</a></h3><div class="statute" style="font-size:14.5px">…{e(v[:240])}…</div></div></div>'
+                       for k, v in c["sections"].items() if k.split("|")[0] in reg)
+        body = f"""<div class="crumbs"><a href="../cases.html">Cases &amp; Enforcement</a> › Judgment</div><p class="kick">{e(c['court'])}{' · ' + e(c['date']) if c.get('date') else ''}</p>
+<h1>{e(c['title'])}</h1><p><span class="cite">{e(c.get('citation') or '')}</span> · <a href="{e(c['url'])}" rel="noopener">Read the full judgment on NigeriaLII</a></p>
+<h2>Laws referred to</h2><ul>{refs or '<li class="empty">None matched in the corpus.</li>'}</ul><h2>Provisions cited</h2>{secs or '<p class="empty">No section-level references matched.</p>'}
+<p class="meta">References are matched by text. Whether the court interpreted, applied or set aside a provision is not yet classified.</p>"""
+        (SITE / "cases" / f"{c['id']}.html").write_text(page(c["title"][:80], body, 1, "Cases & Enforcement"))
+        search.append({"t": c["title"][:150], "u": f"cases/{c['id']}.html", "k": "Judgment", "s": f"{c['court']} {c.get('citation','')} {c.get('date','')}"})
+    if CASES:
+        top = sorted(cases_by_law.items(), key=lambda kv: -len(kv[1]))[:25]
+        mx = len(top[0][1]) if top else 1
+        yrs = Counter((c.get("date") or "")[:4] for c in CASES.values() if c.get("date"))
+        my = max(yrs.values()) if yrs else 1
+        chal = [c for c in CASES.values() if c.get("possible_challenge")]
+        cbody = f"""<p class="kick">Law in Practice</p><h1>How the law is used in court</h1>
+<p class="lede">{len(CASES):,} published judgments from the Supreme Court and Court of Appeal, matched to the federal Acts and sections they cite. Counts are observed minimums: most proceedings are never published.</p>
+<h2>Acts cited in the most judgments</h2><div class="bars">{''.join(f'<div><a href="laws/{l}.html">{e(reg[l]["title"][:40])}</a><span class="b" style="width:{100*len(cs)/mx:.0f}%"></span><span>{len(cs)}</span></div>' for l, cs in top)}</div>
+<h2>Judgments by year</h2><div class="bars">{''.join(f'<div><span>{y}</span><span class="b" style="width:{100*n/my:.0f}%"></span><span>{n}</span></div>' for y, n in sorted(yrs.items()) if y >= "1960")}</div>
+<h2>Judgments that may involve a constitutional challenge <span class="meta">({len(chal)})</span></h2><p class="meta">Flagged where the judgment uses words such as "unconstitutional" or "null and void" next to an Act. A flag is not a finding that the law was struck down.</p>{''.join(case_row(c, '') for c in sorted(chal, key=lambda c: c.get('date') or '', reverse=True)[:30])}
+<h2>Enforcement records</h2><p class="empty">Arrests, charges and regulatory actions are not yet linked.</p>"""
+        (SITE / "cases.html").write_text(page("Cases & Enforcement", cbody, 0, "Cases & Enforcement"))
     # ---------- coverage ----------
     origins = Counter(v.get("origin", "seed") for v in reg.values())
     status_c = Counter(f["status"] for f in load_json(DATA / "findings.json", []))
@@ -549,7 +607,7 @@ f.addEventListener('submit',e=>{{e.preventDefault();const v=+yr.value;if(v>=1900
 <tr><td>Constitution of 1999 (as altered)</td><td>Not yet acquired</td><td>–</td></tr>
 <tr><td>Subsidiary legislation</td><td>Not yet acquired</td><td>–</td></tr>
 <tr><td>State laws (36 states + FCT)</td><td>Not yet verified</td><td>0 of 37</td></tr>
-<tr><td>Judgments</td><td>Not yet acquired</td><td>0</td></tr>
+<tr><td>Judgments (Supreme Court, Court of Appeal via NigeriaLII)</td><td>{'Linked to Acts by citation' if CASES else 'Not yet acquired'}</td><td>{len(CASES):,}</td></tr>
 <tr><td>News reports</td><td>Not yet acquired</td><td>0</td></tr>
 <tr><td>Issues machine-detected</td><td>Awaiting review</td><td>{status_c.get('candidate', 0):,}</td></tr>
 <tr><td>Issues machine cross-checked</td><td>Two AI readings agree</td><td>{status_c.get('cross_checked', 0) + status_c.get('verified', 0):,}</td></tr>

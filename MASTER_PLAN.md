@@ -28,8 +28,8 @@ Static-first. Everything that can be precomputed (law, provision, finding, power
 | 2 | Knowledge graph v1 (cross-refs, definitions, institutions) + Discretion & Safeguards Index (power extraction) | done (v1) |
 | 3 | Supabase schema + Ask the Law (retrieval-grounded) + advanced search | blocked (B002) |
 | 4 | Legal Time Machine (versions from amending Acts, provision-level validity) | done (v1) |
-| 5 | Case law ingestion (NigeriaLII, Supreme Court portal) + Law in Practice | next |
-| 6 | News intelligence + Law in the News | |
+| 5 | Case law ingestion (NigeriaLII, Supreme Court portal) + Law in Practice | done (v1, awaiting first run) |
+| 6 | News intelligence + Law in the News | next |
 | 7 | Legislative Impact Simulator + bills tracker | |
 | 8 | State inventories + One Country, Different Laws | |
 | 9 | Accounts, collections, submissions, expert review console, public API | |

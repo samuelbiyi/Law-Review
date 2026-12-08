@@ -21,7 +21,9 @@ Status: todo · doing · done · blocked. Owner = workstream (see mandate §3).
 | T013c | Act-level and cross-law safeguards (appeal sections, ACJA, Constitution) | Discretion | T011 | Safeguards beyond the same provision counted | todo | |
 | T014 | Supabase schema (DATA_MODEL.md entities) | Backend | G2 | Migrations applied | blocked (B002) | |
 | T015 | Ask the Law function | Search | T014 | Grounded answers with section citations | blocked (B002) | |
-| T016 | Case law ingestion (NigeriaLII, SC portal) | Case law | Action | Judgments linked to provisions with reference type | todo | |
+| T016 | Case law ingestion v1 (NigeriaLII SC + CA) | Case law | Action | Judgments linked to Acts and sections; observed minimum counts | done (code; data arrives with first run) | pipeline/fetch_cases.py |
+| T016b | Classify reference type (interpreted, applied, invalidated) by AI reading within budget | Case law | T016 | Sample-checked precision | todo | |
+| T016c | LawPavilion Supreme Court portal as second source; dedupe | Case law | T016 | Duplicates merged | todo | |
 | T017 | News ingestion | News | Action | Articles linked to provisions, deduped | todo | |
 | T018 | Version records + Time Machine v1 | Versioning | T011 | Act timelines, provision amendment instructions, date mode | done (v1: 40 provisions linked; grows with PLAC Acts) | pipeline/versions.py |
 | T018b | Consolidated wording after amendment (apply instructions, labelled reconstruction) | Versioning | T018 | Each reconstruction links every amendment used | todo | |

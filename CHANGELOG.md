@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 2026-12-08 · Slice 5
+- Judgments fetcher for NigeriaLII (Supreme Court and Court of Appeal), up to 300 new per run, resumable; stores metadata and references only. Links judgments to Acts and sections by citation text; flags possible constitutional challenges by wording.
+- Law in Practice v1: Cases & Enforcement page (most-cited Acts, judgments by year, possible challenges), a page per judgment, and judgments on law, provision and finding pages, always shown as observed minimum counts.
+
 ## 2026-12-08 · Slice 4
 - Legal Time Machine v1 (versions.py): per-Act timeline (commencement, 2004 consolidation, amendments, replacement); amending instructions linked to the provisions they change (40 so far); site-wide research date stored in the browser, with a banner on every provision page saying whether the wording shown applied in that year; Time Machine page with counts for any year. No consolidated wording is inferred.
 
