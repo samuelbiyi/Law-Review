@@ -17,8 +17,8 @@ Section-by-section audit of Nigerian federal legislation for drafting defects, o
 
 ## Secrets (Settings → Secrets and variables → Actions)
 
-- `ANTHROPIC_API_KEY`: model review. Without it the site publishes detected issues only.
-- `NETLIFY_AUTH_TOKEN`, `NETLIFY_SITE_ID`: deployment. Without them the built site is kept as a workflow artifact.
+- `LAWREVIEW_API_KEY`: Anthropic key for model review. Without it the site publishes detected issues only.
+- `NETLIFY_AUTH_TOKEN`: deployment to Netlify site nigeria-law-review (site ID is in the workflow). Without them the built site is kept as a workflow artifact.
 
 ## Spend control
 

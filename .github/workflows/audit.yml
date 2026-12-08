@@ -21,11 +21,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 340
     env:
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.LAWREVIEW_API_KEY }}
       REVIEW_LIMIT: ${{ github.event.inputs.review_limit || '400' }}
       POLL_MINUTES: "280"
       NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
-      NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+      NETLIFY_SITE_ID: f64b6063-2baa-4cf7-bb1a-6177daae9296
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
