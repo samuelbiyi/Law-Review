@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-12-08 · QA
+- pipeline/qa.py runs after every build: 21,523 pages, 0 broken internal links; writes QUALITY_REPORT.md.
+
 ## 2026-12-08 · Corpus slice
 - FAOLEX listing (via UNEP LEAP) added to the master inventory; texts for known-but-missing laws downloaded 150 per run, state laws first; jurisdiction inferred from titles (Acts and Decrees federal, Laws and Edicts state).
 - Jurisdiction pages and per-state counts on the coverage page.

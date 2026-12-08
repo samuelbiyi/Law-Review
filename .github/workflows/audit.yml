@@ -98,6 +98,9 @@ jobs:
       - name: Build site
         run: python pipeline/build_site.py
 
+      - name: Quality checks
+        run: python pipeline/qa.py | tee -a data/run_log.txt
+
       - name: Deploy to Netlify
         if: env.NETLIFY_AUTH_TOKEN != ''
         run: npx -y netlify-cli@17 deploy --prod --dir site --message "Audit $(date -u +%F)"

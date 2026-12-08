@@ -33,6 +33,6 @@ Static-first. Everything that can be precomputed (law, provision, finding, power
 | 7 | Legislative Impact Simulator + bills tracker | simulator done (v1); bills source pending (T022) |
 | 8 | State inventories + One Country, Different Laws | started: inventory skeleton; acquisition next (T019b) |
 | 9 | Accounts, collections, submissions, expert review console, public API | |
-| 10 | Benchmarks, QA, accessibility, independent review | |
+| 10 | Benchmarks, QA, accessibility, independent review | started: automated link and content checks each build (QUALITY_REPORT.md) |
 
 Corpus completeness runs alongside every slice through the daily Action.
