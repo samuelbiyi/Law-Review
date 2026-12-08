@@ -3,7 +3,8 @@
 Read in this order: `MASTER_PLAN.md` → `TASK_BOARD.md` → `BLOCKERS.md` → `data/run_log.txt` (last GitHub Actions run).
 
 ## Operating rules
-- Build in slices. Each session takes the next unblocked tasks from TASK_BOARD.md, ships them, deploys, and updates TASK_BOARD.md, CHANGELOG.md and BLOCKERS.md before ending.
+- Build in slices. When a slice is finished, go straight on to the next one; do not deploy between slices (owner instruction, 8 Dec 2026). Commit and push each slice.
+- Each session takes the next unblocked tasks from TASK_BOARD.md, ships them and updates TASK_BOARD.md, CHANGELOG.md and BLOCKERS.md before ending.
 - Budget: Anthropic API spend is capped at **$100/month** (`data/spend.json`, enforced in `pipeline/review.py`). Never raise the cap without the owner's say-so.
 - Never fabricate records, counts, cases, news or progress. Empty states are honest: "Not yet verified", never "No law exists".
 - AI review is never described as human or legal review. Status labels are fixed (see SCORING_METHODOLOGY.md).

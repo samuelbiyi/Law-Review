@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2026-12-08 · Slice 2
+- Knowledge graph v1 (graph.py): 3,769 internal cross-references, 902 links between Acts, 2,434 defined-term uses; shown on provision pages (Referred to by, Other laws, Terms defined, Defined terms used) and law pages (Related laws).
+- Discretion & Safeguards Index v1 (powers.py): 178 statutory powers with exact wording, trigger type and in-provision safeguards; breadth-vs-safeguards grid; list of search, seizure and arrest powers without prior court approval; institution profiles. Rule-based, recall low; AI-assisted extraction planned (T013b).
+- Graph and powers added to the daily Action.
+
 ## 2026-12-08 · Slice 1
 - Project control files (AGENTS, MASTER_PLAN, TASK_BOARD, BLOCKERS, DECISIONS, SOURCE_REGISTRY, SCORING_METHODOLOGY, DESIGN_SYSTEM); mandate stored in docs/MANDATE.md.
 - $70/month pipeline spend cap (of $100 total) enforced in review.py with spend log data/spend.json; Reader 2 on Sonnet, Opus only for escalated rights findings.

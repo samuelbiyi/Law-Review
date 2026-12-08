@@ -167,6 +167,64 @@ def item(f, r):
 <h3><a href="{r}findings/{f['id']}.html">{e(headline(f))}</a></h3><div class="meta"><span class="pill {cls}">{lab}</span>{e(where)}</div></div></div>"""
 
 
+
+SAFE_LABEL = {"warrant_or_court": "Warrant or court order", "reasons": "Reasons given", "notice": "Notice", "hearing": "Hearing",
+              "time_limit": "Time limit", "appeal": "Appeal or court route", "oversight": "Oversight or approval", "compensation": "Compensation"}
+CAT_LABEL = {"liberty": "Arrest, detention and movement", "search_entry": "Search, entry and inspection", "property": "Seizure, freezing and forfeiture",
+             "information": "Compelling information", "licensing": "Revoking or refusing licences", "sanctions": "Penalties, bans and closures",
+             "rule_making": "Making regulations", "designation": "Declarations and exemptions"}
+
+
+def inst_slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")[:80]
+
+
+def safe_ticks(p):
+    return " ".join(f'<span class="chk {"y" if v else ""}" title="{SAFE_LABEL[k]}">{"✓" if v else "○"} {SAFE_LABEL[k]}</span>' for k, v in p["safeguards"].items())
+
+
+def power_row(p, r):
+    lid = p["law_id"]
+    flag = '<span class="pill st-off">Without warrant</span>' if p["without_warrant"] else ""
+    return f"""<div class="item"><div class="sc {'h' if p['breadth'] >= 80 and p['safeguard_score'] < 34 else 'm' if p['breadth'] >= 60 else ''}" title="Breadth of power">{p['breadth']}</div><div>
+<h3><a href="{r}institutions/{inst_slug(p['institution'])}.html">{e(p['institution'])}</a> may {e(p['action'][:120])}{'…' if len(p['action']) > 120 else ''}</h3>
+<div class="meta">{flag}<span class="pill st-det">{e(CAT_LABEL[p['category']])}</span><a href="{r}laws/{lid}/{slug_sec(p['section'])}.html">{e(p['law_title'])}, {e(secl(p['section'], lid))}</a> · trigger: {e(p['trigger'])}</div>
+<div class="checks" style="margin-top:8px">{safe_ticks(p)}</div></div></div>"""
+
+
+def power_block(ps, r):
+    if not ps:
+        return ""
+    return "<h2>Powers in this provision</h2>" + "".join(power_row(p, r) for p in ps)
+
+
+def rel_block(lid, s, inbound, outbound_ext, uses, terms_at, defs, reg):
+    out = []
+    inb = inbound.get((lid, s["num"]), [])
+    if inb:
+        out.append("<h3 class='rule'>Referred to by</h3>" + ", ".join(f'<a href="{slug_sec(fp)}.html">{e(secl(fp, lid))}</a>' for _, fp in sorted(set(inb))[:40]))
+    ext = sorted(set(outbound_ext.get((lid, s["num"]), [])))
+    if ext:
+        out.append("<h3 class='rule'>Other laws referred to</h3>" + ", ".join(f'<a href="../{t}.html">{e(reg[t]["title"])}</a>' for t in ext))
+    dt = terms_at.get((lid, s["num"]), [])
+    if dt:
+        out.append("<h3 class='rule'>Terms defined here</h3>" + ", ".join(e(t) for t in sorted(dt)[:40]))
+    used = sorted(set(uses.get((lid, s["num"]), [])))
+    if used:
+        names = [t for t, n in defs.items() if n in used]
+        out.append("<h3 class='rule'>Defined terms used here</h3>" + ", ".join(f'<a href="{slug_sec(defs[t])}.html">{e(t)}</a>' for t in sorted(names)[:30]))
+    return "<h2>Connections</h2>" + "".join(f"<div style='margin-bottom:14px'>{x}</div>" for x in out) if out else ""
+
+
+def related_laws(lid, law_out, law_in, reg):
+    rows = []
+    for t, n in law_out[lid].most_common(12):
+        rows.append(f'<tr><td><a href="{t}.html">{e(reg[t]["title"])}</a></td><td>This Act refers to it ({n})</td></tr>')
+    for t, n in law_in[lid].most_common(12):
+        rows.append(f'<tr><td><a href="{t}.html">{e(reg[t]["title"])}</a></td><td>Refers to this Act ({n})</td></tr>')
+    return f"<table>{''.join(rows)}</table>" if rows else '<p class="empty">No links to other Acts in the corpus found.</p>'
+
+
 def link_xrefs(text, law_id, nums, r):
     """Turn 'section 12' mentions into links to provision pages in the same Act."""
     def rep(m):
@@ -189,7 +247,7 @@ def main():
     laws = {lid: load_json(LAWS / f"{lid}.json") for lid in reg}
     for lid, law in laws.items():
         n_sch = sum(1 for x in law["sections"] if x["num"].startswith("Sch."))
-        if n_sch > 50 and n_sch > 5 * (len(law["sections"]) - n_sch):
+        if "code" in law["title"].lower() and n_sch > 50 and n_sch > 5 * (len(law["sections"]) - n_sch):
             CODE_LAWS.add(lid)
     F = [f for f in load_json(DATA / "findings.json", []) if f["status"] in LIVE and f["law_id"] in reg]
     F.sort(key=lambda f: (f["status"] not in ("cross_checked", "verified"), -f["scores"]["urgency"]))
@@ -199,6 +257,26 @@ def main():
         by_cat[f["category"]].append(f)
         by_sec[(f["law_id"], f["section"])].append(f)
     checked = [f for f in F if f["status"] in ("cross_checked", "verified")]
+    G = load_json(DATA / "graph.json", {"edges": [], "defs": {}})
+    P = [p for p in load_json(DATA / "powers.json", []) if p["law_id"] in reg]
+    inbound, outbound_ext, uses = defaultdict(list), defaultdict(list), defaultdict(list)
+    law_in, law_out = defaultdict(Counter), defaultdict(Counter)
+    for fl, fp, tl, tp, typ, conf in G["edges"]:
+        if typ == "ref_internal":
+            inbound[(tl, tp)].append((fl, fp))
+        elif typ == "ref_external":
+            outbound_ext[(fl, fp)].append(tl)
+            law_out[fl][tl] += 1
+            law_in[tl][fl] += 1
+        elif typ == "uses_term":
+            uses[(fl, fp)].append(tp)
+    terms_at = defaultdict(list)
+    for lid, d in G["defs"].items():
+        for term, num in d.items():
+            terms_at[(lid, num)].append(term)
+    p_by_sec = defaultdict(list)
+    for p in P:
+        p_by_sec[(p["law_id"], p["section"])].append(p)
     subj = {lid: subjects_for(v["title"]) for lid, v in reg.items()}
     by_subj = defaultdict(list)
     for lid, ss in subj.items():
@@ -228,6 +306,8 @@ def main():
 <h2>What the law says</h2><div class="statute">{txt or '<span class="mut">No text captured for this provision.</span>'}</div>
 <p class="meta">Text from: {", ".join(f'<a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a>' for x in law["sources"][:1])}</p>
 <h2>Findings on this provision</h2>{''.join(item(f, '../../') for f in sf) or '<p class="empty">None detected.</p>'}
+{power_block(p_by_sec.get((lid, s["num"]), []), "../../")}
+{rel_block(lid, s, inbound, outbound_ext, uses, terms_at, G["defs"].get(lid, {}), reg)}
 <h2>What the courts said</h2><p class="empty">No judgments linked yet.</p>
 <div class="pn"><span>{f'<a href="{slug_sec(prev["num"])}.html">← {e(secl(prev["num"], lid))}</a>' if prev else ''}</span><span>{f'<a href="{slug_sec(nxt["num"])}.html">{e(secl(nxt["num"], lid))} →</a>' if nxt else ''}</span></div>"""
             (SITE / "laws" / lid / f"{slug_sec(s['num'])}.html").write_text(page(f"{law['title']} {secl(s['num'], lid)}", body, 2, "Explore Laws", s["heading"][:150]))
@@ -240,12 +320,13 @@ def main():
 <p class="kick">Federal · {e(law.get('collection') or '')}{f' · c. {law["year"]}' if law.get('year') else ''}</p><h1>{e(law['title'])}</h1>
 <p><span class="pill st-det">{e(meta['status'])}</span> <span class="cite">{e(cite)}</span></p>
 <p class="meta">Subjects: {", ".join(f'<a href="../subjects/{s}.html">{e(SUBJ_LABEL[s])}</a>' for s in subj[lid])} · {len(secs)} provisions · Last checked {TODAY}</p>
-<nav class="tabs"><a href="#findings">Findings ({len(fs)})</a><a href="#text">Full text</a><a href="#cases">Cases &amp; Enforcement</a><a href="#news">News</a><a href="#history">History</a><a href="#sources">Sources</a></nav>
+<nav class="tabs"><a href="#findings">Findings ({len(fs)})</a><a href="#text">Full text</a><a href="#cases">Cases &amp; Enforcement</a><a href="#news">News</a><a href="#history">History</a><a href="#related">Related laws</a><a href="#sources">Sources</a></nav>
 <h2 id="findings">Findings</h2>{f'<p class="meta">{e(overview)}</p>' if overview else ''}{''.join(item(f, '../') for f in fs[:40]) or '<p class="empty">None detected.</p>'}
 <h2 id="text">Full text</h2><div class="toc">{toc}</div>
 <h2 id="cases">Cases &amp; Enforcement</h2><p class="empty">No judgments or enforcement records linked yet.</p>
 <h2 id="news">Law in the news</h2><p class="empty">No reporting linked yet.</p>
 <h2 id="history">History</h2><p class="empty">Version history not yet reconstructed. Text shown is the {e(law.get('collection') or 'available')} version.</p>
+<h2 id="related">Related laws</h2>{related_laws(lid, law_out, law_in, reg)}
 <h2 id="sources">Sources</h2><ul>{src}</ul>"""
         (SITE / "laws" / f"{lid}.html").write_text(page(law["title"], lb, 1, "Explore Laws"))
 
@@ -324,7 +405,7 @@ def main():
     dec_bars = "".join(f'<div><span>{d}s</span><span class="b" style="width:{100 * hist[d] / mx:.0f}%"></span><span>{hist[d]}</span></div>' for d in decades)
     colonial = sum(1 for v in reg.values() if (v.get("year") or 9999) < 1960)
     tools = [("Legal Time Machine", "See what a law said on any date and how it changed.", "intelligence.html#time"),
-             ("Discretion &amp; Safeguards Index", "Every statutory power, who holds it and what checks it.", "intelligence.html#powers"),
+             ("Discretion &amp; Safeguards Index", "Every statutory power, who holds it and what checks it.", "intelligence/powers.html"),
              ("Law in Practice", "How often a law is used in court and enforcement, and how cases end.", "cases.html"),
              ("Legislative Impact Simulator", "Change a provision and see what else breaks.", "reform.html#simulator"),
              ("One Country, Different Laws", "Compare how the 36 states and the FCT treat the same issue.", "intelligence.html#states")]
@@ -341,12 +422,51 @@ def main():
 <h2 class="rule">Intelligence tools</h2><div class="grid3">{''.join(f'<div class="tool"><h3><a href="{u}">{n}</a></h3><p>{d}</p></div>' for n, d, u in tools)}</div>"""
     (SITE / "index.html").write_text(page("Understand Nigerian law", home.replace('grid-template-columns:220px', 'grid-template-columns:60px')))
 
+
+    # ---------- Discretion & Safeguards Index ----------
+    (SITE / "institutions").mkdir()
+    (SITE / "intelligence").mkdir()
+    by_inst = defaultdict(list)
+    for p in P:
+        by_inst[p["institution"]].append(p)
+    bands = [("Very broad (80–100)", 80, 101), ("Broad (60–79)", 60, 80), ("Narrower (below 60)", 0, 60)]
+    cols = [("None found", 0, 1), ("Weak (1–33)", 1, 34), ("Some (34–66)", 34, 67), ("Strong (67–100)", 67, 101)]
+    grid = "<table><tr><th>Breadth of power ↓ / Safeguards in the provision →</th>" + "".join(f"<th>{c}</th>" for c, _, _ in cols) + "</tr>"
+    for bl, blo, bhi in bands:
+        grid += f"<tr><td>{bl}</td>" + "".join(f"<td style='font:600 18px var(--serif)'>{sum(1 for p in P if blo <= p['breadth'] < bhi and clo <= p['safeguard_score'] < chi)}</td>" for _, clo, chi in cols) + "</tr>"
+    grid += "</table>"
+    no_court = [p for p in P if p["category"] in ("liberty", "search_entry", "property") and not p["safeguards"].get("warrant_or_court")]
+    cat_secs = ""
+    for c, lab in CAT_LABEL.items():
+        ps = [p for p in P if p["category"] == c]
+        if ps:
+            cat_secs += f'<h2 id="{c}">{e(lab)} <span class="meta">({len(ps)})</span></h2>' + "".join(power_row(p, "../") for p in ps[:60])
+    inst_rows = "".join(f'<tr><td><a href="../institutions/{inst_slug(i)}.html">{e(i)}</a></td><td>{len(ps)}</td><td>{sum(1 for p in ps if p["category"] in ("liberty","search_entry","property"))}</td><td>{sum(1 for p in ps if p["without_warrant"])}</td></tr>'
+                        for i, ps in sorted(by_inst.items(), key=lambda kv: -len(kv[1])))
+    idx = f"""<div class="crumbs"><a href="../intelligence.html">Intelligence</a> › Discretion &amp; Safeguards Index</div><p class="kick">Discretion &amp; Safeguards Index</p>
+<h1>Who can do what, and what checks it</h1><p class="lede">{len(P)} statutory powers found so far in federal Acts, each with the exact wording and the safeguards written into the same provision: warrant or court order, reasons, notice, hearing, time limit, appeal and oversight.</p>
+<p class="meta">Extraction is rule-based and incomplete. A broad power is not evidence of misuse; documented use is shown separately under Cases &amp; Enforcement. Safeguards elsewhere in an Act or in other laws are not yet counted.</p>
+<h2>Breadth against safeguards</h2>{grid}
+<h2>Search, seizure and arrest without prior court approval <span class="meta">({len(no_court)})</span></h2>{''.join(power_row(p, '../') for p in no_court[:40])}
+<h2>By institution</h2><table><tr><th>Institution</th><th>Powers</th><th>Liberty, search or property</th><th>Without warrant</th></tr>{inst_rows}</table>
+<h2>By type of power</h2><div class="bars">{''.join(f'<div><a href="#{c}">{e(l)}</a><span class="b" style="width:{100*sum(1 for p in P if p["category"]==c)/max(1,max(Counter(p["category"] for p in P).values()) if P else 1):.0f}%"></span><span>{sum(1 for p in P if p["category"]==c)}</span></div>' for c, l in CAT_LABEL.items())}</div>
+{cat_secs}"""
+    (SITE / "intelligence" / "powers.html").write_text(page("Discretion & Safeguards Index", idx, 1, "Intelligence"))
+    for i, ps in by_inst.items():
+        laws_i = Counter(p["law_title"] for p in ps)
+        body = f"""<div class="crumbs"><a href="../intelligence/powers.html">Discretion &amp; Safeguards Index</a> › Institution</div><p class="kick">Institution profile</p><h1>{e(i)}</h1>
+<p class="lede">{len(ps)} statutory powers found in {len(laws_i)} federal Act{'s' if len(laws_i) != 1 else ''}.</p>
+<div class="bars">{''.join(f'<div><span>{e(CAT_LABEL[c])}</span><span class="b" style="width:{100*n/len(ps):.0f}%"></span><span>{n}</span></div>' for c, n in Counter(p["category"] for p in ps).most_common())}</div>
+<h2>Powers</h2>{''.join(power_row(p, '../') for p in ps)}<h2>How these powers have been used</h2><p class="empty">No enforcement records linked yet.</p>"""
+        (SITE / "institutions" / f"{inst_slug(i)}.html").write_text(page(i, body, 1, "Intelligence"))
+        search.append({"t": i, "u": f"institutions/{inst_slug(i)}.html", "k": "Institution", "s": f"{len(ps)} statutory powers"})
+
     # ---------- honest feature pages ----------
     def feature(title, kick, intro, sections, on):
         return page(title, f'<p class="kick">{kick}</p><h1>{title}</h1><p class="lede">{intro}</p>' + "".join(f'<h2 id="{i}">{h}</h2><p>{p}</p><p class="empty">{st}</p>' for i, h, p, st in sections), 0, on)
     (SITE / "intelligence.html").write_text(feature("Intelligence", "Intelligence", "Tools that read across the whole corpus.", [
         ("time", "Legal Time Machine", "Pick a date and read the law as it stood then, with every amendment, commencement and repeal on a timeline.", "In build. Needs amendment records for each Act."),
-        ("powers", "Discretion &amp; Safeguards Index", "A catalogue of statutory powers: who holds them, what triggers them, and whether notice, warrants, reasons, appeal or oversight apply.", "In build. Power extraction runs next."),
+        ("powers", '<a href="intelligence/powers.html">Discretion &amp; Safeguards Index</a>', f"A catalogue of statutory powers: who holds them, what triggers them, and whether notice, warrants, reasons, appeal or oversight apply. {len(P)} powers across {len(by_inst)} institutions so far.", "First version live. Coverage grows as extraction improves."),
         ("states", "One Country, Different Laws", "Side-by-side comparison of state laws on the same issue, with a map of Nigeria.", "In build. State law inventories are being compiled.")], "Intelligence"))
     (SITE / "cases.html").write_text(feature("Cases &amp; Enforcement", "Law in Practice", "How laws are used: judgments, charges, arrests and outcomes, each count traceable to its records.", [
         ("cases", "Judgments", "Supreme Court and Court of Appeal decisions linked to the provisions they interpret or apply.", "No judgments linked yet."),

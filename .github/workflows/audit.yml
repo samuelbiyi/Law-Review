@@ -50,6 +50,9 @@ jobs:
       - name: Mechanical checks
         run: set -o pipefail; python pipeline/checks.py 2>&1 | tee -a data/run_log.txt
 
+      - name: Knowledge graph and statutory powers
+        run: set -o pipefail; (python pipeline/graph.py && python pipeline/powers.py) 2>&1 | tee -a data/run_log.txt
+
       - name: Two-reader model review
         if: env.ANTHROPIC_API_KEY != ''
         continue-on-error: true

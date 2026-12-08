@@ -15,8 +15,10 @@ Status: todo · doing · done · blocked. Owner = workstream (see mandate §3).
 | T009 | Clustered findings on home | Editorial | T003 | No flood of near-duplicates | done | build_site.py |
 | T010 | Coverage page | Orchestrator | T001 | Discovered/parsed/analysed/gaps shown | done | build_site.py |
 | T011 | Constitution + key post-2004 Acts (Police 2020, ACJA 2015, Cybercrimes 2015/2024, Evidence 2011, CAMA 2020, NDPA 2023, ISA 2025, tax Acts 2025) | Federal research | Action | Present with official source | todo | fetch_plac.py |
-| T012 | Knowledge graph v1: resolve cross-refs, definitions, institutions | Knowledge graph | T001 | graph.json with source + confidence per edge | todo | |
-| T013 | Statutory power extraction (rules + AI within budget) | Discretion | T012 | powers.json, institution profiles | todo | |
+| T012 | Knowledge graph v1: resolve cross-refs, definitions, institutions | Knowledge graph | T001 | graph.json with source + confidence per edge | done (7,105 edges) | pipeline/graph.py |
+| T013 | Statutory power extraction v1 (rules) | Discretion | T012 | powers.json, institution profiles, index page | done (178 powers, low recall) | pipeline/powers.py |
+| T013b | AI-assisted power extraction to raise recall (offence/enforcement sections first, within budget) | Discretion | T013 | Recall measured on 30 hand-checked Acts | todo | |
+| T013c | Act-level and cross-law safeguards (appeal sections, ACJA, Constitution) | Discretion | T011 | Safeguards beyond the same provision counted | todo | |
 | T014 | Supabase schema (DATA_MODEL.md entities) | Backend | G2 | Migrations applied | blocked (B002) | |
 | T015 | Ask the Law function | Search | T014 | Grounded answers with section citations | blocked (B002) | |
 | T016 | Case law ingestion (NigeriaLII, SC portal) | Case law | Action | Judgments linked to provisions with reference type | todo | |
