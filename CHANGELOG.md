@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-12-08 · Slice 4
+- Legal Time Machine v1 (versions.py): per-Act timeline (commencement, 2004 consolidation, amendments, replacement); amending instructions linked to the provisions they change (40 so far); site-wide research date stored in the browser, with a banner on every provision page saying whether the wording shown applied in that year; Time Machine page with counts for any year. No consolidated wording is inferred.
+
 ## 2026-12-08 · Slice 2
 - Knowledge graph v1 (graph.py): 3,769 internal cross-references, 902 links between Acts, 2,434 defined-term uses; shown on provision pages (Referred to by, Other laws, Terms defined, Defined terms used) and law pages (Related laws).
 - Discretion & Safeguards Index v1 (powers.py): 178 statutory powers with exact wording, trigger type and in-provision safeguards; breadth-vs-safeguards grid; list of search, seizure and arrest powers without prior court approval; institution profiles. Rule-based, recall low; AI-assisted extraction planned (T013b).

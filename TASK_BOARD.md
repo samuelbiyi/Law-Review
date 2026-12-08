@@ -23,7 +23,8 @@ Status: todo · doing · done · blocked. Owner = workstream (see mandate §3).
 | T015 | Ask the Law function | Search | T014 | Grounded answers with section citations | blocked (B002) | |
 | T016 | Case law ingestion (NigeriaLII, SC portal) | Case law | Action | Judgments linked to provisions with reference type | todo | |
 | T017 | News ingestion | News | Action | Articles linked to provisions, deduped | todo | |
-| T018 | Version records + Time Machine | Versioning | T011 | Provision-level validity | todo | |
+| T018 | Version records + Time Machine v1 | Versioning | T011 | Act timelines, provision amendment instructions, date mode | done (v1: 40 provisions linked; grows with PLAC Acts) | pipeline/versions.py |
+| T018b | Consolidated wording after amendment (apply instructions, labelled reconstruction) | Versioning | T018 | Each reconstruction links every amendment used | todo | |
 | T019 | State inventories (37 jurisdictions) | State research | Action | COVERAGE_REPORT per state | todo | |
 | T020 | Impact Simulator | Reform | T012 | Deterministic consequences listed | todo | |
 | T021 | Inflation data (World Bank CPI) | Economic | Action | data/cpi.json | doing (awaits run) | fetch_cpi.py |

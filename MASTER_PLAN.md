@@ -27,8 +27,8 @@ Static-first. Everything that can be precomputed (law, provision, finding, power
 | 1 | Control files, budget cap, honest status taxonomy, design system, provision pages, clustered findings, coverage page | done |
 | 2 | Knowledge graph v1 (cross-refs, definitions, institutions) + Discretion & Safeguards Index (power extraction) | done (v1) |
 | 3 | Supabase schema + Ask the Law (retrieval-grounded) + advanced search | blocked (B002) |
-| 4 | Legal Time Machine (versions from amending Acts, provision-level validity) | next |
-| 5 | Case law ingestion (NigeriaLII, Supreme Court portal) + Law in Practice | |
+| 4 | Legal Time Machine (versions from amending Acts, provision-level validity) | done (v1) |
+| 5 | Case law ingestion (NigeriaLII, Supreme Court portal) + Law in Practice | next |
 | 6 | News intelligence + Law in the News | |
 | 7 | Legislative Impact Simulator + bills tracker | |
 | 8 | State inventories + One Country, Different Laws | |

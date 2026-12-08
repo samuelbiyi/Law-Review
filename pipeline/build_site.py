@@ -105,6 +105,14 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--mut)}footer d
 NAV = [("Explore Laws", "laws/index.html"), ("Findings", "findings/index.html"), ("Cases & Enforcement", "cases.html"),
        ("Intelligence", "intelligence.html"), ("Bills & Reform", "reform.html"), ("Coverage", "coverage.html")]
 
+TM_JS = """<script>
+(function(){let y=null;try{y=localStorage.getItem('nlc_year')}catch(e){}const el=document.getElementById('tm');if(!el||!y)return;y=+y;
+const st=+el.dataset.start||0,base=+el.dataset.base||0,am=(el.dataset.amend||'').split(',').filter(Boolean).map(Number);let msg='';
+if(st&&y<st)msg=`This Act was not yet in force in ${y} (commenced ${st}).`;else if(base&&y<base)msg=`You are researching ${y}. The wording below is the ${base} version; earlier wording is not held.`;
+else{const a=am.filter(v=>v<=y);const later=am.filter(v=>v>y);if(a.length)msg=`You are researching ${y}. This provision was changed in ${a.join(', ')}; the wording below predates that change. See History.`;else if(later.length)msg=`You are researching ${y}. The wording below applied then; it was changed later, in ${later.join(', ')}.`;else msg=`You are researching ${y}. No later change to this provision is recorded in the corpus.`}
+el.innerHTML=`<p class="empty" style="border-color:var(--amb);color:var(--ink)"><b>Time Machine · ${y}</b> ${msg} <a href="#" onclick="try{localStorage.removeItem('nlc_year')}catch(e){};location.reload();return false">Clear date</a></p>`})();
+</script>"""
+
 SEARCH_JS = """<script>
 (function(){let idx=null;const q=document.getElementById('q'),res=document.getElementById('res'),root=document.body.dataset.root;
 async function load(){if(!idx){idx=await (await fetch(root+'search.json')).json()}return idx}
@@ -124,7 +132,7 @@ def page(title, body, depth=0, on=None, desc=""):
 <body data-root="{r}"><a class="skip" href="#main">Skip to content</a><header class="top"><div class="bar"><a class="wm" href="{r}index.html"><b>§</b>{NAME}</a>
 <nav class="nav" aria-label="Main">{nav}</nav><details class="mnav"><summary aria-label="Menu">Menu</summary><div>{nav}</div></details><a class="askbtn" href="{r}ask.html">Ask the Law</a></div></header>
 <main id="main">{body}</main><footer><div><span><b style="font-family:var(--serif)">{NAME}</b> · Independent analysis of Nigerian law. Not legal advice.</span>
-<span><a href="{r}method.html">Methodology</a> · <a href="{r}coverage.html">Coverage</a> · Updated {TODAY}</span></div></footer>{SEARCH_JS}</body></html>"""
+<span><a href="{r}method.html">Methodology</a> · <a href="{r}coverage.html">Coverage</a> · Updated {TODAY}</span></div></footer>{SEARCH_JS}{TM_JS}</body></html>"""
 
 
 CODE_LAWS = set()  # Acts whose substance is a Code in the Schedule (Criminal Code, Penal Code)
@@ -225,6 +233,31 @@ def related_laws(lid, law_out, law_in, reg):
     return f"<table>{''.join(rows)}</table>" if rows else '<p class="empty">No links to other Acts in the corpus found.</p>'
 
 
+
+def timeline(v, reg):
+    ev = v.get("events", [])
+    if not ev:
+        return '<p class="empty">No dated events recorded yet.</p>'
+    rows = ""
+    for x in ev:
+        link = f' <a href="{x["by_law"]}.html">{e(reg[x["by_law"]]["title"])}</a>' if x.get("by_law") in reg and x["type"] in ("amendment", "amends") else ""
+        secs = f'<div class="meta">Sections: {", ".join(x["sections"][:20])}</div>' if x.get("sections") else ""
+        rows += f'<div class="item"><div class="sc">{x["year"] or "–"}</div><div><h3>{e(x["label"]) if not link else e(x["label"].split(" by ")[0].split(" ")[0])}{link}</h3>{secs}<div class="meta">{e(x["source"])}</div></div></div>'
+    n = len(v.get("provisions", {}))
+    return rows + (f'<p class="meta">{n} provision{"s" if n != 1 else ""} amended, repealed or inserted by later Acts in the corpus. Consolidated wording after amendment is not reconstructed; each provision page lists the amending instructions.</p>' if n else "")
+
+
+def history_block(lid, s, law, v, meta, reg):
+    key = re.sub(r"^Sch\.", "", s["num"]) if not s["num"].startswith("Sch.") else None
+    am = v.get("provisions", {}).get(key, []) if key else []
+    base = "Laws of the Federation of Nigeria 2004 (law as at 31 December 2002)" if law.get("collection") == "LFN 2004" else (law.get("collection") or "source text")
+    out = f'<h2>History</h2><p class="meta">Wording shown: {e(base)}.</p>'
+    for a in am:
+        out += f"""<div class="item"><div class="sc m">{a.get('year') or '–'}</div><div><h3>{e(a['kind'].capitalize())} by <a href="../{a['by_law']}/{slug_sec(a['by_section'])}.html">{e(reg[a['by_law']]['title'])}, {e(secl(a['by_section']))}</a></h3>
+<div class="statute" style="font-size:15px;margin-top:8px">{e(a['instruction'])}</div></div></div>"""
+    return out
+
+
 def link_xrefs(text, law_id, nums, r):
     """Turn 'section 12' mentions into links to provision pages in the same Act."""
     def rep(m):
@@ -274,6 +307,7 @@ def main():
     for lid, d in G["defs"].items():
         for term, num in d.items():
             terms_at[(lid, num)].append(term)
+    V = load_json(DATA / "versions.json", {"laws": {}})["laws"]
     p_by_sec = defaultdict(list)
     for p in P:
         p_by_sec[(p["law_id"], p["section"])].append(p)
@@ -303,9 +337,11 @@ def main():
             body = f"""<div class="crumbs"><a href="../../laws/index.html">Laws</a> › <a href="../{lid}.html">{e(law['title'])}</a> › {e(secl(s['num'], lid))}</div>
 <p class="kick">{e(law.get('collection') or '')} · {e(meta['status'])}</p><h1>{e(law['title'])}, {e(secl(s['num'], lid))}{(': ' + e(real_heading(s))) if real_heading(s) else ''}</h1>
 <p><span class="cite" id="c">{e(cite)}, {e(secl(s['num'], lid))}</span> <button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c').textContent);this.textContent='Copied'">Copy citation</button></p>
+<div id="tm" data-start="{meta.get('year') or ''}" data-base="{2004 if law.get('collection') == 'LFN 2004' else (meta.get('year') or '')}" data-amend="{','.join(str(a['year']) for a in V.get(lid, {}).get('provisions', {}).get(re.sub(r'^Sch\.', '', s['num']), []) if a.get('year'))}"></div>
 <h2>What the law says</h2><div class="statute">{txt or '<span class="mut">No text captured for this provision.</span>'}</div>
 <p class="meta">Text from: {", ".join(f'<a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a>' for x in law["sources"][:1])}</p>
 <h2>Findings on this provision</h2>{''.join(item(f, '../../') for f in sf) or '<p class="empty">None detected.</p>'}
+{history_block(lid, s, law, V.get(lid, {}), meta, reg)}
 {power_block(p_by_sec.get((lid, s["num"]), []), "../../")}
 {rel_block(lid, s, inbound, outbound_ext, uses, terms_at, G["defs"].get(lid, {}), reg)}
 <h2>What the courts said</h2><p class="empty">No judgments linked yet.</p>
@@ -325,7 +361,7 @@ def main():
 <h2 id="text">Full text</h2><div class="toc">{toc}</div>
 <h2 id="cases">Cases &amp; Enforcement</h2><p class="empty">No judgments or enforcement records linked yet.</p>
 <h2 id="news">Law in the news</h2><p class="empty">No reporting linked yet.</p>
-<h2 id="history">History</h2><p class="empty">Version history not yet reconstructed. Text shown is the {e(law.get('collection') or 'available')} version.</p>
+<h2 id="history">History</h2>{timeline(V.get(lid, {}), reg)}
 <h2 id="related">Related laws</h2>{related_laws(lid, law_out, law_in, reg)}
 <h2 id="sources">Sources</h2><ul>{src}</ul>"""
         (SITE / "laws" / f"{lid}.html").write_text(page(law["title"], lb, 1, "Explore Laws"))
@@ -404,7 +440,7 @@ def main():
     mx = max(hist.values()) if hist else 1
     dec_bars = "".join(f'<div><span>{d}s</span><span class="b" style="width:{100 * hist[d] / mx:.0f}%"></span><span>{hist[d]}</span></div>' for d in decades)
     colonial = sum(1 for v in reg.values() if (v.get("year") or 9999) < 1960)
-    tools = [("Legal Time Machine", "See what a law said on any date and how it changed.", "intelligence.html#time"),
+    tools = [("Legal Time Machine", "See what a law said on any date and how it changed.", "intelligence/time-machine.html"),
              ("Discretion &amp; Safeguards Index", "Every statutory power, who holds it and what checks it.", "intelligence/powers.html"),
              ("Law in Practice", "How often a law is used in court and enforcement, and how cases end.", "cases.html"),
              ("Legislative Impact Simulator", "Change a provision and see what else breaks.", "reform.html#simulator"),
@@ -461,11 +497,34 @@ def main():
         (SITE / "institutions" / f"{inst_slug(i)}.html").write_text(page(i, body, 1, "Intelligence"))
         search.append({"t": i, "u": f"institutions/{inst_slug(i)}.html", "k": "Institution", "s": f"{len(ps)} statutory powers"})
 
+
+    # ---------- Legal Time Machine ----------
+    tmdata = []
+    for lid, v in reg.items():
+        vv = V.get(lid, {})
+        am = sorted({a.get("year") for lst in vv.get("provisions", {}).values() for a in lst if a.get("year")})
+        tmdata.append({"t": v["title"], "u": f"laws/{lid}.html", "s": v.get("year"), "b": 2004 if v.get("collection") == "LFN 2004" else v.get("year"), "a": am, "r": str(v.get("status", "")).startswith("superseded")})
+    (SITE / "time.json").write_text(json.dumps(tmdata, ensure_ascii=False, separators=(",", ":")))
+    tmb = f"""<div class="crumbs"><a href="../intelligence.html">Intelligence</a> › Legal Time Machine</div><p class="kick">Legal Time Machine</p><h1>Read the law as it stood on a date.</h1>
+<p class="lede">Pick a year. Every law and provision page then tells you whether the wording shown applied in that year, and what changed afterwards.</p>
+<form id="tmf" class="search" style="max-width:420px"><input id="yr" type="number" min="1900" max="{date.today().year}" placeholder="Year, e.g. 2015" aria-label="Year"><button>Set date</button></form>
+<p class="meta" id="cur"></p><div id="tmres"></div>
+<h2>What this can and cannot tell you yet</h2><p>Dates come from each Act's commencement line, the 2004 consolidation and amending Acts held in the corpus. Wording before 2004 and consolidated wording after an amendment are not yet held; where that matters, pages say so instead of guessing.</p>
+<script>
+(async function(){{const f=document.getElementById('tmf'),yr=document.getElementById('yr'),res=document.getElementById('tmres'),cur=document.getElementById('cur');let y=null;try{{y=localStorage.getItem('nlc_year')}}catch(e){{}}
+const d=await (await fetch('../time.json')).json();
+function show(y){{if(!y){{cur.textContent='No date set.';res.innerHTML='';return}}cur.innerHTML=`Researching <b>${{y}}</b>. <a href="#" id="clr">Clear</a>`;document.getElementById('clr').onclick=e=>{{e.preventDefault();try{{localStorage.removeItem('nlc_year')}}catch(e){{}};show(null)}};
+const inforce=d.filter(x=>x.s&&x.s<=y&&!x.r),unknown=d.filter(x=>!x.s),changed=inforce.filter(x=>x.a.some(a=>a<=y)),pre=inforce.filter(x=>x.b>y);
+res.innerHTML=`<div class="grid4"><div class="stat"><div class="fig">${{inforce.length}}</div><div class="figl">Acts in the corpus already in force</div></div><div class="stat"><div class="fig">${{changed.length}}</div><div class="figl">of those amended by ${{y}}</div></div><div class="stat"><div class="fig">${{pre.length}}</div><div class="figl">where only later wording is held</div></div><div class="stat"><div class="fig">${{unknown.length}}</div><div class="figl">with no commencement date found</div></div></div>`+
+'<h2>Amended by '+y+'</h2>'+(changed.map(x=>`<div class="item"><div class="sc m">${{x.a.filter(a=>a<=y).join(', ')}}</div><div><h3><a href="../${{x.u}}#history">${{x.t}}</a></h3></div></div>`).join('')||'<p class="empty">None recorded.</p>')}}
+f.addEventListener('submit',e=>{{e.preventDefault();const v=+yr.value;if(v>=1900){{try{{localStorage.setItem('nlc_year',v)}}catch(e){{}};show(v)}}}});show(y?+y:null)}})();
+</script>"""
+    (SITE / "intelligence" / "time-machine.html").write_text(page("Legal Time Machine", tmb, 1, "Intelligence"))
     # ---------- honest feature pages ----------
     def feature(title, kick, intro, sections, on):
         return page(title, f'<p class="kick">{kick}</p><h1>{title}</h1><p class="lede">{intro}</p>' + "".join(f'<h2 id="{i}">{h}</h2><p>{p}</p><p class="empty">{st}</p>' for i, h, p, st in sections), 0, on)
     (SITE / "intelligence.html").write_text(feature("Intelligence", "Intelligence", "Tools that read across the whole corpus.", [
-        ("time", "Legal Time Machine", "Pick a date and read the law as it stood then, with every amendment, commencement and repeal on a timeline.", "In build. Needs amendment records for each Act."),
+        ("time", '<a href="intelligence/time-machine.html">Legal Time Machine</a>', "Pick a date and read the law as it stood then, with commencement, consolidation, amendments and replacement on a timeline.", "First version live. Older and later wording is added as amending Acts are acquired."),
         ("powers", '<a href="intelligence/powers.html">Discretion &amp; Safeguards Index</a>', f"A catalogue of statutory powers: who holds them, what triggers them, and whether notice, warrants, reasons, appeal or oversight apply. {len(P)} powers across {len(by_inst)} institutions so far.", "First version live. Coverage grows as extraction improves."),
         ("states", "One Country, Different Laws", "Side-by-side comparison of state laws on the same issue, with a map of Nigeria.", "In build. State law inventories are being compiled.")], "Intelligence"))
     (SITE / "cases.html").write_text(feature("Cases &amp; Enforcement", "Law in Practice", "How laws are used: judgments, charges, arrests and outcomes, each count traceable to its records.", [
