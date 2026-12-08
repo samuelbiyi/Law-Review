@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 2026-12-08 · Slice 6
+- News fetcher (Google News RSS and GDELT): headline, publisher, date and link only; a headline must name the Act to be linked; priority laws every run plus a rotation through the rest; keyword classes (enforcement, judicial, constitutional, reform, misuse).
+- Law in the news page, homepage section and a news tab on every law page.
+
 ## 2026-12-08 · Slice 5
 - Judgments fetcher for NigeriaLII (Supreme Court and Court of Appeal), up to 300 new per run, resumable; stores metadata and references only. Links judgments to Acts and sections by citation text; flags possible constitutional challenges by wording.
 - Law in Practice v1: Cases & Enforcement page (most-cited Acts, judgments by year, possible challenges), a page per judgment, and judgments on law, provision and finding pages, always shown as observed minimum counts.

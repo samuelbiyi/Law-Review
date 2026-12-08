@@ -52,6 +52,11 @@ jobs:
         timeout-minutes: 90
         run: set -o pipefail; python pipeline/fetch_cases.py 2>&1 | tee -a data/run_log.txt
 
+      - name: News (Google News RSS, GDELT)
+        continue-on-error: true
+        timeout-minutes: 30
+        run: set -o pipefail; python pipeline/fetch_news.py 2>&1 | tee -a data/run_log.txt
+
       - name: Mechanical checks
         run: set -o pipefail; python pipeline/checks.py 2>&1 | tee -a data/run_log.txt
 

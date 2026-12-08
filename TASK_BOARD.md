@@ -24,7 +24,8 @@ Status: todo · doing · done · blocked. Owner = workstream (see mandate §3).
 | T016 | Case law ingestion v1 (NigeriaLII SC + CA) | Case law | Action | Judgments linked to Acts and sections; observed minimum counts | done (code; data arrives with first run) | pipeline/fetch_cases.py |
 | T016b | Classify reference type (interpreted, applied, invalidated) by AI reading within budget | Case law | T016 | Sample-checked precision | todo | |
 | T016c | LawPavilion Supreme Court portal as second source; dedupe | Case law | T016 | Duplicates merged | todo | |
-| T017 | News ingestion | News | Action | Articles linked to provisions, deduped | todo | |
+| T017 | News ingestion v1 (Google News RSS + GDELT, headline match, rotation) | News | Action | Articles linked to Acts, deduped, classified by keyword | done (code; data arrives with first run) | pipeline/fetch_news.py |
+| T017b | Historical news (pre-2024) via publisher archives; provision-level linking | News | T017 | Dated back to enactment where reported | todo | |
 | T018 | Version records + Time Machine v1 | Versioning | T011 | Act timelines, provision amendment instructions, date mode | done (v1: 40 provisions linked; grows with PLAC Acts) | pipeline/versions.py |
 | T018b | Consolidated wording after amendment (apply instructions, labelled reconstruction) | Versioning | T018 | Each reconstruction links every amendment used | todo | |
 | T019 | State inventories (37 jurisdictions) | State research | Action | COVERAGE_REPORT per state | todo | |

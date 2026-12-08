@@ -132,7 +132,7 @@ def page(title, body, depth=0, on=None, desc=""):
 <body data-root="{r}"><a class="skip" href="#main">Skip to content</a><header class="top"><div class="bar"><a class="wm" href="{r}index.html"><b>§</b>{NAME}</a>
 <nav class="nav" aria-label="Main">{nav}</nav><details class="mnav"><summary aria-label="Menu">Menu</summary><div>{nav}</div></details><a class="askbtn" href="{r}ask.html">Ask the Law</a></div></header>
 <main id="main">{body}</main><footer><div><span><b style="font-family:var(--serif)">{NAME}</b> · Independent analysis of Nigerian law. Not legal advice.</span>
-<span><a href="{r}method.html">Methodology</a> · <a href="{r}coverage.html">Coverage</a> · Updated {TODAY}</span></div></footer>{SEARCH_JS}{TM_JS}</body></html>"""
+<span><a href="{r}news.html">Law in the news</a> · <a href="{r}method.html">Methodology</a> · <a href="{r}coverage.html">Coverage</a> · Updated {TODAY}</span></div></footer>{SEARCH_JS}{TM_JS}</body></html>"""
 
 
 CODE_LAWS = set()  # Acts whose substance is a Code in the Schedule (Criminal Code, Penal Code)
@@ -280,6 +280,18 @@ def law_cases(cs, r):
     return f'<p class="meta">At least {len(cs)} published judgment{"s" if len(cs) != 1 else ""} on NigeriaLII refer to this Act. Enforcement records are not yet linked.</p>' + "".join(case_row(c, r) for c in cs[:30])
 
 
+
+def news_list(arts, r, n=20, show_law=True, reg=None):
+    if not arts:
+        return '<p class="empty">No reporting linked yet.</p>'
+    out = ""
+    for a in arts[:n]:
+        law = f' · <a href="{r}laws/{a["law_id"]}.html">{e(reg[a["law_id"]]["title"])}</a>' if show_law and reg else ""
+        out += f"""<div class="item"><div class="sc" style="font-size:13px">{e((a.get('date') or '')[:7])}</div><div><h3><a href="{e(a['url'])}" rel="noopener">{e(a['headline'])}</a></h3>
+<div class="meta">{''.join(f'<span class="pill st-det">{e(k)}</span>' for k in a.get('kinds', []) if k != 'general')}{e(a.get('publisher') or '')}{law}</div></div></div>"""
+    return out
+
+
 def link_xrefs(text, law_id, nums, r):
     """Turn 'section 12' mentions into links to provision pages in the same Act."""
     def rep(m):
@@ -340,6 +352,11 @@ def main():
             l, n = k.split("|", 1)
             if l in reg:
                 cases_by_sec[(l, n)].append((c, snip))
+    NEWS = sorted(load_json(DATA / "news.json", {"articles": {}})["articles"].values(), key=lambda a: a.get("date") or "", reverse=True)
+    news_by_law = defaultdict(list)
+    for a in NEWS:
+        if a["law_id"] in reg:
+            news_by_law[a["law_id"]].append(a)
     p_by_sec = defaultdict(list)
     for p in P:
         p_by_sec[(p["law_id"], p["section"])].append(p)
@@ -392,7 +409,7 @@ def main():
 <h2 id="findings">Findings</h2>{f'<p class="meta">{e(overview)}</p>' if overview else ''}{''.join(item(f, '../') for f in fs[:40]) or '<p class="empty">None detected.</p>'}
 <h2 id="text">Full text</h2><div class="toc">{toc}</div>
 <h2 id="cases">Cases &amp; Enforcement</h2>{law_cases(cases_by_law.get(lid, []), "../")}
-<h2 id="news">Law in the news</h2><p class="empty">No reporting linked yet.</p>
+<h2 id="news">Law in the news</h2>{news_list(news_by_law.get(lid, []), "../", 20, False)}
 <h2 id="history">History</h2>{timeline(V.get(lid, {}), reg)}
 <h2 id="related">Related laws</h2>{related_laws(lid, law_out, law_in, reg)}
 <h2 id="sources">Sources</h2><ul>{src}</ul>"""
@@ -487,6 +504,7 @@ def main():
 <div class="grid2"><div><h2 class="rule">What needs fixing</h2>{''.join(cluster_card(k, v, '') for k, v in cl[:8])}<p><a href="findings/index.html">All findings →</a></p></div>
 <div><h2 class="rule">When the law was written</h2><p class="meta">Issues detected, by decade the Act was made</p><div class="bars" style="font-size:13px">{dec_bars.replace('220px','60px')}</div>
 <h2 class="rule">Explore by subject</h2>{''.join(f'<div style="padding:6px 0;border-bottom:1px solid var(--line)"><a href="subjects/{s}.html">{e(SUBJ_LABEL[s])}</a> <span class="meta">{len(by_subj[s])}</span></div>' for s in sorted(by_subj, key=lambda s: -len(by_subj[s]))[:10])}</div></div>
+<h2 class="rule">The law in the news</h2>{news_list(NEWS, '', 6, True, reg)}<p><a href="news.html">More reporting →</a></p>
 <h2 class="rule">Intelligence tools</h2><div class="grid3">{''.join(f'<div class="tool"><h3><a href="{u}">{n}</a></h3><p>{d}</p></div>' for n, d, u in tools)}</div>"""
     (SITE / "index.html").write_text(page("Understand Nigerian law", home.replace('grid-template-columns:220px', 'grid-template-columns:60px')))
 
@@ -595,6 +613,13 @@ f.addEventListener('submit',e=>{{e.preventDefault();const v=+yr.value;if(v>=1900
 <h2>Judgments that may involve a constitutional challenge <span class="meta">({len(chal)})</span></h2><p class="meta">Flagged where the judgment uses words such as "unconstitutional" or "null and void" next to an Act. A flag is not a finding that the law was struck down.</p>{''.join(case_row(c, '') for c in sorted(chal, key=lambda c: c.get('date') or '', reverse=True)[:30])}
 <h2>Enforcement records</h2><p class="empty">Arrests, charges and regulatory actions are not yet linked.</p>"""
         (SITE / "cases.html").write_text(page("Cases & Enforcement", cbody, 0, "Cases & Enforcement"))
+    # ---------- Law in the news ----------
+    kinds = Counter(k for a in NEWS for k in a.get("kinds", []))
+    nb = f"""<p class="kick">Law in the news</p><h1>The law behind the headlines</h1>
+<p class="lede">Reporting that names a federal Act, matched by headline and linked to the law. Headlines and links only; read the full story at the source.</p>
+<p class="meta">{len(NEWS):,} reports · {' · '.join(f'{k}: {n}' for k, n in kinds.most_common() if k != 'general')}</p>{news_list(NEWS, '', 150, True, reg)}"""
+    (SITE / "news.html").write_text(page("Law in the news", nb, 0, None))
+
     # ---------- coverage ----------
     origins = Counter(v.get("origin", "seed") for v in reg.values())
     status_c = Counter(f["status"] for f in load_json(DATA / "findings.json", []))
@@ -608,7 +633,7 @@ f.addEventListener('submit',e=>{{e.preventDefault();const v=+yr.value;if(v>=1900
 <tr><td>Subsidiary legislation</td><td>Not yet acquired</td><td>–</td></tr>
 <tr><td>State laws (36 states + FCT)</td><td>Not yet verified</td><td>0 of 37</td></tr>
 <tr><td>Judgments (Supreme Court, Court of Appeal via NigeriaLII)</td><td>{'Linked to Acts by citation' if CASES else 'Not yet acquired'}</td><td>{len(CASES):,}</td></tr>
-<tr><td>News reports</td><td>Not yet acquired</td><td>0</td></tr>
+<tr><td>News reports (headline-matched)</td><td>{'Linked to Acts' if NEWS else 'Not yet acquired'}</td><td>{len(NEWS):,}</td></tr>
 <tr><td>Issues machine-detected</td><td>Awaiting review</td><td>{status_c.get('candidate', 0):,}</td></tr>
 <tr><td>Issues machine cross-checked</td><td>Two AI readings agree</td><td>{status_c.get('cross_checked', 0) + status_c.get('verified', 0):,}</td></tr>
 <tr><td>Issues rejected as noise</td><td>Not published</td><td>{status_c.get('rejected', 0):,}</td></tr>
