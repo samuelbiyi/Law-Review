@@ -1,0 +1,22 @@
+# AGENTS.md — how any session resumes this project
+
+Read in this order: `MASTER_PLAN.md` → `TASK_BOARD.md` → `BLOCKERS.md` → `data/run_log.txt` (last GitHub Actions run).
+
+## Operating rules
+- Build in slices. Each session takes the next unblocked tasks from TASK_BOARD.md, ships them, deploys, and updates TASK_BOARD.md, CHANGELOG.md and BLOCKERS.md before ending.
+- Budget: Anthropic API spend is capped at **$100/month** (`data/spend.json`, enforced in `pipeline/review.py`). Never raise the cap without the owner's say-so.
+- Never fabricate records, counts, cases, news or progress. Empty states are honest: "Not yet verified", never "No law exists".
+- AI review is never described as human or legal review. Status labels are fixed (see SCORING_METHODOLOGY.md).
+- Primary wording of laws is never replaced with generated text. Summaries sit beside it.
+- British English. Plain wording. No marketing phrases.
+- Copy: no pedantic process notes or "to confirm" labels in public copy.
+
+## Layout
+- `pipeline/` Python: fetch → parse → checks → review → build_site.
+- `data/` corpus (JSON per law), findings, registry, spend, run log. Committed by the Action.
+- `.github/workflows/audit.yml` daily run (02:17 UTC) and deploy to Netlify site `nigerialawcheck`.
+- `site/` generated, never committed.
+
+## Environment notes
+- Claude's own workspace cannot reach Nigerian sites; all fetching runs in GitHub Actions. Read `data/run_log.txt` to debug.
+- Deploy manually from a session with the Netlify connector (deploy-site → npx @netlify/mcp) when no Action run is due.

@@ -1,0 +1,11 @@
+# BLOCKERS
+
+| ID | Blocker | Needs | Workaround in place |
+|---|---|---|---|
+| B001 | First GitHub Actions run not yet done | Owner: Actions → Audit → Run workflow (review limit 100) | Site deployed from seed data |
+| B002 | No Supabase project | Owner: create project at supabase.com, then add repo secrets `SUPABASE_URL`, `SUPABASE_SERVICE_KEY` and give the anon key to Claude | Static build; Ask the Law and accounts wait |
+| B003 | Claude's workspace cannot reach Nigerian sites | – | All fetching runs in Actions; logs committed to data/run_log.txt |
+| B004 | Paid case-law databases (LawPavilion, Judy, NWLR) | Owner decision on licensing | Free sources first: NigeriaLII, Supreme Court portal |
+| B005 | Many state laws are not online | Physical or institutional acquisition | Coverage shows "Not yet verified" per state |
+| B006 | Human legal review | Qualified Nigerian lawyers | Findings carry AI-only statuses; no "human-reviewed" label is ever set by the pipeline |
+| B007 | LFN 2025 not yet published (sent to House 24 Nov 2026) | Publication | Track; re-baseline corpus when published |

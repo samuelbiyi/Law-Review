@@ -16,7 +16,14 @@ from common import DATA, LAWS, load_json, save_json
 API = "https://api.anthropic.com/v1/messages/batches"
 KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 R1 = os.environ.get("READER1_MODEL", "claude-sonnet-5-5")
-R2 = os.environ.get("READER2_MODEL", "claude-opus-5-5")
+R2 = os.environ.get("READER2_MODEL", "claude-sonnet-5-5")
+R2_ESCALATED = os.environ.get("READER2_ESCALATED_MODEL", "claude-opus-5-5")
+# Budget: pipeline share of the $100/month cap (rest reserved for Ask the Law). USD per million tokens, batch = 50%.
+MONTHLY_CAP = float(os.environ.get("PIPELINE_MONTHLY_USD", "70"))
+PRICE = {"claude-sonnet-5-5": (3.0, 15.0), "claude-opus-5-5": (15.0, 75.0)}
+BATCH_DISCOUNT = 0.5
+SPEND = DATA / "spend.json"
+ESCALATE = {"warrantless_power", "ouster", "immunity", "vague_offence", "reverse_burden", "death_penalty", "corporal_punishment"}
 LIMIT = int(os.environ.get("REVIEW_LIMIT", "400"))
 POLL = int(os.environ.get("POLL_MINUTES", "300"))
 STATE = DATA / "review_state.json"
@@ -81,7 +88,8 @@ def r2_request(f):
     rv = f["review"]
     user = (f"Law: {law['title']} (c.{law.get('year') or 'unknown'})\nProvision:\n{txt}\n\nFinding to check:\n"
             + json.dumps({k: rv[k] for k in ("headline", "what_is_wrong", "why_it_matters", "suggested_fix") if k in rv}))
-    return {"custom_id": f"r2-{f['id']}", "params": {"model": R2, "max_tokens": 400, "system": R2_SYSTEM,
+    model = R2_ESCALATED if f.get("escalated") else R2
+    return {"custom_id": f"r2-{f['id']}", "params": {"model": model, "max_tokens": 400, "system": R2_SYSTEM,
             "messages": [{"role": "user", "content": user}]}}
 
 
@@ -91,6 +99,42 @@ def parse_json(s):
         return json.loads(m.group(0)) if m else None
     except Exception:
         return None
+
+
+def month():
+    return time.strftime("%Y-%m")
+
+
+def spent():
+    return load_json(SPEND, {}).get(month(), {}).get("pipeline_usd", 0.0)
+
+
+def add_spend(model, usage):
+    pin, pout = next((v for k, v in PRICE.items() if model.startswith(k)), (15.0, 75.0))
+    usd = (usage.get("input_tokens", 0) * pin + usage.get("output_tokens", 0) * pout) / 1e6 * BATCH_DISCOUNT
+    d = load_json(SPEND, {})
+    m = d.setdefault(month(), {"pipeline_usd": 0.0, "ask_usd": 0.0})
+    m["pipeline_usd"] = round(m["pipeline_usd"] + usd, 4)
+    save_json(SPEND, d)
+
+
+def est_cost(req):
+    pin, pout = PRICE.get(req["params"]["model"], (15.0, 75.0))
+    chars = len(req["params"]["system"]) + len(req["params"]["messages"][0]["content"])
+    return (chars / 3.5 * pin + req["params"]["max_tokens"] * 0.7 * pout) / 1e6 * BATCH_DISCOUNT
+
+
+def fit_budget(reqs):
+    left = MONTHLY_CAP - spent()
+    out, total = [], 0.0
+    for r in reqs:
+        c = est_cost(r)
+        if total + c > left:
+            break
+        out.append(r); total += c
+    if len(out) < len(reqs):
+        print(f"Budget: ${left:.2f} left this month; sending {len(out)} of {len(reqs)} requests (est ${total:.2f}).")
+    return out
 
 
 def submit(reqs):
@@ -115,7 +159,9 @@ def collect(batch_id):
         row = json.loads(line)
         res = row["result"]
         if res["type"] == "succeeded":
-            out[row["custom_id"]] = "".join(c.get("text", "") for c in res["message"]["content"])
+            msg = res["message"]
+            out[row["custom_id"]] = "".join(c.get("text", "") for c in msg["content"])
+            add_spend(msg.get("model", R1), msg.get("usage", {}))
     return out
 
 
@@ -132,6 +178,7 @@ def apply(findings, results):
             f["checks"]["second_reader"] = False
             if j.get("verdict") == "confirmed":
                 f["status"] = "r1_confirmed"
+                f["escalated"] = f["category"] in ESCALATE and float((j.get("scores") or {}).get("abuse_risk", 0)) >= 7
                 sc = j.get("scores") or {}
                 if sc:
                     c, a, v, o = (float(sc.get(k, 0)) for k in ("consequence", "abuse_risk", "vagueness", "obsolescence"))
@@ -142,9 +189,8 @@ def apply(findings, results):
         else:
             f["second_reader"] = j
             if j.get("verdict") == "confirmed":
-                f["status"] = "verified"
+                f["status"] = "cross_checked"
                 f["checks"]["second_reader"] = True
-                f["checks"]["official_text"] = True
             else:
                 f["status"] = "disputed"
 
@@ -172,7 +218,7 @@ def main():
     # 3. reader 1 for the most urgent unreviewed candidates
     todo = sorted((f for f in findings if f["status"] == "candidate"), key=lambda f: -f["scores"]["urgency"])
     r1 = [r1_request(f) for f in todo[:LIMIT]]
-    for reqs in (r2, r1):
+    for reqs in (fit_budget(r2), fit_budget(r1)):
         if not reqs:
             continue
         bid = submit(reqs)

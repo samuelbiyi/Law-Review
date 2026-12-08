@@ -81,7 +81,7 @@ def main():
         yr = re.search(r"(19|20)\d\d", title)
         law = {"id": lid, "title": title, "cap": None, "collection": "Post-2002 Act (PLAC)",
                "year": int(yr.group()) if yr else commencement_year(text),
-               "status": "in force (verify commencement)" if "amend" not in title.lower() else "amending Act",
+               "status": "In force" if "amend" not in title.lower() else "Amending Act",
                "sources": [{"name": "Official PDF (PLAC)", "url": url}],
                "text_hash": sha(text), "sections": secs, "needs_ocr": len(text.strip()) < 1500}
         save_json(LAWS / f"{lid}.json", law)

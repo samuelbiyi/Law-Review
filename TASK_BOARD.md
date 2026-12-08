@@ -1,0 +1,27 @@
+# TASK_BOARD
+
+Status: todo · doing · done · blocked. Owner = workstream (see mandate §3).
+
+| ID | Task | Owner | Deps | Acceptance | Status | Files |
+|---|---|---|---|---|---|---|
+| T001 | Seed federal corpus from LFN dataset | Federal research | – | ≥450 Acts parsed to sections | done (500 Acts, 22,837 sections) | pipeline/seed_lfn.py |
+| T002 | PLAC post-2002 Acts fetcher | Federal research | Action run | New Acts in registry with PDF source | doing (awaits first run) | pipeline/fetch_plac.py |
+| T003 | Mechanical checks v1 | Formal logic | T001 | Runs on full corpus | done | pipeline/checks.py |
+| T004 | Two-reader AI review via Batch API | Verification | key | Resumable, budget-capped | done | pipeline/review.py |
+| T005 | Control files | Orchestrator | – | Files in repo | done | *.md |
+| T006 | Status taxonomy per mandate §25 | Verification | – | No "verified" without source + cross-check | done | build_site.py |
+| T007 | Design system v1 | Design | – | DESIGN_SYSTEM.md + CSS | done | pipeline/build_site.py |
+| T008 | Provision pages | Frontend | T001 | Every section has a URL | done | build_site.py |
+| T009 | Clustered findings on home | Editorial | T003 | No flood of near-duplicates | done | build_site.py |
+| T010 | Coverage page | Orchestrator | T001 | Discovered/parsed/analysed/gaps shown | done | build_site.py |
+| T011 | Constitution + key post-2004 Acts (Police 2020, ACJA 2015, Cybercrimes 2015/2024, Evidence 2011, CAMA 2020, NDPA 2023, ISA 2025, tax Acts 2025) | Federal research | Action | Present with official source | todo | fetch_plac.py |
+| T012 | Knowledge graph v1: resolve cross-refs, definitions, institutions | Knowledge graph | T001 | graph.json with source + confidence per edge | todo | |
+| T013 | Statutory power extraction (rules + AI within budget) | Discretion | T012 | powers.json, institution profiles | todo | |
+| T014 | Supabase schema (DATA_MODEL.md entities) | Backend | G2 | Migrations applied | blocked (B002) | |
+| T015 | Ask the Law function | Search | T014 | Grounded answers with section citations | blocked (B002) | |
+| T016 | Case law ingestion (NigeriaLII, SC portal) | Case law | Action | Judgments linked to provisions with reference type | todo | |
+| T017 | News ingestion | News | Action | Articles linked to provisions, deduped | todo | |
+| T018 | Version records + Time Machine | Versioning | T011 | Provision-level validity | todo | |
+| T019 | State inventories (37 jurisdictions) | State research | Action | COVERAGE_REPORT per state | todo | |
+| T020 | Impact Simulator | Reform | T012 | Deterministic consequences listed | todo | |
+| T021 | Inflation data (World Bank CPI) | Economic | Action | data/cpi.json | doing (awaits run) | fetch_cpi.py |

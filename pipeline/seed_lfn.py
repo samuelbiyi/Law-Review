@@ -66,7 +66,7 @@ def main(src):
             "id": lid, "title": title, "cap": cap,
             "collection": "LFN 2004" if f.parent.name == "2004" else f"Annual volume {f.parent.name}",
             "year": commencement_year(text) or (int(f.parent.name) if f.parent.name != "2004" else None),
-            "status": "in force (per LFN 2004; verify against LFN 2025)",
+            "status": "In force (LFN 2004 text)",
             "sources": [
                 {"name": "Text used (LFN dataset on GitHub)", "url": GH + rel},
                 {"name": "PLAC Laws of Nigeria compendium", "url": "https://lawsofnigeria.placng.org/index.php"},

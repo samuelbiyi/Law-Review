@@ -1,173 +1,394 @@
-"""Generate the static site into site/."""
+"""Generate the static site into site/. Design system: DESIGN_SYSTEM.md."""
 import json, re, shutil
-from collections import Counter, defaultdict
+from collections import defaultdict, Counter
 from datetime import date
 from html import escape as e
 from common import DATA, LAWS, SITE, load_json, registry
 from checks import CATS
 
 NAME = "Nigeria Law Check"
-TODAY = date.today().strftime("%-d %b %Y")
-LIVE = ("verified", "r1_confirmed", "disputed", "candidate")
-BADGE = {"verified": ("Verified", "ok"), "r1_confirmed": ("Awaiting second reader", "mid"),
-         "disputed": ("Disputed by second reader", "warn"), "candidate": ("Detected, awaiting review", "dim")}
+TODAY = date.today().strftime("%-d %B %Y")
+LIVE = ("cross_checked", "r1_confirmed", "disputed", "candidate", "verified")
+STATUS = {  # mandate §25 labels
+    "candidate": ("Machine-detected", "st-det"),
+    "r1_confirmed": ("Awaiting cross-check", "st-det"),
+    "cross_checked": ("Machine cross-checked", "st-ok"),
+    "verified": ("Machine cross-checked", "st-ok"),
+    "disputed": ("Disputed", "st-warn"),
+}
+SUBJECTS = [  # (slug, label, title keywords); multi-label, rule-based on title
+    ("constitution-governance", "Constitution and governance", r"constitution|legislative houses|assembly|public service|federal character|code of conduct|census|boundary|local government|salaries|remuneration|national honours|oaths|acts authentication|interpretation"),
+    ("criminal-justice", "Criminal law and justice", r"criminal|penal|offences|code act|evidence|prison|correctional|firearms|robbery|terrorism|trafficking|drug|narcotic|corrupt|fraud|explosives|sedition|coroner|witness|justice"),
+    ("police-security", "Police, security and defence", r"police|armed forces|army|navy|air force|security|defence|civil defen|intelligence|immigration|customs|state security|national guard"),
+    ("rights", "Human rights and civil liberties", r"human rights|child|disabilit|freedom of information|african charter|violence against|legal aid|discrimination"),
+    ("business", "Business and corporate law", r"compan|partnership|business|trade|industr|commerc|investment|enterprise|chamber|standards|consumer|competition|bankrupt|insolven|secured transactions|collateral"),
+    ("finance", "Banking, finance and fintech", r"bank|financ|insurance|securities|stock|capital market|currency|loan|mortgage|pension|deposit|money|debt|fiscal|budget|accountant|asset management"),
+    ("tax", "Taxation", r"tax|revenue|excise|duty|duties|levy|stamp"),
+    ("labour", "Employment and labour", r"labour|trade union|employ|workmen|wages|factories|industrial arbitration|pension|productivity"),
+    ("land-property", "Property and land", r"land|property|survey|estate|rent|housing|town planning|acquisition"),
+    ("family", "Family and inheritance", r"marriage|matrimonial|wills|succession|adoption|child|legitima|divorce"),
+    ("education", "Education", r"universit|college|education|school|examination|institute|polytechnic|teachers|literacy|research"),
+    ("health", "Healthcare", r"health|hospital|medical|medicine|pharmac|nurs|dental|food and drug|nafdac|quarantine|tobacco|blood|laborator|veterinar"),
+    ("technology", "Technology, data and privacy", r"cyber|data protection|information technology|computer|electronic|nitda|identity|space|digital"),
+    ("telecoms", "Telecommunications and media", r"communication|telecom|postal|broadcast|press|film|video|censor|news agency|wireless"),
+    ("energy", "Energy and natural resources", r"petroleum|oil|gas|mineral|mining|electric|power|energy|nuclear|coal|niger delta"),
+    ("environment", "Environment", r"environment|forest|wildlife|endangered|water|pollution|waste|erosion|parks|ecolog|harmful"),
+    ("agriculture", "Agriculture", r"agricultur|crop|livestock|fish|produce|cocoa|seed|fertili|bees|plant|animal|grains|rubber|cotton"),
+    ("transport", "Transportation", r"road|rail|aviation|airport|shipping|maritime|ports|inland waterways|transport|motor|vehicle|highway|civil aviation"),
+    ("ip", "Intellectual property", r"copyright|patent|trade marks?|designs"),
+    ("procurement", "Public procurement and finance", r"procurement|fiscal responsibility|audit|appropriation|public finance|treasury"),
+    ("elections", "Elections", r"electoral|election|political part"),
+    ("international", "International law and treaties", r"convention|treaty|ratification|international|diplomatic|consular|extradition|ecowas|african|commonwealth|united nations"),
+    ("courts", "Courts and procedure", r"court|judicial|judges|sheriff|arbitration|legal practitioners|law reform|attorney|admiralty|tribunal"),
+]
+SUBJ_RE = [(s, l, re.compile(p, re.I)) for s, l, p in SUBJECTS]
+
+
+def subjects_for(title):
+    return [s for s, _, rx in SUBJ_RE if rx.search(title)] or ["other"]
+
+
+SUBJ_LABEL = {s: l for s, l, _ in SUBJECTS} | {"other": "Other"}
 
 CSS = """
-:root{--ink:#14181c;--mut:#5b6670;--line:#e3e6e8;--bg:#fbfbf9;--card:#fff;--acc:#0b6e4f;--hi:#b42318;--mid:#b54708;--ok:#067647}
-@media(prefers-color-scheme:dark){:root{--ink:#eceff1;--mut:#9aa5ad;--line:#2a3036;--bg:#111417;--card:#171b1f;--acc:#3fb68b;--hi:#f97066;--mid:#fdb022;--ok:#47cd89}}
-*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--bg)}
-a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
-header{border-bottom:1px solid var(--line);background:var(--card)}nav{max-width:1080px;margin:auto;padding:14px 20px;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
-nav .brand{font:700 19px Georgia,serif;color:var(--ink);margin-right:auto}nav a{font-size:14px}
-main{max-width:1080px;margin:auto;padding:28px 20px 60px}h1,h2,h3{font-family:Georgia,serif;line-height:1.2}h1{font-size:34px;margin:.2em 0 .4em}
-.lede{font-size:19px;color:var(--mut);max-width:760px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:26px 0}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}.stat b{display:block;font:700 28px Georgia,serif}.stat span{color:var(--mut);font-size:13px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:10px 0}
-.row{display:flex;gap:14px;align-items:flex-start}.score{min-width:52px;text-align:center;font:700 20px Georgia,serif;border-radius:8px;padding:6px 0;color:#fff;background:var(--mut)}
-.s-hi{background:var(--hi)}.s-mid{background:var(--mid)}.s-lo{background:var(--ok)}
-.tag{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:99px;padding:1px 9px;margin:2px 4px 2px 0;color:var(--mut)}
-.tag.ok{border-color:var(--ok);color:var(--ok)}.tag.warn{border-color:var(--hi);color:var(--hi)}.tag.mid{border-color:var(--mid);color:var(--mid)}
-.mut{color:var(--mut)}.small{font-size:13px}blockquote{margin:12px 0;padding:10px 14px;border-left:3px solid var(--acc);background:var(--card);font-family:Georgia,serif}
-table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
-.checks{display:flex;gap:10px;flex-wrap:wrap}.chk{border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:13px}.chk.y{border-color:var(--ok)}
-input[type=search]{width:100%;padding:12px 14px;font-size:16px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
-details{border:1px solid var(--line);border-radius:8px;margin:6px 0;background:var(--card)}summary{cursor:pointer;padding:8px 12px}details pre{white-space:pre-wrap;padding:0 14px 12px;font:14px/1.5 Georgia,serif;margin:0}
-footer{border-top:1px solid var(--line);color:var(--mut);font-size:13px}footer div{max-width:1080px;margin:auto;padding:20px}
+:root{--bg:#faf8f3;--paper:#fffdf8;--ink:#1c1f22;--ink2:#41474d;--mut:#6b7178;--line:#e6e1d6;--line2:#d8d1c2;--acc:#1f5a44;--acc2:#e7efe9;--amb:#a6660f;--amb2:#fbf1df;--red:#a2392b;--red2:#f8e6e2;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Charter,Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media(prefers-color-scheme:dark){:root{--bg:#141516;--paper:#1a1c1e;--ink:#ecebe6;--ink2:#c9c7bf;--mut:#9a9890;--line:#2b2d2f;--line2:#3a3c3e;--acc:#6fbf9a;--acc2:#1d2a24;--amb:#e0a44a;--amb2:#2a2217;--red:#e2786a;--red2:#2c1b18}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans)}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:var(--paper);padding:8px 12px;z-index:9}
+header.top{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
+.bar{max-width:1160px;margin:auto;padding:0 20px;display:flex;align-items:center;gap:26px;height:60px}
+.wm{font:600 21px/1 var(--serif);color:var(--ink);letter-spacing:-.01em;display:flex;align-items:center;gap:9px;white-space:nowrap}.wm b{color:var(--acc);font-weight:600;font-size:23px}
+.nav{display:flex;gap:20px;font-size:14px;flex:1;overflow-x:auto;scrollbar-width:none}.nav a{color:var(--ink2);white-space:nowrap}.nav a.on{color:var(--ink);font-weight:600}
+.askbtn{font-size:14px;border:1px solid var(--ink);color:var(--ink);padding:6px 12px;border-radius:3px;white-space:nowrap}.askbtn:hover{background:var(--ink);color:var(--bg);text-decoration:none}
+main{max-width:1160px;margin:auto;padding:36px 20px 80px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.012em;line-height:1.18;color:var(--ink)}
+h1{font-size:clamp(30px,4.4vw,46px);margin:.1em 0 .35em}h2{font-size:25px;margin:48px 0 14px}h3{font-size:19px;margin:0 0 6px}
+.kick{font:600 11.5px/1 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--mut);margin:0 0 10px}
+.lede{font:19px/1.5 var(--serif);color:var(--ink2);max-width:700px}
+.rule{border-top:2px solid var(--ink);padding-top:12px;margin-top:44px}
+.grid2{display:grid;grid-template-columns:1.6fr 1fr;gap:40px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:860px){.grid2,.grid3{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}.nav{display:none}.bar{gap:12px}}
+.search{display:flex;border:1.5px solid var(--ink);background:var(--paper);border-radius:3px;max-width:760px}.search input{flex:1;border:0;background:transparent;font:18px var(--sans);padding:15px 16px;color:var(--ink);min-width:0}.search input:focus{outline:none}
+.search button{border:0;background:var(--ink);color:var(--bg);font:600 14px var(--sans);padding:0 20px;cursor:pointer}
+.hints{font-size:13.5px;color:var(--mut);margin-top:10px}.hints a{margin-right:14px}
+.res{max-width:760px;margin-top:6px}.res a{display:block;padding:11px 2px;border-bottom:1px solid var(--line);color:var(--ink)}.res small{display:block;color:var(--mut);font-size:12.5px}
+.fig{font:600 34px/1 var(--serif);color:var(--ink)}.figl{font-size:13px;color:var(--mut);margin-top:6px}
+.stat{border-top:1px solid var(--line2);padding-top:12px}
+.item{display:grid;grid-template-columns:54px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.sc{font:600 17px/1 var(--serif);text-align:center;padding:9px 0;border-radius:2px;background:var(--acc2);color:var(--acc)}.sc.h{background:var(--red2);color:var(--red)}.sc.m{background:var(--amb2);color:var(--amb)}
+.item h3 a{color:var(--ink)}.meta{font-size:13px;color:var(--mut)}
+.pill{display:inline-block;font:600 11px/1 var(--sans);letter-spacing:.04em;text-transform:uppercase;padding:5px 7px;border-radius:2px;margin-right:6px;vertical-align:1px}
+.st-det{background:var(--line);color:var(--ink2)}.st-ok{background:var(--acc2);color:var(--acc)}.st-warn{background:var(--amb2);color:var(--amb)}.st-off{background:var(--red2);color:var(--red)}
+.cite{font:13px var(--mono);color:var(--ink2)}
+.statute{font:17px/1.7 var(--serif);background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--acc);padding:18px 22px;white-space:pre-wrap;max-width:780px}
+.statute a{border-bottom:1px dotted var(--acc)}.statute a:hover{text-decoration:none}
+.card{border:1px solid var(--line);background:var(--paper);padding:18px 20px;border-radius:3px}.card h3 a{color:var(--ink)}
+.tool{border-top:3px solid var(--acc);padding-top:14px}.tool p{color:var(--ink2);font-size:14.5px;margin:6px 0 0}
+.toc{font-size:14px;line-height:1.9;columns:2;column-gap:32px}@media(max-width:860px){.toc{columns:1}}
+.tabs{display:flex;gap:22px;border-bottom:1px solid var(--line);margin:26px 0 8px;font-size:14px;overflow-x:auto}.tabs a{color:var(--ink2);padding:9px 0;white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:14.5px}th{font:600 11.5px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--mut);text-align:left;border-bottom:1.5px solid var(--ink);padding:8px 6px}
+td{border-bottom:1px solid var(--line);padding:9px 6px;vertical-align:top}
+.bars div{display:grid;grid-template-columns:220px 1fr 50px;gap:12px;align-items:center;font-size:14px;margin:6px 0}.bars span.b{height:9px;background:var(--acc);display:block;border-radius:1px}
+@media(max-width:600px){.bars div{grid-template-columns:130px 1fr 40px}}
+.empty{color:var(--mut);font-size:14.5px;border-left:2px solid var(--line2);padding:4px 0 4px 12px}
+.crumbs{font-size:13px;color:var(--mut);margin-bottom:14px}.pn{display:flex;justify-content:space-between;font-size:14px;margin-top:22px;max-width:780px}
+.checks{display:flex;flex-wrap:wrap;gap:8px}.chk{font-size:13px;border:1px solid var(--line2);padding:6px 10px;border-radius:2px;color:var(--mut)}.chk.y{border-color:var(--acc);color:var(--acc)}
+button.copy{font:13px var(--sans);border:1px solid var(--line2);background:var(--paper);color:var(--ink2);padding:5px 10px;border-radius:2px;cursor:pointer}
+.mnav{display:none;margin-left:auto}.mnav summary{list-style:none;cursor:pointer;font-size:14px;padding:6px 4px}.mnav summary::-webkit-details-marker{display:none}
+.mnav div{position:absolute;left:0;right:0;top:60px;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px 16px;display:flex;flex-direction:column}.mnav div a{padding:10px 0;border-bottom:1px solid var(--line);color:var(--ink)}
+@media(max-width:860px){.mnav{display:block}}
+footer{border-top:1px solid var(--line);font-size:13px;color:var(--mut)}footer div{max-width:1160px;margin:auto;padding:26px 20px;display:flex;gap:30px;flex-wrap:wrap;justify-content:space-between}
 """
 
+NAV = [("Explore Laws", "laws/index.html"), ("Findings", "findings/index.html"), ("Cases & Enforcement", "cases.html"),
+       ("Intelligence", "intelligence.html"), ("Bills & Reform", "reform.html"), ("Coverage", "coverage.html")]
 
-def page(title, body, depth=0):
+SEARCH_JS = """<script>
+(function(){let idx=null;const q=document.getElementById('q'),res=document.getElementById('res'),root=document.body.dataset.root;
+async function load(){if(!idx){idx=await (await fetch(root+'search.json')).json()}return idx}
+function norm(s){return s.toLowerCase().replace(/[^a-z0-9 ]/g,' ')}
+async function run(){const t=norm(q.value).trim();if(t.length<2){res.innerHTML='';return}const d=await load();const ws=t.split(/\\s+/);
+const hits=[];for(const x of d){const h=x.n||(x.n=norm(x.t+' '+(x.s||'')));let ok=true,sc=0;for(const w of ws){const i=h.indexOf(w);if(i<0){ok=false;break}sc+=i<40?2:1}if(ok){hits.push([sc+(x.k==='Law'?3:0),x]);if(hits.length>400)break}}
+hits.sort((a,b)=>b[0]-a[0]);res.innerHTML=hits.slice(0,20).map(([_,x])=>`<a href="${root+x.u}">${x.t}<small>${x.k}${x.s?' · '+x.s.slice(0,110):''}</small></a>`).join('')||'<p class="empty">No match in the federal corpus yet.</p>'}
+if(q){q.addEventListener('input',run);q.form&&q.form.addEventListener('submit',ev=>{ev.preventDefault();run()});const p=new URLSearchParams(location.search).get('q');if(p){q.value=p;run()}}})();
+</script>"""
+
+
+def page(title, body, depth=0, on=None, desc=""):
     r = "../" * depth
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)} · {NAME}</title><link rel="stylesheet" href="{r}style.css"></head><body>
-<header><nav><a class="brand" href="{r}index.html">{NAME}</a><a href="{r}urgent.html">Urgent</a><a href="{r}laws/index.html">All laws</a>
-<a href="{r}categories/index.html">Issue types</a><a href="{r}method.html">How it works</a></nav></header><main>{body}</main>
-<footer><div>{NAME} audits Nigerian federal legislation for drafting defects, outdated provisions and powers open to abuse. Not legal advice. Always check the official text linked on each page. Updated {TODAY}.</div></footer></body></html>"""
+    nav = "".join(f'<a href="{r}{u}" class="{"on" if on == n else ""}">{n}</a>' for n, u in NAV)
+    return f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(title)} · {NAME}</title><meta name="description" content="{e(desc or 'Nigerian law, checked section by section.')}"><link rel="stylesheet" href="{r}style.css"></head>
+<body data-root="{r}"><a class="skip" href="#main">Skip to content</a><header class="top"><div class="bar"><a class="wm" href="{r}index.html"><b>§</b>{NAME}</a>
+<nav class="nav" aria-label="Main">{nav}</nav><details class="mnav"><summary aria-label="Menu">Menu</summary><div>{nav}</div></details><a class="askbtn" href="{r}ask.html">Ask the Law</a></div></header>
+<main id="main">{body}</main><footer><div><span><b style="font-family:var(--serif)">{NAME}</b> · Independent analysis of Nigerian law. Not legal advice.</span>
+<span><a href="{r}method.html">Methodology</a> · <a href="{r}coverage.html">Coverage</a> · Updated {TODAY}</span></div></footer>{SEARCH_JS}</body></html>"""
 
 
-def secl(n):
+CODE_LAWS = set()  # Acts whose substance is a Code in the Schedule (Criminal Code, Penal Code)
+
+
+def secl(n, lid=None):
     n = str(n)
-    return f"Schedule, para. {n[4:]}" if n.startswith("Sch.") and n != "Sch.0" else "Schedule" if n == "Sch.0" else f"s. {n}"
+    if n == "Sch.0":
+        return "Schedule"
+    if n.startswith("Sch."):
+        return f"s. {n[4:]} (Code)" if lid in CODE_LAWS else f"Schedule, para. {n[4:]}"
+    return f"s. {n}"
 
 
-def cls(u):
-    return "s-hi" if u >= 7 else "s-mid" if u >= 5 else "s-lo"
+def real_heading(s):
+    h = s["heading"].rstrip("…")
+    return "" if not h or s["text"].startswith(h[:40]) else s["heading"]
+
+
+def slug_sec(n):
+    return re.sub(r"[^A-Za-z0-9]+", "-", str(n)).strip("-").lower() or "x"
+
+
+def urg_cls(u):
+    return "h" if u >= 7 else "m" if u >= 5 else ""
 
 
 def headline(f):
     rv = f.get("review") or {}
-    return rv.get("headline") or f"{f['label']}: {f['law_title']}" + (f", {secl(f['section'])}" if f["section"] else "")
+    if rv.get("headline"):
+        return rv["headline"]
+    return f"{f['label']}"
 
 
 def item(f, r):
     u = f["scores"]["urgency"]
-    b, k = BADGE[f["status"]]
-    sec = f"{e(secl(f['section']))} · " if f["section"] else ""
-    return f"""<div class="card row"><div class="score {cls(u)}">{u:g}</div><div><a href="{r}findings/{f['id']}.html"><b>{e(headline(f))}</b></a>
-<div class="small mut">{e(f['law_title'])} · {sec}{e(CATS.get(f['category'], (f['label'],))[0])}</div><span class="tag {k}">{b}</span></div></div>"""
+    lab, cls = STATUS[f["status"]]
+    where = f"{f['law_title']}" + (f", {secl(f['section'], f['law_id'])}" if f["section"] else "")
+    return f"""<div class="item"><div class="sc {urg_cls(u)}" title="Reform priority, provisional">{u:g}</div><div>
+<h3><a href="{r}findings/{f['id']}.html">{e(headline(f))}</a></h3><div class="meta"><span class="pill {cls}">{lab}</span>{e(where)}</div></div></div>"""
 
 
-def finding_page(f, law, same):
-    rv, r2 = f.get("review") or {}, f.get("second_reader") or {}
-    s = f["scores"]
-    b, k = BADGE[f["status"]]
-    src = "".join(f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a></li>' for x in law["sources"])
-    chk = [("Detected", True), ("First reader", bool(rv)), ("Second reader", f["checks"].get("second_reader")),
-           ("Checked against source text", f["checks"].get("official_text"))]
-    chks = "".join(f'<div class="chk {"y" if v else ""}">{"✓" if v else "○"} {n}</div>' for n, v in chk)
-    body = f"""<p class="small"><a href="../index.html">Home</a> › <a href="../laws/{law['id']}.html">{e(law['title'])}</a></p>
-<span class="tag {k}">{b}</span><span class="tag">{e(f['label'])}</span>{'<span class="tag warn">Creates an offence</span>' if f['offence'] else ''}
-<h1>{e(headline(f))}</h1>
-<div class="stats"><div class="stat"><b>{s['urgency']:g}</b><span>Urgency /10</span></div><div class="stat"><b>{s['abuse_risk']:g}</b><span>Abuse risk</span></div>
-<div class="stat"><b>{s['consequence']:g}</b><span>Consequence</span></div><div class="stat"><b>{s['vagueness']:g}</b><span>Vagueness</span></div><div class="stat"><b>{s['obsolescence']:g}</b><span>Obsolescence</span></div></div>
-{f'<h2>What is wrong</h2><p>{e(rv["what_is_wrong"])}</p>' if rv.get('what_is_wrong') else f'<p>{e(f["detail"])}</p>'}
-{f'<h2>Why it matters</h2><p>{e(rv["why_it_matters"])}</p>' if rv.get('why_it_matters') else ''}
-{f'<p><b>Constitutional tension:</b> {e(rv["constitutional_tension"])}</p>' if rv.get('constitutional_tension') else ''}
-<h2>The provision</h2><p class="mut small">{e(law['title'])}{', ' + e(secl(f['section'])) if f['section'] else ''}{' · ' + e(f['section_heading']) if f.get('section_heading') else ''}</p>
-<blockquote>{e(f['quote'])}</blockquote>
-{f'<h2>Suggested fix</h2><p>{e(rv["suggested_fix"])}</p>' if rv.get('suggested_fix') else ''}
-<h2>How sure we are</h2><div class="checks">{chks}</div>
-{f'<p class="small mut">Second reader: {e(r2.get("reason",""))}</p>' if r2 else ''}
-<h2>Check it yourself</h2><ul>{src}</ul>
-<h2>Case law and news</h2><p class="mut small">Citation counts and news history for this provision are being compiled.</p>
-<h2>More in this law</h2>{''.join(item(x, '../') for x in same[:6])}"""
-    return page(headline(f), body, 1)
+def link_xrefs(text, law_id, nums, r):
+    """Turn 'section 12' mentions into links to provision pages in the same Act."""
+    def rep(m):
+        n = m.group(2) + (m.group(3) or "")
+        if n in nums and not re.match(r"\s*(of|in) the (?!this)", text[m.end():m.end() + 12]):
+            return f'{m.group(1)}<a href="{r}laws/{law_id}/{slug_sec(n)}.html">{n}</a>'
+        return m.group(0)
+    return re.sub(r"(\bsections?\s+)(\d{1,4})([A-Z]?)\b", rep, text)
 
 
 def main():
     if SITE.exists():
         shutil.rmtree(SITE)
-    for d in ("findings", "laws", "categories"):
+    for d in ("findings", "laws", "subjects"):
         (SITE / d).mkdir(parents=True)
     (SITE / "style.css").write_text(CSS)
     reg = registry()
-    F = [f for f in load_json(DATA / "findings.json", []) if f["status"] in LIVE]
-    F.sort(key=lambda f: (f["status"] != "verified", -f["scores"]["urgency"]))
-    by_law, by_cat = defaultdict(list), defaultdict(list)
+    for lid in reg:
+        pass
+    laws = {lid: load_json(LAWS / f"{lid}.json") for lid in reg}
+    for lid, law in laws.items():
+        n_sch = sum(1 for x in law["sections"] if x["num"].startswith("Sch."))
+        if n_sch > 50 and n_sch > 5 * (len(law["sections"]) - n_sch):
+            CODE_LAWS.add(lid)
+    F = [f for f in load_json(DATA / "findings.json", []) if f["status"] in LIVE and f["law_id"] in reg]
+    F.sort(key=lambda f: (f["status"] not in ("cross_checked", "verified"), -f["scores"]["urgency"]))
+    by_law, by_cat, by_sec = defaultdict(list), defaultdict(list), defaultdict(list)
     for f in F:
         by_law[f["law_id"]].append(f)
         by_cat[f["category"]].append(f)
-    laws = {}
-    for lid in reg:
-        laws[lid] = load_json(LAWS / f"{lid}.json")
-    verified = [f for f in F if f["status"] == "verified"]
-    board = (verified or F)[:30]
-    nsec = sum(v["sections"] for v in reg.values())
-    # home
-    body = f"""<h1>Every federal law in Nigeria, read for what is broken.</h1>
-<p class="lede">We check each section of each federal Act for contradictions, dead references, undefined offences, powers open to abuse and rules the country has outgrown, then rank what needs fixing first.</p>
-<div class="stats"><div class="stat"><b>{len(reg):,}</b><span>federal laws</span></div><div class="stat"><b>{nsec:,}</b><span>sections read</span></div>
-<div class="stat"><b>{len(verified):,}</b><span>verified findings</span></div><div class="stat"><b>{len(F):,}</b><span>issues detected</span></div></div>
-<input type="search" id="q" placeholder="Search a law or an issue, e.g. Police Act, without warrant, sedition"><div id="res"></div>
-<h2>Most urgent</h2>{''.join(item(f, '') for f in board[:12])}<p><a href="urgent.html">See the full ranking →</a></p>
-<h2>By issue type</h2><div class="grid">{''.join(f'<a class="card" href="categories/{c}.html"><b>{e(CATS[c][0])}</b><div class="small mut">{len(v)} issues</div></a>' for c, v in sorted(by_cat.items(), key=lambda kv: -len(kv[1])))}</div>
-<script>
-let idx=null;const q=document.getElementById('q'),res=document.getElementById('res');
-q.addEventListener('input',async()=>{{if(!idx)idx=await (await fetch('search.json')).json();const t=q.value.toLowerCase().trim();if(t.length<3){{res.innerHTML='';return}}
-const hits=idx.filter(x=>x.t.toLowerCase().includes(t)).slice(0,25);res.innerHTML=hits.map(x=>`<div class="card"><a href="${{x.u}}">${{x.t}}</a><div class="small mut">${{x.k}}</div></div>`).join('')||'<p class="mut">No match.</p>'}});
-</script>"""
-    (SITE / "index.html").write_text(page("Home", body))
-    (SITE / "urgent.html").write_text(page("Urgent", "<h1>Ranked by urgency</h1><p class='lede'>Urgency weighs consequence and abuse risk most, then vagueness and how out of date the provision is.</p>" + "".join(item(f, "") for f in board + [x for x in F if x not in board][:270])))
-    # laws
-    rows = []
-    for lid, v in sorted(reg.items(), key=lambda kv: kv[1]["title"]):
-        fs = by_law.get(lid, [])
-        top = max((f["scores"]["urgency"] for f in fs), default=0)
-        rows.append(f"<tr><td><a href='{lid}.html'>{e(v['title'])}</a></td><td>{v.get('year') or ''}</td><td>{e(v.get('cap') or '')}</td><td>{len(fs)}</td><td>{top:g}</td><td class='small mut'>{e(v['status'])}</td></tr>")
-        law = laws[lid]
-        secs = "".join(f"<details><summary>{e(secl(s['num']))} {e(s['heading'][:120])}</summary><pre>{e(s['text'][:20000])}</pre></details>" for s in law["sections"])
+        by_sec[(f["law_id"], f["section"])].append(f)
+    checked = [f for f in F if f["status"] in ("cross_checked", "verified")]
+    subj = {lid: subjects_for(v["title"]) for lid, v in reg.items()}
+    by_subj = defaultdict(list)
+    for lid, ss in subj.items():
+        for s in ss:
+            by_subj[s].append(lid)
+    nsec = sum(len(l["sections"]) for l in laws.values())
+    search = []
+
+    # ---------- law + provision pages ----------
+    for lid, law in laws.items():
+        meta = reg[lid]
+        (SITE / "laws" / lid).mkdir()
+        secs = law["sections"]
+        nums = {s["num"] for s in secs}
+        cite = f"{law['title']}" + (f", Cap. {law['cap']} LFN 2004" if law.get("cap") else "")
         src = "".join(f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a></li>' for x in law["sources"])
-        lb = f"""<p class="small"><a href="../index.html">Home</a> › <a href="index.html">All laws</a></p><h1>{e(law['title'])}</h1>
-<p><span class="tag">{e(law.get('collection') or '')}</span>{f'<span class="tag">Cap. {e(law["cap"])}</span>' if law.get('cap') else ''}<span class="tag">{e(law['status'])}</span>{f'<span class="tag">c. {law["year"]}</span>' if law.get('year') else ''}</p>
-<h2>Sources</h2><ul>{src}</ul><h2>Issues found ({len(fs)})</h2>{''.join(item(f, '../') for f in fs) or '<p class="mut">None detected yet.</p>'}
-<h2>Case law and news</h2><p class="mut small">Citation counts and news history are being compiled.</p><h2>Text ({len(law['sections'])} sections)</h2>{secs}"""
-        (SITE / "laws" / f"{lid}.html").write_text(page(law["title"], lb, 1))
-    (SITE / "laws" / "index.html").write_text(page("All laws", f"<h1>All federal laws ({len(reg)})</h1><table><tr><th>Law</th><th>Year</th><th>Cap</th><th>Issues</th><th>Top urgency</th><th>Status</th></tr>{''.join(rows)}</table>", 1))
-    # categories
-    tiles = []
-    for c, fs in sorted(by_cat.items(), key=lambda kv: -len(kv[1])):
-        (SITE / "categories" / f"{c}.html").write_text(page(CATS[c][0], f"<h1>{e(CATS[c][0])}</h1><p class='mut'>{len(fs)} issues</p>" + "".join(item(f, "../") for f in fs[:400]), 1))
-        tiles.append(f'<a class="card" href="{c}.html"><b>{e(CATS[c][0])}</b><div class="small mut">{len(fs)} issues</div></a>')
-    (SITE / "categories" / "index.html").write_text(page("Issue types", f"<h1>Issue types</h1><div class='grid'>{''.join(tiles)}</div>", 1))
-    # findings
+        fs = by_law.get(lid, [])
+        search.append({"t": law["title"], "u": f"laws/{lid}.html", "k": "Law", "s": f"{meta.get('year') or ''} {law.get('cap') or ''}"})
+        for i, s in enumerate(secs):
+            prev = secs[i - 1] if i else None
+            nxt = secs[i + 1] if i + 1 < len(secs) else None
+            sf = by_sec.get((lid, s["num"]), [])
+            txt = link_xrefs(e(s["text"]), lid, nums, "../../")
+            body = f"""<div class="crumbs"><a href="../../laws/index.html">Laws</a> › <a href="../{lid}.html">{e(law['title'])}</a> › {e(secl(s['num'], lid))}</div>
+<p class="kick">{e(law.get('collection') or '')} · {e(meta['status'])}</p><h1>{e(law['title'])}, {e(secl(s['num'], lid))}{(': ' + e(real_heading(s))) if real_heading(s) else ''}</h1>
+<p><span class="cite" id="c">{e(cite)}, {e(secl(s['num'], lid))}</span> <button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c').textContent);this.textContent='Copied'">Copy citation</button></p>
+<h2>What the law says</h2><div class="statute">{txt or '<span class="mut">No text captured for this provision.</span>'}</div>
+<p class="meta">Text from: {", ".join(f'<a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a>' for x in law["sources"][:1])}</p>
+<h2>Findings on this provision</h2>{''.join(item(f, '../../') for f in sf) or '<p class="empty">None detected.</p>'}
+<h2>What the courts said</h2><p class="empty">No judgments linked yet.</p>
+<div class="pn"><span>{f'<a href="{slug_sec(prev["num"])}.html">← {e(secl(prev["num"], lid))}</a>' if prev else ''}</span><span>{f'<a href="{slug_sec(nxt["num"])}.html">{e(secl(nxt["num"], lid))} →</a>' if nxt else ''}</span></div>"""
+            (SITE / "laws" / lid / f"{slug_sec(s['num'])}.html").write_text(page(f"{law['title']} {secl(s['num'], lid)}", body, 2, "Explore Laws", s["heading"][:150]))
+            if s["heading"] and not s["num"].endswith(".0"):
+                search.append({"t": f"{law['title']}, {secl(s['num'], lid)}", "u": f"laws/{lid}/{slug_sec(s['num'])}.html", "k": "Provision", "s": s["heading"][:140]})
+        toc = "".join(f'<div><a href="{lid}/{slug_sec(s["num"])}.html">{e(secl(s["num"], lid))}</a> {e(s["heading"][:80])}</div>' for s in secs)
+        cats = Counter(f["category"] for f in fs)
+        overview = " · ".join(f"{n} {CATS[c][0].lower()}" for c, n in cats.most_common(4))
+        lb = f"""<div class="crumbs"><a href="index.html">Laws</a> › {e(law['title'])}</div>
+<p class="kick">Federal · {e(law.get('collection') or '')}{f' · c. {law["year"]}' if law.get('year') else ''}</p><h1>{e(law['title'])}</h1>
+<p><span class="pill st-det">{e(meta['status'])}</span> <span class="cite">{e(cite)}</span></p>
+<p class="meta">Subjects: {", ".join(f'<a href="../subjects/{s}.html">{e(SUBJ_LABEL[s])}</a>' for s in subj[lid])} · {len(secs)} provisions · Last checked {TODAY}</p>
+<nav class="tabs"><a href="#findings">Findings ({len(fs)})</a><a href="#text">Full text</a><a href="#cases">Cases &amp; Enforcement</a><a href="#news">News</a><a href="#history">History</a><a href="#sources">Sources</a></nav>
+<h2 id="findings">Findings</h2>{f'<p class="meta">{e(overview)}</p>' if overview else ''}{''.join(item(f, '../') for f in fs[:40]) or '<p class="empty">None detected.</p>'}
+<h2 id="text">Full text</h2><div class="toc">{toc}</div>
+<h2 id="cases">Cases &amp; Enforcement</h2><p class="empty">No judgments or enforcement records linked yet.</p>
+<h2 id="news">Law in the news</h2><p class="empty">No reporting linked yet.</p>
+<h2 id="history">History</h2><p class="empty">Version history not yet reconstructed. Text shown is the {e(law.get('collection') or 'available')} version.</p>
+<h2 id="sources">Sources</h2><ul>{src}</ul>"""
+        (SITE / "laws" / f"{lid}.html").write_text(page(law["title"], lb, 1, "Explore Laws"))
+
+    # ---------- explore laws ----------
+    tiles = "".join(f'<div class="card"><h3><a href="../subjects/{s}.html">{e(l)}</a></h3><div class="meta">{len(by_subj.get(s, []))} laws</div></div>'
+                    for s, l in [(a, b) for a, b, _ in SUBJECTS] + [("other", "Other")] if by_subj.get(s))
+    rows = "".join(f"<tr><td><a href='{lid}.html'>{e(v['title'])}</a></td><td>{v.get('year') or ''}</td><td class='cite'>{e(v.get('cap') or '')}</td><td>{len(by_law.get(lid, []))}</td></tr>"
+                   for lid, v in sorted(reg.items(), key=lambda kv: kv[1]["title"]))
+    (SITE / "laws" / "index.html").write_text(page("Explore laws", f"""<p class="kick">Explore laws</p><h1>Federal legislation</h1>
+<p class="lede">{len(reg)} federal Acts, {nsec:,} provisions. State laws and subsidiary legislation are being added; see <a href="../coverage.html">coverage</a>.</p>
+<form class="search" role="search"><input id="q" type="search" placeholder="Search laws and provisions" aria-label="Search"><button>Search</button></form><div class="res" id="res"></div>
+<h2>By subject</h2><div class="grid4">{tiles}</div><h2>All federal Acts</h2><table><tr><th>Law</th><th>Year</th><th>Cap.</th><th>Findings</th></tr>{rows}</table>""", 1, "Explore Laws"))
+    for s, ids in by_subj.items():
+        lst = "".join(f'<div class="item"><div class="sc">{len(by_law.get(i, []))}</div><div><h3><a href="../laws/{i}.html">{e(reg[i]["title"])}</a></h3><div class="meta">{reg[i].get("year") or ""} · {reg[i]["sections"]} provisions</div></div></div>'
+                      for i in sorted(ids, key=lambda i: -len(by_law.get(i, []))))
+        (SITE / "subjects" / f"{s}.html").write_text(page(SUBJ_LABEL[s], f'<div class="crumbs"><a href="../laws/index.html">Laws</a> › Subject</div><h1>{e(SUBJ_LABEL[s])}</h1><p class="meta">{len(ids)} federal laws · number shows findings detected</p>{lst}', 1, "Explore Laws"))
+
+    # ---------- findings ----------
+    def fpage(f):
+        law = laws[f["law_id"]]
+        rv, r2 = f.get("review") or {}, f.get("second_reader") or {}
+        s = f["scores"]
+        lab, cls = STATUS[f["status"]]
+        sec_link = f'<a href="../laws/{law["id"]}/{slug_sec(f["section"])}.html">{e(secl(f["section"], f["law_id"]))}</a>' if f["section"] else ""
+        chk = [("Machine-detected", True), ("First reading", bool(rv)), ("Second reading (adversarial)", bool(f["checks"].get("second_reader"))),
+               ("Checked against official text", bool(f["checks"].get("official_text"))), ("Human legal review", False)]
+        chks = "".join(f'<span class="chk {"y" if v else ""}">{"✓" if v else "○"} {n}</span>' for n, v in chk)
+        dims = [("Reform priority", s["urgency"]), ("Abuse potential", s["abuse_risk"]), ("Practical impact", s["consequence"]), ("Vagueness", s["vagueness"]), ("Obsolescence", s["obsolescence"])]
+        same = [x for x in by_law[f["law_id"]] if x["id"] != f["id"]][:5]
+        body = f"""<div class="crumbs"><a href="index.html">Findings</a> › <a href="../laws/{law['id']}.html">{e(law['title'])}</a></div>
+<p class="kick">{e(f['label'])}{' · Heightened review' if f.get('escalated') else ''}</p><h1>{e(headline(f))}</h1>
+<p><span class="pill {cls}">{lab}</span>{'<span class="pill st-off">Creates an offence</span>' if f['offence'] else ''}<span class="cite">{e(law['title'])}{', ' if sec_link else ''}</span>{sec_link}</p>
+<div class="grid2"><div>
+{f'<h2>What is wrong</h2><p>{e(rv["what_is_wrong"])}</p>' if rv.get('what_is_wrong') else (f'<h2>What was detected</h2><p>{e(f["detail"])}</p>' if f.get('detail') else '')}
+{f'<h2>Why it matters</h2><p>{e(rv["why_it_matters"])}</p>' if rv.get('why_it_matters') else ''}
+{f'<p><b>Constitutional tension:</b> {e(rv["constitutional_tension"])}</p>' if rv.get('constitutional_tension') else ''}
+<h2>What the law says</h2><div class="statute">{e(f['quote'])}</div>
+{f'<h2>Suggested intervention</h2><p>{e(rv["suggested_fix"])}</p><p class="meta">A proposal, not settled drafting.</p>' if rv.get('suggested_fix') else ''}
+{f'<h2>Counter-view</h2><p>{e(r2.get("reason",""))}</p>' if r2 and f["status"] == "disputed" else ''}
+<h2>How it has been used</h2><p class="empty">No judgments or enforcement records linked yet.</p>
+</div><aside><h3 class="rule">Assessment</h3>{''.join(f'<div style="display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:7px 0;font-size:14px"><span>{n}</span><b>{v:g}/10</b></div>' for n, v in dims)}
+<div style="display:flex;justify-content:space-between;padding:7px 0;font-size:14px;color:var(--mut)"><span>Rights impact · Enforcement evidence · Safeguards</span><span>not assessed</span></div>
+<h3 class="rule">How sure we are</h3><div class="checks">{chks}</div>
+<h3 class="rule">Check the source</h3><ul>{"".join(f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a></li>' for x in law["sources"])}</ul>
+<h3 class="rule">More in this law</h3>{''.join(item(x, '../') for x in same) or '<p class="empty">None.</p>'}</aside></div>"""
+        return page(headline(f), body, 1, "Findings")
+
     for f in F:
-        same = [x for x in by_law[f["law_id"]] if x["id"] != f["id"]]
-        (SITE / "findings" / f"{f['id']}.html").write_text(finding_page(f, laws[f["law_id"]], same))
-    # search index
-    idx = [{"t": v["title"], "u": f"laws/{k}.html", "k": "Law"} for k, v in reg.items()]
-    idx += [{"t": headline(f) + " — " + f["quote"][:120], "u": f"findings/{f['id']}.html", "k": f"{f['law_title']} · {f['label']}"} for f in F]
-    (SITE / "search.json").write_text(json.dumps(idx, ensure_ascii=False))
-    method = """<h1>How it works</h1>
-<p><b>1. Collect.</b> Federal Acts come from the Laws of the Federation of Nigeria 2004 and from Acts passed since 2002, published as official PDFs by PLAC. Each law page links to the text we used.</p>
-<p><b>2. Detect.</b> Every section is checked by rules for dead cross-references, military and colonial-era institutions, obsolete currency, fines eroded by inflation, deadlines already passed, offences built on undefined words, unlimited discretion, warrantless powers, reversed burdens of proof, immunity and ouster clauses.</p>
-<p><b>3. Read.</b> A first model reads each detected issue against the full provision and either rejects it or writes it up with a suggested fix and scores.</p>
-<p><b>4. Re-read.</b> A second, different model checks the write-up independently. Only issues both confirm are marked Verified.</p>
-<p><b>5. Rank.</b> Urgency = 35% consequence + 35% abuse risk + 15% vagueness + 15% obsolescence.</p>
-<p><b>6. Refresh.</b> Sources are re-checked weekly and new Acts are added as they are published.</p>
-<p class="mut">Not legal advice. Laws may have been amended after the text we hold; the linked official source is authoritative.</p>"""
-    (SITE / "method.html").write_text(page("How it works", method))
-    print(f"site: {len(reg)} laws, {len(F)} findings ({len(verified)} verified)")
+        (SITE / "findings" / f"{f['id']}.html").write_text(fpage(f))
+        search.append({"t": headline(f) + f" — {f['law_title']}", "u": f"findings/{f['id']}.html", "k": "Finding", "s": f["quote"][:120]})
+    # clusters: category x law
+    clusters = defaultdict(list)
+    for f in F:
+        clusters[(f["category"], f["law_id"])].append(f)
+    cl = sorted(clusters.items(), key=lambda kv: -(max(x["scores"]["urgency"] for x in kv[1]) + 0.15 * min(len(kv[1]), 10)))
+
+    def cluster_card(key, fs, r):
+        cat, lid = key
+        top = max(x["scores"]["urgency"] for x in fs)
+        n = len(fs)
+        secs = ", ".join(secl(x["section"], lid) for x in fs[:4] if x["section"]) + ("…" if n > 4 else "")
+        return f"""<div class="item"><div class="sc {urg_cls(top)}">{top:g}</div><div><h3><a href="{r}findings/{fs[0]['id']}.html">{e(reg[lid]['title'])}: {n} × {e(CATS[cat][0].lower())}</a></h3>
+<div class="meta"><span class="pill {STATUS[fs[0]['status']][1]}">{STATUS[fs[0]['status']][0]}</span>{e(secs)}</div></div></div>"""
+
+    cat_rows = "".join(f'<div><a href="#{c}">{e(CATS[c][0])}</a><span class="b" style="width:{min(100, 100 * len(v) / max(len(x) for x in by_cat.values())):.0f}%"></span><span>{len(v)}</span></div>'
+                       for c, v in sorted(by_cat.items(), key=lambda kv: -len(kv[1])))
+    cat_secs = "".join(f'<h2 id="{c}">{e(CATS[c][0])} <span class="meta">({len(v)})</span></h2>' + "".join(item(f, "../") for f in v[:25]) for c, v in sorted(by_cat.items(), key=lambda kv: -max(x["scores"]["urgency"] for x in kv[1])))
+    (SITE / "findings" / "index.html").write_text(page("Findings", f"""<p class="kick">Findings</p><h1>What needs fixing</h1>
+<p class="lede">Issues detected across federal law, grouped by type. {len(checked)} have been machine cross-checked; the rest are machine-detected and awaiting review.</p>
+<h2>Grouped by law and issue</h2>{''.join(cluster_card(k, v, '../') for k, v in cl[:30])}<h2>By issue type</h2><div class="bars">{cat_rows}</div>{cat_secs}""", 1, "Findings"))
+
+    # ---------- home ----------
+    hist = Counter((reg[f["law_id"]].get("year") or 0) // 10 * 10 for f in F if reg[f["law_id"]].get("year"))
+    decades = sorted(d for d in hist if d >= 1900)
+    mx = max(hist.values()) if hist else 1
+    dec_bars = "".join(f'<div><span>{d}s</span><span class="b" style="width:{100 * hist[d] / mx:.0f}%"></span><span>{hist[d]}</span></div>' for d in decades)
+    colonial = sum(1 for v in reg.values() if (v.get("year") or 9999) < 1960)
+    tools = [("Legal Time Machine", "See what a law said on any date and how it changed.", "intelligence.html#time"),
+             ("Discretion &amp; Safeguards Index", "Every statutory power, who holds it and what checks it.", "intelligence.html#powers"),
+             ("Law in Practice", "How often a law is used in court and enforcement, and how cases end.", "cases.html"),
+             ("Legislative Impact Simulator", "Change a provision and see what else breaks.", "reform.html#simulator"),
+             ("One Country, Different Laws", "Compare how the 36 states and the FCT treat the same issue.", "intelligence.html#states")]
+    home = f"""<div class="grid2" style="align-items:end"><div><p class="kick">Nigeria Law Check</p><h1>Understand Nigerian law.</h1>
+<p class="lede">Explore legislation, court decisions and the laws shaping everyday life, checked section by section for what is broken, outdated or open to abuse.</p></div><div></div></div>
+<form class="search" role="search" style="margin-top:22px"><input id="q" type="search" placeholder="Search a law, a section or a phrase: Police Act, without warrant, false news" aria-label="Search"><button>Search</button></form>
+<div class="hints">Try: <a href="?q=without+warrant">without warrant</a><a href="?q=sedition">sedition</a><a href="?q=land+use">Land Use Act</a><a href="ask.html">Ask a question →</a></div><div class="res" id="res"></div>
+<div class="grid4" style="margin-top:42px"><div class="stat"><div class="fig">{len(reg)}</div><div class="figl">federal Acts in the corpus</div></div>
+<div class="stat"><div class="fig">{nsec:,}</div><div class="figl">provisions, each with its own page</div></div><div class="stat"><div class="fig">{len(F):,}</div><div class="figl">issues detected</div></div>
+<div class="stat"><div class="fig">{colonial}</div><div class="figl">Acts dating from before 1960</div></div></div>
+<div class="grid2"><div><h2 class="rule">What needs fixing</h2>{''.join(cluster_card(k, v, '') for k, v in cl[:8])}<p><a href="findings/index.html">All findings →</a></p></div>
+<div><h2 class="rule">When the law was written</h2><p class="meta">Issues detected, by decade the Act was made</p><div class="bars" style="font-size:13px">{dec_bars.replace('220px','60px')}</div>
+<h2 class="rule">Explore by subject</h2>{''.join(f'<div style="padding:6px 0;border-bottom:1px solid var(--line)"><a href="subjects/{s}.html">{e(SUBJ_LABEL[s])}</a> <span class="meta">{len(by_subj[s])}</span></div>' for s in sorted(by_subj, key=lambda s: -len(by_subj[s]))[:10])}</div></div>
+<h2 class="rule">Intelligence tools</h2><div class="grid3">{''.join(f'<div class="tool"><h3><a href="{u}">{n}</a></h3><p>{d}</p></div>' for n, d, u in tools)}</div>"""
+    (SITE / "index.html").write_text(page("Understand Nigerian law", home.replace('grid-template-columns:220px', 'grid-template-columns:60px')))
+
+    # ---------- honest feature pages ----------
+    def feature(title, kick, intro, sections, on):
+        return page(title, f'<p class="kick">{kick}</p><h1>{title}</h1><p class="lede">{intro}</p>' + "".join(f'<h2 id="{i}">{h}</h2><p>{p}</p><p class="empty">{st}</p>' for i, h, p, st in sections), 0, on)
+    (SITE / "intelligence.html").write_text(feature("Intelligence", "Intelligence", "Tools that read across the whole corpus.", [
+        ("time", "Legal Time Machine", "Pick a date and read the law as it stood then, with every amendment, commencement and repeal on a timeline.", "In build. Needs amendment records for each Act."),
+        ("powers", "Discretion &amp; Safeguards Index", "A catalogue of statutory powers: who holds them, what triggers them, and whether notice, warrants, reasons, appeal or oversight apply.", "In build. Power extraction runs next."),
+        ("states", "One Country, Different Laws", "Side-by-side comparison of state laws on the same issue, with a map of Nigeria.", "In build. State law inventories are being compiled.")], "Intelligence"))
+    (SITE / "cases.html").write_text(feature("Cases &amp; Enforcement", "Law in Practice", "How laws are used: judgments, charges, arrests and outcomes, each count traceable to its records.", [
+        ("cases", "Judgments", "Supreme Court and Court of Appeal decisions linked to the provisions they interpret or apply.", "No judgments linked yet."),
+        ("enforcement", "Enforcement records", "Reported arrests, charges and regulatory actions, deduplicated and shown as observed minimum counts.", "No enforcement records linked yet.")], "Cases & Enforcement"))
+    (SITE / "reform.html").write_text(feature("Bills &amp; Reform", "Bills &amp; Reform", "Bills before the National Assembly, reform priorities and a simulator for testing amendments.", [
+        ("bills", "Bills tracker", "Bills with sponsor, stage and what they would change in existing law.", "No bills tracked yet."),
+        ("simulator", "Legislative Impact Simulator", "Edit a provision, change a penalty or repeal a section, and see which references, definitions and powers are affected.", "In build. Needs the cross-reference graph.")], "Bills & Reform"))
+    (SITE / "ask.html").write_text(page("Ask the Law", f"""<p class="kick">Ask the Law</p><h1>Ask a question about Nigerian law.</h1>
+<p class="lede">Answers will cite the exact sections they rely on. Until question answering goes live, search the corpus directly.</p>
+<form class="search" role="search"><input id="q" type="search" placeholder="Can the police search my phone without a warrant?" aria-label="Question"><button>Search</button></form><div class="res" id="res"></div>""", 0, None))
+
+    # ---------- coverage ----------
+    origins = Counter(v.get("origin", "seed") for v in reg.values())
+    status_c = Counter(f["status"] for f in load_json(DATA / "findings.json", []))
+    cov = f"""<p class="kick">Coverage</p><h1>What is in the corpus, and what is not</h1>
+<p class="lede">This page is the honest count. Federal law is partly covered; state law and case law are not yet in.</p>
+<table><tr><th>Layer</th><th>Status</th><th>Count</th></tr>
+<tr><td>Federal Acts (LFN 2004 and annual volumes to 2017)</td><td>Parsed</td><td>{origins.get('seed', 0)}</td></tr>
+<tr><td>Federal Acts since 2002 from official PDFs</td><td>{'Parsed' if origins.get('plac') else 'Not yet acquired'}</td><td>{origins.get('plac', 0)}</td></tr>
+<tr><td>Provisions</td><td>Parsed, one page each</td><td>{nsec:,}</td></tr>
+<tr><td>Constitution of 1999 (as altered)</td><td>Not yet acquired</td><td>–</td></tr>
+<tr><td>Subsidiary legislation</td><td>Not yet acquired</td><td>–</td></tr>
+<tr><td>State laws (36 states + FCT)</td><td>Not yet verified</td><td>0 of 37</td></tr>
+<tr><td>Judgments</td><td>Not yet acquired</td><td>0</td></tr>
+<tr><td>News reports</td><td>Not yet acquired</td><td>0</td></tr>
+<tr><td>Issues machine-detected</td><td>Awaiting review</td><td>{status_c.get('candidate', 0):,}</td></tr>
+<tr><td>Issues machine cross-checked</td><td>Two AI readings agree</td><td>{status_c.get('cross_checked', 0) + status_c.get('verified', 0):,}</td></tr>
+<tr><td>Issues rejected as noise</td><td>Not published</td><td>{status_c.get('rejected', 0):,}</td></tr>
+<tr><td>Human legal review</td><td>Not started</td><td>0</td></tr></table>
+<h2>Known gaps</h2><ul><li>Federal text comes mainly from a reproduction of the Laws of the Federation 2004; later amendments are not yet applied.</li>
+<li>The revised Laws of the Federation 2025 has not been published.</li><li>Many state laws are not online.</li></ul>"""
+    (SITE / "coverage.html").write_text(page("Coverage", cov, 0, "Coverage"))
+    (SITE / "method.html").write_text(page("Methodology", """<p class="kick">Methodology</p><h1>How findings are made</h1>
+<p><b>Collect.</b> Federal Acts from the Laws of the Federation of Nigeria 2004 and Acts passed since, from official PDFs where available. Each page links the text used.</p>
+<p><b>Detect.</b> Rules check every provision for dead cross-references, military and colonial-era institutions, obsolete currency, fines eroded by inflation, deadlines already passed, offences built on undefined words, open-ended discretion, warrantless powers, reversed burdens of proof, immunity and ouster clauses.</p>
+<p><b>Read.</b> A first AI reading checks each detected issue against the full provision, rejects noise and writes up what remains.</p>
+<p><b>Challenge.</b> A second, separate AI reading tries to disprove it. Only issues that survive are marked machine cross-checked. Serious rights issues get a stronger model and are marked for heightened review.</p>
+<p><b>Human review.</b> No finding is marked human-reviewed until a qualified Nigerian lawyer has approved it. AI checks are never described as legal review.</p>
+<p><b>Priority.</b> Provisional reform priority = 35% practical impact + 35% abuse potential + 15% vagueness + 15% obsolescence. Rights impact, enforcement evidence and safeguards are added as they are measured; until then pages say they are not assessed.</p>
+<p class="meta">Not legal advice. The linked source is authoritative.</p>""", 0, None))
+    (SITE / "search.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")))
+    print(f"site: {len(reg)} laws, {nsec} provisions, {len(F)} findings ({len(checked)} cross-checked), {len(search)} search entries")
 
 
 if __name__ == "__main__":
