@@ -21,13 +21,13 @@ permissions:
   actions: write
 
 jobs:
-  audit:
+  collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 350
     env:
       ANTHROPIC_API_KEY: ${{ secrets.LAWREVIEW_API_KEY }}
       REVIEW_LIMIT: ${{ github.event.inputs.review_limit || '1000' }}
-      POLL_MINUTES: "60"
+      POLL_MINUTES: "30"
       CASES_PER_RUN: "2500"
       INV_PER_RUN: "1000"
       NEWS_PER_RUN: "80"
@@ -37,6 +37,8 @@ jobs:
       NETLIFY_SITE_ID: f64b6063-2baa-4cf7-bb1a-6177daae9296
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -100,6 +102,49 @@ jobs:
         continue-on-error: true
         run: set -o pipefail; python pipeline/reparse.py 2>&1 | tee -a data/run_log.txt
 
+      - name: Save progress
+        if: always()
+        run: |
+          git config user.name "audit-bot"
+          git config user.email "audit-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "Audit run $(date -u +%F)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 15))
+          done
+          echo "push failed after retries"; exit 1
+
+
+  analyse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    needs: collect
+    outputs:
+      continue: ${{ steps.backfill.outputs.continue }}
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.LAWREVIEW_API_KEY }}
+      REVIEW_LIMIT: ${{ github.event.inputs.review_limit || '1000' }}
+      POLL_MINUTES: "30"
+      CASES_PER_RUN: "2500"
+      INV_PER_RUN: "1000"
+      NEWS_PER_RUN: "80"
+      NEWS_MINUTES: "40"
+      DEEP_LIMIT: "500"
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: f64b6063-2baa-4cf7-bb1a-6177daae9296
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -q -r requirements.txt
+      - name: Continue run log
+        run: echo "=== analysis $(date -u) ===" >> data/run_log.txt
       - name: Mechanical checks
         run: set -o pipefail; python pipeline/checks.py 2>&1 | tee -a data/run_log.txt
 
@@ -165,9 +210,35 @@ jobs:
           done
           echo "push failed after retries"; exit 1
 
+
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    needs: [collect, analyse]
+    if: always()
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.LAWREVIEW_API_KEY }}
+      REVIEW_LIMIT: ${{ github.event.inputs.review_limit || '1000' }}
+      POLL_MINUTES: "30"
+      CASES_PER_RUN: "2500"
+      INV_PER_RUN: "1000"
+      NEWS_PER_RUN: "80"
+      NEWS_MINUTES: "40"
+      DEEP_LIMIT: "500"
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: f64b6063-2baa-4cf7-bb1a-6177daae9296
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -q -r requirements.txt
       - name: Build site
         # the save step pulls the latest code, which may need new packages
-        run: pip install -q -r requirements.txt && python pipeline/build_site.py
+        run: python pipeline/build_site.py
 
       - name: Quality checks
         run: python pipeline/qa.py | tee -a data/run_log.txt
@@ -208,7 +279,7 @@ jobs:
           retention-days: 7
 
       - name: Continue backfill with another run
-        if: steps.backfill.outputs.continue == 'true'
+        if: needs.analyse.outputs.continue == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run audit.yml --ref main -f review_limit=1000
