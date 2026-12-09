@@ -1,6 +1,8 @@
 """Design system v2: clean, quiet, search-first. See DESIGN_SYSTEM.md."""
 
-LOGO = """<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="3" fill="#0e4a33"/><rect x="4" y="4" width="24" height="24" rx="1" fill="none" stroke="#b8d3c3" stroke-width=".8"/><text x="16" y="23.2" text-anchor="middle" font-family="'NLC Logo',Georgia,serif" font-weight="600" font-size="21" fill="#ffffff">N</text></svg>"""
+MARK_PATH = "M12 12H14.8V36H12Z M12 12H17.6L29.4 36H23.8Z M24.2 36L37.6 3.5H40.6L27.6 36Z"
+LOGO = """<svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M31 5H5V43H43V20" fill="none" stroke="var(--acc)" stroke-width="1.15"/><path d="%s" fill="var(--acc)"/></svg>""" % MARK_PATH
+ICON_APP = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="10" fill="#007345"/><g transform="translate(1 4) scale(.92)"><path d="%s" fill="#fff"/></g></svg>""" % MARK_PATH
 
 ICON = {
     "search": '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
@@ -106,10 +108,10 @@ CSS3 = """
 @font-face{font-family:Inter;src:url(/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Source Serif";src:url(/fonts/serif.woff2) format("woff2");font-weight:200 900;font-display:swap}
 :root{--bg:#f7f6f3;--panel:#ffffff;--panel2:#fbfaf8;--soft:#f1efeb;--ink:#15181b;--ink2:#41464c;--mut:#737980;--line:#e6e3dd;--line2:#d5d1c9;
---c1:#0e4a33;--c2:#3d7a5e;--c3:#93b8a5;--c4:#d6e6dd;--acc:#0e4a33;--acc-ink:#ffffff;--acc2:#e7f0ea;--amb:#8a5a12;--amb2:#f5eee2;--red:#8f2a2a;--red2:#f6e9e7;--blue:#3d7a5e;--vio:#6b7a70;--sage:#93b8a5;
+--c1:#007345;--c2:#4f9b7b;--c3:#9ac8b4;--c4:#d7eadf;--acc:#007345;--acc-ink:#ffffff;--acc2:#e4f1ea;--amb:#8a5a12;--amb2:#f5eee2;--red:#8f2a2a;--red2:#f6e9e7;--blue:#4f9b7b;--vio:#6b7a70;--sage:#9ac8b4;
 --sans:Geist,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--display:"Instrument Serif",Georgia,serif;--serif:Newsreader,Georgia,serif;--mono:ui-monospace,SFMono-Regular,Menlo,monospace;--r:10px}
 :root.dark{--bg:#111315;--panel:#171a1d;--panel2:#1b1e22;--soft:#1f2327;--ink:#ebe8e2;--ink2:#bdbab3;--mut:#8b8e92;--line:#262a2f;--line2:#33383e;
---c1:#b9dcc8;--c2:#7fb497;--c3:#4f8268;--c4:#2f5240;--acc:#93c8aa;--acc-ink:#111315;--acc2:#1b2a22;--amb:#cfa560;--amb2:#2a2419;--red:#d28a82;--red2:#2c1f1e;--blue:#8a9fb8;--vio:#a596ab;--sage:#93ab9e}
+--c1:#8fd3b3;--c2:#5fbf94;--c3:#3c8a68;--c4:#255c45;--acc:#5fbf94;--acc-ink:#111315;--acc2:#16291f;--amb:#cfa560;--amb2:#2a2419;--red:#d28a82;--red2:#2c1f1e;--blue:#8a9fb8;--vio:#a596ab;--sage:#93ab9e}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.55 var(--sans);font-feature-settings:"tnum";letter-spacing:-.003em;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
@@ -120,7 +122,7 @@ main a:not(.card):not(.btn):not(.chip):not(.nl){color:var(--acc)}main a:not(.car
 .app{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:100vh}.app>div{min-width:0}
 .side{position:sticky;top:0;height:100vh;background:var(--panel);border-right:1px solid var(--line);padding:18px 14px;display:flex;flex-direction:column;gap:4px;overflow-y:auto}
 .wm{display:flex;align-items:center;gap:12px;font:600 14px/1.05 "NLC Logo",Georgia,serif;letter-spacing:.17em;text-transform:uppercase;padding:6px 8px 22px;color:var(--ink)}
-.wm .wt{display:flex;flex-direction:column;gap:3px}.wm .wt small{font:500 9.5px var(--sans);letter-spacing:.14em;color:var(--mut)}.mark{width:34px;height:34px;flex:none}
+.wm .wt{display:flex;flex-direction:column;gap:3px}.wm .wt small{font:500 9.5px var(--sans);letter-spacing:.14em;color:var(--mut)}.mark{width:38px;height:38px;flex:none}
 .grp{font-size:11.5px;color:var(--mut);padding:16px 10px 6px;letter-spacing:.02em}
 .nl{display:flex;align-items:center;gap:11px;padding:8px 10px;border-radius:9px;color:var(--ink2);font-size:14px}
 .nl svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;opacity:.85}
@@ -236,7 +238,7 @@ CSS_MOBILE = """
  body{background:var(--bg);padding-bottom:calc(74px + env(safe-area-inset-bottom))}
  .side,.mtop{display:none!important}
  .mbar{display:flex;position:sticky;top:0;z-index:15;align-items:center;gap:10px;padding:12px 16px;padding-top:calc(12px + env(safe-area-inset-top));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
- .mbar .mark{width:30px;height:30px}.mbar .mt{font:600 12.5px/1.1 "NLC Logo",Georgia,serif;letter-spacing:.16em;text-transform:uppercase}
+ .mbar .mark{width:34px;height:34px}.mbar .mt{font:600 12.5px/1.1 "NLC Logo",Georgia,serif;letter-spacing:.16em;text-transform:uppercase}
  .mbar button{margin-left:auto;width:40px;height:40px;border-radius:12px;border:1px solid var(--line2);background:var(--panel);display:grid;place-items:center;color:var(--ink)}
  .mbar button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9}
  .top{display:none}

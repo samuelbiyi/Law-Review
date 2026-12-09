@@ -102,7 +102,7 @@ button.copy{font:13px var(--sans);border:1px solid var(--line2);background:var(-
 footer{border-top:1px solid var(--line);font-size:13px;color:var(--mut)}footer div{max-width:1160px;margin:auto;padding:26px 20px;display:flex;gap:30px;flex-wrap:wrap;justify-content:space-between}
 """
 
-from design import CSS3, CSS_MOBILE, LOGO, ICON, SHELL_JS, MOBILE_JS, sidebar, tabbar  # design system v3 (dashboard) + mobile app
+from design import CSS3, CSS_MOBILE, LOGO, ICON_APP, ICON, SHELL_JS, MOBILE_JS, sidebar, tabbar  # design system v3 (dashboard) + mobile app
 CSS = CSS3 + CSS_MOBILE
 
 NAV = [("Explore Laws", "laws/index.html"), ("Findings", "findings/index.html"), ("Cases & Enforcement", "cases.html"),
@@ -141,7 +141,7 @@ def page(title, body, depth=0, on=None, desc=""):
         on2 = "Overview"
     if title in ("Ask the Law", "Law in the news", "Methodology"):
         on2 = {"Ask the Law": "Ask the Law", "Law in the news": "Law in the news", "Methodology": "Methodology"}[title]
-    fav = LOGO.replace('class="mark" ', 'xmlns="http://www.w3.org/2000/svg" ').replace("#", "%23").replace('"', "'")
+    fav = ICON_APP.replace("#", "%23").replace('"', "'")
     return f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} · {NAME}</title><meta name="description" content="{e(desc or 'Nigerian law, checked section by section.')}"><meta name="theme-color" content="#f7f6f3">
 <script>try{{if(localStorage.getItem('nlc_theme')==='dark')document.documentElement.classList.add('dark')}}catch(e){{}}</script>

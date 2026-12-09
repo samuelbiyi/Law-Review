@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 2026-12-09 · Logo and primary green
+- New logo: N-check monogram in an open frame; white-on-green app icon and favicon.
+- Primary green #007345 used throughout, with a matching chart ramp.
+
 ## 2026-12-09 · Mobile
 - Dedicated mobile experience: app bar, bottom tab bar, More sheet, full-screen search, swipeable figure and tool rows, floating section navigation on provision pages.
 
