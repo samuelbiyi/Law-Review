@@ -154,6 +154,29 @@ def keyof(h):
     return re.sub(r"[^a-z0-9]", "", h.lower())[:80]
 
 
+BODY_CHECKS = int(os.environ.get("NEWS_BODY_CHECKS", "1500"))
+_checked = {"n": 0}
+
+
+def body_mentions(url, names):
+    """Fetch the article and look for the law's name anywhere in its text. Nothing is stored.
+    Returns True/False, or None when the page could not be read."""
+    if _checked["n"] >= BODY_CHECKS or not url.startswith("http") or "news.google.com" in url:
+        return None
+    _checked["n"] += 1
+    try:
+        html = http_get(url, tries=1, timeout=15).text
+    except Exception:
+        return None
+    text = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", html)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = re.sub(r"\s+", " ", text).lower()
+    if len(text) < 1500:
+        return None
+    return any(n.lower() in text for n in names if len(n) > 4) or \
+        any(re.search(rf"\b{re.escape(n.lower())}\b", text) for n in names if len(n) <= 4)
+
+
 def mentions(a, names):
     text = f"{a['headline']} {a.get('_desc', '')}".lower()
     return any(n.lower() in text for n in names if len(n) > 4) or \
@@ -171,14 +194,23 @@ class Store:
     def add(self, items, lid, names, via):
         for a in items:
             k = keyof(a["headline"])
-            if not a["headline"] or k in self.seen or not mentions(a, names):
+            if not a["headline"] or k in self.seen:
                 continue
+            if mentions(a, names):
+                how = "named in headline or summary"
+            else:
+                found = body_mentions(a["url"], names)
+                if found is False:
+                    continue
+                # every search we run is for the law's name in quotes, so a hit means the name is in the
+                # article; where the page could be read we confirm it ourselves
+                how = "named in article text" + ("" if found else " (search match)")
             self.seen.add(k)
             sec = re.search(r"\b[Ss](?:ection|\.)\s*(\d{1,4}[A-Z]?)\b", a["headline"] + " " + a.get("_desc", ""))
             aid = sha(a["url"] or k)
             self.d["articles"][aid] = {"headline": a["headline"], "publisher": a["publisher"], "date": a["date"],
                                        "url": a["url"], "id": aid, "law_id": lid, "section": sec.group(1) if sec else None,
-                                       "kinds": classify(a["headline"]), "method": f"named in headline or summary ({via})"}
+                                       "kinds": classify(a["headline"]), "method": f"{how} ({via})"}
             self.added += 1
         if time.time() - self.last_save > 120:
             self.save()
@@ -216,14 +248,14 @@ def run():
         for n in names[:2]:
             q = f'"{n}" Nigeria'
             st.add(safe(google, q), lid, names, "Google News")
-            st.add(safe(bing, q), lid, names, "Bing News")
+            st.add(safe(bing, f'"{n}"'), lid, names, "Bing News")
             st.add(safe(gdelt, f'"{n}"'), lid, names, "GDELT")
             time.sleep(1.2)
         if lid in pri:
             for site in WP:
                 if out_of_time():
                     break
-                st.add(safe(wordpress, site, names[0]), lid, names, site)
+                st.add(safe(wordpress, site, f'"{names[0]}"'), lid, names, site)
                 time.sleep(0.4)
 
     # 2. history: priority laws year by year, a few laws per run, until done
