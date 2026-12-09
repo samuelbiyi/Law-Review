@@ -31,6 +31,68 @@
   "status": "candidate"
  },
  {
+  "id": "846041c189f6179e",
+  "law_id": "nigeria-police-act-2020",
+  "law_title": "Nigeria Police Act, 2020 →",
+  "section": "35",
+  "actor": "police officer",
+  "institution": "Nigeria Police",
+  "category": "liberty",
+  "action": "arrest without a warrant, if it appears to him that the commissio n of the offence cannot be otherwise prevented; or (}) requ",
+  "wording": "(&) whom he reasonably suspects to be planning to commit an offence for which the police officer may arrest without a warrant, if it appears to him that the commissio n of the offence cannot be otherwise prevented; or (}) required to appear by a public summons issued under this Act or any other Act.",
+  "trigger": "subjective",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": true,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 95,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "fcd4ba7e086cedf4",
+  "law_id": "police-act-2020",
+  "law_title": "Police Act 2020",
+  "section": "35",
+  "actor": "police officer",
+  "institution": "Nigeria Police",
+  "category": "liberty",
+  "action": "arrest without a warrant, if it appears to him that the commissio n of the offence cannot be otherwise prevented; or (}) requ",
+  "wording": "(&) whom he reasonably suspects to be planning to commit an offence for which the police officer may arrest without a warrant, if it appears to him that the commissio n of the offence cannot be otherwise prevented; or (}) required to appear by a public summons issued under this Act or any other Act.",
+  "trigger": "subjective",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": true,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 95,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "e6ca0cba185d3480",
   "law_id": "federal-road-safety-commission-act-cap-f19",
   "law_title": "Federal Road Safety Commission Act",
@@ -158,6 +220,99 @@
   "status": "candidate"
  },
  {
+  "id": "e89c0d2d56bb9c88",
+  "law_id": "administration-of-criminal-justice-act-2015",
+  "law_title": "Administration of Criminal Justice Act 2015",
+  "section": "Sch.0",
+  "actor": "police officer",
+  "institution": "Nigeria Police",
+  "category": "liberty",
+  "action": "upon request by either the owner of the property or parties having interest in the property, release such property on bond pending the arraignment of the arreste",
+  "wording": "(4) Where any property has been taken under this section from an arrested suspect, a police officer may, upon request by either the owner of the property or parties having interest in the property, release such property on bond pending the arraignment of the arrested suspect before a court.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": true,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": true
+  },
+  "safeguard_score": 29,
+  "breadth": 90,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "9f7b94147edef07b",
+  "law_id": "nigeria-police-act-2020",
+  "law_title": "Nigeria Police Act, 2020 →",
+  "section": "54",
+  "actor": "officer",
+  "institution": "Authorised officers under the Nigeria Police Act, 2020 →",
+  "category": "liberty",
+  "action": "not detain him, he shall be allowed to go unless unlawful items are found in his possession or in the vehicle searched.",
+  "wording": "(5) Where the person to be searched is unwilling to provide detailed information about himself, the officer may not detain him, he shall be allowed to go unless unlawful items are found in his possession or in the vehicle searched.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": true,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 29,
+  "breadth": 90,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "a560911f0b538dab",
+  "law_id": "police-act-2020",
+  "law_title": "Police Act 2020",
+  "section": "54",
+  "actor": "officer",
+  "institution": "Authorised officers under the Police Act 2020",
+  "category": "liberty",
+  "action": "not detain him, he shall be allowed to go unless unlawful items are found in his possession or in the vehicle searched.",
+  "wording": "(5) Where the person to be searched is unwilling to provide detailed information about himself, the officer may not detain him, he shall be allowed to go unless unlawful items are found in his possession or in the vehicle searched.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": true,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 29,
+  "breadth": 90,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "f3f16aac508ac205",
   "law_id": "child-s-rights-act-2003-2003",
   "law_title": "Child's Rights Act 2003",
@@ -183,6 +338,37 @@
   "act_level": {
    "delegation": true,
    "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "7085d2c9ac3eebf4",
+  "law_id": "association-of-national-accountants-of-nigeria-act-cap-a26",
+  "law_title": "Association of National Accountants of Nigeria Act",
+  "section": "Sch.16",
+  "actor": "Council",
+  "institution": "Association of National Accountants of Nigeria (Council)",
+  "category": "search_entry",
+  "action": "enter into an agreement containing the terms sealed with the common seal of the Association.",
+  "wording": "The Registrar of the Association shall be appointed by the Council upon such terms, and subject to such conditions as the Council shall deem fit, subject to the provisions of the Act and the Council may enter into an agreement containing the terms sealed with the common seal of the Association.",
+  "trigger": "subjective",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 85,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
    "ouster": false
   },
   "method": "rule-based",
@@ -252,15 +438,15 @@
   "status": "candidate"
  },
  {
-  "id": "40b0dcd0d3dcaab7",
-  "law_id": "electoral-act-cap-e6",
-  "law_title": "Electoral Act",
-  "section": "59",
+  "id": "8103aa484ad1cc94",
+  "law_id": "electoral-act-2026",
+  "law_title": "Electoral Act 2026",
+  "section": "57",
   "actor": "Presiding Officer",
-  "institution": "Authorised officers under the Electoral Act",
+  "institution": "Authorised officers under the Electoral Act 2026",
   "category": "liberty",
-  "action": "order a police officer to arrest that person and the Presiding Officer's order shall be sufficient authority for the police officer so to act.",
-  "wording": "(1) If at the time a person applies for a ballot paper and before he has left the polling unit, a polling agent, polling unit official or security agent informs the Presiding Officer that he has reasonable cause to believe that the person is under the age of 18 years or has committed the offence of impersonation and gives an undertaking on a prescribed form to substantiate the charge in a court of law, the Presiding Officer may order a police officer to arrest that person and the Presiding Officer's order shall be sufficient authority for the police officer so to act.",
+  "action": "order a police officer to arrest that person and the Presiding Officer's order shall be sufficient authority for the police officer to act.",
+  "wording": "she has left the polling unit. a Polling Agent, polling unit official or security by applicant to vote agent informs the Presiding Officer that he or she has reasonable cause to believe that the person is under the age of 18 years or has committed the offence of impersonation and gives an undertaking on a prescribed form to substantiate the charge in a court of law. the Presiding Officer may order a police officer to arrest that person and the Presiding Officer's order shall be sufficient authority for the police officer to act.",
   "trigger": "reasonable grounds",
   "without_warrant": false,
   "safeguards": {
@@ -376,6 +562,37 @@
   "status": "candidate"
  },
  {
+  "id": "ef99f1d7a2bc537e",
+  "law_id": "official-gazette-electoral-act-2026",
+  "law_title": "Official Gazette Electoral Act, 2026 →",
+  "section": "57",
+  "actor": "Presiding Officer",
+  "institution": "Authorised officers under the Official Gazette Electoral Act, 2026 →",
+  "category": "liberty",
+  "action": "order a police officer to arrest that person and the Presiding Officer's order shall be sufficient authority for the police officer to act.",
+  "wording": "she has left the polling unit. a Polling Agent, polling unit official or security by applicant to vote agent informs the Presiding Officer that he or she has reasonable cause to believe that the person is under the age of 18 years or has committed the offence of impersonation and gives an undertaking on a prescribed form to substantiate the charge in a court of law. the Presiding Officer may order a police officer to arrest that person and the Presiding Officer's order shall be sufficient authority for the police officer to act.",
+  "trigger": "reasonable grounds",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 85,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "57f8789ffd7c0566",
   "law_id": "federal-road-safety-commission-act-cap-f19",
   "law_title": "Federal Road Safety Commission Act",
@@ -416,6 +633,38 @@
   "category": "property",
   "action": "seize from the stock of that trader goods of that kind to such quantity as would attract the same amount of duty as the amount of duty on the goods liable to forfeiture.",
   "wording": "Where, by or under any provision of this Act, goods of a kind subject to excise duty become liable to forfeiture by reason of some offence committed by an excise trader, but such goods are not available for forfeiture, the Board may seize from the stock of that trader goods of that kind to such quantity as would attract the same amount of duty as the amount of duty on the goods liable to forfeiture.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false,
+   "compensation": false
+  },
+  "safeguard_score": 0,
+  "breadth": 80,
+  "act_level": {
+   "delegation": false,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "90283c2e70cd7cda",
+  "law_id": "ekiti-state-forestry-law-no-1-of-2016",
+  "law_title": "Ekiti State Forestry Law, no. 1 of 2016",
+  "section": "34",
+  "actor": "Commission",
+  "institution": "Ekiti State Forestry Law, no. 1 of (Commission)",
+  "category": "property",
+  "action": "close any right of way or watercourse:",
+  "wording": "In any Government Forest reserve or Local Government Forest reserve the Commission may close any right of way or watercourse:",
   "trigger": "stated conditions or none",
   "without_warrant": false,
   "safeguards": {
@@ -567,6 +816,38 @@
   "status": "candidate"
  },
  {
+  "id": "5df81435ae2dcaf9",
+  "law_id": "nigeria-customs-service-act-no-35-of-2023",
+  "law_title": "Nigeria Customs Service Act, no. 35 of 2023",
+  "section": "246",
+  "actor": "Service",
+  "institution": "Nigeria Customs Service , no. 35 of",
+  "category": "property",
+  "action": "seize from the stock of that trader, goods of that kind and to such quantity as would attract the same amount of duty and Customs duties as the a",
+  "wording": "Where, by or under any provision of this Act, goods of a kind subject excisable to excise duty become liable to forfeiture by reason of an offence committed by goods. an excise trader, and the goods of the kind subject to excise duty are not available for forfeiture, the Service may seize from the stock of that trader, goods of that kind and to such quantity as would attract the same amount of duty and Customs duties as the amount of duty and Customs duties on the goods liable to forfeiture, Forfeiture of 248.—(1) Without prejudice to any other provision of this Act, where goods ships and including any property and articles, have become forfeited under the customs other means of and excise laws, any ship, aircraft, vehicle, animal, container (including any article transport or conveyance. of passenger's baggage) or anything whatsoever which has been used for the carriage, handling, depos",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false,
+   "compensation": false
+  },
+  "safeguard_score": 0,
+  "breadth": 80,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "8e81e3a0aaa7cbc3",
   "law_id": "price-control-act-cap-p28",
   "law_title": "Price Control Act",
@@ -598,19 +879,19 @@
   "status": "candidate"
  },
  {
-  "id": "daedf238b54b03ab",
-  "law_id": "immigration-act-cap-i1",
-  "law_title": "Immigration Act",
-  "section": "Sch.86",
-  "actor": "Service",
-  "institution": "Immigration (Service)",
+  "id": "7c729ebcc9cd685d",
+  "law_id": "water-sector-law",
+  "law_title": "Water Sector Law",
+  "section": "107",
+  "actor": "Corporation",
+  "institution": "Water Sector Law (Corporation)",
   "category": "property",
-  "action": "- (a) place the property under seal; or (b) remove the property to a place designated by the Service.",
-  "wording": "(2) Whenever property is seized under any of the provisions of this Act, the Service may - (a) place the property under seal; or (b) remove the property to a place designated by the Service.",
+  "action": "— (a) close any connections made in contravention of any of the provisions of section 102 or 103; and (b) recover from the offender any exp",
+  "wording": "(2) Whether proceedings have or have not been taken by the Corporation in respect of an offence under this section, the Corporation may— (a) close any connections made in contravention of any of the provisions of section 102 or 103; and (b) recover from the offender any expenses reasonably incurred by the Corporation in so doing.",
   "trigger": "stated conditions or none",
   "without_warrant": false,
   "safeguards": {
-   "warrant_or_court": true,
+   "warrant_or_court": false,
    "reasons": false,
    "notice": false,
    "hearing": false,
@@ -619,7 +900,102 @@
    "oversight": false,
    "compensation": false
   },
+  "safeguard_score": 0,
+  "breadth": 80,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "4930ce02adc3941b",
+  "law_id": "food-irradiation-regulations-2021-s-i-no-69-of-2021",
+  "law_title": "Food Irradiation Regulations 2021. S.I. no. 69 of 2021",
+  "section": "8",
+  "actor": "Agency",
+  "institution": "Food Irradiation Regulations . S.I. no. 69 of (Agency)",
+  "category": "property",
+  "action": "seize and detain, for such times as may be necessary for the purpose of these Regulations, any articles by means of or in relation to which it reasonably believes is used for irra",
+  "wording": "(3) The inspectors from the Agency shall have power to seize and detain, for such times as may be necessary for the purpose of these Regulations, any articles by means of or in relation to which it reasonably believes is used for irradiation.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": true,
+   "compensation": false
+  },
   "safeguard_score": 12,
+  "breadth": 80,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "803f429576bde5a7",
+  "law_id": "national-environmental-air-quality-regulations-2014-s-i-no-64-2014",
+  "law_title": "National Environmental (Air Quality) Regulations, 2014. S.I. no. 64/2014",
+  "section": "Sch.35",
+  "actor": "Agency",
+  "institution": "National Environmental (Air Quality) Regulations, . S.I. no. 64/ (Agency)",
+  "category": "search_entry",
+  "action": "in the course of his duty under these Regulations, at any reasonable time- (a) enter and search any premises or facility to carry out air emi",
+  "wording": "( 4) An officer of the Agency may, in the course of his duty under these Regulations, at any reasonable time- (a) enter and search any premises or facility to carry out air emission testing, take samples or specimen for analysis, and measurements in length and of level of standards to which these Regulations relate ; and (b) seize and detain for such time as may be necessary for the purpose of these Regulations any article by means of or in relation to which he believes any provision of these Regulations has been contravened.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 80,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "ce2fa5185e14750b",
+  "law_id": "trafficking-in-persons-enforcement-and-administration-act-2015",
+  "law_title": "Trafficking In Persons Enforcement and Administration Act 2015",
+  "section": "Sch.0",
+  "actor": "Agency",
+  "institution": "Trafficking In Persons Enforcement and Administration (Agency)",
+  "category": "property",
+  "action": "— (a) place the property under seal ; or (5) remove the property to a place designated by the Agency.",
+  "wording": "(2) Whenever property is seized under any of the provisions of this Act, the Agency may— (a) place the property under seal ; or (5) remove the property to a place designated by the Agency.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": true,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": true,
+   "oversight": false,
+   "compensation": false
+  },
+  "safeguard_score": 25,
   "breadth": 80,
   "act_level": {
    "delegation": false,
@@ -654,6 +1030,101 @@
   "breadth": 80,
   "act_level": {
    "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "b83c305b64864259",
+  "law_id": "national-environmental-polychlorinated-biphenyls-pcbs-control-and-disposal-regulations-statutory-instrument-no-2-of-2020",
+  "law_title": "National Environmental (Polychlorinated Biphenyls (PCBs) Control and Disposal) Regulations, Statutory Instrument no. 2 of 2020",
+  "section": "Sch.0",
+  "actor": "Agency",
+  "institution": "National Environmental (Polychlorinated Biphenyls (PCBs) Control and Disposal) Regulations, Statutory Instrument no. 2 of (Agency)",
+  "category": "property",
+  "action": "enter and seal such contravening facility before obtaining a court order. 26.",
+  "wording": "(5) Without prejudice to the provisions of subregulation (4) of this regulation, where the contravention is of imminent danger to the environment and human health, the Agency shall have power to enter and seal such contravening facility before obtaining a court order. 26.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": true,
+   "compensation": true
+  },
+  "safeguard_score": 38,
+  "breadth": 80,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "ad59aa4fd1fead8a",
+  "law_id": "pharmacy-council-of-nigeria-establishment-act-2022",
+  "law_title": "Pharmacy Council of Nigeria Establishment Act 2022",
+  "section": "Sch.0",
+  "actor": "Council",
+  "institution": "Pharmacy Council of Nigeria",
+  "category": "property",
+  "action": "— (a) place the medicines, drugs, poisons or other articles under seal ; or (b) remove the medicines, drugs, poisons or other articles to a place designated by the Counc",
+  "wording": "(2) Where medicines, drugs, poisons or other articles are seized under any of the provisions of this Act, the Council may — (a) place the medicines, drugs, poisons or other articles under seal ; or (b) remove the medicines, drugs, poisons or other articles to a place designated by the Council. 58.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": true,
+   "oversight": true,
+   "compensation": false
+  },
+  "safeguard_score": 50,
+  "breadth": 80,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "a27843a30594c60e",
+  "law_id": "civil-aviation-fire-and-security-measures-act",
+  "law_title": "Civil Aviation (Fire and Security Measures) Act",
+  "section": "10",
+  "actor": "Service",
+  "institution": "Civil Aviation (Fire and Security Measures) (Service)",
+  "category": "search_entry",
+  "action": "- (a) without the consent of the owner or occupier enter any premises in which the fire has or is reasonably believed to have broken out and any premises which it is necessary to e",
+  "wording": "Whenever fire threatens or breaks out within any aerodrome, any premises for the time being under the control of the Director or any aircraft, any member of the Service may- (a) without the consent of the owner or occupier enter any premises in which the fire has or is reasonably believed to have broken out and any premises which it is necessary to enter for the purpose of protecting persons or property from fire or from acts done for the purposes of fire- fighting;",
+  "trigger": "reasonable grounds",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 75,
+  "act_level": {
+   "delegation": false,
    "immunity": false,
    "ouster": false
   },
@@ -756,15 +1227,46 @@
   "status": "candidate"
  },
  {
-  "id": "0c57b46faf0b3013",
-  "law_id": "employees-compensation-act-2010-2010",
+  "id": "44300df70e7ecf69",
+  "law_id": "employees-compensation-act-2010",
   "law_title": "Employees Compensation Act 2010",
-  "section": "26",
+  "section": "Sch.26",
   "actor": "Board",
   "institution": "Employees Compensation (Board)",
   "category": "search_entry",
-  "action": "enter into contract with any medical practitioner, nurse or other person. accredited by the Board, authorized to treat human ailments, hospitals and other institutions tor any hea",
+  "action": "enter into contract with any medical practitioner, nurse or other person. accredited by the Board, authorized to treat human ailments, hospitals and other in",
   "wording": "(5) Health care furnished or provided under sub-section (3) or (4) of this section shall at all times be subject to the direction, supervision and control of the Board and the Board may enter into contract with any medical practitioner, nurse or other person. accredited by the Board, authorized to treat human ailments, hospitals and other institutions tor any health care required, and to agree on a scale of fees or remuneration for that health care; and all questions as to the necessity, character and sufficiency of health care to be provided shall be determined by the Board.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 75,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "e9127de99fdf9b53",
+  "law_id": "federal-government-staff-housing-board-act-cap-f11",
+  "law_title": "Federal Government Staff Housing Board Act",
+  "section": "Sch.20",
+  "actor": "Board",
+  "institution": "Federal Government Staff Housing Board",
+  "category": "search_entry",
+  "action": "require him to enter into an agreement with the Board whereby a proportion of the rent collected may be paid to the Board.",
+  "wording": "(1) Where a borrower who has received an advance to build, improve or purchase a house lets or sublets the house or any part thereof when the advance has not been fully repaid, the Board may require him to enter into an agreement with the Board whereby a proportion of the rent collected may be paid to the Board.",
   "trigger": "stated conditions or none",
   "without_warrant": false,
   "safeguards": {
@@ -936,6 +1438,37 @@
   "act_level": {
    "delegation": false,
    "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "de89f514d5479834",
+  "law_id": "news-agency-of-nigeria-act",
+  "law_title": "News Agency of Nigeria Act",
+  "section": "13",
+  "actor": "Agency",
+  "institution": "News Agency of Nigeria",
+  "category": "search_entry",
+  "action": "enter into or make for the reception and distribution of international news, subscribers to the Agency may, on request and on terms in regard to payment to be decided by the Board",
+  "wording": "(I) Notwithstanding any arrangements which the Agency may enter into or make for the reception and distribution of international news, subscribers to the Agency may, on request and on terms in regard to payment to be decided by the Board, receive through the Agency the full service supplied to the Agency by an international news agency.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 75,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
    "ouster": false
   },
   "method": "rule-based",
@@ -1222,6 +1755,68 @@
   "status": "candidate"
  },
  {
+  "id": "2d67182e4341863b",
+  "law_id": "national-environmental-dams-and-reservoirs-regulations-2014-s-i-no-66-2014",
+  "law_title": "National Environmental (Dams and Reservoirs) Regulations, 2014. S.I. no. 66/2014",
+  "section": "27",
+  "actor": "Agency",
+  "institution": "National Environmental (Dams and Reservoirs) Regulations, . S.I. no. 66/ (Agency)",
+  "category": "search_entry",
+  "action": "in the course of his duty under these Regulations, at any reasonable time- (a) enter and search any premises or facility to take samples or speci",
+  "wording": "(4) An officer of the Agency may, in the course of his duty under these Regulations, at any reasonable time- (a) enter and search any premises or facility to take samples or specimen for analysis, and measurements in length and/or of level of standards to which these Regulations relate; and (b) seize and detain for such time as may be necessary for the purpose of these Regulations any article by means of or in relation to which he reasonably believes any provision ofthese Regulations has been contravened.",
+  "trigger": "reasonable grounds",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 75,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "ceec233846fb698a",
+  "law_id": "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011",
+  "law_title": "National Environmental (Standards for telecommunications and broadcast facilities) Regulations 2011. S.I. no. 11/2011",
+  "section": "13",
+  "actor": "Agency",
+  "institution": "National Environmental (Standards for telecommunications and broadcast facilities) Regulations . S.I. no. 11/ (Agency)",
+  "category": "search_entry",
+  "action": "in the course of his duty under these Regulations, at any time* (cz) enter any premises or facility to take samples or specimen f",
+  "wording": "(4) An officer of the Agency may, in the course of his duty under these Regulations, at any time* (cz) enter any premises or facility to take samples or specimen for analysis and measurements in length orlevel of standards to which these Regulations relate; and ()) take any further appropriate action which be reasonably believes is necessary for the purpose of effectuating the provisions of these ‘Regulations. 11.—(1) Any person who violates the provisions of regulation 10(2) of Sanctions Be monn ee cron (#41,0 0,0 0,0 ) Naira or imprisonment for one year or to both such | Fine and imprisonment and an additional fine of fifty thousand naira (N50.",
+  "trigger": "reasonable grounds",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 75,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "ad3d9122bd5d6107",
   "law_id": "national-insurance-corporation-of-nigeria-act-cap-n54",
   "law_title": "National Insurance Corporation of Nigeria Act",
@@ -1246,6 +1841,68 @@
   "breadth": 75,
   "act_level": {
    "delegation": false,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "72602ed05390cb8c",
+  "law_id": "nigeria-customs-service-act-no-35-of-2023",
+  "law_title": "Nigeria Customs Service Act, no. 35 of 2023",
+  "section": "215",
+  "actor": "Service",
+  "institution": "Nigeria Customs Service , no. 35 of",
+  "category": "search_entry",
+  "action": "execute any warrant of distress using any reasonable force to enter any building if necessary and as a last resort, breaking open any building or place in the day time for the pur",
+  "wording": "(3) For the purpose of levying distress under this section, a person authorised in writing by the Service may execute any warrant of distress using any reasonable force to enter any building if necessary and as a last resort, breaking open any building or place in the day time for the purpose of levying the distress.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": true,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 75,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "81cdb0f1cd9864d1",
+  "law_id": "nigeria-customs-service-act-no-35-of-2023",
+  "law_title": "Nigeria Customs Service Act, no. 35 of 2023",
+  "section": "225",
+  "actor": "officer",
+  "institution": "Authorised officers under the Nigeria Customs Service Act, no. 35 of 2023",
+  "category": "search_entry",
+  "action": "terminate the search if he concludes that no reasonable and probable grounds exist justifying the search.",
+  "wording": "(b) internal body searches shall be conducted by a qualified medical practitioner using procedures and apparatus considered to be reasonably safe under the circumstances ; and (c) the officer may terminate the search if he concludes that no reasonable and probable grounds exist justifying the search.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 75,
+  "act_level": {
+   "delegation": true,
    "immunity": true,
    "ouster": false
   },
@@ -1284,10 +1941,41 @@
   "status": "candidate"
  },
  {
-  "id": "0c8ea5aa9e728993",
-  "law_id": "employees-compensation-act-2010-2010",
+  "id": "8160515c73d34728",
+  "law_id": "trafficking-in-persons-enforcement-and-administration-act-2015",
+  "law_title": "Trafficking In Persons Enforcement and Administration Act 2015",
+  "section": "43",
+  "actor": "officer",
+  "institution": "Authorised officers under the Trafficking In Persons Enforcement and Administration Act 2015",
+  "category": "search_entry",
+  "action": "enter and search under paragraph (a) of this subsection ;",
+  "wording": "(b) search any person or conveyance found on any premises or place which such officer is empowered to enter and search under paragraph (a) of this subsection ;",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": true,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 75,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "3a473a17df052a29",
+  "law_id": "employees-compensation-act-2010",
   "law_title": "Employees Compensation Act 2010",
-  "section": "53",
+  "section": "Sch.48",
   "actor": "Board",
   "institution": "Employees Compensation (Board)",
   "category": "search_entry",
@@ -1340,6 +2028,130 @@
   "act_level": {
    "delegation": true,
    "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "107cb19784f2075a",
+  "law_id": "nigerian-communications-act",
+  "law_title": "Nigerian Communications Act",
+  "section": "Sch.17",
+  "actor": "Commission",
+  "institution": "Nigerian Communications (Commission)",
+  "category": "search_entry",
+  "action": "require written argument with supporting facts and re- search, if necessary, to assist in clarifying the issues in dispute;",
+  "wording": "(e) the Commission may require written argument with supporting facts and re- search, if necessary, to assist in clarifying the issues in dispute;",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": true,
+   "oversight": false
+  },
+  "safeguard_score": 43,
+  "breadth": 75,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "c01846b6ebe05925",
+  "law_id": "terrorism-prevention-and-prohibition-act-2022",
+  "law_title": "Terrorism Prevention and Prohibition Act 2022",
+  "section": "64",
+  "actor": "officer",
+  "institution": "Authorised officers under the Terrorism Prevention and Prohibition Act 2022",
+  "category": "search_entry",
+  "action": "enter and search under paragraph (a) of this subsection ;",
+  "wording": "(b) search any person or conveyance found on any premises or place which the officer is empowered to enter and search under paragraph (a) of this subsection ;",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": true,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": true
+  },
+  "safeguard_score": 43,
+  "breadth": 75,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "a7017459d396fea9",
+  "law_id": "public-health-law-chapter-139-of-1917",
+  "law_title": "Public Health Law, Chapter 139 of 1917",
+  "section": "13",
+  "actor": "health officer",
+  "institution": "Authorised officers under the Public Health Law, Chapter 139 of 1917",
+  "category": "search_entry",
+  "action": "enter any brought or to flow into any well, stream, tank, reservoir, entry premises at any time between the hours of six in the",
+  "wording": "(1) (a) It shall be lawful for the health officer to enter any brought or to flow into any well, stream, tank, reservoir, entry premises at any time between the hours of six in the agucduct or pond used or intended for supplying water to morning and six in the evening for the purpose of man or beast or into any conduit cottimunicating therewith [CAP. 139 3416 (CAP. 139 3417 Public Health Law Public Health Law any delcterious substance or does any act whereby such water is or may be fouled shall be liable to a fine of one Infectious Diseases thousand five hundred naira and a further sum of two hundred naira for everyday during which the offence is 17.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": true,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": true,
+   "oversight": false
+  },
+  "safeguard_score": 57,
+  "breadth": 75,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "ac3f8fe75bea9719",
+  "law_id": "civil-aviation-act-2022",
+  "law_title": "Civil Aviation Act 2022",
+  "section": "Sch.0",
+  "actor": "officer",
+  "institution": "Authorised officers under the Civil Aviation Act 2022",
+  "category": "search_entry",
+  "action": "enter and search under paragraph (a) ;",
+  "wording": "(b) search any person or conveyance found on any premises or place which such officer is empowered to enter and search under paragraph (a) ;",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": true,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": true,
+   "oversight": true
+  },
+  "safeguard_score": 71,
+  "breadth": 75,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
    "ouster": false
   },
   "method": "rule-based",
@@ -1470,6 +2282,99 @@
   "status": "candidate"
  },
  {
+  "id": "be0d2fe1488e7018",
+  "law_id": "karu-local-government-council-bye-law-2018-l-n-no-7-of-2018",
+  "law_title": "Karu Local Government Council Bye-Law 2018 (L.N. No. 7 of 2018)",
+  "section": "Sch.17",
+  "actor": "Local Government Council",
+  "institution": "Local Government Council",
+  "category": "licensing",
+  "action": "if it considers it necessary in the interest of public health, revoke the license under which such regulated premises are in use.",
+  "wording": "prosecuted and convicted for a second or subsequent offence against this Bye- law, the Local Government Council may, if it considers it necessary in the interest of public health, revoke the license under which such regulated premises are in use.",
+  "trigger": "subjective",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 70,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "fd2dc1b8ec083a33",
+  "law_id": "national-hajj-commission-of-nigeria-nahcon",
+  "law_title": "National Hajj Commission of Nigeria (Nahcon)",
+  "section": "21",
+  "actor": "Commission",
+  "institution": "National Hajj Commission of Nigeria (Nahcon)",
+  "category": "sanctions",
+  "action": "disqualify that person from undertaking any pilgrimage organised or supervised by the Commission pursuant to this Act and the disqualification shall have effect for such period as",
+  "wording": "Where the Commission is satisfied that a person has committed any offence or mis- conduct specified by the Commission in the regulations made pursuant to section 24 of this Act, the Commission may disqualify that person from undertaking any pilgrimage organised or supervised by the Commission pursuant to this Act and the disqualification shall have effect for such period as the Commission may specify.",
+  "trigger": "subjective",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 70,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "b19845c480bc55ef",
+  "law_id": "nigeria-christian-pilgrim-commission-act",
+  "law_title": "Nigeria Christian Pilgrim Commission Act",
+  "section": "15",
+  "actor": "Commission",
+  "institution": "Nigeria Christian Pilgrim Commission",
+  "category": "sanctions",
+  "action": "disqualify that person from undertaking any pilgrimage organised or supervised by the Commission pursuant to this Act and the disqualification shall have effect for such period a",
+  "wording": "Where the Commission is satisfied that a person has committed an offence or mis- conduct specified by the Commission in the regulations made pursuant to section 18 of this Act, the Commission may, disqualify that person from undertaking any pilgrimage organised or supervised by the Commission pursuant to this Act and the disqualification shall have effect for such period as the Commission may specify.",
+  "trigger": "subjective",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 70,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "296586d5fcef48ef",
   "law_id": "nigerian-civil-aviation-authority-establishment-etc-act-cap-n94",
   "law_title": "Nigerian Civil Aviation Authority Establishment etc. Act",
@@ -1479,6 +2384,37 @@
   "category": "licensing",
   "action": "on sufficient ground being shown to his satisfaction after due enquiry, revoke, suspend or vary any such certificate, licence, approval, permission, exemption or other document.",
   "wording": "(1) The Minister may, if he thinks fit, provisionally suspend any certificate, licence, approval, permission, exemption or other document issued or granted under these Regulations, pending investigation of the case and the Minister may, on sufficient ground being shown to his satisfaction after due enquiry, revoke, suspend or vary any such certificate, licence, approval, permission, exemption or other document.",
+  "trigger": "subjective",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 70,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "0bf6107689493a18",
+  "law_id": "nigerian-communications-act",
+  "law_title": "Nigerian Communications Act",
+  "section": "Sch.148",
+  "actor": "Commission",
+  "institution": "Nigerian Communications (Commission)",
+  "category": "licensing",
+  "action": "- (a) suspend the licence of any licensee, take temporary control of any service or network facilities owned or provided by a licensee in any manner as the Commission deems fit;",
+  "wording": "(1) On the occurrence of any public emergency or in the interest of public safety, the Commission may- (a) suspend the licence of any licensee, take temporary control of any service or network facilities owned or provided by a licensee in any manner as the Commission deems fit;",
   "trigger": "subjective",
   "without_warrant": false,
   "safeguards": {
@@ -1743,6 +2679,37 @@
   "act_level": {
    "delegation": true,
    "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "2b3db4471e91e53c",
+  "law_id": "ekiti-state-forestry-law-no-1-of-2016",
+  "law_title": "Ekiti State Forestry Law, no. 1 of 2016",
+  "section": "89",
+  "actor": "Commission",
+  "institution": "Ekiti State Forestry Law, no. 1 of (Commission)",
+  "category": "sanctions",
+  "action": "by regulations prohibit such methods: or prescribe the conditions under which any method may be used – (1) any person who uses any method so prohibited or us",
+  "wording": "Where it appears to the Director of Wildlife and Afforestation that any method used for killing or capturing animals is unduly destructive, the Commission may by regulations prohibit such methods: or prescribe the conditions under which any method may be used – (1) any person who uses any method so prohibited or uses any method otherwise than according to the conditions so prescribed, commits an offence;",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 65,
+  "act_level": {
+   "delegation": false,
+   "immunity": true,
    "ouster": false
   },
   "method": "rule-based",
@@ -2144,6 +3111,99 @@
   "status": "candidate"
  },
  {
+  "id": "2a6571aea207fee5",
+  "law_id": "nigeria-customs-service-act-no-35-of-2023",
+  "law_title": "Nigeria Customs Service Act, no. 35 of 2023",
+  "section": "205",
+  "actor": "Service",
+  "institution": "Nigeria Customs Service , no. 35 of",
+  "category": "licensing",
+  "action": "revoke or suspend the excise license.",
+  "wording": "(3) If any holder of an excise license fails to comply with the requirements of subsections (1) and (2), the Service may revoke or suspend the excise license.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "920c4d6a1e3df684",
+  "law_id": "nigerian-communications-act",
+  "law_title": "Nigerian Communications Act",
+  "section": "Sch.27",
+  "actor": "Council",
+  "institution": "Nigerian Communications (Council)",
+  "category": "licensing",
+  "action": "at any time, at their discretion or at the instance of the NFM Council, withdraw members who are representing their organisations and simultaneously replace them with some other p",
+  "wording": "(2) The organisations that are represented on the Council may at any time, at their discretion or at the instance of the NFM Council, withdraw members who are representing their organisations and simultaneously replace them with some other persons.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "d67e207ea7286d2e",
+  "law_id": "nigerian-communications-act",
+  "law_title": "Nigerian Communications Act",
+  "section": "Sch.116",
+  "actor": "USP Board",
+  "institution": "USP Board",
+  "category": "licensing",
+  "action": "at any time, at their discretion or at the instance of the USP Board, withdraw members who are representing their organisations and simultaneously replace them with some other per",
+  "wording": "(4) Subject to subsections (5) and (6) of this section, the organisations that are represented on the USP Board may at any time, at their discretion or at the instance of the USP Board, withdraw members who are representing their organisations and simultaneously replace them with some other persons.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "723f429f54e6626a",
   "law_id": "nuclear-safety-and-radiation-protection-act-cap-n142",
   "law_title": "Nuclear Safety and Radiation Protection Act",
@@ -2231,6 +3291,68 @@
   "act_level": {
    "delegation": true,
    "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "c631998a049c662d",
+  "law_id": "petroleum-industry-act-2021",
+  "law_title": "Petroleum Industry Act 2021",
+  "section": "125",
+  "actor": "Authority",
+  "institution": "Petroleum Industry (Authority)",
+  "category": "licensing",
+  "action": "— (6) or revoke the suspend or permit; oF licence (©) impose a fine on the licensee or permit hold",
+  "wording": "(1 The provisions of subsections (4) and (S) shall not apply to any person under subsection (6) until the Authority has considered the application and given a decision, (8) Where any person, in anplying fora licence or permit, knowingly makes a false or ‘misleading statement, the Authority may — (6) or revoke the suspend or permit; oF licence (©) impose a fine on the licensee or permit holder on the basis of the false or misleading information. 126, In addition to any matter provided under section 113 of this Act, the Authority may issue regulations with respect to midstream and downstream g3s operations, which shall include — (2) the establishment and operation of a wholesale natural gas rearket scheme to ensure continuiy of supply of natural gas to customers, which will apply tothe owners and operators of gas transportation pipelines, shippers of natural gas, holders of natural gas sto",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "06894e048bb758da",
+  "law_id": "the-nigeria-agricultural-quarantine-service-establishment-act-2018",
+  "law_title": "The Nigeria Agricultural Quarantine Service (Establishment) Act, 2018",
+  "section": "22",
+  "actor": "Service",
+  "institution": "The Nigeria Agricultural Quarantine Service",
+  "category": "licensing",
+  "action": "suspend the rights of the person temporarily to import as well as to carry on any activity accredited by the Service.",
+  "wording": "(2) In addition, in the case of a second summary conviction, the Service may suspend the rights of the person temporarily to import as well as to carry on any activity accredited by the Service.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
    "ouster": false
   },
   "method": "rule-based",
@@ -2516,6 +3638,37 @@
   "status": "candidate"
  },
  {
+  "id": "f1a4411257545702",
+  "law_id": "federal-competition-and-consumer-protection-act-2018",
+  "law_title": "Federal Competition and Consumer Protection Act 2018",
+  "section": "Sch.18",
+  "actor": "Commission",
+  "institution": "Federal Competition and Consumer Protection (Commission)",
+  "category": "sanctions",
+  "action": "- (a) prohibit the making or performing of an agreement or atrangeinents to which this Act relates;",
+  "wording": "(3) For the purpose of performing its finctions under this Act, the Commission may- (a) prohibit the making or performing of an agreement or atrangeinents to which this Act relates;",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "2087d634dfb56601",
   "law_id": "land-use-act-cap-l4",
   "law_title": "Land Use Act",
@@ -2566,6 +3719,37 @@
    "time_limit": true,
    "appeal": false,
    "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "4f4598f98ef7ede6",
+  "law_id": "nigeria-extractive-industries-transparency-initiative",
+  "law_title": "Nigeria Extractive Industries Transparency Initiative",
+  "section": "16",
+  "actor": "President",
+  "institution": "President",
+  "category": "licensing",
+  "action": "on the recommendation of the NSWG suspend or revoke the operational licence of any extractive industry company which fails to perform its obligations under this Act.",
+  "wording": "(4) Without prejudice to subsections (1), (2) and (3) of this section, the President may on the recommendation of the NSWG suspend or revoke the operational licence of any extractive industry company which fails to perform its obligations under this Act.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": true
   },
   "safeguard_score": 14,
   "breadth": 60,
@@ -2711,37 +3895,6 @@
   "category": "licensing",
   "action": "by notice to the holder revoke the said licence, without prejudice to anything lawfully done thereunder and without prejudice to any claims for compensation against the holder mad",
   "wording": "If the holder of the licence shall fail within the period so specified to remedy such breach the Minister may by notice to the holder revoke the said licence, without prejudice to anything lawfully done thereunder and without prejudice to any claims for compensation against the holder made in accordance with the provisions of this Act.",
-  "trigger": "stated conditions or none",
-  "without_warrant": false,
-  "safeguards": {
-   "warrant_or_court": false,
-   "reasons": false,
-   "notice": true,
-   "hearing": false,
-   "time_limit": false,
-   "appeal": false,
-   "oversight": false
-  },
-  "safeguard_score": 14,
-  "breadth": 60,
-  "act_level": {
-   "delegation": false,
-   "immunity": false,
-   "ouster": false
-  },
-  "method": "rule-based",
-  "status": "candidate"
- },
- {
-  "id": "ae5efee87777dd7d",
-  "law_id": "oil-pipelines-act-cap-o7",
-  "law_title": "Oil Pipelines Act",
-  "section": "27",
-  "actor": "Minister",
-  "institution": "Minister (as designated in the Act)",
-  "category": "licensing",
-  "action": "by notice to the holder revoke the said licence, without prejudice to anything lawfully done there under and without prejudice to any claims for compensation against the holder ma",
-  "wording": "(2) If the holder of the licence shall fail within the period so specified to remedy such breach the Minister may by notice to the holder revoke the said licence, without prejudice to anything lawfully done there under and without prejudice to any claims for compensation against the holder made in accordance with the provisions of this Act.",
   "trigger": "stated conditions or none",
   "without_warrant": false,
   "safeguards": {
@@ -3012,6 +4165,68 @@
   "status": "candidate"
  },
  {
+  "id": "4e01b911290874c6",
+  "law_id": "national-strategic-stocks-regulations-statutory-instrument-no-13-of-2023",
+  "law_title": "National Strategic Stocks Regulations, Statutory Instrument no. 13 of 2023",
+  "section": "22",
+  "actor": "Authority",
+  "institution": "National Strategic Stocks Regulations, Statutory Instrument no. 13 of (Authority)",
+  "category": "licensing",
+  "action": "suspend the operations of the facility into which the product was discharged or stored until the payment is made.",
+  "wording": "The Authority may issue guidelines, directives, and notices for the make effective implementation of these Regulations. guidelines Offences 20.—(1) A person who fails to pay the levy in the manner stipulated in these Regulations,commits an offence and is liable to an administrative penalty of 10% of the amount unpaid which shall be added for each month or part of it, after the date on which payment should have been made, and the Authority may suspend the operations of the facility into which the product was discharged or stored until the payment is made.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 29,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "523f5a3dd45dd7f0",
+  "law_id": "nigeria-customs-service-act-no-35-of-2023",
+  "law_title": "Nigeria Customs Service Act, no. 35 of 2023",
+  "section": "24",
+  "actor": "Service",
+  "institution": "Nigeria Customs Service , no. 35 of",
+  "category": "licensing",
+  "action": "where deemed appropriate amend or revoke a ruling of general application.",
+  "wording": "(8) After reasonable notice through publication, the Service may, where deemed appropriate amend or revoke a ruling of general application.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": true,
+   "oversight": false
+  },
+  "safeguard_score": 29,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "215fe8d13fde061c",
   "law_id": "nigerian-civil-aviation-authority-establishment-etc-act-cap-n94",
   "law_title": "Nigerian Civil Aviation Authority Establishment etc. Act",
@@ -3132,6 +4347,68 @@
   "status": "candidate"
  },
  {
+  "id": "ae669134b89dea52",
+  "law_id": "federal-competition-and-consumer-protection-act-2018",
+  "law_title": "Federal Competition and Consumer Protection Act 2018",
+  "section": "Sch.35",
+  "actor": "Commission",
+  "institution": "Federal Competition and Consumer Protection (Commission)",
+  "category": "sanctions",
+  "action": "by order Prohibition of prohibit the publication or communication of any information, document or disclosure of",
+  "wording": "(1) Subject to the provisions of subsection (2), the Commission may by order Prohibition of prohibit the publication or communication of any information, document or disclosure of inforimation or evidence which is furnished, given or tendered to, or obtained by the documents Commission in connection with its operations, (2) An order made by the Commission under subsection (1) may be expressed to have effect for such period as is specified in the order, which shall not be less than two years, but the order shall not have effect where that order was made in connection with an investigation or inquiry conducted by the Commission, after the conclusion of that investigation or inquiry.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": true,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 43,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "4461855f3dff7716",
+  "law_id": "midstream-and-downstream-petroleum-environmental-regulations-statutory-instrument-no-34-of-2023",
+  "law_title": "Midstream and Downstream Petroleum Environmental Regulations, Statutory Instrument no. 34 of 2023",
+  "section": "38",
+  "actor": "Authority",
+  "institution": "Midstream and Downstream Petroleum Environmental Regulations, Statutory Instrument no. 34 of (Authority)",
+  "category": "licensing",
+  "action": "also revoke the licence or permit.",
+  "wording": "(2) In addition to the imposition of an administrative penalty in subregulation (1), the licensee or permit holder shall be required to implement the measures to restore, remediate, or otherwise offset the effects of the negative environmental impact within a specified period in accordance with the EMP where applicable, failing to do so, the Authority may also revoke the licence or permit.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": true
+  },
+  "safeguard_score": 43,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "de3fd3a97891a974",
   "law_id": "nigerian-minerals-and-mining-act-2007-2007",
   "law_title": "Nigerian Minerals and Mining Act 2007",
@@ -3149,6 +4426,37 @@
    "notice": true,
    "hearing": true,
    "time_limit": false,
+   "appeal": true,
+   "oversight": false
+  },
+  "safeguard_score": 43,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "d9b5e1490d826425",
+  "law_id": "petroleum-industry-act-2021",
+  "law_title": "Petroleum Industry Act 2021",
+  "section": "Sch.0",
+  "actor": "Service",
+  "institution": "Petroleum Industry (Service)",
+  "category": "licensing",
+  "action": "revoke the direction and may make the uddit ‘ssses",
+  "wording": "(3) i the even of failure bythe comp any or companies selling to folie guarantee or conditions, the Service may revoke the direction and may make the uddit ‘ssses iouat sments oF repa of ym tax as en may t be necessary to give effect to the revocation, (4) Where the acquiring company makesa subseque nt disposal of the assets thereby acquired within the steceeding three years afier the date of acqu concession siion, any enjoyed under ths subs ectoa shall be rescinded and the comp any shaft be treated as if it did not qualify for the concession a6 t the date of the iniiat reorganisation (5) Wheres rade or business of petroleum opeationscaied on in Nigeria bye cump incorporated under any law in any force in Nigeria is sold or tran sferred to another company and any asset employed in that trade or business isso sold or trans ferre d. and the Service is satisied thatthe companie s are not con",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
    "appeal": true,
    "oversight": false
   },
@@ -3219,6 +4527,68 @@
   "act_level": {
    "delegation": true,
    "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "d429c2aaf2059a1e",
+  "law_id": "pharmacy-council-of-nigeria-establishment-act-2022",
+  "law_title": "Pharmacy Council of Nigeria Establishment Act 2022",
+  "section": "21",
+  "actor": "Registrar",
+  "institution": "Pharmacy Council of Nigeria (Registrar)",
+  "category": "licensing",
+  "action": "refuse to register the premises and state the reasons for the refusal in writing.",
+  "wording": "(2) Where an application is made under subsection (1) and it appears to the Registrar that the premises to which the application relates do not comply with the requirements of this Act, the Registrar may refuse to register the premises and state the reasons for the refusal in writing.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": true,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": true,
+   "oversight": false
+  },
+  "safeguard_score": 57,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "d50211878775e67e",
+  "law_id": "civil-aviation-act-2022",
+  "law_title": "Civil Aviation Act 2022",
+  "section": "Sch.0",
+  "actor": "Authority",
+  "institution": "Civil Aviation (Authority)",
+  "category": "sanctions",
+  "action": "prohibit or restrict, in such manner as the Authority shall deem appropriate, the issuance of airman licences or certificates to citizens of foreign countries.",
+  "wording": "(3) Notwithstanding the provisions of subsection (1) (b), the Authority may prohibit or restrict, in such manner as the Authority shall deem appropriate, the issuance of airman licences or certificates to citizens of foreign countries.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": true,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": true,
+   "oversight": true
+  },
+  "safeguard_score": 71,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
    "ouster": false
   },
   "method": "rule-based",
@@ -3380,6 +4750,33 @@
   "status": "candidate"
  },
  {
+  "id": "b65d681120febd3b",
+  "law_id": "national-industrial-court-act",
+  "law_title": "National Industrial Court Act",
+  "section": "21",
+  "actor": "President",
+  "institution": "President",
+  "category": "designation",
+  "action": "from time to time, by instrument published in the Federal Gazette decide and may, designate any such judicial Division or part thereof by such name as he thinks fit.",
+  "wording": "(1) The Court shall have and exercise jurisdiction throughout the Federation, and for that purpose the whole area of the Federation shall be divided by the President of the Court into such number of Judicial Divisions, as the President may,from time to time, by instrument published in the Federal Gazette decide and may, designate any such judicial Division or part thereof by such name as he thinks fit.",
+  "trigger": "subjective",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 0,
+  "breadth": 55,
+  "act_level": {
+   "delegation": false,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "c0680ced0db19793",
   "law_id": "nigerian-national-petroleum-corporation-act-cap-n123",
   "law_title": "Nigerian National Petroleum Corporation Act",
@@ -3428,37 +4825,6 @@
    "oversight": false
   },
   "safeguard_score": 0,
-  "breadth": 55,
-  "act_level": {
-   "delegation": false,
-   "immunity": false,
-   "ouster": false
-  },
-  "method": "rule-based",
-  "status": "candidate"
- },
- {
-  "id": "b81fa25384a173e0",
-  "law_id": "nigerian-law-reform-commission-act-cap-n118",
-  "law_title": "Nigerian Law Reform Commission Act",
-  "section": "5",
-  "actor": "Commission",
-  "institution": "Nigerian Law Reform Commission",
-  "category": "information",
-  "action": "from time to time, obtain such information as to the legal systems of other countries as appears to it likely to facilitate the performance of any such function.",
-  "wording": "(2) For the purposes of subsection (1) of this section, the Commission- (3) The Attorney-General may- (4) For the purpose of the efficient performance of its functions under this Act, the Commission may, from time to time, obtain such information as to the legal systems of other countries as appears to it likely to facilitate the performance of any such function.",
-  "trigger": "stated conditions or none",
-  "without_warrant": false,
-  "safeguards": {
-   "warrant_or_court": false,
-   "reasons": false,
-   "notice": false,
-   "hearing": false,
-   "time_limit": false,
-   "appeal": false,
-   "oversight": true
-  },
-  "safeguard_score": 14,
   "breadth": 55,
   "act_level": {
    "delegation": false,
@@ -3774,15 +5140,15 @@
   "status": "candidate"
  },
  {
-  "id": "53261cb54dd5ef25",
-  "law_id": "employees-compensation-act-2010-2010",
-  "law_title": "Employees Compensation Act 2010",
-  "section": "17",
-  "actor": "Board",
-  "institution": "Employees Compensation (Board)",
+  "id": "3b74cc3af441cf6d",
+  "law_id": "ekiti-state-public-procurement-reenactment-law-no-4-of-2020",
+  "law_title": "Ekiti State Public Procurement (Reenactment) Law, no. 4 of 2020",
+  "section": "12",
+  "actor": "Council",
+  "institution": "Ekiti State Public Procurement (Reenactment) Law, no. 4 of (Council)",
   "category": "rule_making",
-  "action": "make rules and take decisions it considers fair in the circumstances.",
-  "wording": "(13) Where a situation arises that is not expressly covered by this section, or where some special additional facts are present that would, in the opinion of the Board, make the strict application of this section inappropriate, the Board may make rules and take decisions it considers fair in the circumstances.",
+  "action": "make regulations for the Bureau:",
+  "wording": "(4) Notwithstanding any other Law, the Council may make regulations for the Bureau:",
   "trigger": "stated conditions or none",
   "without_warrant": false,
   "safeguards": {
@@ -3793,23 +5159,23 @@
   "safeguard_score": 0,
   "breadth": 50,
   "act_level": {
-   "delegation": false,
-   "immunity": false,
+   "delegation": true,
+   "immunity": true,
    "ouster": false
   },
   "method": "rule-based",
   "status": "candidate"
  },
  {
-  "id": "4ca5e9fa677c280f",
-  "law_id": "employees-compensation-act-2010-2010",
+  "id": "51f6e00014b1d74a",
+  "law_id": "employees-compensation-act-2010",
   "law_title": "Employees Compensation Act 2010",
-  "section": "63",
+  "section": "Sch.17",
   "actor": "Board",
   "institution": "Employees Compensation (Board)",
   "category": "rule_making",
-  "action": "from time to time, direct. ### PART IX- MISCELLANEOUS PROVISIONS Power to make regulations",
-  "wording": "(b) initiate or carry out independent assessment of the investment activities of the Board; and (c) carry out any duty or activity as the Board may, from time to time, direct. ### PART IX- MISCELLANEOUS PROVISIONS Power to make regulations",
+  "action": "make rules and take decisions it considers fair in the circumstances.",
+  "wording": "(13) Where a situation arises that is not expressly covered by this section, or where some special additional facts are present that would, in the opinion of the Board, make the strict application of this section inappropriate, the Board may make rules and take decisions it considers fair in the circumstances.",
   "trigger": "stated conditions or none",
   "without_warrant": false,
   "safeguards": {
@@ -3918,33 +5284,6 @@
   "category": "rule_making",
   "action": "make regulations- (a) for determining what constitutes the adulteration of any food or drug or class of food or drug and for determining what constitutes foreign matter in relati",
   "wording": "(1) The Minister may make regulations for carrying out the purposes and provisions of this Act and with respect to any other matter connected with this Act. [1999 No. 21.] (2) Without prejudice to the generality of subsection (1) of this section the Minister may make regulations- (a) for determining what constitutes the adulteration of any food or drug or class of food or drug and for determining what constitutes foreign matter in relation to any cosmetic or class of cosmetics;",
-  "trigger": "stated conditions or none",
-  "without_warrant": false,
-  "safeguards": {
-   "notice": false,
-   "oversight": false,
-   "time_limit": false
-  },
-  "safeguard_score": 0,
-  "breadth": 50,
-  "act_level": {
-   "delegation": false,
-   "immunity": false,
-   "ouster": false
-  },
-  "method": "rule-based",
-  "status": "candidate"
- },
- {
-  "id": "30a3faf303f32d91",
-  "law_id": "immigration-act-cap-i1",
-  "law_title": "Immigration Act",
-  "section": "Sch.24",
-  "actor": "Minister",
-  "institution": "Minister (as designated in the Act)",
-  "category": "rule_making",
-  "action": "by order prescribe any aerodrome, airport, seaport or control post as recognised port of entry, and may likewise permit any aircraft or ship to land in Nigeria for the purpose of",
-  "wording": "For the purpose of this Act, the Minister may by order prescribe any aerodrome, airport, seaport or control post as recognised port of entry, and may likewise permit any aircraft or ship to land in Nigeria for the purpose of immigration clearance.",
   "trigger": "stated conditions or none",
   "without_warrant": false,
   "safeguards": {
@@ -4098,6 +5437,33 @@
   "status": "candidate"
  },
  {
+  "id": "50fb5e63639838d3",
+  "law_id": "national-environmental-permitting-and-licensing-system-regulations-2009-s-i-no-29-2009",
+  "law_title": "National Environmental (Permitting and Licensing System) Regulations 2009. S.I. no. 29/2009",
+  "section": "Sch.24",
+  "actor": "Agency",
+  "institution": "National Environmental (Permitting and Licensing System) Regulations . S.I. no. 29/ (Agency)",
+  "category": "rule_making",
+  "action": "make orders regarding the suspension of such permit.",
+  "wording": "suspension shall take effect and the Agency may make orders regarding the suspension of such permit.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 0,
+  "breadth": 50,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "264c2c90345aec93",
   "law_id": "national-environmental-standards-and-regulations-enforcement-agency-establishment-act-2007-2007",
   "law_title": "National Environmental Standards and Regulations Enforcement Agency Establishment Act 2007",
@@ -4146,6 +5512,60 @@
   "act_level": {
    "delegation": true,
    "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "bf48af7bc94234f3",
+  "law_id": "nigerian-communications-act",
+  "law_title": "Nigerian Communications Act",
+  "section": "Sch.95",
+  "actor": "Commission",
+  "institution": "Nigerian Communications (Commission)",
+  "category": "rule_making",
+  "action": "make regulations or rules in respect of agreements between licensees under this Act and foreign network facilities providers or network service providers.",
+  "wording": "(1) Subject to subsection (2) of this section, the Commission may make regulations or rules in respect of agreements between licensees under this Act and foreign network facilities providers or network service providers.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 0,
+  "breadth": 50,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "91fd6752df0e48ab",
+  "law_id": "petroleum-industry-act-2021",
+  "law_title": "Petroleum Industry Act 2021",
+  "section": "32",
+  "actor": "Authority",
+  "institution": "Petroleum Industry (Authority)",
+  "category": "rule_making",
+  "action": "make regulations ~ Ahr.",
+  "wording": "Subject to seotion 216 ofthis Act, the Authority may make regulations ~ Ahr.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 0,
+  "breadth": 50,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
    "ouster": false
   },
   "method": "rule-based",
@@ -4389,33 +5809,6 @@
   "act_level": {
    "delegation": false,
    "immunity": false,
-   "ouster": false
-  },
-  "method": "rule-based",
-  "status": "candidate"
- },
- {
-  "id": "6846c24153150dec",
-  "law_id": "copyright-act-cap-c28",
-  "law_title": "Copyright Act",
-  "section": "37",
-  "actor": "Minister",
-  "institution": "Minister (as designated in the Act)",
-  "category": "rule_making",
-  "action": "make Regulations prescribing anything required to be prescribed for the purposes of this Act.",
-  "wording": "(1) Where no other provisions is made in that behalf, the Minister may make Regulations prescribing anything required to be prescribed for the purposes of this Act.",
-  "trigger": "stated conditions or none",
-  "without_warrant": false,
-  "safeguards": {
-   "notice": false,
-   "oversight": true,
-   "time_limit": false
-  },
-  "safeguard_score": 33,
-  "breadth": 50,
-  "act_level": {
-   "delegation": false,
-   "immunity": true,
    "ouster": false
   },
   "method": "rule-based",
@@ -4692,6 +6085,33 @@
   "status": "candidate"
  },
  {
+  "id": "454d130853c964a5",
+  "law_id": "nigerian-institute-of-animal-science-act",
+  "law_title": "Nigerian Institute of Animal Science Act",
+  "section": "Sch.0",
+  "actor": "Council",
+  "institution": "Nigerian Institute of Animal Science (Council)",
+  "category": "rule_making",
+  "action": "make regulations to- (a) prescribe the fees, dues and subscriptions payable by the members;",
+  "wording": "(2) Without prejudice to subsection (1), the Council may make regulations to- (a) prescribe the fees, dues and subscriptions payable by the members;",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 33,
+  "breadth": 50,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "d5a6fb4eb721c194",
   "law_id": "nigerian-institute-of-management-act-2003-2003",
   "law_title": "Nigerian Institute of Management Act 2003",
@@ -4773,6 +6193,60 @@
   "status": "candidate"
  },
  {
+  "id": "5e4ded9330841f12",
+  "law_id": "petroleum-industry-act-2021",
+  "law_title": "Petroleum Industry Act 2021",
+  "section": "Sch.0",
+  "actor": "Service",
+  "institution": "Petroleum Industry (Service)",
+  "category": "rule_making",
+  "action": "make rules and specify the form of retums, claims, stmements and aotices under this Act.",
+  "wording": "(1) Where matters relate te hydrocarbon tx and companies income tas, the Minister Rega es ins and fm ‘of Finance may make regulations forthe carrying out ofthe provisions ofthis Act snd the Service may make rules and specify the form of retums, claims, stmements and aotices under this Act.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": false,
+   "time_limit": true
+  },
+  "safeguard_score": 67,
+  "breadth": 50,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "3bb84569e3ba7919",
+  "law_id": "petroleum-industry-act-2021",
+  "law_title": "Petroleum Industry Act 2021",
+  "section": "Sch.0",
+  "actor": "Commission",
+  "institution": "Petroleum Industry (Commission)",
+  "category": "rule_making",
+  "action": "make regulations and rules generally forthe ‘earyingout of the provisions ofthis Act (@) Where manters late othe environment the Commission and Authority’ shall",
+  "wording": "(2) Whece matters relate to ees, rents. royakies and payments to Government other than taxes and duties, the Commission may make regulations and rules generally forthe ‘earyingout of the provisions ofthis Act (@) Where manters late othe environment the Commission and Authority’ shall have resporsibilty over all environmental matters in respect of upstream petroleum ‘operations and midsveam and downstream respectively except in relation 10 ‘environmental impact assessment which shall be in sccordance with applicable laws. 30S.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": false,
+   "time_limit": true
+  },
+  "safeguard_score": 67,
+  "breadth": 50,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "4845683a88d1140d",
   "law_id": "child-s-rights-act-2003-2003",
   "law_title": "Child's Rights Act 2003",
@@ -4794,6 +6268,141 @@
   "act_level": {
    "delegation": true,
    "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "9eb5a8ce3c2878b2",
+  "law_id": "institute-of-personnel-management-of-nigeria-act",
+  "law_title": "Institute of Personnel Management of Nigeria Act",
+  "section": "4",
+  "actor": "Council",
+  "institution": "Institute of Personnel Management of Nigeria (Council)",
+  "category": "rule_making",
+  "action": "make rules with respect to the form and keeping of the register and the making of entries therein, and in particular- (a) the making of applications for enrolment;",
+  "wording": "(5) Subject to the following provisions of this section, the Council may make rules with respect to the form and keeping of the register and the making of entries therein, and in particular- (a) the making of applications for enrolment;",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": true,
+   "time_limit": true
+  },
+  "safeguard_score": 100,
+  "breadth": 50,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "7730c2161115fb8e",
+  "law_id": "nigerian-council-of-food-science-and-technology-establishment-act-no-11-of-2019",
+  "law_title": "Nigerian Council of Food Science and Technology (Establishment) Act, no. 11 of 2019",
+  "section": "18",
+  "actor": "Council",
+  "institution": "Nigerian Council of Food Science and Technology , no. 11 of",
+  "category": "rule_making",
+  "action": "make rules— practice.",
+  "wording": "Rules as to 23.—{1) Notwithstanding section !4(1), the Council may make rules— practice.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": true,
+   "time_limit": true
+  },
+  "safeguard_score": 100,
+  "breadth": 50,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "e7ac0319bae5e50b",
+  "law_id": "pharmacy-council-of-nigeria-establishment-act-2022",
+  "law_title": "Pharmacy Council of Nigeria Establishment Act 2022",
+  "section": "Sch.0",
+  "actor": "Council",
+  "institution": "Pharmacy Council of Nigeria",
+  "category": "rule_making",
+  "action": "make regulations for the discipline of pharmacy technicians and medicine vendors.",
+  "wording": "(4) Without prejudice to the provisions of this section, the Council may make regulations for the discipline of pharmacy technicians and medicine vendors.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": true,
+   "time_limit": true
+  },
+  "safeguard_score": 100,
+  "breadth": 50,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "6ac43b8c384b7554",
+  "law_id": "pharmacy-council-of-nigeria-establishment-act-2022",
+  "law_title": "Pharmacy Council of Nigeria Establishment Act 2022",
+  "section": "Sch.0",
+  "actor": "Council",
+  "institution": "Pharmacy Council of Nigeria",
+  "category": "rule_making",
+  "action": "make rules prescribing other acts or omissions which shall constitute professional misconduct or infamous conduct in professional respect under this",
+  "wording": "(2) Without prejudice to the provisions of subsection (1), the Council may make rules prescribing other acts or omissions which shall constitute professional misconduct or infamous conduct in professional respect under this Act.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": true,
+   "time_limit": true
+  },
+  "safeguard_score": 100,
+  "breadth": 50,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "2baf03b843ca5deb",
+  "law_id": "pharmacy-council-of-nigeria-establishment-act-2022",
+  "law_title": "Pharmacy Council of Nigeria Establishment Act 2022",
+  "section": "Sch.0",
+  "actor": "Council",
+  "institution": "Pharmacy Council of Nigeria",
+  "category": "rule_making",
+  "action": "make rules, guidelines and regulations for — (a) ensuring the ethical sales, dispensing, distribution, importation, exportation, compound",
+  "wording": "(2) Without prejudice to the generality of the provisions of subsection (1), the Council may make rules, guidelines and regulations for — (a) ensuring the ethical sales, dispensing, distribution, importation, exportation, compounding, warehousing, manufacture of drugs, medicines, Pharmacy Council of Nigeria (Establishment) Act, 2022 2022 No. 31 A 1031 poisons, operations of pharmacy technicians, medicine vendors and such other persons as may be approved by the Council ;",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": true,
+   "time_limit": true
+  },
+  "safeguard_score": 100,
+  "breadth": 50,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
    "ouster": false
   },
   "method": "rule-based",
@@ -4935,6 +6544,33 @@
   "status": "candidate"
  },
  {
+  "id": "0822eb6fa861d80e",
+  "law_id": "lagos-state-infectious-diseases-emergency-prevention-regulations-2020",
+  "law_title": "Lagos State Infectious Diseases (Emergency Prevention) Regulations 2020",
+  "section": "16",
+  "actor": "Governor",
+  "institution": "State Governors",
+  "category": "designation",
+  "action": "designate in that regard by an instrument in writing. 2.",
+  "wording": "All powers conferred on the Governor under this Regulation may be exercised by the Governor directly or through such other person(s) as the Governor may designate in that regard by an instrument in writing. 2.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 0,
+  "breadth": 45,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "254693dfaaf9b5da",
   "law_id": "national-agricultural-seeds-act-cap-n5",
   "law_title": "National Agricultural Seeds Act",
@@ -5043,6 +6679,60 @@
   "status": "candidate"
  },
  {
+  "id": "00728f4c9075f9bf",
+  "law_id": "terrorism-prevention-and-prohibition-act-2022",
+  "law_title": "Terrorism Prevention and Prohibition Act 2022",
+  "section": "75",
+  "actor": "President",
+  "institution": "President",
+  "category": "designation",
+  "action": "in accordance with the advice of declare a state of the Executive Council of the Federation",
+  "wording": "Republic of Nigeria, 1999, the President may in accordance with the advice of declare a state of the Executive Council of the Federation, by proclamation published in the emergency.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 0,
+  "breadth": 45,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "c44133e6237fa80f",
+  "law_id": "the-nigeria-agricultural-quarantine-service-establishment-act-2018",
+  "law_title": "The Nigeria Agricultural Quarantine Service (Establishment) Act, 2018",
+  "section": "10",
+  "actor": "Board",
+  "institution": "The Nigeria Agricultural Quarantine Service (Board)",
+  "category": "designation",
+  "action": "designate an employee of the Service who is next in rank to act as the Director-General during the period of his inability or vacancy until a Director-General",
+  "wording": "(5) If, for any reason, the Director-General is unable to perform his functions or carry out his duties or there exists a vacancy in the office of the Director-General the Board may designate an employee of the Service who is next in rank to act as the Director-General during the period of his inability or vacancy until a Director-General is appointed in accordance with the provisions of this Act and the employee shall, while so acting, have all the powers and perform all the functions of the Director-General.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 0,
+  "breadth": 45,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "c7ccd782fe8fc5ae",
   "law_id": "transfer-of-convicted-offenders-enactment-and-enforcement-act-cap-t16",
   "law_title": "Transfer of Convicted Offenders Enactment and Enforcement Act",
@@ -5063,6 +6753,33 @@
   "breadth": 45,
   "act_level": {
    "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "de41010b6cd92360",
+  "law_id": "water-sector-law",
+  "law_title": "Water Sector Law",
+  "section": "91",
+  "actor": "Commission",
+  "institution": "Water Sector Law (Commission)",
+  "category": "designation",
+  "action": "by Order published in the Government Gazette exempt a person from the requirement to obtain a license in re- spect of the provision of the prescribed services specified",
+  "wording": "(1) The Governor on the advice of the Commission may by Order published in the Government Gazette exempt a person from the requirement to obtain a license in re- spect of the provision of the prescribed services specified in the Order.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 0,
+  "breadth": 45,
+  "act_level": {
+   "delegation": true,
    "immunity": false,
    "ouster": false
   },
@@ -5097,6 +6814,141 @@
   "status": "candidate"
  },
  {
+  "id": "cae3fc763772ce16",
+  "law_id": "federal-competition-and-consumer-protection-act-2018",
+  "law_title": "Federal Competition and Consumer Protection Act 2018",
+  "section": "Sch.148",
+  "actor": "Commission",
+  "institution": "Federal Competition and Consumer Protection (Commission)",
+  "category": "designation",
+  "action": "designate one or more persons fo assist the inspector conducting the investigation.",
+  "wording": "(+) At any tune during investigation, the Commission may designate one or more persons fo assist the inspector conducting the investigation.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 33,
+  "breadth": 45,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "782acc2a8f2c306a",
+  "law_id": "national-agricultural-seeds-council-act-2019",
+  "law_title": "National Agricultural Seeds Council Act, 2019",
+  "section": "4",
+  "actor": "Board",
+  "institution": "National Agricultural Seeds Council (Board)",
+  "category": "designation",
+  "action": "designate an employee ofthe Council, who i_s next in rank to the Director-General, to act as the Director-General during the period of his inability or vacancy, until a substantiv",
+  "wording": "All General, the Board may designate an employee ofthe Council, who i_s next in rank to the Director-General, to act as the Director-General during the period of his inability or vacancy, until a substantive Director-General is appointed in accordance with the provisions ofthis Act and the employee shall, while so acting, have all the powers and perfonn all the functions of the Director-General.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": true,
+   "time_limit": false
+  },
+  "safeguard_score": 33,
+  "breadth": 45,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "59fa516d94763d8f",
+  "law_id": "nigeria-customs-service-act-no-35-of-2023",
+  "law_title": "Nigeria Customs Service Act, no. 35 of 2023",
+  "section": "28",
+  "actor": "Comptroller-General",
+  "institution": "Comptroller-General",
+  "category": "designation",
+  "action": "declare any applicable location a temporary customs control zone for purposes of disaster relief operations.",
+  "wording": "(6) In the event of disaster relief operations, the Comptroller-General may declare any applicable location a temporary customs control zone for purposes of disaster relief operations.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": true,
+   "time_limit": false
+  },
+  "safeguard_score": 33,
+  "breadth": 45,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "6ffd0c3b61fe7677",
+  "law_id": "nigerian-communications-act",
+  "law_title": "Nigerian Communications Act",
+  "section": "Sch.106",
+  "actor": "Commission",
+  "institution": "Nigerian Communications (Commission)",
+  "category": "designation",
+  "action": "designate an industry body to be a consumer forum and to prepare a consumer code for the purposes of this Chapter and the consumer code prepared by such industry body shall be sub",
+  "wording": "code (1) Subject to the provisions of subsection (2) of this section, the Commission may designate an industry body to be a consumer forum and to prepare a consumer code for the purposes of this Chapter and the consumer code prepared by such industry body shall be subject to the prior approval of and ratification by the Commission.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 33,
+  "breadth": 45,
+  "act_level": {
+   "delegation": true,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "a08f8b60aabcd9a8",
+  "law_id": "public-health-law",
+  "law_title": "Public Health Law",
+  "section": "19",
+  "actor": "Governor",
+  "institution": "State Governors",
+  "category": "designation",
+  "action": "by public notice declare such place of infected area a nd or any portion thereof to be an infected area and may",
+  "wording": "in any place, the Governor may by public notice declare such place of infected area a nd or any portion thereof to be an infected area and may in like order for manner order the evacuation of the whole or any part o f such evacuation. infected area.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 33,
+  "breadth": 45,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "15531a26d7290109",
   "law_id": "students-union-activities-control-and-regulation-act-cap-s14",
   "law_title": "Students Union Activities Control and Regulation Act",
@@ -5124,6 +6976,60 @@
   "status": "candidate"
  },
  {
+  "id": "e4a290c349c7144f",
+  "law_id": "sustainable-development-goals-law-no-2-of-2019",
+  "law_title": "Sustainable Development Goals Law, no. 2 of 2019",
+  "section": "2",
+  "actor": "Governor",
+  "institution": "State Governors",
+  "category": "designation",
+  "action": "by notice in the Gazette designate another entity as the Competent authority for the purposes of this Law.",
+  "wording": "PROVIDED that the Governor may by notice in the Gazette designate another entity as the Competent authority for the purposes of this Law.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 33,
+  "breadth": 45,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "97700f30ee76263d",
+  "law_id": "enugu-state-grains-production-agency-law",
+  "law_title": "Enugu State Grains Production Agency Law",
+  "section": "26",
+  "actor": "Commissioner",
+  "institution": "Commissioner",
+  "category": "designation",
+  "action": "designate; and (d) the General manager. .",
+  "wording": "(v) the Department of Agriculture of any of the Universities sited in the State as the Commissioner may designate; and (d) the General manager. .",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": true,
+   "time_limit": true
+  },
+  "safeguard_score": 67,
+  "breadth": 45,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "85927a72a5e4b6ba",
   "law_id": "federal-highways-act-cap-f13",
   "law_title": "Federal Highways Act",
@@ -5144,6 +7050,33 @@
   "breadth": 45,
   "act_level": {
    "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "2ad3588ebe094e20",
+  "law_id": "public-health-law-chapter-139-of-1917",
+  "law_title": "Public Health Law, Chapter 139 of 1917",
+  "section": "13",
+  "actor": "Commissioner",
+  "institution": "Commissioner",
+  "category": "designation",
+  "action": "by public notice declare such infected arca",
+  "wording": "(1) Whenever an infectious disease shall have broken out in any Declaration of continued after conviction. place, the Commissioner may by public notice declare such infected arca and order for place or any portion thereof to be an infected area and may evacuation (2) Such penalties may be recovered during the continuance of in like manner order the evacuation of the whole or any part the offence or within one calendar month after it has ceased. of such infected area.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": false,
+   "time_limit": true
+  },
+  "safeguard_score": 67,
+  "breadth": 45,
+  "act_level": {
+   "delegation": false,
    "immunity": false,
    "ouster": false
   },
@@ -5252,6 +7185,33 @@
   "breadth": 45,
   "act_level": {
    "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "b67a8e8c59220c98",
+  "law_id": "public-health-law-chapter-139-of-1917",
+  "law_title": "Public Health Law, Chapter 139 of 1917",
+  "section": "15",
+  "actor": "Commissioner",
+  "institution": "Commissioner",
+  "category": "designation",
+  "action": "by public notice declare such infected arca",
+  "wording": "(1) Whenever an infectious disease shall have broken out in any Declaration of continued after conviction. place, the Commissioner may by public notice declare such infected arca and order for place or any portion thereof to be an infected area and may evacuation (2) Such penalties may be recovered during the continuance of in like manner order the evacuation of the whole or any part the offence or within one calendar month after it has ceased. of such infected area.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": true,
+   "time_limit": true
+  },
+  "safeguard_score": 100,
+  "breadth": 45,
+  "act_level": {
+   "delegation": false,
    "immunity": false,
    "ouster": false
   },

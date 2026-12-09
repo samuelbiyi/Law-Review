@@ -1,4 +1,52 @@
 {
+ "2018-budget-passed-by-the-national-assembly-and-assented-by-president-muhammadu-buhari": {
+  "title": "2018 Budget Passed by the National Assembly and Assented by President Muhammadu Buhari →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2018,
+  "status": "Status not verified",
+  "text_hash": "cab6bfc8372bf4eb",
+  "sections": 211,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/2018-Appropriation-Act.pdf"
+ },
+ "2026-appropriation-act": {
+  "title": "2026 Appropriation Act →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2026,
+  "status": "Status not verified",
+  "text_hash": "0023d2c954f3ab66",
+  "sections": 5,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/AppropriationAct20152.pdf"
+ },
+ "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011": {
+  "title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011)",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Katsina",
+  "year": 2011,
+  "status": "Status not verified",
+  "text_hash": "efb15ad873e4e793",
+  "sections": 79,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237146.pdf"
+ },
+ "abia-state-environmental-protection-agency-law-chapter-11-1994": {
+  "title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Abia",
+  "year": 1994,
+  "status": "Status not verified",
+  "text_hash": "ca00e49456708fb6",
+  "sections": 27,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig236770.pdf"
+ },
  "abubakar-tafawa-balewa-university-bauchi-act-cap-a1": {
   "title": "Abubakar Tafawa Balewa University Bauchi Act",
   "cap": "A1",
@@ -8,6 +56,18 @@
   "text_hash": "9b2ce3db60bab026",
   "sections": 58,
   "origin": "seed"
+ },
+ "acquisition-of-land-by-aliens-law": {
+  "title": "Acquisition of Land by Aliens Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "4aadf0bc9b1c0efa",
+  "sections": 7,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192777.pdf"
  },
  "acts-authentication-act-cap-a2": {
   "title": "Acts Authentication Act",
@@ -19,6 +79,29 @@
   "sections": 6,
   "origin": "seed"
  },
+ "adamawa-state-water-supply-and-sanitation-services-law-2024": {
+  "title": "Adamawa State Water Supply and Sanitation Services Law, 2024",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Adamawa",
+  "year": 2024,
+  "status": "Status not verified",
+  "text_hash": "a44fe7fa7a7b26a5",
+  "sections": 6,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig236992.pdf"
+ },
+ "administration-of-criminal-justice-act-2015": {
+  "title": "Administration of Criminal Justice Act 2015",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2015,
+  "status": "In force",
+  "text_hash": "2990c654f44128ce",
+  "sections": 72,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Administration-of-Criminal-Justice-Act-2015-2.pdf"
+ },
  "administration-of-justice-commission-act-cap-a3": {
   "title": "Administration of Justice Commission Act",
   "cap": "A3",
@@ -28,6 +111,18 @@
   "text_hash": "6cc4ff97d0a44b8c",
   "sections": 329,
   "origin": "seed"
+ },
+ "administrative-penalties-regulations-statutory-instrument-no-68-of-2020": {
+  "title": "Administrative Penalties Regulations, Statutory Instrument no. 68 of 2020",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2020,
+  "status": "Status not verified",
+  "text_hash": "1af23518f80e84d7",
+  "sections": 64,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig233824.pdf"
  },
  "administrative-staff-college-of-nigeria-act-cap-a4": {
   "title": "Administrative Staff College of Nigeria Act",
@@ -49,6 +144,16 @@
   "sections": 39,
   "origin": "seed"
  },
+ "advance-fee-fraud-and-other-fraud-related-offences-act": {
+  "title": "Advance Fee Fraud and Other Fraud Related Offences Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2006,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "845049f9fd3edf13",
+  "sections": 15,
+  "origin": "plac_lfn"
+ },
  "advertising-practitioners-registration-etc-act-cap-a7": {
   "title": "Advertising Practitioners Registration etc. Act",
   "cap": "A7",
@@ -58,6 +163,17 @@
   "text_hash": "b9bd16a8029d4179",
   "sections": 54,
   "origin": "seed"
+ },
+ "advertising-regulatory-council-of-nigeria-act-2022": {
+  "title": "Advertising Regulatory Council of Nigeria Act 2022",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2022,
+  "status": "In force",
+  "text_hash": "a73dd0dcabd76b01",
+  "sections": 43,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Advertising-Regulatory-Council-of-Nigeria-Act-2022.pdf"
  },
  "advisory-council-on-religious-affairs-act-cap-a8": {
   "title": "Advisory Council on Religious Affairs Act",
@@ -106,7 +222,7 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "5d35af07a9b7fd3f",
-  "sections": 2,
+  "sections": 24,
   "origin": "seed"
  },
  "agricultural-research-council-of-nigeria-act-cap-a12": {
@@ -119,6 +235,18 @@
   "sections": 36,
   "origin": "seed"
  },
+ "agriculture-law-of-enugu-state-cap-10": {
+  "title": "Agriculture Law of Enugu State (Cap.10)",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Enugu",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "c5bf04ae338a3e7f",
+  "sections": 9,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192807.pdf"
+ },
  "ahmadu-bello-universitytransitional-provisions-act-cap-a14": {
   "title": "Ahmadu Bello Universitytransitional Provisions Act",
   "cap": "A14",
@@ -126,8 +254,28 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "2e969e3f240c31b9",
-  "sections": 7,
+  "sections": 63,
   "origin": "seed"
+ },
+ "allocation-of-revenue-abolition-of-dichotomy-in-the-application-of-the-principle-of-derivation": {
+  "title": "Allocation of Revenue (Abolition of Dichotomy In the Application of the Principle of Derivation)",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2004,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "9e11586abe3f4d7c",
+  "sections": 2,
+  "origin": "plac_lfn"
+ },
+ "allocation-of-revenue-federation-account-etc-act": {
+  "title": "Allocation of Revenue (Federation Account, Etc.) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1982,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "6d28d22f2dab058b",
+  "sections": 9,
+  "origin": "plac_lfn"
  },
  "allocation-of-revenue-federation-accounts-etc-act-cap-a15": {
   "title": "Allocation of Revenue Federation Accounts etc. Act",
@@ -138,6 +286,18 @@
   "text_hash": "a89e55a7907ce01e",
   "sections": 11,
   "origin": "seed"
+ },
+ "anambra-state-water-corporation-law-chapter-150-of-1976": {
+  "title": "Anambra State Water Corporation Law, Chapter 150 of 1976",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Anambra",
+  "year": 1976,
+  "status": "Status not verified",
+  "text_hash": "4995ab5e83e58fae",
+  "sections": 2,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237127.pdf"
  },
  "anatomy-act-cap-a16": {
   "title": "Anatomy Act",
@@ -158,6 +318,17 @@
   "text_hash": "fe34baa33c1a8a77",
   "sections": 129,
   "origin": "seed"
+ },
+ "anti-torture-act-2017": {
+  "title": "Anti Torture Act 2017",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "In force",
+  "text_hash": "020fe239c8270f68",
+  "sections": 0,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Anti-Torture-Act-2017.pdf"
  },
  "arbitration-and-conciliation-act-cap-a18": {
   "title": "Arbitration and Conciliation Act",
@@ -246,8 +417,31 @@
   "year": 1993,
   "status": "In force (LFN 2004 text)",
   "text_hash": "9f0c3b076de80451",
-  "sections": 45,
+  "sections": 142,
   "origin": "seed"
+ },
+ "avoidance-of-double-taxation-agreement-between-the-federal-republic-of-nigeria-and-the-kingdom-of-spain-domestication-an": {
+  "title": "Avoidance of Double Taxation Agreement Between the Federal Republic of Nigeria and the Kingdom of Spain (Domestication and Enforcement) Act, 2017 →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2017,
+  "status": "Status not verified",
+  "text_hash": "af7f4a210c344537",
+  "sections": 10,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Avoidance-of-double-taxation-agreement-between-the-Federal-Republic-of-Nigeria-dn-the-Kingdom-of-spain-Domestication-and-Enforcement-ACT-2017.pdf"
+ },
+ "avoidance-of-double-taxation-agreement-between-the-federal-republic-of-nigeria-dn-the-kingdom-of-spain-domestication-and": {
+  "title": "Avoidance of Double Taxation Agreement Between the Federal Republic of Nigeria Dn the Kingdom of Spain Domestication and Enforcement Act 2017",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "In force",
+  "text_hash": "af7f4a210c344537",
+  "sections": 10,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Avoidance-of-double-taxation-agreement-between-the-Federal-Republic-of-Nigeria-dn-the-Kingdom-of-spain-Domestication-and-Enforcement-ACT-2017.pdf"
  },
  "bank-employees-etc-declaration-of-assets-act-cap-b1": {
   "title": "Bank Employees etc. Declaration of Assets Act",
@@ -359,6 +553,28 @@
   "sections": 8,
   "origin": "seed"
  },
+ "border-communities-development-agency-establishment-etc-act": {
+  "title": "Border Communities Development Agency (Establishment, Etc.) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2003,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "1c9dd35a6ad67a3b",
+  "sections": 17,
+  "origin": "plac_lfn"
+ },
+ "border-communities-development-agency-establishment-etc-amendment-act-2006": {
+  "title": "Border Communities Development Agency (Establishment, etc.,) Amendment Act, 2006",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2006,
+  "status": "Status not verified",
+  "text_hash": "70018d2f92822992",
+  "sections": 8,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192644.pdf"
+ },
  "borstal-institutions-and-remand-centres-act-cap-b11": {
   "title": "Borstal Institutions and Remand Centres Act",
   "cap": "B11",
@@ -379,6 +595,18 @@
   "sections": 8,
   "origin": "seed"
  },
+ "bud-rot-regulations": {
+  "title": "Bud-Rot Regulations",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "43bbec060c49eb49",
+  "sections": 4,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194008.pdf"
+ },
  "builders-registration-etc-act-cap-b13": {
   "title": "Builders Registration etc. Act",
   "cap": "B13",
@@ -398,6 +626,42 @@
   "text_hash": "48c7dd9b5a7d0225",
   "sections": 4,
   "origin": "seed"
+ },
+ "bush-burning-prohibition-law-chapter-19-no-9-of-1984": {
+  "title": "Bush Burning (Prohibition) Law, chapter 19, no. 9 of 1984",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1984,
+  "status": "Status not verified",
+  "text_hash": "e0da7fc72f8d50f2",
+  "sections": 5,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237083.pdf"
+ },
+ "bush-burning-prohibition-law-of-enugu-state": {
+  "title": "Bush Burning (Prohibition) Law of Enugu State",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Enugu",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "1c695890e19affe2",
+  "sections": 2,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192810.pdf"
+ },
+ "business-facilitation-miscellaneous-provisions-act-no-5-of-2022": {
+  "title": "Business Facilitation (Miscellaneous Provisions) Act, no. 5 of 2022",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2022,
+  "status": "Status not verified",
+  "text_hash": "77e2fef3df51a723",
+  "sections": 66,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig233822.pdf"
  },
  "capital-gains-tax-act-cap-c1": {
   "title": "Capital Gains Tax Act",
@@ -429,6 +693,30 @@
   "sections": 26,
   "origin": "seed"
  },
+ "cattle-taxation-and-control-law": {
+  "title": "Cattle (Taxation and Control) Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "d72a80469ba7b2ed",
+  "sections": 11,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192814.pdf"
+ },
+ "cattle-taxation-and-control-law-chapter-20-of-1955": {
+  "title": "Cattle (Taxation and Control) Law, chapter 20 of 1955",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1955,
+  "status": "Status not verified",
+  "text_hash": "eab15935e4a03619",
+  "sections": 5,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237085.pdf"
+ },
  "central-bank-of-nigeria-decree-no-24-of-1991-1991": {
   "title": "Central Bank of Nigeria Decree No  24 of 1991",
   "cap": null,
@@ -439,6 +727,26 @@
   "sections": 71,
   "origin": "seed"
  },
+ "central-bank-of-nigeria-establishment-act": {
+  "title": "Central Bank of Nigeria (Establishment) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2007,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "3f02a1831ac5a1e5",
+  "sections": 87,
+  "origin": "plac_lfn"
+ },
+ "centre-for-automotive-design-and-development-act": {
+  "title": "Centre For Automotive Design and Development Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1992,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "7f50417bbe6b44c9",
+  "sections": 34,
+  "origin": "plac_lfn"
+ },
  "centre-for-black-and-african-arts-and-civilisation-act-cap-c6": {
   "title": "Centre for Black and African Arts and Civilisation Act",
   "cap": "C6",
@@ -448,6 +756,17 @@
   "text_hash": "9f57b8958cf36adc",
   "sections": 25,
   "origin": "seed"
+ },
+ "charterd-institute-of-local-government-and-public-administration-act-2017": {
+  "title": "Charterd Institute of Local Government and Public Administration Act 2017",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "In force",
+  "text_hash": "9ba562d3b39f5ca6",
+  "sections": 3,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Charterd-Institute-of-Local-Government-and-Public-Administration-Act-2017.pdf"
  },
  "chartered-institute-of-administration-act-cap-c7": {
   "title": "Chartered Institute of Administration Act",
@@ -469,6 +788,29 @@
   "sections": 45,
   "origin": "seed"
  },
+ "chartered-institute-of-certified-secretaries-and-reporters-of-nigeria-est-act-2015": {
+  "title": "Chartered Institute of Certified Secretaries and Reporters of Nigeria Est. Act 2015",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2015,
+  "status": "In force",
+  "text_hash": "0bff5a447b3867d5",
+  "sections": 45,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Chartered-Institute-of-Certified-Secretaries-and-Reporters-of-Nigeria-est.-Act-2015.pdf"
+ },
+ "chartered-institute-of-local-government-and-public-administration-act-2017": {
+  "title": "Chartered Institute of Local Government and Public Administration Act, 2017 →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2017,
+  "status": "Status not verified",
+  "text_hash": "9ba562d3b39f5ca6",
+  "sections": 3,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Charterd-Institute-of-Local-Government-and-Public-Administration-Act-2017.pdf"
+ },
  "chartered-institute-of-professional-printers-of-nigeria-act-2007-2007": {
   "title": "Chartered Institute of Professional Printers of Nigeria Act 2007",
   "cap": null,
@@ -478,6 +820,40 @@
   "text_hash": "d31d39484542675c",
   "sections": 98,
   "origin": "seed"
+ },
+ "chartered-institute-of-project-managers-of-nigeria-establishment-act-2017": {
+  "title": "Chartered Institute of Project Managers of Nigeria Establishment Act 2017",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "In force",
+  "text_hash": "5a9a17507262731d",
+  "sections": 17,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Chartered-Institute-of-Project-Managers-of-Nigeria-Establishment-Act-2017.pdf"
+ },
+ "chartered-institute-of-social-work-practioners-establishment-act-2022": {
+  "title": "Chartered Institute of Social Work Practioners Establishment Act 2022",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2022,
+  "status": "In force",
+  "text_hash": "1221fe017e85f91b",
+  "sections": 21,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Chartered-Institute-of-social-Work-Practioners-Establishment-Act-2022.pdf"
+ },
+ "chartered-institute-of-social-work-practitioners-establishment-act-2022": {
+  "title": "Chartered Institute of Social Work Practitioners Establishment Act, 2022 →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2022,
+  "status": "Status not verified",
+  "text_hash": "1221fe017e85f91b",
+  "sections": 21,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Chartered-Institute-of-social-Work-Practioners-Establishment-Act-2022.pdf"
  },
  "chartered-institute-of-stockbrokers-act-cap-c9": {
   "title": "Chartered Institute of Stockbrokers Act",
@@ -529,6 +905,27 @@
   "sections": 32,
   "origin": "seed"
  },
+ "civil-aviation-act-2022": {
+  "title": "Civil Aviation Act 2022",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2022,
+  "status": "In force",
+  "text_hash": "fc32daac91f89938",
+  "sections": 30,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Civil-Aviation-Act-2022.pdf"
+ },
+ "civil-aviation-fire-and-security-measures-act": {
+  "title": "Civil Aviation (Fire and Security Measures) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": null,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "fb8cdfd0afff83ab",
+  "sections": 23,
+  "origin": "plac_lfn"
+ },
  "civil-aviation-repeal-and-re-enactment-act-2006-cap-c13": {
   "title": "Civil Aviation Repeal and Re Enactment Act 2006",
   "cap": "C13",
@@ -538,6 +935,18 @@
   "text_hash": "78e7441ae4039399",
   "sections": 606,
   "origin": "seed"
+ },
+ "climate-change-act-2021": {
+  "title": "Climate Change Act, 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "b98c1804ff3189d4",
+  "sections": 36,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG208055.pdf"
  },
  "co-operative-development-act-cap-c27": {
   "title": "Co Operative Development Act",
@@ -549,6 +958,18 @@
   "sections": 5,
   "origin": "seed"
  },
+ "co-operative-societies-law": {
+  "title": "Co-operative Societies Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "4596058d747c004b",
+  "sections": 35,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192815.pdf"
+ },
  "coastal-and-inland-shipping-cabotage-act-2003": {
   "title": "Coastal and Inland Shipping Cabotage Act",
   "cap": null,
@@ -558,6 +979,18 @@
   "text_hash": "dd3f3c053b4d95be",
   "sections": 112,
   "origin": "seed"
+ },
+ "cocoa-and-cocoa-products-regulations-2021-s-i-no-60-of-2021": {
+  "title": "Cocoa and Cocoa Products Regulations 2021. S.I. no. 60 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "df3a148649f99d94",
+  "sections": 14,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188377.pdf"
  },
  "code-of-conduct-bureau-and-tribunal-act-cap-c15": {
   "title": "Code of Conduct Bureau and Tribunal Act",
@@ -599,6 +1032,16 @@
   "sections": 38,
   "origin": "seed"
  },
+ "community-health-practitioners-registration-etc-act": {
+  "title": "Community Health Practitioners (Registration, Etc.) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1992,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "79ce591c9d97babd",
+  "sections": 47,
+  "origin": "plac_lfn"
+ },
  "companies-and-allied-matters-act-cap-c20": {
   "title": "Companies and Allied Matters Act",
   "cap": "C20",
@@ -629,6 +1072,17 @@
   "sections": 20,
   "origin": "seed"
  },
+ "compulsory-treatment-and-care-for-victims-of-gunshots-act-2017": {
+  "title": "Compulsory Treatment and Care For Victims of Gunshots Act 2017",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "In force",
+  "text_hash": "b2b7a4e3b0433ef5",
+  "sections": 12,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Compulsory-Treatment-and-Care-for-Victims-of-Gunshots-Act-2017.pdf"
+ },
  "computer-professionals-registration-council-of-nigeria-act-cap-c22": {
   "title": "Computer Professionals Registration Council of Nigeria Act",
   "cap": "C22",
@@ -638,6 +1092,63 @@
   "text_hash": "2728be710f6bf2e0",
   "sections": 46,
   "origin": "seed"
+ },
+ "constitution-of-the-federal-republic-of-nigeria-1999": {
+  "title": "Constitution of the Federal Republic of Nigeria 1999 (as altered to 2023)",
+  "cap": null,
+  "collection": "Constitution",
+  "jurisdiction": "Federal",
+  "year": 1999,
+  "status": "In force",
+  "text_hash": "21326677610e7063",
+  "sections": 482,
+  "origin": "extra",
+  "source_url": "https://placng.org/i/wp-content/uploads/2023/11/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Updated.pdf"
+ },
+ "constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-37-act-2023": {
+  "title": "Constitution of the Federal Republic of Nigeria, 1999 (Fifth Alteration) (No. 37) Act, 2023 →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1999,
+  "status": "Status not verified",
+  "text_hash": "032732bc7c79d4be",
+  "sections": 3,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-34-Act-2023.pdf"
+ },
+ "constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-act-2023": {
+  "title": "Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 1999,
+  "status": "In force",
+  "text_hash": "431aa2bce74f28ea",
+  "sections": 4,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2023/06/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-37-Act-2023-.pdf"
+ },
+ "constitutive-act-of-the-african-union": {
+  "title": "Constitutive Act of the African Union",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "8ac94f89741f94ff",
+  "sections": 53,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/mul-210942.pdf"
+ },
+ "consular-conventions-act": {
+  "title": "Consular Conventions Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1950,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "07388bfdeb7e4bd0",
+  "sections": 16,
+  "origin": "plac_lfn"
  },
  "consumer-protection-council-act-cap-c25": {
   "title": "Consumer Protection Council Act",
@@ -659,12 +1170,35 @@
   "sections": 2,
   "origin": "seed"
  },
+ "control-of-trade-cattle-regulations": {
+  "title": "Control of Trade Cattle Regulations",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "505fff7063671f0a",
+  "sections": 13,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194010.pdf"
+ },
+ "copyright-act-2022": {
+  "title": "Copyright Act 2022",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2022,
+  "status": "In force",
+  "text_hash": "1aec21965de3ca7c",
+  "sections": 78,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2023/04/Copyright-Act-2022.pdf"
+ },
  "copyright-act-cap-c28": {
   "title": "Copyright Act",
   "cap": "C28",
   "collection": "LFN 2004",
   "year": null,
-  "status": "In force (LFN 2004 text)",
+  "status": "superseded by Copyright Act 2022",
   "text_hash": "7a7911ad19670586",
   "sections": 75,
   "origin": "seed"
@@ -759,6 +1293,29 @@
   "sections": 32,
   "origin": "seed"
  },
+ "court-of-appeal-amendment-act-2013": {
+  "title": "Court of Appeal Amendment Act 2013",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2013,
+  "status": "Amending Act",
+  "text_hash": "02745dbe1c6aae19",
+  "sections": 3,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Court-of-Appeal-Amendment-Act-2013.pdf"
+ },
+ "covid-19-regulations-2020": {
+  "title": "Covid-19 Regulations, 2020",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2020,
+  "status": "Status not verified",
+  "text_hash": "9dd28d99ddd9a171",
+  "sections": 7,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194512.pdf"
+ },
  "creation-of-states-and-boundary-adjustment-procedure-act-cap-c37": {
   "title": "Creation of States and Boundary Adjustment Procedure Act",
   "cap": "C37",
@@ -768,6 +1325,17 @@
   "text_hash": "a767ed38efe5592c",
   "sections": 12,
   "origin": "seed"
+ },
+ "credit-reporting-act-2017": {
+  "title": "Credit Reporting Act 2017",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "In force",
+  "text_hash": "5bf1944e02f2e11c",
+  "sections": 9,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Credit-Reporting-Act-2017.pdf"
  },
  "criminal-code-act-cap-c38": {
   "title": "Criminal Code Act",
@@ -809,6 +1377,16 @@
   "sections": 14,
   "origin": "seed"
  },
+ "currency-conversion-freezing-orders-act-laws": {
+  "title": "Currency Conversion (Freezing Orders) Act Laws",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1971,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "66130e871c6361e7",
+  "sections": 14,
+  "origin": "plac_lfn"
+ },
  "currency-offences-act-cap-c44": {
   "title": "Currency Offences Act",
   "cap": "C44",
@@ -829,6 +1407,17 @@
   "sections": 11,
   "origin": "seed"
  },
+ "customary-court-of-appeal-of-the-fct-abuja-jurisdiction-on-chieftaincy-matters-act-2011": {
+  "title": "Customary Court of Appeal of the Fct Abuja Jurisdiction On Chieftaincy Matters Act 2011",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2011,
+  "status": "In force",
+  "text_hash": "1462a3cd0dbf7127",
+  "sections": 3,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/customary-court-of-appeal-of-the-FCT-Abuja-jurisdiction-on-Chieftaincy-matters-Act-2011.pdf"
+ },
  "customs-and-excise-management-act-cap-c45": {
   "title": "Customs and Excise Management Act",
   "cap": "C45",
@@ -838,6 +1427,16 @@
   "text_hash": "445aa162f72c4eaf",
   "sections": 431,
   "origin": "seed"
+ },
+ "customs-and-excise-management-disposal-of-goods-act": {
+  "title": "Customs and Excise Management (Disposal of Goods) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1970,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "a1ee6c0838edbe7a",
+  "sections": 7,
+  "origin": "plac_lfn"
  },
  "customs-and-excise-special-penal-and-other-provisions-act-cap-c47": {
   "title": "Customs and Excise Special Penal and Other Provisions Act",
@@ -849,6 +1448,16 @@
   "sections": 5,
   "origin": "seed"
  },
+ "customs-duties-dumped-and-subsidized-goods-act": {
+  "title": "Customs Duties (Dumped and Subsidized Goods) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1958,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "fee008af6c42a9d8",
+  "sections": 11,
+  "origin": "plac_lfn"
+ },
  "customs-excise-tariff-etc-consolidation-act-cap-c49": {
   "title": "Customs Excise Tariff etc. Consolidation Act",
   "cap": "C49",
@@ -859,6 +1468,40 @@
   "sections": 253,
   "origin": "seed"
  },
+ "cyber-crime-prohibition-prevention-etc-act-2015": {
+  "title": "Cyber Crime (Prohibition,Prevention,etc) Act, 2015 →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2015,
+  "status": "Status not verified",
+  "text_hash": "0e20edd76f727367",
+  "sections": 61,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/CyberCrime_ProhibitionPreventionetc_Act_2015.pdf"
+ },
+ "cyber-crime-prohibition-preventionetc-act-2015": {
+  "title": "Cyber Crime Prohibition Preventionetc Act 2015",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2015,
+  "status": "In force",
+  "text_hash": "0e20edd76f727367",
+  "sections": 61,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/CyberCrime_ProhibitionPreventionetc_Act_2015.pdf"
+ },
+ "cybercrimes-prohibition-prevention-etc-amendment-act-2024": {
+  "title": "Cybercrimes Prohibition Prevention Etc Amendment Act 2024",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2024,
+  "status": "Amending Act",
+  "text_hash": "75fa1de65defdec9",
+  "sections": 11,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2024/05/Cybercrimes-Prohibition-Prevention-etc-Amendment-Act-2024.pdf"
+ },
  "dangerous-drugs-act-cap-d1": {
   "title": "Dangerous Drugs Act",
   "cap": "D1",
@@ -868,6 +1511,17 @@
   "text_hash": "d00bc7a0812da4bf",
   "sections": 31,
   "origin": "seed"
+ },
+ "debt-management-bureau-est-etc-act-2011": {
+  "title": "Debt Management Bureau Est.Etc Act 2011",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2011,
+  "status": "In force",
+  "text_hash": "91f2b77df733fcec",
+  "sections": 35,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Debt-Management-Bureau-est.etc-Act-2011.pdf"
  },
  "debt-management-office-establishment-etc-act-2003-2003": {
   "title": "Debt Management Office Establishment etc. Act 2003",
@@ -896,7 +1550,7 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "e45080a3b9065459",
-  "sections": 5,
+  "sections": 18,
   "origin": "seed"
  },
  "defence-industries-corporation-of-nigeria-act-cap-d4": {
@@ -928,6 +1582,17 @@
   "text_hash": "6f446f90925c2a04",
   "sections": 38,
   "origin": "seed"
+ },
+ "defence-space-administration-establishment-act-2016": {
+  "title": "Defence Space Administration Establishment Act 2016",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2016,
+  "status": "In force",
+  "text_hash": "2913c0ca25e2a3b1",
+  "sections": 16,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Defence-Space-Administration-Establishment-Act-2016.pdf"
  },
  "dental-technologists-registration-etc-act-cap-d6": {
   "title": "Dental Technologists Registration etc. Act",
@@ -979,6 +1644,30 @@
   "sections": 14,
   "origin": "seed"
  },
+ "disease-of-animals-law": {
+  "title": "Disease of Animals Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "fbd6946ab3f84f4e",
+  "sections": 19,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192816.pdf"
+ },
+ "disease-of-animals-regulations": {
+  "title": "Disease of Animals Regulations",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "2c57fccc0b16dc78",
+  "sections": 13,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194007.pdf"
+ },
  "dishonoured-cheques-offences-act-cap-d11": {
   "title": "Dishonoured Cheques Offences Act",
   "cap": "D11",
@@ -988,6 +1677,54 @@
   "text_hash": "d51e8f0760416154",
   "sections": 4,
   "origin": "seed"
+ },
+ "dogs-law": {
+  "title": "Dogs Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "6227de6f3ce1d146",
+  "sections": 15,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192817.pdf"
+ },
+ "drug-and-related-product-labelling-regulations-2021-s-i-no-65-of-2021": {
+  "title": "Drug and Related Product Labelling Regulations 2021. S.I. no. 65 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "3fbaa52f3b0a601f",
+  "sections": 18,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188314.pdf"
+ },
+ "drug-and-related-products-advertisement-regulations-2021-s-i-no-63-of-2021": {
+  "title": "Drug and Related Products Advertisement Regulations, 2021. S.I. no. 63 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "bd7f181776a793ad",
+  "sections": 46,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188316.pdf"
+ },
+ "drugs-and-related-products-registration-regulations-2021-s-i-no-64-of-2021": {
+  "title": "Drugs and Related Products (Registration) Regulations, 2021. S.I. no. 64 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "9d7d836b7c91f768",
+  "sections": 19,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188313.pdf"
  },
  "education-national-minimum-standards-and-establishment-of-institutions-act-cap-e2": {
   "title": "Education National Minimum Standards and Establishment of Institutions Act",
@@ -1009,22 +1746,228 @@
   "sections": 43,
   "origin": "seed"
  },
+ "educational-correspondence-colleges-accreditation-act": {
+  "title": "Educational Correspondence Colleges Accreditation Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1987,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "f65e92ed4d062b74",
+  "sections": 16,
+  "origin": "plac_lfn"
+ },
+ "ekiti-state-development-and-investment-promotion-agency-ekdipa-law-no-8-of-2019": {
+  "title": "Ekiti State Development and Investment Promotion Agency (EKDIPA) Law, no. 8 of 2019",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Ekiti",
+  "year": 2019,
+  "status": "Status not verified",
+  "text_hash": "4c50fd5012f8a5b6",
+  "sections": 34,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG210929.pdf"
+ },
+ "ekiti-state-forestry-law-no-1-of-2016": {
+  "title": "Ekiti State Forestry Law, no. 1 of 2016",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Ekiti",
+  "year": 2016,
+  "status": "Status not verified",
+  "text_hash": "0005a3ef4872e94e",
+  "sections": 166,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG210864.pdf"
+ },
+ "ekiti-state-freedom-of-information-law-no-4-of-2013": {
+  "title": "Ekiti State Freedom of Information Law, no. 4 of 2013",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Ekiti",
+  "year": 2013,
+  "status": "Status not verified",
+  "text_hash": "1e2690cbb66a1502",
+  "sections": 33,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG210961.pdf"
+ },
+ "ekiti-state-mineral-resources-development-agency-law-no-4-of-2015": {
+  "title": "Ekiti State Mineral Resources Development Agency Law, no. 4 of 2015",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Ekiti",
+  "year": 2015,
+  "status": "Status not verified",
+  "text_hash": "8a5077d4910dad71",
+  "sections": 32,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG210909.pdf"
+ },
+ "ekiti-state-public-procurement-reenactment-law-no-4-of-2020": {
+  "title": "Ekiti State Public Procurement (Reenactment) Law, no. 4 of 2020",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Ekiti",
+  "year": 2020,
+  "status": "Status not verified",
+  "text_hash": "7ec3987fc60cf7a1",
+  "sections": 61,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG210876.pdf"
+ },
+ "ekiti-state-urban-and-regional-planning-and-development-amendment-law-no-2-of-2013": {
+  "title": "Ekiti State Urban and Regional Planning and Development (Amendment) Law, no. 2 of 2013",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Ekiti",
+  "year": 2013,
+  "status": "Status not verified",
+  "text_hash": "60e1f19e34a556d6",
+  "sections": 5,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG210951.pdf"
+ },
+ "ekiti-state-urban-and-regional-planning-and-development-law-no-16-of-2011": {
+  "title": "Ekiti State Urban and Regional Planning and Development Law, no. 16 of 2011",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Ekiti",
+  "year": 2011,
+  "status": "Status not verified",
+  "text_hash": "c1325cf5ccf69193",
+  "sections": 90,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG210937.pdf"
+ },
+ "ekiti-state-water-supply-and-sanitation-law-no-8-of-2013": {
+  "title": "Ekiti State Water Supply and Sanitation Law, no. 8 of 2013",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Ekiti",
+  "year": 2013,
+  "status": "Status not verified",
+  "text_hash": "a8126073189deaf1",
+  "sections": 108,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG210963.pdf"
+ },
+ "electoral-act-2010": {
+  "title": "Electoral Act 2010",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2010,
+  "status": "superseded by Electoral Act 2026",
+  "text_hash": "95e67be3794fee13",
+  "sections": 172,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2020/02/Electoral-Act-2010.pdf"
+ },
+ "electoral-act-2010-updated": {
+  "title": "Electoral Act 2010 (Updated) →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2010,
+  "status": "Status not verified",
+  "text_hash": "95e67be3794fee13",
+  "sections": 172,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2020/02/Electoral-Act-2010.pdf"
+ },
+ "electoral-act-2022": {
+  "title": "Electoral Act 2022",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2022,
+  "status": "superseded by Electoral Act 2026",
+  "text_hash": "26928c6f36fa1b32",
+  "sections": 80,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2022/02/Electoral-Act-2022.pdf"
+ },
+ "electoral-act-2026": {
+  "title": "Electoral Act 2026",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2026,
+  "status": "In force",
+  "text_hash": "b69241793022fbf3",
+  "sections": 132,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2026/11/Official-Gazette-Electoral-Act-2026.pdf"
+ },
  "electoral-act-cap-e6": {
   "title": "Electoral Act",
   "cap": "E6",
   "collection": "LFN 2004",
   "year": null,
-  "status": "In force (LFN 2004 text)",
+  "status": "superseded by Electoral Act 2026",
   "text_hash": "e9e4e1ee45ae7b4d",
   "sections": 211,
   "origin": "seed"
+ },
+ "electoral-amendment-act-2010": {
+  "title": "Electoral Amendment Act 2010",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2010,
+  "status": "Amending Act",
+  "text_hash": "eed7d64ed9c7737a",
+  "sections": 22,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Electoral-Amendment-Act-2010.pdf"
+ },
+ "electoral-amendment-act-2015": {
+  "title": "Electoral Amendment Act 2015",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2015,
+  "status": "Amending Act",
+  "text_hash": "7c7f5173d137dcd6",
+  "sections": 10,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Electoral-Amendment-Act-2015.pdf"
+ },
+ "electoral-amendment-act-no-2011": {
+  "title": "Electoral Amendment Act No. 2011",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2011,
+  "status": "Amending Act",
+  "text_hash": "5e75ef6c252c8c1d",
+  "sections": 1,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Electoral-Amendment-Act-No.2-2011.pdf"
+ },
+ "electricity-act-2023": {
+  "title": "Electricity Act 2023",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2023,
+  "status": "In force",
+  "text_hash": "bb5d3304b454b33e",
+  "sections": 193,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2023/06/Electricity-Act-2023.pdf"
+ },
+ "employees-compensation-act-2010": {
+  "title": "Employees Compensation Act 2010",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2010,
+  "status": "In force",
+  "text_hash": "7fd4663589c4dd66",
+  "sections": 70,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Employees-Compensation-Act-2010.pdf"
  },
  "employees-compensation-act-2010-2010": {
   "title": "Employees Compensation Act 2010",
   "cap": null,
   "collection": "Annual volume 2010",
   "year": 2010,
-  "status": "In force (LFN 2004 text)",
+  "status": "superseded by Employees Compensation Act 2010",
   "text_hash": "418ad5ca472a45eb",
   "sections": 78,
   "origin": "seed"
@@ -1059,6 +2002,16 @@
   "sections": 5,
   "origin": "seed"
  },
+ "energy-commission-of-nigeria-act": {
+  "title": "Energy Commission of Nigeria Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1979,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "e4cae43f61eba4f6",
+  "sections": 10,
+  "origin": "plac_lfn"
+ },
  "engineers-registration-etc-act-cap-e11": {
   "title": "Engineers Registration etc. Act",
   "cap": "E11",
@@ -1066,8 +2019,92 @@
   "year": 1970,
   "status": "In force (LFN 2004 text)",
   "text_hash": "ea46596b49e73dc9",
-  "sections": 45,
+  "sections": 68,
   "origin": "seed"
+ },
+ "enugu-state-agricultural-development-project-law": {
+  "title": "Enugu State Agricultural Development Project Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Enugu",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "916c8d374518d1c1",
+  "sections": 34,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192818.pdf"
+ },
+ "enugu-state-agricultural-loans-scheme-law": {
+  "title": "Enugu State Agricultural Loans Scheme Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Enugu",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "dad89bd384c9fb4a",
+  "sections": 20,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192819.pdf"
+ },
+ "enugu-state-grains-production-agency-law": {
+  "title": "Enugu State Grains Production Agency Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Enugu",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "841cc13d217253e8",
+  "sections": 22,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192859.pdf"
+ },
+ "enugu-state-oil-palm-development-agency-law": {
+  "title": "Enugu State Oil Palm Development Agency Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Enugu",
+  "year": 1991,
+  "status": "Status not verified",
+  "text_hash": "3010abf1bbec9085",
+  "sections": 24,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192860.pdf"
+ },
+ "enugu-state-rural-development-authority-law": {
+  "title": "Enugu State Rural Development Authority Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Enugu",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "5beb3eb156b46473",
+  "sections": 26,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192893.pdf"
+ },
+ "enugu-state-rural-water-supply-and-sanitation-agency-law": {
+  "title": "Enugu State Rural Water Supply and Sanitation Agency Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Enugu",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "c28cff03dbedaa9a",
+  "sections": 21,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192919.pdf"
+ },
+ "enugu-state-water-corporation-law": {
+  "title": "Enugu State Water Corporation Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Enugu",
+  "year": 1991,
+  "status": "Status not verified",
+  "text_hash": "9d9a77ea4d7b8831",
+  "sections": 34,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192922.pdf"
  },
  "environmental-impact-assessment-act-cap-e12": {
   "title": "Environmental Impact Assessment Act",
@@ -1079,6 +2116,30 @@
   "sections": 84,
   "origin": "seed"
  },
+ "environmental-impact-assessment-procedures-and-charges-regulations-statutory-instrument-no-109-of-2021": {
+  "title": "Environmental Impact Assessment Procedures and Charges Regulations, Statutory Instrument no. 109 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "a26e90e9296c7d08",
+  "sections": 24,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig225817.pdf"
+ },
+ "environmental-protection-agency-law-chapter-51-of-1991": {
+  "title": "Environmental Protection Agency Law, Chapter 51 of 1991",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1991,
+  "status": "Status not verified",
+  "text_hash": "23d64194ca2a6474",
+  "sections": 10,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig236995.pdf"
+ },
  "estate-surveyors-and-valuers-registration-etc-act-cap-e13": {
   "title": "Estate Surveyors and Valuers Registration etc. Act",
   "cap": "E13",
@@ -1088,6 +2149,17 @@
   "text_hash": "e83e94c603c6ffcb",
   "sections": 45,
   "origin": "seed"
+ },
+ "evidence-act-2011": {
+  "title": "Evidence Act 2011",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2011,
+  "status": "In force",
+  "text_hash": "096100e49fe8d62a",
+  "sections": 204,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Evidence-Act-2011.pdf"
  },
  "examination-malpractices-act-cap-e15": {
   "title": "Examination Malpractices Act",
@@ -1109,6 +2181,16 @@
   "sections": 45,
   "origin": "seed"
  },
+ "exclusive-economic-zone-act": {
+  "title": "Exclusive Economic Zone Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1978,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "a01f26f47987b9d0",
+  "sections": 7,
+  "origin": "plac_lfn"
+ },
  "exclusive-economic-zones-act-cap-e17": {
   "title": "Exclusive Economic Zones Act",
   "cap": "E17",
@@ -1118,6 +2200,18 @@
   "text_hash": "326ebfc7833bb750",
   "sections": 7,
   "origin": "seed"
+ },
+ "executive-order-no-20-of-2024-for-the-establishment-adoption-and-implementation-of-framework-for-responsible-and-inclusi": {
+  "title": "Executive Order no. 20 of 2024 for the establishment, adoption and implementation of framework for responsible and inclusive land-intensive agriculture (FRILIA)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2024,
+  "status": "Status not verified",
+  "text_hash": "a321b596e266de81",
+  "sections": 5,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237159.pdf"
  },
  "explosives-act-cap-e18": {
   "title": "Explosives Act",
@@ -1169,6 +2263,16 @@
   "sections": 11,
   "origin": "seed"
  },
+ "external-loans-rehabilitation-reconstruction-and-development-act": {
+  "title": "External Loans (Rehabilitation, Reconstruction and Development) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1969,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "f01d30ced5636328",
+  "sections": 2,
+  "origin": "plac_lfn"
+ },
  "external-trade-letters-of-creditcontrol-act-cap-e24": {
   "title": "External Trade Letters of Creditcontrol Act",
   "cap": "E24",
@@ -1188,6 +2292,16 @@
   "text_hash": "c76a032dc7765a91",
   "sections": 27,
   "origin": "seed"
+ },
+ "extradition-treaty-between-the-government-of-the-federal-rebublic-of-nigeria-and-the-government-of-the-rebuplic-of-south": {
+  "title": "Extradition Treaty Between the Government of the Federal Rebublic of Nigeria and the Government of the Rebuplic of South Africa (Ratification and Enforcement) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": null,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "30b6e077cd59f5da",
+  "sections": 10,
+  "origin": "plac_lfn"
  },
  "factories-act-cap-f1": {
   "title": "Factories Act",
@@ -1229,6 +2343,40 @@
   "sections": 28,
   "origin": "seed"
  },
+ "family-support-trust-fund-act-laws": {
+  "title": "Family Support Trust Fund Act Laws",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1995,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "29fd89a794d0f680",
+  "sections": 26,
+  "origin": "plac_lfn"
+ },
+ "fats-and-oils-regulations-2019": {
+  "title": "Fats and Oils Regulations 2019",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2019,
+  "status": "Status not verified",
+  "text_hash": "6c70e4fa060d4938",
+  "sections": 59,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188376.pdf"
+ },
+ "fct-2017-statutory-appropriation-act": {
+  "title": "FCT 2017 Statutory Appropriation Act →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2017,
+  "status": "Status not verified",
+  "text_hash": "65f97b0f29551f43",
+  "sections": 4,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/FCT-2018-statutory-appropriation-act.pdf"
+ },
  "federal-airports-authority-of-nigeria-act-cap-f5": {
   "title": "Federal Airports Authority of Nigeria Act",
   "cap": "F5",
@@ -1269,6 +2417,17 @@
   "sections": 73,
   "origin": "seed"
  },
+ "federal-capital-territory-water-board-establishment-act-2017": {
+  "title": "Federal Capital Territory Water Board Establishment Act 2017",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "In force",
+  "text_hash": "9b723dc08546dd5c",
+  "sections": 0,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Federal-Capital-Territory-Water-Board-Establishment-Act-2017.pdf"
+ },
  "federal-character-commission-establishment-etc-act-cap-f7": {
   "title": "Federal Character Commission Establishment etc. Act",
   "cap": "F7",
@@ -1299,6 +2458,17 @@
   "sections": 4,
   "origin": "seed"
  },
+ "federal-competition-and-consumer-protection-act-2018": {
+  "title": "Federal Competition and Consumer Protection Act 2018",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2018,
+  "status": "In force",
+  "text_hash": "a447a5b06f756456",
+  "sections": 112,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Federal-Competition-and-Consumer-Protection-Act-2018.pdf"
+ },
  "federal-government-staff-housing-board-act-cap-f11": {
   "title": "Federal Government Staff Housing Board Act",
   "cap": "F11",
@@ -1306,7 +2476,7 @@
   "year": 1972,
   "status": "In force (LFN 2004 text)",
   "text_hash": "3d3a7f7825dae3cf",
-  "sections": 13,
+  "sections": 71,
   "origin": "seed"
  },
  "federal-high-court-act-cap-f12": {
@@ -1389,6 +2559,16 @@
   "sections": 385,
   "origin": "seed"
  },
+ "federal-roads-maintenance-agency-establishment-etc-act": {
+  "title": "Federal Roads Maintenance Agency (Establishment, Etc) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2002,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "995a88c1e3ee7474",
+  "sections": 29,
+  "origin": "plac_lfn"
+ },
  "federal-savings-bank-act-cap-f20": {
   "title": "Federal Savings Bank Act",
   "cap": "F20",
@@ -1449,6 +2629,17 @@
   "sections": 11,
   "origin": "seed"
  },
+ "finance-act-2019": {
+  "title": "Finance Act 2019",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2019,
+  "status": "In force",
+  "text_hash": "fca24261c0f7e001",
+  "sections": 22,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2020/02/Finance-Act-2019.pdf"
+ },
  "finance-control-and-management-act-cap-f26": {
   "title": "Finance Control and Management Act",
   "cap": "F26",
@@ -1468,6 +2659,16 @@
   "text_hash": "1b144b5bb29c7a09",
   "sections": 76,
   "origin": "seed"
+ },
+ "financial-year-act": {
+  "title": "Financial Year Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": null,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "a24fff96f6e85863",
+  "sections": 2,
+  "origin": "plac_lfn"
  },
  "fire-service-act-cap-f29": {
   "title": "Fire Service Act",
@@ -1519,6 +2720,16 @@
   "sections": 9,
   "origin": "seed"
  },
+ "flags-and-coats-of-arms-act": {
+  "title": "Flags and Coats of Arms Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": null,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "01216c8dc502dc94",
+  "sections": 4,
+  "origin": "plac_lfn"
+ },
  "flags-of-nigerian-ships-act-cap-f31": {
   "title": "Flags of Nigerian Ships Act",
   "cap": "F31",
@@ -1528,6 +2739,18 @@
   "text_hash": "4256d7aae5dc950f",
   "sections": 6,
   "origin": "seed"
+ },
+ "food-additives-regulations-2021-s-i-no-66-of-2021": {
+  "title": "Food Additives Regulations 2021. S.I. no. 66 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "9323efbfe4248c57",
+  "sections": 10,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188326.pdf"
  },
  "food-and-drugs-act-flags-of-nigerian-ships-act-cap-f32": {
   "title": "Food and Drugs Act Flags of Nigerian Ships Act",
@@ -1549,6 +2772,54 @@
   "sections": 14,
   "origin": "seed"
  },
+ "food-fortification-regulations-2021-s-i-no-67-of-2021": {
+  "title": "Food Fortification Regulations 2021. S.I. no. 67 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "8186231a38b3c157",
+  "sections": 25,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188325.pdf"
+ },
+ "food-grade-table-or-cooking-salt-regulations-2021-s-i-no-68-of-2021": {
+  "title": "Food Grade (Table or Cooking) Salt Regulations, 2021. S.I. no. 68 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "4c3c66db7e64f45e",
+  "sections": 14,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188324.pdf"
+ },
+ "food-irradiation-regulations-2021-s-i-no-69-of-2021": {
+  "title": "Food Irradiation Regulations 2021. S.I. no. 69 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "f740ad0d7cbffc40",
+  "sections": 11,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188327.pdf"
+ },
+ "food-products-advertisement-regulations-2021-s-i-no-70-of-2021": {
+  "title": "Food Products Advertisement Regulations 2021. S.I. no. 70 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "b47ccc2d277537d6",
+  "sections": 19,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188323.pdf"
+ },
  "foreign-exchange-monitoring-and-miscellaneous-provisions-act-cap-f34": {
   "title": "Foreign Exchange Monitoring and Miscellaneous Provisions Act",
   "cap": "F34",
@@ -1569,6 +2840,99 @@
   "sections": 13,
   "origin": "seed"
  },
+ "foreign-judgments-reciprocal-enforcement-act": {
+  "title": "Foreign Judgments (Reciprocal Enforcement) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": null,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "23a05b794a57f7cb",
+  "sections": 3,
+  "origin": "plac_lfn"
+ },
+ "forest-law": {
+  "title": "Forest Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "8ff8d1210265e2ae",
+  "sections": 27,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig192923.pdf"
+ },
+ "forest-law-chapter-49-e-r-n-no-41-of-1955": {
+  "title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1955,
+  "status": "Status not verified",
+  "text_hash": "a5c7eb43c69fcd84",
+  "sections": 3,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237099.pdf"
+ },
+ "forest-regulations": {
+  "title": "Forest Regulations",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "d573c3db7917fa12",
+  "sections": 39,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194011.pdf"
+ },
+ "forestry-law-1998": {
+  "title": "Forestry Law, 1998",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1998,
+  "status": "Status not verified",
+  "text_hash": "646b057dc2303601",
+  "sections": 60,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig203191.pdf"
+ },
+ "freedom-of-information-act-2011": {
+  "title": "Freedom of Information Act 2011",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2011,
+  "status": "In force",
+  "text_hash": "be5d096c4a5b2cb8",
+  "sections": 16,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/FreedomOfInformationAct2011.pdf"
+ },
+ "fruit-juice-and-nectar-regulation-2021-s-i-no-71-of-2021": {
+  "title": "Fruit Juice and Nectar Regulation, 2021. S.I. no. 71 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "77017a75e7b90d65",
+  "sections": 31,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188322.pdf"
+ },
+ "fund-for-rural-development-law": {
+  "title": "Fund for Rural Development Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "fa3e2bbbb7daf0f7",
+  "sections": 57,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig193354.pdf"
+ },
  "gaming-machines-prohibition-act-cap-g1": {
   "title": "Gaming Machines Prohibition Act",
   "cap": "G1",
@@ -1578,6 +2942,42 @@
   "text_hash": "2db253beb56aed5c",
   "sections": 4,
   "origin": "seed"
+ },
+ "gas-distribution-system-regulations-statutory-instrument-no-9-of-2023": {
+  "title": "Gas Distribution System Regulations, Statutory Instrument no. 9 of 2023",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "c74bb1ad9b1a4cac",
+  "sections": 31,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig218873.pdf"
+ },
+ "gas-pricing-and-domestic-demand-regulations-statutory-instrument-no-7-of-2023": {
+  "title": "Gas Pricing and Domestic Demand Regulations, Statutory Instrument no. 7 of 2023",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "96c500285db6249e",
+  "sections": 20,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig219162.pdf"
+ },
+ "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023": {
+  "title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "5d783b549d3c7d82",
+  "sections": 90,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig218889.pdf"
  },
  "general-loan-and-stock-act-cap-g2": {
   "title": "General Loan and Stock Act",
@@ -1599,6 +2999,30 @@
   "sections": 23,
   "origin": "seed"
  },
+ "good-distribution-practice-for-pharmaceutical-products-regulations-2021-s-i-no-72-of-2021": {
+  "title": "Good Distribution Practice for Pharmaceutical Products Regulations, 2021 - S.I. no. 72 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "c802f1544eb1f76d",
+  "sections": 12,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig214117.pdf"
+ },
+ "good-manufacturing-practice-for-medicinal-products-regulations-2021-s-i-no-73-of-2021": {
+  "title": "Good Manufacturing Practice for Medicinal Products Regulations, 2021 - S.I. no. 73 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "00458a24f1984452",
+  "sections": 15,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig214118.pdf"
+ },
  "government-promissory-notes-act-cap-g4": {
   "title": "Government Promissory Notes Act",
   "cap": "G4",
@@ -1618,6 +3042,54 @@
   "text_hash": "1958ea706e96c21e",
   "sections": 51,
   "origin": "seed"
+ },
+ "herbal-medicine-and-related-products-labelling-regulations-2021-s-i-no-76-of-2021": {
+  "title": "Herbal Medicine and Related Products Labelling Regulations 2021. S.I. no. 76 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "4454f87636fba051",
+  "sections": 14,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188379.pdf"
+ },
+ "herbal-medicine-and-related-products-registration-regulations-2021-s-i-no-77-of-2021": {
+  "title": "Herbal Medicine and related products (Registration) Regulations 2021. S.I. no. 77 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "2432ec0863754bdc",
+  "sections": 10,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188378.pdf"
+ },
+ "herbal-medicines-and-related-products-advertisement-regulations-2021-s-i-no-75-of-2021": {
+  "title": "Herbal Medicines and Related Products (Advertisement) Regulations 2021. S.I. no. 75 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "c0d7cc98e32953fa",
+  "sections": 28,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188380.pdf"
+ },
+ "hides-and-skins-regulations": {
+  "title": "Hides and Skins Regulations",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "5c3ea4e8400ad4fe",
+  "sections": 15,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194012.pdf"
  },
  "hire-purchase-act-cap-h4": {
   "title": "Hire Purchase Act",
@@ -1649,15 +3121,48 @@
   "sections": 29,
   "origin": "seed"
  },
+ "immigration-act-2015": {
+  "title": "Immigration Act 2015",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2015,
+  "status": "In force",
+  "text_hash": "ce6570189879f11f",
+  "sections": 69,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/ImmigrationAct2015.pdf"
+ },
  "immigration-act-cap-i1": {
   "title": "Immigration Act",
   "cap": "I1",
   "collection": "LFN 2004",
   "year": 2015,
-  "status": "In force (LFN 2004 text)",
+  "status": "superseded by Immigration Act 2015",
   "text_hash": "a8d0378870ac4ed8",
   "sections": 258,
   "origin": "seed"
+ },
+ "immigration-and-prisons-services-board-act": {
+  "title": "Immigration and Prisons Services Board Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": null,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "bb44336841fe97db",
+  "sections": 6,
+  "origin": "plac_lfn"
+ },
+ "immigtation-act-2015": {
+  "title": "Immigtation Act 2015 →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2015,
+  "status": "Status not verified",
+  "text_hash": "ce6570189879f11f",
+  "sections": 69,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/ImmigrationAct2015.pdf"
  },
  "import-prohibition-act-cap-i3": {
   "title": "Import Prohibition Act",
@@ -1729,6 +3234,28 @@
   "sections": 17,
   "origin": "seed"
  },
+ "inland-fisheries-law-chapter-103-of-1999": {
+  "title": "Inland Fisheries Law, Chapter 103 of 1999",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1999,
+  "status": "Status not verified",
+  "text_hash": "beaca2babb805fae",
+  "sections": 4,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig236773.pdf"
+ },
+ "institute-for-peace-and-conflict-resolution-establishment-act": {
+  "title": "Institute For Peace and Conflict Resolution (Establishment) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2007,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "b6dd44cc12412f3a",
+  "sections": 46,
+  "origin": "plac_lfn"
+ },
  "institute-of-chartered-accountants-act-cap-i11": {
   "title": "Institute of Chartered Accountants Act",
   "cap": "I11",
@@ -1738,6 +3265,16 @@
   "text_hash": "7a0803e76ce5c1d5",
   "sections": 43,
   "origin": "seed"
+ },
+ "institute-of-chartered-accountants-of-nigeria-act": {
+  "title": "Institute of Chartered Accountants of Nigeria Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1965,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "4c5b169bf24cb389",
+  "sections": 28,
+  "origin": "plac_lfn"
  },
  "institute-of-chartered-chemists-of-nigeria-act-cap-i12": {
   "title": "Institute of Chartered Chemists of Nigeria Act",
@@ -1768,6 +3305,16 @@
   "text_hash": "f117d54baad5a7d6",
   "sections": 46,
   "origin": "seed"
+ },
+ "institute-of-personnel-management-of-nigeria-act": {
+  "title": "Institute of Personnel Management of Nigeria Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1992,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "1661e4be5d0aec31",
+  "sections": 29,
+  "origin": "plac_lfn"
  },
  "institute-of-public-analysts-of-nigeria-act-cap-i16": {
   "title": "Institute of Public Analysts of Nigeria Act",
@@ -1808,6 +3355,16 @@
   "text_hash": "54051f8c74652047",
   "sections": 61,
   "origin": "seed"
+ },
+ "international-centre-for-settlement-of-investment-disputes-enforcement-of-awards-act": {
+  "title": "International Centre For Settlement of Investment Disputes (Enforcement of Awards) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1967,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "6bda44a37ee82b17",
+  "sections": 2,
+  "origin": "plac_lfn"
  },
  "international-centre-for-settlement-of-investments-disputes-enforcement-of-awards-act-cap-i20": {
   "title": "International Centre for Settlement of Investments Disputes Enforcement of Awards Act",
@@ -1886,8 +3443,92 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "d41dea8a9719b83d",
-  "sections": 12,
+  "sections": 28,
   "origin": "seed"
+ },
+ "kaduna-investment-promotion-agency-law-2015": {
+  "title": "Kaduna Investment Promotion Agency Law, 2015",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 2015,
+  "status": "Status not verified",
+  "text_hash": "071998056ddbbb59",
+  "sections": 26,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig200513.pdf"
+ },
+ "kaduna-master-plan-law-2016": {
+  "title": "Kaduna Master Plan Law, 2016",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 2016,
+  "status": "Status not verified",
+  "text_hash": "26348feebb03f98e",
+  "sections": 14,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig199560.pdf"
+ },
+ "kaduna-state-community-and-social-development-agency-law-no-4-0f-2020": {
+  "title": "Kaduna State Community and Social Development Agency Law, No. 4 0f 2020",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Kaduna",
+  "year": 2020,
+  "status": "Status not verified",
+  "text_hash": "440d972c26408938",
+  "sections": 23,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig200526.pdf"
+ },
+ "kaduna-state-forestry-law-2019-29th-may-2019": {
+  "title": "Kaduna State Forestry Law, 2019- 29th May, 2019",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Kaduna",
+  "year": 2019,
+  "status": "Status not verified",
+  "text_hash": "6aecc0c894f192c0",
+  "sections": 16,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig200525.pdf"
+ },
+ "kaduna-state-livestock-regulatory-authority-law-no-14-of-2018": {
+  "title": "Kaduna State Livestock Regulatory Authority Law, No. 14 of 2018",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Kaduna",
+  "year": 2018,
+  "status": "Status not verified",
+  "text_hash": "360940754be1cf2a",
+  "sections": 13,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig200512.pdf"
+ },
+ "karu-local-government-council-bye-law-2018-l-n-no-7-of-2018": {
+  "title": "Karu Local Government Council Bye-Law 2018 (L.N. No. 7 of 2018)",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 2018,
+  "status": "Status not verified",
+  "text_hash": "8f87a4a94249d342",
+  "sections": 299,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188383.pdf"
+ },
+ "kola-tenancies-law": {
+  "title": "Kola Tenancies Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "c79891753e0f355f",
+  "sections": 26,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194016.pdf"
  },
  "labour-act-cap-l1": {
   "title": "Labour Act",
@@ -1918,6 +3559,42 @@
   "text_hash": "ccd180595406b6d8",
   "sections": 10,
   "origin": "seed"
+ },
+ "lagos-state-infectious-diseases-emergency-prevention-regulations-2020": {
+  "title": "Lagos State Infectious Diseases (Emergency Prevention) Regulations 2020",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Lagos",
+  "year": 2020,
+  "status": "Status not verified",
+  "text_hash": "f30e5fb35310da8e",
+  "sections": 17,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194513.pdf"
+ },
+ "land-instruments-preparation-and-registration-law-chapter-75-of-1917": {
+  "title": "Land Instruments (Preparation and Registration) Law, chapter 75 of 1917",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1917,
+  "status": "Status not verified",
+  "text_hash": "d54e5c2e5e5df8c3",
+  "sections": 2,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237094.pdf"
+ },
+ "land-instruments-registration-regulations-no-29-of-1924": {
+  "title": "Land Instruments Registration Regulations, no. 29 of 1924",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1924,
+  "status": "Status not verified",
+  "text_hash": "d9f32267144ecc89",
+  "sections": 13,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237095.pdf"
  },
  "land-use-act-cap-l4": {
   "title": "Land Use Act",
@@ -1989,12 +3666,23 @@
   "sections": 41,
   "origin": "seed"
  },
+ "legislative-houses-powers-and-privileges-act-2017": {
+  "title": "Legislative Houses Powers and Privileges Act 2017",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "In force",
+  "text_hash": "6a7dfc3efcdf3048",
+  "sections": 31,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Legislative-Houses-Powers-and-Privileges-Act-2017.pdf"
+ },
  "legislative-houses-powers-and-privileges-act-cap-l12": {
   "title": "Legislative Houses Powers and Privileges Act",
   "cap": "L12",
   "collection": "LFN 2004",
   "year": 1953,
-  "status": "In force (LFN 2004 text)",
+  "status": "superseded by Legislative Houses Powers and Privileges Act 2017",
   "text_hash": "39c1b9286a1a9142",
   "sections": 33,
   "origin": "seed"
@@ -2009,6 +3697,42 @@
   "sections": 42,
   "origin": "seed"
  },
+ "licensing-of-boats-state-inland-waters-regulations-no-2-of-1935": {
+  "title": "Licensing of Boats (State Inland Waters), Regulations no. 2 of 1935",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1935,
+  "status": "Status not verified",
+  "text_hash": "893bc716daa42ad9",
+  "sections": 11,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237089.pdf"
+ },
+ "liquor-law": {
+  "title": "Liquor Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "c3ab726a786d3ad1",
+  "sections": 39,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig193500.pdf"
+ },
+ "liquor-licensing-regulations": {
+  "title": "Liquor (Licensing) Regulations",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "af0982723fec372a",
+  "sections": 17,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194013.pdf"
+ },
  "live-fish-control-of-importation-act-cap-l14": {
   "title": "Live Fish Control of Importation Act",
   "cap": "L14",
@@ -2018,6 +3742,16 @@
   "text_hash": "f3afd13abeb45c6b",
   "sections": 6,
   "origin": "seed"
+ },
+ "loan-act": {
+  "title": "Loan Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": null,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "5d4eac59d869a4a9",
+  "sections": 5,
+  "origin": "plac_lfn"
  },
  "loan-state-development-act-cap-l16": {
   "title": "Loan State Development Act",
@@ -2066,7 +3800,7 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "5a5ec31e314abdb8",
-  "sections": 91,
+  "sections": 110,
   "origin": "seed"
  },
  "maritime-academy-of-nigeria-act-cap-m3": {
@@ -2114,7 +3848,7 @@
   "cap": "M6",
   "collection": "LFN 2004",
   "year": null,
-  "status": "In force (LFN 2004 text)",
+  "status": "superseded by Marriage Act 1990",
   "text_hash": "898172153890ba18",
   "sections": 55,
   "origin": "seed"
@@ -2138,6 +3872,16 @@
   "text_hash": "5981f73795d68013",
   "sections": 77,
   "origin": "seed"
+ },
+ "medical-laboratory-science-council-of-nigeria-act": {
+  "title": "Medical Laboratory Science Council of Nigeria Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2003,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "af4b6f627fc89f56",
+  "sections": 31,
+  "origin": "plac_lfn"
  },
  "medical-laboratory-science-council-of-nigeria-act-repeals-institute-of-medical-laboratory-science-and-technology-act-cap": {
   "title": "Medical Laboratory Science Council of Nigeria Act Repeals Institute of Medical Laboratory Science and Technology Act",
@@ -2169,6 +3913,102 @@
   "sections": 18,
   "origin": "seed"
  },
+ "merchant-shipping-pilot-ladders-rules-statutory-instrument-no-13-of-2010": {
+  "title": "Merchant Shipping (Pilot Ladders) Rules, Statutory Instrument no. 13 of 2010",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2010,
+  "status": "Status not verified",
+  "text_hash": "973487d0e9f9ef41",
+  "sections": 8,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig225839.pdf"
+ },
+ "merchant-shipping-timber-deck-rules-statutory-instrument-no-11-of-2010": {
+  "title": "Merchant Shipping (Timber Deck) Rules, Statutory Instrument no. 11 of 2010",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2010,
+  "status": "Status not verified",
+  "text_hash": "35eb55d815572f6e",
+  "sections": 8,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig225832.pdf"
+ },
+ "midstream-and-downstream-environmental-remediation-fund-regulations-statutory-instrument-no-36-of-2023": {
+  "title": "Midstream and Downstream Environmental Remediation Fund Regulations, Statutory Instrument no. 36 of 2023",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "97fba49135e5d245",
+  "sections": 25,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig218834.pdf"
+ },
+ "midstream-and-downstream-petroleum-alternative-dispute-resolution-regulations-statutory-instrument-no-10-of-2023": {
+  "title": "Midstream and Downstream Petroleum Alternative Dispute Resolution Regulations, Statutory Instrument no. 10 of 2023",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "1b5b840676f1499c",
+  "sections": 30,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig219056.pdf"
+ },
+ "midstream-and-downstream-petroleum-environmental-regulations-statutory-instrument-no-34-of-2023": {
+  "title": "Midstream and Downstream Petroleum Environmental Regulations, Statutory Instrument no. 34 of 2023",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "417d0cbf281af809",
+  "sections": 51,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig218791.pdf"
+ },
+ "midstream-and-downstream-petroleum-safety-regulations-statutory-instrument-no-33-of-2023": {
+  "title": "Midstream and Downstream Petroleum Safety Regulations, Statutory Instrument no. 33 of 2023",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "4344f6ddcf7835bf",
+  "sections": 57,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig218790.pdf"
+ },
+ "midstream-gas-flare-regulations-statutory-instrument-no-11-of-2023": {
+  "title": "Midstream Gas Flare Regulations, Statutory Instrument no. 11 of 2023",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "18275bf8927d58c3",
+  "sections": 34,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig219072.pdf"
+ },
+ "milk-and-dairy-product-regulations-2021-s-i-no-80-of-2021": {
+  "title": "Milk and Dairy Product Regulations 2021. S.I. no. 80 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "0486751a94d7f1f3",
+  "sections": 9,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188321.pdf"
+ },
  "ministers-statutory-powers-and-duties-miscellaneous-provisions-act-cap-m14": {
   "title": "Ministers Statutory Powers and Duties Miscellaneous Provisions Act",
   "cap": "M14",
@@ -2199,6 +4039,16 @@
   "sections": 3,
   "origin": "seed"
  },
+ "miscellaneous-offences-act": {
+  "title": "Miscellaneous Offences Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1983,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "407547a1baf1037b",
+  "sections": 3,
+  "origin": "plac_lfn"
+ },
  "miscellaneous-offences-act-formerly-special-tribunal-miscellaneous-offences-act-cap-m17": {
   "title": "Miscellaneous Offences Act Formerly Special Tribunal Miscellaneous Offences Act",
   "cap": "M17",
@@ -2208,6 +4058,28 @@
   "text_hash": "cd13527196a68979",
   "sections": 4,
   "origin": "seed"
+ },
+ "money-laundering-act-2011": {
+  "title": "Money Laundering Act 2011",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2011,
+  "status": "In force",
+  "text_hash": "7d09b5b2cc4857b7",
+  "sections": 14,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/MoneyLaunderingAct2011.pdf"
+ },
+ "money-laundering-prevention-and-prohibition-act-2022": {
+  "title": "Money Laundering Prevention and Prohibition Act 2022",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2022,
+  "status": "In force",
+  "text_hash": "c06c62155e27faf1",
+  "sections": 16,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2022/05/Money-Laundering-Prevention-and-Prohibition-Act-2022.pdf"
  },
  "money-laundering-prohibition-act-2011": {
   "title": "Money Laundering Prohibition Act",
@@ -2309,6 +4181,18 @@
   "sections": 71,
   "origin": "seed"
  },
+ "national-agency-for-the-great-green-wall-establishment-act-no-3-of-2015": {
+  "title": "National Agency for the Great Green Wall (Establishment) Act, no. 3 of 2015",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2015,
+  "status": "Status not verified",
+  "text_hash": "c7da7508f814d664",
+  "sections": 18,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG210861.pdf"
+ },
  "national-agricultural-land-development-authority-act-cap-n4": {
   "title": "National Agricultural Land Development Authority Act",
   "cap": "N4",
@@ -2339,6 +4223,18 @@
   "sections": 52,
   "origin": "seed"
  },
+ "national-agricultural-seeds-council-act-2019": {
+  "title": "National Agricultural Seeds Council Act, 2019",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2019,
+  "status": "Status not verified",
+  "text_hash": "ba2329000926b485",
+  "sections": 32,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig203197.pdf"
+ },
  "national-archives-act-cap-n6": {
   "title": "National Archives Act",
   "cap": "N6",
@@ -2348,6 +4244,16 @@
   "text_hash": "14cb073dc648afe7",
   "sections": 52,
   "origin": "seed"
+ },
+ "national-assembly-service-commission-act": {
+  "title": "National Assembly Service Commission Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2000,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "b24af89b8e2abfe7",
+  "sections": 22,
+  "origin": "plac_lfn"
  },
  "national-assembly-services-commission-act-cap-n7": {
   "title": "National Assembly Services Commission Act",
@@ -2359,6 +4265,16 @@
   "sections": 32,
   "origin": "seed"
  },
+ "national-automotive-council-act": {
+  "title": "National Automotive Council Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1993,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "c85b97bc0b539e5e",
+  "sections": 18,
+  "origin": "plac_lfn"
+ },
  "national-board-for-technical-education-act-cap-n9": {
   "title": "National Board for Technical Education Act",
   "cap": "N9",
@@ -2368,6 +4284,16 @@
   "text_hash": "22af42b80c1e18a9",
   "sections": 29,
   "origin": "seed"
+ },
+ "national-boundary-commission-establishment-act": {
+  "title": "National Boundary Commission (Establishment) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2006,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "e57ec42f383902c1",
+  "sections": 35,
+  "origin": "plac_lfn"
  },
  "national-broadcasting-commission-act-cap-n11-lfn-20041-cap-n11": {
   "title": "National Broadcasting Commission Act Cap N11 Lfn 20041",
@@ -2439,6 +4365,16 @@
   "sections": 30,
   "origin": "seed"
  },
+ "national-commission-for-mass-literacy-adult-and-non-formal-education-act": {
+  "title": "National Commission For Mass Literacy, Adult and Non-Formal Education Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1990,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "7bc9146bfb8c3a39",
+  "sections": 21,
+  "origin": "plac_lfn"
+ },
  "national-commission-for-mass-literacy-adult-and-non-formal-education-act-national-automotive-council-amendment-act-2007-": {
   "title": "National Commission for Mass Literacy Adult and Non Formal Education Act National Automotive Council Amendment Act 2007",
   "cap": "N18",
@@ -2498,6 +4434,26 @@
   "text_hash": "b32868e5fa640076",
   "sections": 42,
   "origin": "seed"
+ },
+ "national-committee-on-geographical-names-act": {
+  "title": "National Committee On Geographical Names Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": null,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "51ae30a669f1608c",
+  "sections": 4,
+  "origin": "plac_lfn"
+ },
+ "national-council-for-arts-and-culture-act": {
+  "title": "National Council For Arts and Culture Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1975,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "6c519ce62b57d176",
+  "sections": 14,
+  "origin": "plac_lfn"
  },
  "national-council-of-nigerian-vision-establishment-etc-act-cap-n26": {
   "title": "National Council of Nigerian Vision Establishment etc. Act",
@@ -2609,6 +4565,282 @@
   "sections": 18,
   "origin": "seed"
  },
+ "national-environmental-air-quality-regulations-2014-s-i-no-64-2014": {
+  "title": "National Environmental (Air Quality) Regulations, 2014. S.I. no. 64/2014",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2014,
+  "status": "Status not verified",
+  "text_hash": "be950d54b76211bb",
+  "sections": 116,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG208276.pdf"
+ },
+ "national-environmental-base-metals-iron-and-steel-manufacturing-recycling-industries-sector-regulations-2011-s-i-no-14-9": {
+  "title": "National Environmental (Base Metals, Iron and Steel Manufacturing/Recycling Industries Sector) Regulations, 2011 (S.I. No.14 9f 2011)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2011,
+  "status": "Status not verified",
+  "text_hash": "31ee8276aff3b22d",
+  "sections": 113,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig195009.pdf"
+ },
+ "national-environmental-chemicals-and-pesticides-regulations-statutory-instrument-no-92-of-2023": {
+  "title": "National Environmental (Chemicals and Pesticides) Regulations, Statutory Instrument no. 92 of 2023",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "04186bfbc877496d",
+  "sections": 108,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig228077.pdf"
+ },
+ "national-environmental-coastal-and-marine-area-protection-regulations-2011-s-i-no-18-of-2011": {
+  "title": "National Environmental (Coastal and Marine Area Protection) Regulations, 2011 (S.I. No. 18 of 2011)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2011,
+  "status": "Status not verified",
+  "text_hash": "8fdcf755344de996",
+  "sections": 39,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig195012.pdf"
+ },
+ "national-environmental-control-of-alien-and-invasive-species-regulations-2013-s-i-no-32-of-2013": {
+  "title": "National Environmental (Control of Alien and Invasive Species) Regulations, 2013 (S I No. 32 of 2013)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2013,
+  "status": "Status not verified",
+  "text_hash": "8fb897a33b27d0bc",
+  "sections": 60,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig195010.pdf"
+ },
+ "national-environmental-control-of-bush-forest-fire-and-open-burning-regulations-2011-s-i-no-15-of-2011": {
+  "title": "National Environmental (Control of Bush, Forest Fire and Open Burning) Regulations, 2011 (S.I. No. 15 of 2011)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2011,
+  "status": "Status not verified",
+  "text_hash": "48157b7b31ae77ab",
+  "sections": 33,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig195011.pdf"
+ },
+ "national-environmental-control-of-charcoal-production-and-export-regulations-2014-s-i-no-62-2014": {
+  "title": "National Environmental (Control of Charcoal Production and Export) Regulations, 2014. S.I. no. 62/2014",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2014,
+  "status": "Status not verified",
+  "text_hash": "bebd4c15600f02a6",
+  "sections": 36,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG208274.pdf"
+ },
+ "national-environmental-control-of-vehicular-emissions-from-petrol-and-diesel-engines-regulations-2011-s-i-no-20-2011": {
+  "title": "National Environmental (Control of vehicular emissions from petrol and diesel engines) Regulations, 2011. S.I. no. 20/2011",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2011,
+  "status": "Status not verified",
+  "text_hash": "ad8fbcd5591097c5",
+  "sections": 61,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG208299.pdf"
+ },
+ "national-environmental-dams-and-reservoirs-regulations-2014-s-i-no-66-2014": {
+  "title": "National Environmental (Dams and Reservoirs) Regulations, 2014. S.I. no. 66/2014",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2014,
+  "status": "Status not verified",
+  "text_hash": "56af00d0e3b9c392",
+  "sections": 87,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG208253.pdf"
+ },
+ "national-environmental-desertification-control-and-drought-mitigation-regulations-2011-s-i-no-13-of-2011": {
+  "title": "National Environmental (Desertification Control and Drought Mitigation) Regulations, 2011 (S.I. No. 13 of 2011)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2011,
+  "status": "Status not verified",
+  "text_hash": "19df52d4625396b6",
+  "sections": 71,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig195013.pdf"
+ },
+ "national-environmental-electrical-and-electronic-sector-regulations-statutory-instrument-no-79-of-2022": {
+  "title": "National Environmental (Electrical and Electronic Sector) Regulations, Statutory Instrument no. 79 of 2022",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2022,
+  "status": "Status not verified",
+  "text_hash": "452876c947a57428",
+  "sections": 69,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig225823.pdf"
+ },
+ "national-environmental-energy-sector-regulations-2014-s-i-no-63-2014": {
+  "title": "National Environmental (Energy Sector) Regulations, 2014. S.I. no. 63/2014",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2014,
+  "status": "Status not verified",
+  "text_hash": "36076ed11ed22013",
+  "sections": 112,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG208216.pdf"
+ },
+ "national-environmental-food-beverages-and-tobacco-sector-regulations-2009": {
+  "title": "National Environmental (Food, Beverages and Tobacco Sector) Regulations, 2009",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2009,
+  "status": "Status not verified",
+  "text_hash": "902b1746cd8201d9",
+  "sections": 86,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig204465.pdf"
+ },
+ "national-environmental-hazardous-chemicals-and-pesticides-regulations-2014-s-i-no-65-2014": {
+  "title": "National Environmental (Hazardous Chemicals and Pesticides) Regulations 2014. S.I. no. 65/2014",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2014,
+  "status": "Status not verified",
+  "text_hash": "7300c66de3108589",
+  "sections": 119,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG208254.pdf"
+ },
+ "national-environmental-healthcare-waste-control-regulations-2021-s-i-no-44-2021": {
+  "title": "National Environmental (Healthcare Waste Control) Regulations 2021. S.I. no. 44/2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "f96e0df3ec804ac9",
+  "sections": 59,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG208179.pdf"
+ },
+ "national-environmental-mining-and-processing-of-coal-ores-and-industrial-minerals-regulations-2009-s-i-no-31-of-2009": {
+  "title": "National Environmental (Mining and Processing of Coal, Ores and Industrial Minerals) Regulations, 2009 (S.I. No. 31 of 2009)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2009,
+  "status": "Status not verified",
+  "text_hash": "85675352c6e622bc",
+  "sections": 44,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig195074.pdf"
+ },
+ "national-environmental-motor-vehicle-and-miscellaneous-assembly-sector-regulations-2013-s-i-no-35-2013": {
+  "title": "National Environmental (Motor vehicle and miscellaneous assembly sector) Regulations, 2013. S.I. no. 35/2013",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2013,
+  "status": "Status not verified",
+  "text_hash": "964394b6a6df7ec0",
+  "sections": 12,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG208275.pdf"
+ },
+ "national-environmental-noise-standards-and-control-regulations-2009-s-i-288-of-2009": {
+  "title": "National Environmental (Noise Standards and Control) Regulations 2009 (S.I. 288 of 2009)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2009,
+  "status": "Status not verified",
+  "text_hash": "5d06228d1940f615",
+  "sections": 43,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig146077.pdf"
+ },
+ "national-environmental-permitting-and-licensing-system-regulations-2009-s-i-no-29-2009": {
+  "title": "National Environmental (Permitting and Licensing System) Regulations 2009. S.I. no. 29/2009",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2009,
+  "status": "Status not verified",
+  "text_hash": "528340952d531176",
+  "sections": 91,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG208799.pdf"
+ },
+ "national-environmental-polychlorinated-biphenyls-pcbs-control-and-disposal-regulations-statutory-instrument-no-2-of-2020": {
+  "title": "National Environmental (Polychlorinated Biphenyls (PCBs) Control and Disposal) Regulations, Statutory Instrument no. 2 of 2020",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2020,
+  "status": "Status not verified",
+  "text_hash": "dc57085c16073c51",
+  "sections": 59,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig225822.pdf"
+ },
+ "national-environmental-protection-of-watershed-mountainous-hilly-and-catchment-areas-regulations-2009-s-i-no-27-of-2011": {
+  "title": "National Environmental (Protection of Watershed, Mountainous, Hilly and Catchment Areas) Regulations, 2009 (S.I. No. 27 of 2011)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2009,
+  "status": "Status not verified",
+  "text_hash": "2ddb00531570f8ad",
+  "sections": 8,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig195075.pdf"
+ },
+ "national-environmental-quarrying-and-blasting-operations-regulations-2013-s-i-no-33-2013": {
+  "title": "National Environmental (Quarrying and Blasting Operations) Regulations, 2013. S.I. no. 33/2013",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2013,
+  "status": "Status not verified",
+  "text_hash": "6632e4e0fe4b6c78",
+  "sections": 57,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG208283.pdf"
+ },
+ "national-environmental-sanitation-and-wastes-control-regulations-2009": {
+  "title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2009,
+  "status": "Status not verified",
+  "text_hash": "105a147ddd4173d5",
+  "sections": 111,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig204466.pdf"
+ },
  "national-environmental-standards-and-regulations-enforcement-agency-establishment-act-2007-2007": {
   "title": "National Environmental Standards and Regulations Enforcement Agency Establishment Act 2007",
   "cap": null,
@@ -2619,6 +4851,30 @@
   "sections": 43,
   "origin": "seed"
  },
+ "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011": {
+  "title": "National Environmental (Standards for telecommunications and broadcast facilities) Regulations 2011. S.I. no. 11/2011",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2011,
+  "status": "Status not verified",
+  "text_hash": "e5808a0ec12cbd5c",
+  "sections": 9,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG208751.pdf"
+ },
+ "national-environmental-wetlands-river-banks-and-lake-shores-protection-regulations-2009-s-i-no-26-of-2009": {
+  "title": "National Environmental (Wetlands, River Banks and Lake Shores Protection) Regulations, 2009 (S.I. No. 26 of 2009)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2009,
+  "status": "Status not verified",
+  "text_hash": "930af2d051198e81",
+  "sections": 83,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig195244.pdf"
+ },
  "national-examination-council-neco-establishment-act-cap-n37": {
   "title": "National Examination Council Neco Establishment Act",
   "cap": "N37",
@@ -2628,6 +4884,16 @@
   "text_hash": "f3ab3607f7010022",
   "sections": 42,
   "origin": "seed"
+ },
+ "national-examinations-council-neco-establishment-act": {
+  "title": "National Examinations Council (Neco) (Establishment) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2002,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "da27645c7a9ba598",
+  "sections": 26,
+  "origin": "plac_lfn"
  },
  "national-eye-centre-act-cap-n38": {
   "title": "National Eye Centre Act",
@@ -2668,6 +4934,16 @@
   "text_hash": "05638cac139c5611",
   "sections": 31,
   "origin": "seed"
+ },
+ "national-hajj-commission-of-nigeria-nahcon": {
+  "title": "National Hajj Commission of Nigeria (Nahcon)",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2006,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "b7e86b1deed994d9",
+  "sections": 18,
+  "origin": "plac_lfn"
  },
  "national-health-insurance-scheme-act-cap-n42": {
   "title": "National Health Insurance Scheme Act",
@@ -2739,6 +5015,16 @@
   "sections": 56,
   "origin": "seed"
  },
+ "national-industrial-court-act": {
+  "title": "National Industrial Court Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2006,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "74ed85325ed4ca26",
+  "sections": 48,
+  "origin": "plac_lfn"
+ },
  "national-information-technology-development-agency-act-2007-no-28-act-2007-2007": {
   "title": "National Information Technology Development Agency Act 2007 No 28 Act 2007",
   "cap": null,
@@ -2758,6 +5044,17 @@
   "text_hash": "a5ecbac111b46660",
   "sections": 62,
   "origin": "seed"
+ },
+ "national-institute-for-cancer-research-and-treatment-establishment-act-2017": {
+  "title": "National Institute For Cancer Research and Treatment Establishment Act 2017",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "In force",
+  "text_hash": "17240c1b92fa5338",
+  "sections": 1,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/National-Institute-for-Cancer-Research-and-Treatment-Establishment-Act-2017.pdf"
  },
  "national-institute-for-cultural-orientation-act-cap-n48": {
   "title": "National Institute for Cultural Orientation Act",
@@ -2779,6 +5076,16 @@
   "sections": 28,
   "origin": "seed"
  },
+ "national-institute-for-labour-studles-act": {
+  "title": "National Institute For Labour Studles Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1984,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "023f233ea384b287",
+  "sections": 22,
+  "origin": "plac_lfn"
+ },
  "national-institute-for-legislative-studies-act-2011-2011": {
   "title": "National Institute for Legislative Studies Act 2011",
   "cap": null,
@@ -2788,6 +5095,17 @@
   "text_hash": "4335ee3941d9dd55",
   "sections": 33,
   "origin": "seed"
+ },
+ "national-institute-for-legislative-studies-amendment-act-2017": {
+  "title": "National Institute For Legislative Studies Amendment Act 2017",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "Amending Act",
+  "text_hash": "29ec47a7878868dd",
+  "sections": 13,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/National-Institute-for-Legislative-studies-Amendment-ACT-2017.pdf"
  },
  "national-institute-for-nigerian-languages-act-cap-n50": {
   "title": "National Institute for Nigerian Languages Act",
@@ -2806,7 +5124,7 @@
   "year": 1979,
   "status": "In force (LFN 2004 text)",
   "text_hash": "e8baeab99999bc76",
-  "sections": 15,
+  "sections": 19,
   "origin": "seed"
  },
  "national-institute-for-sports-act-cap-n52": {
@@ -2848,6 +5166,17 @@
   "text_hash": "04beb90482818908",
   "sections": 55,
   "origin": "seed"
+ },
+ "national-intelligence-agency-pensions-establishment-act-2017": {
+  "title": "National Intelligence Agency Pensions Establishment Act 2017",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "In force",
+  "text_hash": "2fdee8909dcd1bac",
+  "sections": 11,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/National-Intelligence-Agency-Pensions-Establishment-Act-2017.pdf"
  },
  "national-judicial-institute-act-cap-n55": {
   "title": "National Judicial Institute Act",
@@ -2939,6 +5268,16 @@
   "sections": 5,
   "origin": "seed"
  },
+ "national-office-for-technology-acquisition-and-promotion-act": {
+  "title": "National Office For Technology Acquisition and Promotion Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": null,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "c54020cd6bb598d1",
+  "sections": 22,
+  "origin": "plac_lfn"
+ },
  "national-oil-spill-detection-and-response-agency-establishment-act-2006-2006": {
   "title": "National Oil Spill Detection and Response Agency Establishment Act 2006",
   "cap": null,
@@ -2948,6 +5287,16 @@
   "text_hash": "39e9ea18e9691fba",
   "sections": 86,
   "origin": "seed"
+ },
+ "national-oil-spill-detection-response-agency": {
+  "title": "National Oil Spill Detection Response Agency",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": null,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "cdd467a18bcbacff",
+  "sections": 40,
+  "origin": "plac_lfn"
  },
  "national-open-university-act-cap-n63": {
   "title": "National Open University Act",
@@ -2999,6 +5348,16 @@
   "sections": 31,
   "origin": "seed"
  },
+ "national-programme-on-immunisation-act": {
+  "title": "National Programme On Immunisation Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": null,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "75bab22ec071d239",
+  "sections": 26,
+  "origin": "plac_lfn"
+ },
  "national-programme-on-immunization-act-cap-n71": {
   "title": "National Programme on Immunization Act",
   "cap": "N71",
@@ -3039,6 +5398,40 @@
   "sections": 8,
   "origin": "seed"
  },
+ "national-senior-citizens-centre-act-2017": {
+  "title": "National Senior Citizens Centre Act 2017",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "In force",
+  "text_hash": "1b77ac0c1ad1d3ae",
+  "sections": 16,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/National-Senior-Citizens-Centre-Act-2017.pdf"
+ },
+ "national-social-investment-programe-agency-act-2023": {
+  "title": "National Social Investment Programe Agency Act 2023",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2023,
+  "status": "In force",
+  "text_hash": "260d3d77ad48ca9a",
+  "sections": 21,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2026/09/National-Social-Investment-Programe-Agency-Act-2023.pdf"
+ },
+ "national-social-investment-programme-agency-act-2023": {
+  "title": "National Social Investment Programme Agency Act 2023 →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "260d3d77ad48ca9a",
+  "sections": 21,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2026/09/National-Social-Investment-Programe-Agency-Act-2023.pdf"
+ },
  "national-space-research-and-development-agency-act-2010-2010": {
   "title": "National Space Research and Development Agency Act 2010",
   "cap": null,
@@ -3068,6 +5461,18 @@
   "text_hash": "0511937fd0a5894d",
   "sections": 41,
   "origin": "seed"
+ },
+ "national-strategic-stocks-regulations-statutory-instrument-no-13-of-2023": {
+  "title": "National Strategic Stocks Regulations, Statutory Instrument no. 13 of 2023",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "354b130192ad1fce",
+  "sections": 22,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig219145.pdf"
  },
  "national-sugar-development-council-act-cap-n78": {
   "title": "National Sugar Development Council Act",
@@ -3099,6 +5504,17 @@
   "sections": 31,
   "origin": "seed"
  },
+ "national-tobacco-control-act-2015": {
+  "title": "National Tobacco Control Act 2015",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2015,
+  "status": "In force",
+  "text_hash": "25da3afb1e5504ab",
+  "sections": 47,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/NationalTobaccoControlAct2015.pdf"
+ },
  "national-universities-commission-act-cap-n81": {
   "title": "National Universities Commission Act",
   "cap": "N81",
@@ -3119,6 +5535,16 @@
   "sections": 24,
   "origin": "seed"
  },
+ "national-water-resources-institute-act": {
+  "title": "National Water Resources Institute Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": null,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "345ec8632dc0bae1",
+  "sections": 19,
+  "origin": "plac_lfn"
+ },
  "national-youth-service-corps-act-cap-n84": {
   "title": "National Youth Service Corps Act",
   "cap": "N84",
@@ -3128,6 +5554,64 @@
   "text_hash": "f68288d4fcc516aa",
   "sections": 32,
   "origin": "seed"
+ },
+ "natural-gas-pipeline-tariff-regulations-statutory-instrument-no-5-of-2023": {
+  "title": "Natural Gas Pipeline Tariff Regulations, Statutory Instrument no. 5 of 2023",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "ff73b09fde962774",
+  "sections": 12,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig219182.pdf"
+ },
+ "navigation-inland-waters-law-chapter-95-of-1917": {
+  "title": "Navigation (Inland Waters) Law, chapter 95 of 1917",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1917,
+  "status": "Status not verified",
+  "text_hash": "95205f3482a78f71",
+  "sections": 5,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237086.pdf"
+ },
+ "navigation-inland-waterways-power-driven-small-craft-rules-no-26-of-1966": {
+  "title": "Navigation (Inland Waterways) (Power driven small craft) Rules, no. 26 of 1966",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1966,
+  "status": "Status not verified",
+  "text_hash": "9dbe9bf97891795a",
+  "sections": 4,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237091.pdf"
+ },
+ "navigation-state-inland-waters-regulations": {
+  "title": "Navigation (State Inland Waters) Regulations",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "4c82054961feb9e9",
+  "sections": 12,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237088.pdf"
+ },
+ "news-agency-of-nigeria-act": {
+  "title": "News Agency of Nigeria Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1976,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "e59e1f50f40234ca",
+  "sections": 21,
+  "origin": "plac_lfn"
  },
  "niger-delta-development-commission-establishment-etc-act-cap-n86": {
   "title": "Niger Delta Development Commission Establishment etc. Act",
@@ -3139,6 +5623,62 @@
   "sections": 37,
   "origin": "seed"
  },
+ "niger-delta-development-commission-establishment-etc-amendment-act-2017": {
+  "title": "Niger Delta Development Commission Establishment Etc Amendment Act 2017",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "Amending Act",
+  "text_hash": "6e93442b403cac86",
+  "sections": 2,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Niger-Delta-Development-Commission-Establishment-etc-Amendment-Act-2017.pdf"
+ },
+ "nigeria-centre-for-disease-control-and-prevention-establishment-act-2018-no-18-of-2018": {
+  "title": "Nigeria Centre for Disease Control and Prevention (Establishment) Act, 2018 (No. 18 of 2018)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2018,
+  "status": "Status not verified",
+  "text_hash": "539fccff7b00cb41",
+  "sections": 17,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig195227.pdf"
+ },
+ "nigeria-christian-pilgrim-commission-act": {
+  "title": "Nigeria Christian Pilgrim Commission Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2007,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "aec980158f7de6a2",
+  "sections": 18,
+  "origin": "plac_lfn"
+ },
+ "nigeria-customs-service-act-no-35-of-2023": {
+  "title": "Nigeria Customs Service Act, no. 35 of 2023",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "2e2c78b56d72ec9b",
+  "sections": 173,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig224135.pdf"
+ },
+ "nigeria-data-protection-act-2023": {
+  "title": "Nigeria Data Protection Act 2023",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2023,
+  "status": "In force",
+  "text_hash": "3bba0cae5d5561d9",
+  "sections": 50,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2023/06/Nigeria-Data-Protection-Act-2023.pdf"
+ },
  "nigeria-deposit-insurance-corporation-act-2006-2006": {
   "title": "Nigeria Deposit Insurance Corporation Act 2006",
   "cap": null,
@@ -3149,6 +5689,16 @@
   "sections": 66,
   "origin": "seed"
  },
+ "nigeria-extractive-industries-transparency-initiative": {
+  "title": "Nigeria Extractive Industries Transparency Initiative",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2007,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "3a4297ca2442050e",
+  "sections": 20,
+  "origin": "plac_lfn"
+ },
  "nigeria-hydrological-services-agency-establishment-act-2010-2010": {
   "title": "Nigeria Hydrological Services Agency Establishment Act 2010",
   "cap": null,
@@ -3158,6 +5708,38 @@
   "text_hash": "1affd1eba45b14f0",
   "sections": 35,
   "origin": "seed"
+ },
+ "nigeria-lng-fiscal-incentives-guarantees-and-assurances-act": {
+  "title": "Nigeria Lng (Fiscal Incentives, Guarantees and Assurances) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1989,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "1b78b411f28d1b21",
+  "sections": 28,
+  "origin": "plac_lfn"
+ },
+ "nigeria-police-act-2020": {
+  "title": "Nigeria Police Act, 2020 →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2020,
+  "status": "Status not verified",
+  "text_hash": "a1b643552ff0db05",
+  "sections": 59,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2020/09/Police-Act-2020.pdf"
+ },
+ "nigeria-security-and-civil-defence-corps-act": {
+  "title": "Nigeria Security and Civil Defence Corps Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2003,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "3238652281bfcc68",
+  "sections": 25,
+  "origin": "plac_lfn"
  },
  "nigeria-security-and-civil-defense-corps-act-2007-2007": {
   "title": "Nigeria Security and Civil Defense Corps Act 2007",
@@ -3188,6 +5770,27 @@
   "text_hash": "dbcb4b089e5b382b",
   "sections": 61,
   "origin": "seed"
+ },
+ "nigeria-startup-act-2022": {
+  "title": "Nigeria Startup Act 2022",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2022,
+  "status": "In force",
+  "text_hash": "fa0290943d5b712d",
+  "sections": 29,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2023/01/NIGERIA-STARTUP-ACT-2022.pdf"
+ },
+ "nigerian-accounting-standards-board-act": {
+  "title": "Nigerian Accounting Standards Board Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2003,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "eb4dcce0d06b1378",
+  "sections": 29,
+  "origin": "plac_lfn"
  },
  "nigerian-agricultural-insurance-corporation-act-cap-n89": {
   "title": "Nigerian Agricultural Insurance Corporation Act",
@@ -3279,6 +5882,16 @@
   "sections": 63,
   "origin": "seed"
  },
+ "nigerian-college-of-aviation-technology-act": {
+  "title": "Nigerian College of Aviation Technology Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1965,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "8a2d4c9281a99d5e",
+  "sections": 23,
+  "origin": "plac_lfn"
+ },
  "nigerian-college-of-aviation-technology-act-formerly-nigerian-civil-aviation-training-centre-act-cap-n96": {
   "title": "Nigerian College of Aviation Technology Act Formerly Nigerian Civil Aviation Training Centre Act",
   "cap": "N96",
@@ -3289,15 +5902,59 @@
   "sections": 28,
   "origin": "seed"
  },
+ "nigerian-communications-act": {
+  "title": "Nigerian Communications Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2003,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "abc715373c379a62",
+  "sections": 187,
+  "origin": "plac_lfn"
+ },
+ "nigerian-correctional-service-act-2019": {
+  "title": "Nigerian Correctional Service Act 2019",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2019,
+  "status": "In force",
+  "text_hash": "5c5a6ce60ee40442",
+  "sections": 35,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Nigerian-Correctional-Service-Act-2019.pdf"
+ },
+ "nigerian-council-for-management-development-act-2022": {
+  "title": "Nigerian Council For Management Development Act 2022",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2022,
+  "status": "In force",
+  "text_hash": "0fda29ba17471a65",
+  "sections": 11,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Nigerian-Council-for-Management-Development-Act-2022.pdf"
+ },
  "nigerian-council-for-management-development-act-cap-n99": {
   "title": "Nigerian Council for Management Development Act",
   "cap": "N99",
   "collection": "LFN 2004",
   "year": 1976,
-  "status": "In force (LFN 2004 text)",
+  "status": "superseded by Nigerian Council For Management Development Act 2022",
   "text_hash": "70cbc885830672e2",
   "sections": 21,
   "origin": "seed"
+ },
+ "nigerian-council-of-food-science-and-technology-establishment-act-no-11-of-2019": {
+  "title": "Nigerian Council of Food Science and Technology (Establishment) Act, no. 11 of 2019",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2019,
+  "status": "Status not verified",
+  "text_hash": "2212c92f7c24502d",
+  "sections": 14,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig224138.pdf"
  },
  "nigerian-council-of-registered-insurance-brokers-act-2003-2003": {
   "title": "Nigerian Council of Registered Insurance Brokers Act 2003",
@@ -3308,6 +5965,16 @@
   "text_hash": "6fa1b23b7c1f05f0",
   "sections": 83,
   "origin": "seed"
+ },
+ "nigerian-customs-service-board-act": {
+  "title": "Nigerian Customs Service Board Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1992,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "1c38e5ac2cc04c4f",
+  "sections": 16,
+  "origin": "plac_lfn"
  },
  "nigerian-customs-service-board-act-formerly-board-of-customs-and-excise-act-cap-n100": {
   "title": "Nigerian Customs Service Board Act Formerly Board of Customs and Excise Act",
@@ -3359,6 +6026,26 @@
   "sections": 64,
   "origin": "seed"
  },
+ "nigerian-export-import-bank-act": {
+  "title": "Nigerian Export-Import Bank Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1991,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "97b67ca1cd7aee7a",
+  "sections": 14,
+  "origin": "plac_lfn"
+ },
+ "nigerian-export-promotion-council-act": {
+  "title": "Nigerian Export Promotion Council Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1987,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "f8020bfce016c9cd",
+  "sections": 9,
+  "origin": "plac_lfn"
+ },
  "nigerian-film-corporation-act-cap-n109": {
   "title": "Nigerian Film Corporation Act",
   "cap": "N109",
@@ -3398,6 +6085,16 @@
   "text_hash": "af921eb69fd6f67d",
   "sections": 38,
   "origin": "seed"
+ },
+ "nigerian-institute-of-animal-science-act": {
+  "title": "Nigerian Institute of Animal Science Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2007,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "adb8ad582fb7a3ca",
+  "sections": 31,
+  "origin": "plac_lfn"
  },
  "nigerian-institute-of-international-affairs-act-cap-n113": {
   "title": "Nigerian Institute of International Affairs Act",
@@ -3469,12 +6166,23 @@
   "sections": 38,
   "origin": "seed"
  },
+ "nigerian-law-reform-commission-act-2022": {
+  "title": "Nigerian Law Reform Commission Act 2022",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2022,
+  "status": "In force",
+  "text_hash": "4b90402f485bdfe9",
+  "sections": 12,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2022/05/Nigerian-Law-Reform-Commission-Act-2022.pdf"
+ },
  "nigerian-law-reform-commission-act-cap-n118": {
   "title": "Nigerian Law Reform Commission Act",
   "cap": "N118",
   "collection": "LFN 2004",
   "year": 1979,
-  "status": "In force (LFN 2004 text)",
+  "status": "superseded by Nigerian Law Reform Commission Act 2022",
   "text_hash": "0db6a862989f5ea6",
   "sections": 15,
   "origin": "seed"
@@ -3498,6 +6206,49 @@
   "text_hash": "48fce965da8924ad",
   "sections": 71,
   "origin": "seed"
+ },
+ "nigerian-maritime-labour-act": {
+  "title": "Nigerian Maritime Labour Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2003,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "103695cbcf11b61c",
+  "sections": 46,
+  "origin": "plac_lfn"
+ },
+ "nigerian-meteorological-agency": {
+  "title": "Nigerian Meteorological Agency",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2003,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "0b13435284bd3154",
+  "sections": 42,
+  "origin": "plac_lfn"
+ },
+ "nigerian-meteorological-agency-est-act-2022": {
+  "title": "Nigerian Meteorological Agency Est Act 2022",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2022,
+  "status": "In force",
+  "text_hash": "7c8303a89279433f",
+  "sections": 25,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Nigerian-Meteorological-Agency-Est-Act-2022.pdf"
+ },
+ "nigerian-meteorological-agency-establishment-act-2022": {
+  "title": "Nigerian Meteorological Agency (Establishment) Act, 2022 →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2022,
+  "status": "Status not verified",
+  "text_hash": "7c8303a89279433f",
+  "sections": 25,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Nigerian-Meteorological-Agency-Est-Act-2022.pdf"
  },
  "nigerian-minerals-and-mining-act-2007-2007": {
   "title": "Nigerian Minerals and Mining Act 2007",
@@ -3634,7 +6385,7 @@
   "cap": null,
   "collection": "Annual volume 1990",
   "year": 1977,
-  "status": "In force (LFN 2004 text)",
+  "status": "superseded by Nigerian Shippers Council Act",
   "text_hash": "4861de6466325c92",
   "sections": 17,
   "origin": "seed"
@@ -3709,6 +6460,99 @@
   "sections": 6,
   "origin": "seed"
  },
+ "non-nutritive-sweeteners-in-drug-products-prohibition-regulations-2021-s-i-no-81-of-2021": {
+  "title": "Non-Nutritive Sweeteners in Drug Products (Prohibition) Regulations 2021. S.I. no. 81 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "cd53eda1223853ab",
+  "sections": 9,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188279.pdf"
+ },
+ "non-nutritive-sweeteners-in-food-products-regulations-2021-s-i-no-82-of-2021": {
+  "title": "Non-Nutritive Sweeteners in Food Products Regulations 2021. S.I. no. 82 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "6ae1287253a4febf",
+  "sections": 13,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188320.pdf"
+ },
+ "north-central-development-commision-establishment-act-2024": {
+  "title": "North Central Development Commision Establishment Act 2024",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2024,
+  "status": "In force",
+  "text_hash": "d1d6bacd0437af3d",
+  "sections": 34,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2025/05/North-Central-Development-Commision-Establishment-Act-2024.pdf"
+ },
+ "north-central-development-commission-establishment-act-2024": {
+  "title": "North Central Development Commission (Establishment) Act, 2024 →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2024,
+  "status": "Status not verified",
+  "text_hash": "d1d6bacd0437af3d",
+  "sections": 34,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2025/05/North-Central-Development-Commision-Establishment-Act-2024.pdf"
+ },
+ "north-east-development-commission-act-2017": {
+  "title": "North East Development Commission Act 2017 →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2017,
+  "status": "Status not verified",
+  "text_hash": "0d8012000714761c",
+  "sections": 9,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/North-East-Development-Commission-Act-2017n.pdf"
+ },
+ "north-east-development-commission-act-2017n": {
+  "title": "North East Development Commission Act 2017N",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "In force",
+  "text_hash": "0d8012000714761c",
+  "sections": 9,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/North-East-Development-Commission-Act-2017n.pdf"
+ },
+ "north-east-development-commission-establishment-act-no-7-of-2017": {
+  "title": "North-East Development Commission (Establishment) Act, no. 7 of 2017",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2017,
+  "status": "Status not verified",
+  "text_hash": "0c40754415683c3f",
+  "sections": 17,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig235335.pdf"
+ },
+ "north-west-development-commission-establishment-act-2025": {
+  "title": "North West Development Commission Establishment Act 2025",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2025,
+  "status": "In force",
+  "text_hash": "02c3ca275a43b947",
+  "sections": 33,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2025/05/North-West-Development-Commission-Establishment-Act-2025.pdf"
+ },
  "notaries-public-act-cap-n141": {
   "title": "Notaries Public Act",
   "cap": "N141",
@@ -3779,6 +6623,18 @@
   "sections": 2,
   "origin": "seed"
  },
+ "official-gazette-electoral-act-2026": {
+  "title": "Official Gazette Electoral Act, 2026 →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2026,
+  "status": "Status not verified",
+  "text_hash": "b69241793022fbf3",
+  "sections": 132,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2026/11/Official-Gazette-Electoral-Act-2026.pdf"
+ },
  "official-secrets-act-cap-o3": {
   "title": "Official Secrets Act",
   "cap": "O3",
@@ -3799,6 +6655,18 @@
   "sections": 81,
   "origin": "seed"
  },
+ "oil-palm-development-agency-law-a-s-n-no-9-of-1989-chapter-99": {
+  "title": "Oil Palm Development Agency Law, A.S.N. no. 9 of 1989, Chapter 99",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1989,
+  "status": "Status not verified",
+  "text_hash": "4e4476aa6510d08e",
+  "sections": 4,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237096.pdf"
+ },
  "oil-pipelines-act-1990-1990": {
   "title": "Oil Pipelines Act 1990",
   "cap": null,
@@ -3814,7 +6682,7 @@
   "cap": "O7",
   "collection": "LFN 2004",
   "year": null,
-  "status": "In force (LFN 2004 text)",
+  "status": "superseded by Oil Pipelines Act 1990",
   "text_hash": "66fd2c38c9c850b9",
   "sections": 34,
   "origin": "seed"
@@ -3828,6 +6696,18 @@
   "text_hash": "591338bafcca3178",
   "sections": 53,
   "origin": "seed"
+ },
+ "order-no-nerc-nerc-182-2019-on-the-mandatory-dispatch-of-hydro-power-plants-in-the-nigerian-electricity-supply-industry": {
+  "title": "Order no. NERC/NERC/182/2019 on the mandatory dispatch of hydro power plants in the Nigerian electricity supply industry",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2019,
+  "status": "Status not verified",
+  "text_hash": "b56f38fc8453e779",
+  "sections": 8,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig218499.pdf"
  },
  "orthopedic-hospitals-management-board-act-cap-o10": {
   "title": "Orthopedic Hospitals Management Board Act",
@@ -3848,6 +6728,16 @@
   "text_hash": "6fde933f231a37a2",
   "sections": 5,
   "origin": "seed"
+ },
+ "passport-miscellaneous-provisions-act": {
+  "title": "Passport (Miscellaneous Provisions) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1985,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "c977231fc9235007",
+  "sections": 2,
+  "origin": "plac_lfn"
  },
  "patents-and-designs-act-cap-p2": {
   "title": "Patents and Designs Act",
@@ -3878,6 +6768,16 @@
   "text_hash": "edee96d4eb165f4c",
   "sections": 138,
   "origin": "seed"
+ },
+ "pension-rights-of-judges-act": {
+  "title": "Pension Rights of Judges Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1985,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "7c8c4412bab99165",
+  "sections": 2,
+  "origin": "plac_lfn"
  },
  "pension-rights-of-judges-amendment-act-2017-2017": {
   "title": "Pension Rights of Judges Amendment Act 2017",
@@ -3929,6 +6829,17 @@
   "sections": 33,
   "origin": "seed"
  },
+ "personal-income-tax-amendment-act-2011": {
+  "title": "Personal Income Tax Amendment Act 2011",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2011,
+  "status": "Amending Act",
+  "text_hash": "137b17390e4e20bb",
+  "sections": 33,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/PersonalIncomeTaxAmendmentAct2011.pdf"
+ },
  "pest-control-of-produce-special-powers-act-cap-p9": {
   "title": "Pest Control of Produce Special Powers Act",
   "cap": "P9",
@@ -3938,6 +6849,18 @@
   "text_hash": "e5c28fcdb8f96ad5",
   "sections": 4,
   "origin": "seed"
+ },
+ "pesticide-registration-regulations-2021-s-i-no-83-of-2021": {
+  "title": "Pesticide Registration Regulations 2021. S.I. no. 83 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "99742435b06b228f",
+  "sections": 13,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188278.pdf"
  },
  "petroleum-act-cap-p10": {
   "title": "Petroleum Act",
@@ -3959,6 +6882,17 @@
   "sections": 23,
   "origin": "seed"
  },
+ "petroleum-industry-act-2021": {
+  "title": "Petroleum Industry Act 2021",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2021,
+  "status": "In force",
+  "text_hash": "51acc19c70393ac0",
+  "sections": 109,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2021/08/Petroleum-Industry-Act-2021.pdf"
+ },
  "petroleum-production-and-distribution-anti-sabotage-act-cap-p12": {
   "title": "Petroleum Production and Distribution Anti Sabotage Act",
   "cap": "P12",
@@ -3968,6 +6902,16 @@
   "text_hash": "02ee25659c71d9e2",
   "sections": 5,
   "origin": "seed"
+ },
+ "petroleum-products-pricing-regulatory-agency-establishment-etc-act": {
+  "title": "Petroleum Products Pricing Regulatory Agency (Establishment, Etc.) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2003,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "2095c1cf52409675",
+  "sections": 29,
+  "origin": "plac_lfn"
  },
  "petroleum-special-trust-fund-act-1994": {
   "title": "Petroleum Special Trust Fund Act",
@@ -4009,6 +6953,17 @@
   "sections": 73,
   "origin": "seed"
  },
+ "pharmacy-council-of-nigeria-establishment-act-2022": {
+  "title": "Pharmacy Council of Nigeria Establishment Act 2022",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2022,
+  "status": "In force",
+  "text_hash": "d3ffb1943e0dca24",
+  "sections": 46,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Pharmacy-Council-of-Nigeria-Establishment-Act-2022.pdf"
+ },
  "piers-act-cap-p18": {
   "title": "Piers Act",
   "cap": "P18",
@@ -4018,6 +6973,29 @@
   "text_hash": "d23cf89773993a11",
   "sections": 17,
   "origin": "seed"
+ },
+ "plant-variety-protection-act-2021-act-no-5-of-2021": {
+  "title": "Plant Variety Protection Act, 2021. Act no. 5 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "b095151d41150cd0",
+  "sections": 28,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig214136.pdf"
+ },
+ "police-act-2020": {
+  "title": "Police Act 2020",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2020,
+  "status": "In force",
+  "text_hash": "a1b643552ff0db05",
+  "sections": 59,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2020/09/Police-Act-2020.pdf"
  },
  "police-and-other-agencies-pensions-offices-establishment-etc-act-cap-p20": {
   "title": "Police and Other Agencies Pensions Offices Establishment etc. Act",
@@ -4039,6 +7017,16 @@
   "sections": 25,
   "origin": "seed"
  },
+ "ports-related-offences-etc-act": {
+  "title": "Ports (Related Offences, Etc.) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1996,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "82dffd6bf60f1fef",
+  "sections": 5,
+  "origin": "plac_lfn"
+ },
  "posts-and-telecommunications-proceedings-act-cap-p24": {
   "title": "Posts and Telecommunications Proceedings Act",
   "cap": "P24",
@@ -4048,6 +7036,18 @@
   "text_hash": "804294d4af510c62",
   "sections": 2,
   "origin": "seed"
+ },
+ "pre-packaged-food-water-and-ice-labelling-regulations-2018": {
+  "title": "Pre Packaged Food, Water and Ice (Labelling) Regulations 2018",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2018,
+  "status": "Status not verified",
+  "text_hash": "b70dececae94441f",
+  "sections": 55,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188319.pdf"
  },
  "pre-shipment-inspection-of-exports-act-cap-p25": {
   "title": "Pre Shipment Inspection of Exports Act",
@@ -4109,6 +7109,17 @@
   "sections": 9,
   "origin": "seed"
  },
+ "proceeds-of-crime-recovery-and-management-act-2022": {
+  "title": "Proceeds of Crime Recovery and Management Act 2022",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2022,
+  "status": "In force",
+  "text_hash": "7644872759bfb825",
+  "sections": 36,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2022/05/Proceeds-of-Crime-Recovery-and-Management-Act-2022.pdf"
+ },
  "produce-enforcement-of-export-standards-act-cap-p32": {
   "title": "Produce Enforcement of Export Standards Act",
   "cap": "P32",
@@ -4138,6 +7149,18 @@
   "text_hash": "149f5b9a022e6745",
   "sections": 6,
   "origin": "seed"
+ },
+ "prohibition-of-cattle-and-other-ruminants-grazing-in-ekiti-state-law-no-4-of-2016": {
+  "title": "Prohibition of cattle and other ruminants grazing in Ekiti State Law, no. 4 of 2016",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Ekiti",
+  "year": 2016,
+  "status": "Status not verified",
+  "text_hash": "f5d81939718ed643",
+  "sections": 8,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG210934.pdf"
  },
  "psychiatric-hospitals-management-board-act-cap-p34": {
   "title": "Psychiatric Hospitals Management Board Act",
@@ -4178,6 +7201,42 @@
   "text_hash": "f8690b209fd11cc4",
   "sections": 12,
   "origin": "seed"
+ },
+ "public-health-law": {
+  "title": "Public Health Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "766bc75313631d13",
+  "sections": 21,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237059.pdf"
+ },
+ "public-health-law-chapter-139-of-1917": {
+  "title": "Public Health Law, Chapter 139 of 1917",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1917,
+  "status": "Status not verified",
+  "text_hash": "53b0347f1ea407d2",
+  "sections": 3,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig236781.pdf"
+ },
+ "public-health-rules-legal-notice-no-47-of-1951": {
+  "title": "Public Health Rules, Legal Notice no. 47 of 1951",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1951,
+  "status": "Status not verified",
+  "text_hash": "7c2f60c9b122431d",
+  "sections": 21,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig236796.pdf"
  },
  "public-holidays-act-cap-p40": {
   "title": "Public Holidays Act",
@@ -4249,6 +7308,17 @@
   "sections": 55,
   "origin": "seed"
  },
+ "railway-load-international-bank-repeal-act-2017": {
+  "title": "Railway Load International Bank Repeal Act 2017",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "In force",
+  "text_hash": "0baecdac7de30993",
+  "sections": 1,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Railway-Load-International-Bank-Repeal-ACT-2017.pdf"
+ },
  "railway-loaninternational-bank-act-cap-r2": {
   "title": "Railway Loaninternational Bank Act",
   "cap": "R2",
@@ -4259,12 +7329,23 @@
   "sections": 9,
   "origin": "seed"
  },
+ "raw-materials-research-and-development-council-act-2022": {
+  "title": "Raw Materials Research and Development Council Act 2022",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2022,
+  "status": "In force",
+  "text_hash": "165b94ffc651bb45",
+  "sections": 16,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Raw-Materials-Research-and-Development-Council-Act-2022.pdf"
+ },
  "raw-materials-research-and-development-council-act-cap-r3": {
   "title": "Raw Materials Research and Development Council Act",
   "cap": "R3",
   "collection": "LFN 2004",
   "year": 1987,
-  "status": "In force (LFN 2004 text)",
+  "status": "superseded by Raw Materials Research and Development Council Act 2022",
   "text_hash": "cb10cedde2d9c626",
   "sections": 26,
   "origin": "seed"
@@ -4279,6 +7360,40 @@
   "sections": 32,
   "origin": "seed"
  },
+ "regional-centre-for-international-commercial-arbitration-act": {
+  "title": "Regional Centre For International Commercial Arbitration Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1999,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "3832b0603a939a40",
+  "sections": 16,
+  "origin": "plac_lfn"
+ },
+ "regulation": {
+  "title": "Regulation",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "5e8906db7ffdbf55",
+  "sections": 6,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237140.pdf"
+ },
+ "regulation-for-the-feed-milling-industry-in-nigeria-2017": {
+  "title": "Regulation for the Feed Milling Industry in Nigeria, 2017",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2017,
+  "status": "Status not verified",
+  "text_hash": "1b96f9513c5b19d6",
+  "sections": 6,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig199559.pdf"
+ },
  "remuneration-of-former-presidents-and-heads-of-state-and-other-ancillary-matters-act-cap-r6": {
   "title": "Remuneration of Former Presidents and Heads of State and Other Ancillary Matters Act",
   "cap": "R6",
@@ -4288,6 +7403,18 @@
   "text_hash": "3ae26a8224818ed3",
   "sections": 17,
   "origin": "seed"
+ },
+ "research-institutes-establishment-etc-order-of-1975": {
+  "title": "Research Institutes (Establishment, etc.) Order of 1975",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1975,
+  "status": "Status not verified",
+  "text_hash": "6dd601e9a33dee41",
+  "sections": 20,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig9906.pdf"
  },
  "revenue-mobilisation-allocation-and-fiscal-commission-act-cap-r7": {
   "title": "Revenue Mobilisation Allocation and Fiscal Commission Act",
@@ -4329,6 +7456,18 @@
   "sections": 11,
   "origin": "seed"
  },
+ "sale-of-food-law": {
+  "title": "Sale of Food Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "e131485a9913d403",
+  "sections": 20,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194014.pdf"
+ },
  "same-sex-marriage-prohibition-act-2014-2014": {
   "title": "Same Sex Marriage Prohibition Act 2014",
   "cap": null,
@@ -4369,6 +7508,51 @@
   "sections": 25,
   "origin": "seed"
  },
+ "scientiflc-and-industrial-research-act": {
+  "title": "Scientiflc and Industrial Research Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1959,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "706b09c4c12388c0",
+  "sections": 23,
+  "origin": "plac_lfn"
+ },
+ "sea-fisheries-fishing-regulations-1972-l-n-no-99-of-1971": {
+  "title": "Sea Fisheries (Fishing) Regulations, 1972 (L.N. No. 99 of 1971)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1972,
+  "status": "Status not verified",
+  "text_hash": "0952429238b287b6",
+  "sections": 4,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig5321.pdf"
+ },
+ "sea-fisheries-licensing-regulations-1971": {
+  "title": "Sea Fisheries (Licensing) Regulations, 1971",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1971,
+  "status": "Status not verified",
+  "text_hash": "2d407f1154245389",
+  "sections": 5,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig5324.pdf"
+ },
+ "secured-transactions-in-movable-assets-act-2017": {
+  "title": "Secured Transactions In Movable Assets Act 2017",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2017,
+  "status": "In force",
+  "text_hash": "c309b9d713104bf9",
+  "sections": 9,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Secured-Transactions-in-Movable-Assets-Act-2017.pdf"
+ },
  "secured-transactions-in-movable-assets-act-2017-collateral-registry-act-2017": {
   "title": "Secured Transactions in Movable Assets Act 2017 Collateral Registry Act",
   "cap": null,
@@ -4378,6 +7562,30 @@
   "text_hash": "b64ac53b71315dd8",
   "sections": 63,
   "origin": "seed"
+ },
+ "sewage-disposal-system-law": {
+  "title": "Sewage Disposal System Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1991,
+  "status": "Status not verified",
+  "text_hash": "34f1d52d079fc073",
+  "sections": 13,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194018.pdf"
+ },
+ "sewage-disposal-system-law-chapter-124-a-s-n-no-13-of-1987": {
+  "title": "Sewage Disposal System Law, Chapter 124, A.S.N. no. 13 of 1987",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1987,
+  "status": "Status not verified",
+  "text_hash": "4f0ccc1bfed301fe",
+  "sections": 4,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237100.pdf"
  },
  "sheda-science-and-technology-complex-act-cap-s5": {
   "title": "Sheda Science and Technology Complex Act",
@@ -4399,6 +7607,18 @@
   "sections": 112,
   "origin": "seed"
  },
+ "small-and-medium-scale-enterprises-development-agency-amendment-act-2016": {
+  "title": "Small and Medium Scale Enterprises Development Agency (Amendment) Act, 2016",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2016,
+  "status": "Status not verified",
+  "text_hash": "61f7ec4f068da038",
+  "sections": 3,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig185651.pdf"
+ },
  "social-development-act-cap-s7": {
   "title": "Social Development Act",
   "cap": "S7",
@@ -4408,6 +7628,63 @@
   "text_hash": "b406bfb76de1c460",
   "sections": 5,
   "origin": "seed"
+ },
+ "soft-drinks-regulations-2021-s-i-no-85-of-2021": {
+  "title": "Soft Drinks Regulations 2021. S.I. no. 85 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "1533717350358de6",
+  "sections": 6,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188317.pdf"
+ },
+ "south-east-development-commission-establishment-act-2025": {
+  "title": "South East Development Commission Establishment Act 2025",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2025,
+  "status": "In force",
+  "text_hash": "8a66e91a78c7356a",
+  "sections": 31,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2025/05/South-East-Development-Commission-Establishment-Act-2025.pdf"
+ },
+ "south-south-development-commission-establishment-act-2025": {
+  "title": "South South Development Commission Establishment Act 2025",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2025,
+  "status": "In force",
+  "text_hash": "b0ebb55a38f4e8ee",
+  "sections": 47,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2025/05/South-South-Development-Commission-Establishment-Act-2025.pdf"
+ },
+ "south-west-development-commission-establishment-act-2025": {
+  "title": "South West Development Commission Establishment Act 2025",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2025,
+  "status": "In force",
+  "text_hash": "a14ebbd2c9d9f9ac",
+  "sections": 30,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2025/05/South-West-Development-Commission-Establishment-Act-2025.pdf"
+ },
+ "spirit-drinks-regulations-2021-s-i-no-56-of-2021": {
+  "title": "Spirit Drinks Regulations 2021. S.I. no. 56 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "199540171ec91021",
+  "sections": 36,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188318.pdf"
  },
  "stamp-duties-act-cap-s8": {
   "title": "Stamp Duties Act",
@@ -4434,10 +7711,54 @@
   "cap": "S9",
   "collection": "LFN 2004",
   "year": 1970,
-  "status": "In force (LFN 2004 text)",
+  "status": "superseded by Standards Organisation of Nigeria Act 2015",
   "text_hash": "93575b69d32892d1",
   "sections": 153,
   "origin": "seed"
+ },
+ "state-lands-allocation-regulations-no-15-of-1977": {
+  "title": "State Lands Allocation Regulations, no. 15 of 1977",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1977,
+  "status": "Status not verified",
+  "text_hash": "f32ad8611042614a",
+  "sections": 7,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237126.pdf"
+ },
+ "state-lands-law-chapter-137-of-1918": {
+  "title": "State Lands Law, Chapter 137 of 1918",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1918,
+  "status": "Status not verified",
+  "text_hash": "f68045af13042119",
+  "sections": 20,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237118.pdf"
+ },
+ "statistics-act": {
+  "title": "Statistics Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1957,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "e5894f89a376f3ca",
+  "sections": 14,
+  "origin": "plac_lfn"
+ },
+ "statutory-corporations-etc-special-provisions-act": {
+  "title": "Statutory Corporations, Etc. (Special Provisions) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1969,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "9bce043f17f684d0",
+  "sections": 3,
+  "origin": "plac_lfn"
  },
  "statutory-corporations-etcspecial-provisions-act-cap-s11": {
   "title": "Statutory Corporations Etcspecial Provisions Act",
@@ -4469,6 +7790,17 @@
   "sections": 5,
   "origin": "seed"
  },
+ "students-loans-access-to-higher-education-act-2023": {
+  "title": "Students Loans Access To Higher Education Act 2023",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2023,
+  "status": "In force",
+  "text_hash": "83c923f2be6051a5",
+  "sections": 22,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2023/06/Students-Loans-Access-to-Higher-Education-Act-2023.pdf"
+ },
  "students-union-activities-control-and-regulation-act-cap-s14": {
   "title": "Students Union Activities Control and Regulation Act",
   "cap": "S14",
@@ -4489,6 +7821,16 @@
   "sections": 33,
   "origin": "seed"
  },
+ "supreme-court-additional-original-jurisdiction-act": {
+  "title": "Supreme Court (Additional Original Jurisdiction) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 2002,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "4bed303400513292",
+  "sections": 6,
+  "origin": "plac_lfn"
+ },
  "survey-co-ordination-act-cap-s17": {
   "title": "Survey Co Ordination Act",
   "cap": "S17",
@@ -4498,6 +7840,42 @@
   "text_hash": "061464c6ce77e7c4",
   "sections": 4,
   "origin": "seed"
+ },
+ "survey-law-chapter-132-of-1953": {
+  "title": "Survey Law, Chapter 132 of 1953",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1953,
+  "status": "Status not verified",
+  "text_hash": "a2b0479bc215d252",
+  "sections": 9,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237070.pdf"
+ },
+ "sustainable-development-goals-law-no-2-of-2019": {
+  "title": "Sustainable Development Goals Law, no. 2 of 2019",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 2019,
+  "status": "Status not verified",
+  "text_hash": "5fc919c221fa710c",
+  "sections": 14,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/NIG210927.pdf"
+ },
+ "swollen-shoot-regulations": {
+  "title": "Swollen Shoot Regulations",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "c139b437fd7cc20c",
+  "sections": 2,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194009.pdf"
  },
  "taxes-and-levies-approved-list-for-collection-act-cap-t2": {
   "title": "Taxes and Levies Approved List for Collection Act",
@@ -4549,6 +7927,137 @@
   "sections": 3,
   "origin": "seed"
  },
+ "terrorism-prevention-and-prohibition-act-2022": {
+  "title": "Terrorism Prevention and Prohibition Act 2022",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2022,
+  "status": "In force",
+  "text_hash": "c795256745e97666",
+  "sections": 85,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2022/05/Terrorism-Prevention-and-Prohibition-Act-2022.pdf"
+ },
+ "the-adamawa-state-small-towns-water-supply-and-sanitation-agency-law-no-8-of-2011": {
+  "title": "The Adamawa State Small Towns Water Supply and Sanitation Agency Law, no. 8 of 2011",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Adamawa",
+  "year": 2011,
+  "status": "Status not verified",
+  "text_hash": "ba78650405aae660",
+  "sections": 7,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig236944.pdf"
+ },
+ "the-agricultural-credit-guarantee-scheme-fund-amendment-act-no-7-of-2019": {
+  "title": "The Agricultural Credit Guarantee Scheme Fund (Amendment) Act, no. 7 of 2019",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2019,
+  "status": "Status not verified",
+  "text_hash": "d80275042b70198b",
+  "sections": 4,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig217461.pdf"
+ },
+ "the-bauchi-state-budget-monitoring-price-intelligence-and-public-procurement-agency-law": {
+  "title": "The Bauchi State Budget Monitoring, Price Intelligence and Public Procurement Agency Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Bauchi",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "aeb11106e88c99a7",
+  "sections": 23,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig225540.pdf"
+ },
+ "the-bauchi-state-geographic-information-service-law": {
+  "title": "The Bauchi State Geographic Information Service Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Bauchi",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "0e5ca48311779f16",
+  "sections": 11,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig225545.pdf"
+ },
+ "the-national-biosafety-implementation-etc-regulations-2017": {
+  "title": "The National Biosafety (Implementation, etc.) Regulations, 2017",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2017,
+  "status": "Status not verified",
+  "text_hash": "0c5d7519a9ac95f8",
+  "sections": 76,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig217465.pdf"
+ },
+ "the-national-biosafety-management-agency-amendment-act-2019": {
+  "title": "The National Biosafety Management Agency (Amendment) Act, 2019",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2019,
+  "status": "Status not verified",
+  "text_hash": "134b7b4e810a1951",
+  "sections": 5,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig217463.pdf"
+ },
+ "the-national-environmental-ozone-layer-protection-and-hydrofluorocarbons-phase-down-regulations-statutory-instrument-no-": {
+  "title": "The National Environmental (Ozone Layer Protection and Hydrofluorocarbons Phase Down) Regulations, Statutory Instrument no. 40 of 2022",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2022,
+  "status": "Status not verified",
+  "text_hash": "dd8a70876b5e6922",
+  "sections": 54,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig225819.pdf"
+ },
+ "the-national-environmental-standards-and-regulations-enforcement-agency-establishment-amendment-act-no-26-of-2018": {
+  "title": "The National Environmental Standards and Regulations Enforcement Agency (Establishment) (Amendment), Act no. 26 of 2018",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2018,
+  "status": "Status not verified",
+  "text_hash": "e678c2dfeb760730",
+  "sections": 9,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig225818.pdf"
+ },
+ "the-national-fertilizer-quality-control-act-no-23-of-2019": {
+  "title": "The National Fertilizer Quality (Control) Act, no. 23 of 2019",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2019,
+  "status": "Status not verified",
+  "text_hash": "7802b57a1b10b1ec",
+  "sections": 15,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig217470.pdf"
+ },
+ "the-nigeria-agricultural-quarantine-service-establishment-act-2018": {
+  "title": "The Nigeria Agricultural Quarantine Service (Establishment) Act, 2018",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2018,
+  "status": "Status not verified",
+  "text_hash": "025d44ce538970e2",
+  "sections": 43,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig217469.pdf"
+ },
  "tobacco-smoking-control-act-cap-t6": {
   "title": "Tobacco Smoking Control Act",
   "cap": "T6",
@@ -4558,6 +8067,18 @@
   "text_hash": "029b4cd968acb0d4",
   "sections": 8,
   "origin": "seed"
+ },
+ "town-and-country-planning-law-chapter-136-of-1946": {
+  "title": "Town and Country Planning Law, Chapter 136 of 1946",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1946,
+  "status": "Status not verified",
+  "text_hash": "a38831e0b0995309",
+  "sections": 2,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237072.pdf"
  },
  "town-planners-registration-etc-act-cap-t7": {
   "title": "Town Planners Registration etc. Act",
@@ -4629,6 +8150,28 @@
   "sections": 3,
   "origin": "seed"
  },
+ "trafficking-in-persons-enforcement-and-administration-act-2015": {
+  "title": "Trafficking In Persons Enforcement and Administration Act 2015",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2015,
+  "status": "In force",
+  "text_hash": "9a663fde8713f21c",
+  "sections": 40,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/TraffickingInPersonsEnforcementAndAdministrationAct2015.pdf"
+ },
+ "transfer-of-convicted-offenders-act-2013": {
+  "title": "Transfer of Convicted Offenders Act 2013",
+  "cap": null,
+  "collection": "Post-2002 Act (PLAC)",
+  "year": 2013,
+  "status": "In force",
+  "text_hash": "ee54faf44a51b8e3",
+  "sections": 3,
+  "origin": "plac",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/TransferOfConvictedOffendersAct2013.pdf"
+ },
  "transfer-of-convicted-offenders-enactment-and-enforcement-act-cap-t16": {
   "title": "Transfer of Convicted Offenders Enactment and Enforcement Act",
   "cap": "T16",
@@ -4638,6 +8181,18 @@
   "text_hash": "f6db93e8137afbc1",
   "sections": 25,
   "origin": "seed"
+ },
+ "transfer-of-convicted-offenders-enactment-and-enforcement-amendment-act-2013": {
+  "title": "Transfer of Convicted Offenders (Enactment and Enforcement) (Amendment) Act, 2013 →",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2013,
+  "status": "Status not verified",
+  "text_hash": "ee54faf44a51b8e3",
+  "sections": 3,
+  "origin": "plac_acts",
+  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/TransferOfConvictedOffendersAct2013.pdf"
  },
  "transferred-officers-and-pensions-liability-etc-act-cap-t17": {
   "title": "Transferred Officers and Pensions Liability etc. Act",
@@ -4719,6 +8274,16 @@
   "sections": 10,
   "origin": "seed"
  },
+ "united-nations-convention-on-carriage-of-goods-by-sea-ratification-and-enforcement-act": {
+  "title": "United Nations Convention On Carriage of Goods By Sea (Ratification and Enforcement) Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": null,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "5604df2e249c9abc",
+  "sections": 3,
+  "origin": "plac_lfn"
+ },
  "university-college-hospital-act-cap-u1": {
   "title": "University College Hospital Act",
   "cap": "U1",
@@ -4788,6 +8353,16 @@
   "text_hash": "62153efd94e6ba50",
   "sections": 58,
   "origin": "seed"
+ },
+ "university-of-ilorin-act": {
+  "title": "University of Ilorin Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1979,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "6140d9afa3853205",
+  "sections": 42,
+  "origin": "plac_lfn"
  },
  "university-of-jos-act-cap-u8": {
   "title": "University of Jos Act",
@@ -4869,6 +8444,16 @@
   "sections": 7,
   "origin": "seed"
  },
+ "usmanu-dan-fodio-university-sokoto-act": {
+  "title": "Usmanu Dan Fodio University, Sokoto Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1979,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "0859e7c2c38a7861",
+  "sections": 42,
+  "origin": "plac_lfn"
+ },
  "usumanu-dan-fodio-university-act-cap-u14": {
   "title": "Usumanu Dan Fodio University Act",
   "cap": "U14",
@@ -4909,6 +8494,30 @@
   "sections": 81,
   "origin": "seed"
  },
+ "vegetable-oil-refining-licensing-and-control-law": {
+  "title": "Vegetable Oil Refining (Licensing and Control) Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "2c30900592880745",
+  "sections": 8,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194020.pdf"
+ },
+ "vegetable-oil-refining-regulations": {
+  "title": "Vegetable Oil Refining Regulations",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "70b1d1d4abff61fa",
+  "sections": 8,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194022.pdf"
+ },
  "venture-capital-incentives-act-cap-v2": {
   "title": "Venture Capital Incentives Act",
   "cap": "V2",
@@ -4928,6 +8537,18 @@
   "text_hash": "eef796d03957d610",
   "sections": 50,
   "origin": "seed"
+ },
+ "veterinary-surgeons-amendment-act-2016": {
+  "title": "Veterinary Surgeons (Amendment) Act, 2016",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2016,
+  "status": "Status not verified",
+  "text_hash": "5735fcf3f73585a3",
+  "sections": 3,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig185009.pdf"
  },
  "visiting-forces-act-cap-v4": {
   "title": "Visiting Forces Act",
@@ -4959,6 +8580,30 @@
   "sections": 57,
   "origin": "seed"
  },
+ "water-board-law-chapter-142-of-1992": {
+  "title": "Water Board Law, chapter 142 of 1992",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1992,
+  "status": "Status not verified",
+  "text_hash": "5b1b86837283bf1f",
+  "sections": 28,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237074.pdf"
+ },
+ "water-quality-regulations-2023": {
+  "title": "Water Quality Regulations 2023",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "cf4969eba092353e",
+  "sections": 74,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig236122.pdf"
+ },
  "water-resources-act-cap-w2": {
   "title": "Water Resources Act",
   "cap": "W2",
@@ -4968,6 +8613,30 @@
   "text_hash": "cfce910a767ccd77",
   "sections": 22,
   "origin": "seed"
+ },
+ "water-sector-law": {
+  "title": "Water Sector Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "2459f98d896a2b67",
+  "sections": 161,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig181941.pdf"
+ },
+ "water-use-and-licence-regulations-2016-as-amended-2020": {
+  "title": "Water Use and Licence Regulations 2016 (As Amended) 2020",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2016,
+  "status": "Status not verified",
+  "text_hash": "2b90f7cf9edb1d7f",
+  "sections": 47,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig236686.pdf"
  },
  "weights-and-measures-act-cap-w3": {
   "title": "Weights and Measures Act",
@@ -4989,6 +8658,16 @@
   "sections": 40,
   "origin": "seed"
  },
+ "west-african-examinations-council-act": {
+  "title": "West African Examinations Council Act",
+  "cap": null,
+  "collection": "LFN 2004",
+  "year": 1973,
+  "status": "In force (LFN 2004 text)",
+  "text_hash": "1f97f25d74b14590",
+  "sections": 31,
+  "origin": "plac_lfn"
+ },
  "west-african-gas-pipeline-project-act-2005": {
   "title": "West African Gas Pipeline Project Act",
   "cap": null,
@@ -4998,5 +8677,101 @@
   "text_hash": "cf25727c3ecbb509",
   "sections": 94,
   "origin": "seed"
+ },
+ "wild-animals-law-chapter-174-no-8-of-1965": {
+  "title": "Wild Animals Law, Chapter 174, no. 8 of 1965",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1965,
+  "status": "Status not verified",
+  "text_hash": "c28e8bed9aa23317",
+  "sections": 48,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237139.pdf"
+ },
+ "wild-animals-law-hunting-licences-regulations-1975": {
+  "title": "Wild Animals Law (Hunting Licences) Regulations, 1975",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1975,
+  "status": "Status not verified",
+  "text_hash": "d6db12ea1321ecf1",
+  "sections": 6,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig7765.pdf"
+ },
+ "wild-animals-law-trophies-regulations-1975": {
+  "title": "Wild Animals Law (Trophies) Regulations, 1975",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1975,
+  "status": "Status not verified",
+  "text_hash": "e828fddda5da6f28",
+  "sections": 3,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig7766.pdf"
+ },
+ "wild-animals-preservation-law": {
+  "title": "Wild Animals Preservation Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1991,
+  "status": "Status not verified",
+  "text_hash": "2eab8a60bb9f2aae",
+  "sections": 12,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194026.pdf"
+ },
+ "wild-animals-preservation-licence-regulations": {
+  "title": "Wild Animals Preservation (Licence) Regulations",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "a3a166f54163f032",
+  "sections": 14,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig194028.pdf"
+ },
+ "wild-animals-preservation-licences-regulations-no-12-of-1916": {
+  "title": "Wild Animals Preservation (Licences) Regulations, no. 12 of 1916",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1916,
+  "status": "Status not verified",
+  "text_hash": "3957fb1ad9ce0f84",
+  "sections": 4,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237142.pdf"
+ },
+ "wild-animals-preservation-prohibition-of-dazzle-regulations": {
+  "title": "Wild Animals Preservation (Prohibition of Dazzle) Regulations",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "64fdb00e6ebe78cf",
+  "sections": 4,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig237143.pdf"
+ },
+ "wine-regulations-2021-s-i-no-57-of-2021": {
+  "title": "Wine Regulations 2021. S.I. no. 57 of 2021",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "3b8a5bbbd457d807",
+  "sections": 24,
+  "origin": "faolex",
+  "source_url": "http://faolex.fao.org/docs/pdf/nig188315.pdf"
  }
 }

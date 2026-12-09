@@ -1,0 +1,283 @@
+{
+ "id": "constitutive-act-of-the-african-union",
+ "title": "Constitutive Act of the African Union",
+ "cap": null,
+ "collection": "Federal Act",
+ "jurisdiction": "Federal",
+ "year": null,
+ "status": "Status not verified",
+ "sources": [
+  {
+   "name": "FAOLEX (FAO legal database)",
+   "url": "http://faolex.fao.org/docs/pdf/mul-210942.pdf"
+  }
+ ],
+ "text_hash": "8ac94f89741f94ff",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "The President of the People’s Democratic Republic of Algeria",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "The President of the Republic of Angola",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "The President of the Republic of Benin",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "The President of the Republic of Botswana",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "The President of Burkina Faso",
+   "text": ""
+  },
+  {
+   "num": "6",
+   "heading": "The President of the Republic of Burundi",
+   "text": ""
+  },
+  {
+   "num": "7",
+   "heading": "The President of the Republic of Cameroon",
+   "text": ""
+  },
+  {
+   "num": "8",
+   "heading": "The President of the Republic of Cape Verde",
+   "text": ""
+  },
+  {
+   "num": "9",
+   "heading": "The President of the Central African Republic",
+   "text": ""
+  },
+  {
+   "num": "10",
+   "heading": "The President of the Republic of Chad",
+   "text": ""
+  },
+  {
+   "num": "11",
+   "heading": "The President of the Islamic Federal Republic of the Comoros",
+   "text": ""
+  },
+  {
+   "num": "12",
+   "heading": "The President of the Republic of the Congo",
+   "text": ""
+  },
+  {
+   "num": "13",
+   "heading": "The President of the Republic of Côte d’Ivoire",
+   "text": ""
+  },
+  {
+   "num": "14",
+   "heading": "The President of the Democratic Republic of Congo",
+   "text": ""
+  },
+  {
+   "num": "15",
+   "heading": "The President of the Republic of Djibouti",
+   "text": ""
+  },
+  {
+   "num": "16",
+   "heading": "The President of the Arab Republic of Egypt",
+   "text": ""
+  },
+  {
+   "num": "17",
+   "heading": "The President of the State of Eritrea",
+   "text": ""
+  },
+  {
+   "num": "18",
+   "heading": "The Prime Minister of the Federal Democratic Republic of",
+   "text": "Ethiopia"
+  },
+  {
+   "num": "19",
+   "heading": "The President of the Republic of Equatorial Guinea",
+   "text": ""
+  },
+  {
+   "num": "20",
+   "heading": "The President of the Gabonese Republic",
+   "text": ""
+  },
+  {
+   "num": "21",
+   "heading": "The President of the Republic of The Gambia",
+   "text": ""
+  },
+  {
+   "num": "22",
+   "heading": "The President of the Republic of Ghana",
+   "text": ""
+  },
+  {
+   "num": "23",
+   "heading": "The President of the Republic of Guinea",
+   "text": ""
+  },
+  {
+   "num": "24",
+   "heading": "The President of the Republic of Guinea Bissau",
+   "text": ""
+  },
+  {
+   "num": "25",
+   "heading": "The President of the Republic of Kenya",
+   "text": ""
+  },
+  {
+   "num": "26",
+   "heading": "The Prime Minister of Lesotho",
+   "text": ""
+  },
+  {
+   "num": "27",
+   "heading": "The President of the Republic of Liberia",
+   "text": ""
+  },
+  {
+   "num": "28",
+   "heading": "The Leader of the 1st of September Revolution of the Great Socialist",
+   "text": "People’s Libyan Arab Jamahiriya"
+  },
+  {
+   "num": "29",
+   "heading": "The President of the Republic of Madagascar",
+   "text": "1\n\fConstitutif Act of African Union"
+  },
+  {
+   "num": "30",
+   "heading": "The President of the Republic of Malawi",
+   "text": ""
+  },
+  {
+   "num": "31",
+   "heading": "The President of the Republic of Mali",
+   "text": ""
+  },
+  {
+   "num": "32",
+   "heading": "The President of the Islamic Republic of Mauritania",
+   "text": ""
+  },
+  {
+   "num": "33",
+   "heading": "The Prime Minister of the Republic of Mauritius",
+   "text": ""
+  },
+  {
+   "num": "34",
+   "heading": "The President of the Republic of Mozambique",
+   "text": ""
+  },
+  {
+   "num": "35",
+   "heading": "The President of the Republic of Namibia",
+   "text": ""
+  },
+  {
+   "num": "36",
+   "heading": "The President of the Republic of Niger",
+   "text": ""
+  },
+  {
+   "num": "37",
+   "heading": "The President of the Federal Republic of Nigeria",
+   "text": ""
+  },
+  {
+   "num": "38",
+   "heading": "The President of the Republic of Rwanda",
+   "text": ""
+  },
+  {
+   "num": "39",
+   "heading": "The President of the Sahrawi Arab Democratic Republic",
+   "text": ""
+  },
+  {
+   "num": "40",
+   "heading": "The President of the Republic of Sao Tome and Principe",
+   "text": ""
+  },
+  {
+   "num": "41",
+   "heading": "The President of the Republic of Senegal",
+   "text": ""
+  },
+  {
+   "num": "42",
+   "heading": "The President of the Republic of Seychelles",
+   "text": ""
+  },
+  {
+   "num": "43",
+   "heading": "The President of the Republic of Sierra Leone",
+   "text": ""
+  },
+  {
+   "num": "44",
+   "heading": "The President of the Republic of Somalia",
+   "text": ""
+  },
+  {
+   "num": "45",
+   "heading": "The President of the Republic of South Africa",
+   "text": ""
+  },
+  {
+   "num": "46",
+   "heading": "The President of the Republic of Sudan",
+   "text": ""
+  },
+  {
+   "num": "47",
+   "heading": "The King of Swaziland",
+   "text": ""
+  },
+  {
+   "num": "48",
+   "heading": "The President of the United Republic of Tanzania",
+   "text": ""
+  },
+  {
+   "num": "49",
+   "heading": "The President of the Togolese Republic",
+   "text": ""
+  },
+  {
+   "num": "50",
+   "heading": "The President of the Republic of Tunisia",
+   "text": ""
+  },
+  {
+   "num": "51",
+   "heading": "The President of the Republic of Uganda",
+   "text": ""
+  },
+  {
+   "num": "52",
+   "heading": "The President of the Republic of Zambia",
+   "text": ""
+  },
+  {
+   "num": "53",
+   "heading": "The President of the Republic of Zimbabwe",
+   "text": "INSPIRED by the noble ideals which guided the founding fathers of\nour Continental Organization and generations of Pan-Africanists in their\ndetermination to promote unity, solidarity, cohesion and cooperation\namong the peoples of Africa and African States;\n\nCONSIDERING the principles and objectives stated in the Charter of\nthe Organization of African Unity and the Treaty establishing the African\nEconomic Community;\n\nRECALLING the heroic struggles waged by our peoples and our\ncountries for political independence, human dignity and economic\nemancipation;\n                                   2\n\f                                              Constitutif Act of African Union\n\nCONSIDERING that since its inception, the Organization of African\nUnity has played a determining and invaluable role in the liberation\nRI\u0003WKH\u0003FRQWLQHQW\u000f\u0003WKH\u0003DIÀUPDWLRQ\u0003RI\u0003D\u0003FRPPRQ\u0003LGHQWLW\\\u0003DQG\u0003WKH\u0003SURFHVV\u0003\nof attainment of the unity of our continent and has provided a unique\nframework for our collective action in Africa and in our relations with\nthe rest of the world.\n\nDETERMINED to take up the multifaceted challenges that confront our\ncontinent and peoples in the light of the social, economic and political\nchanges taking place in the world;\n\nCONVINCED of the need to accelerate the process of implementing the\nTreaty establishing the African Economic Community in order to promote\nthe socio-economic development of Africa and to face more effectively\nthe challenges posed by globalization;\n\nGUIDED by our common vision of a united and strong Africa and by\nthe need to build a partnership between governments and all segments of\ncivil society, in particular women, youth and the private sector, in order\nto strengthen solidarity and cohesion among our peoples;\n\nCONSCIOUS\u0003RI\u0003WKH\u0003IDFW\u0003WKDW\u0003WKH\u0003VFRXUJH\u0003RI\u0003FRQÁLFWV\u0003LQ\u0003$IULFD\u0003FRQVWLWXWHV\u0003\na major impediment to the socio-economic development of the continent\nand of the need to promote peace, security and stability as a prerequisite\nfor the implementation of our development and integration agenda;\n\nDETERMINED to promote and protect human and peoples’ rights,\nconsolidate democratic institutions and culture, and to ensure good\ngovernance and the rule of law;\n\nFURTHER DETERMINED to take all necessary measures to\nstrengthen our common institutions and provide them with the necessary\npowers and resources to enable them discharge their respective mandates\neffectively;\n\nRECALLING the Declaration which we adopted at the Fourth\nExtraordinary Session of our Assembly in Sirte, the Great Socialist\n                                3\n\fConstitutif Act of African Union\n\nPeople’s Libyan Arab Jamahiriya, on 9.9. 99, in which we decided to\nestablish an African Union, in conformity with the ultimate objectives of\nthe Charter of our Continental Organization and the Treaty establishing\nthe African Economic Community;\n\nHAVE AGREED AS FOLLOWS:\n\n                                    Article 1\n                                   'HÀQLWLRQV\n\nIn this Constitutive Act:\n\n“Act” means the present Constitutive Act;\n\n“AEC” means the African Economic Community;\n\n“Assembly” means the Assembly of Heads of State and Government of\nthe Union;\n\n“Charter” means the Charter of the OAU;\n\n“Commission” means the Secretariat of the Union;\n\n“Committee” means a Specialized Technical Committee of the Union;\n\n“Council” means the Economic, Social and Cultural Council of the\nUnion;\n\n“Court” means the Court of Justice of the Union;\n\n“Executive Council” means the Executive Council of Ministers of the\nUnion;\n\n“Member State” means a Member State of the Union;\n\n“OAU” means the Organization of African Unity;\n                                       4\n\f                                              Constitutif Act of African Union\n\n“Parliament” means the Pan-African Parliament of the Union;\n\n“Union” means the African Union established by the present Constitutive\nAct.\n\n                               Article 2\n                             (VWDEOLVKPHQW\n\nThe African Union is hereby established in accordance with the provisions\nof this Act.\n\n                               Article 3\n                               2EMHFWLYHV\n\nThe objectives of the Union shall be to:\n\n(a)   achieve greater unity and solidarity between the African countries\n      and the peoples of Africa;\n\n(b)   defend the sovereignty, territorial integrity and independence of its\n      Member States;\n\n(c)   accelerate the political and socio-economic integration of the\n      continent;\n\n(d)   promote and defend African common positions on issues of interest\n      to the continent and its peoples;\n\n(e)   encourage international cooperation, taking due account of the\n      Charter of the United Nations and the Universal Declaration of\n      Human Rights;\n\n(f)   promote peace, security, and stability on the continent;\n\n(g)   promote democratic principles and institutions, popular participation\n      and good governance;\n                                    5\n\fConstitutif Act of African Union\n\n(h)   promote and protect human and peoples’ rights in accordance\n      with the African Charter on Human and Peoples’ Rights and other\n      relevant human rights instruments;\n\n(i)   establish the necessary conditions which enable the continent to\n      play its rightful role in the global economy and in international\n      negotiations;\n\n(j)   promote sustainable development at the economic, social and\n      cultural levels as well as the integration of African economies;\n\n N \u0003\u0003 SURPRWH\u0003 FR\u0010RSHUDWLRQ\u0003 LQ\u0003 DOO\u0003 ÀHOGV\u0003 RI\u0003 KXPDQ\u0003 DFWLYLW\\\u0003 WR\u0003 UDLVH\u0003 WKH\u0003\n      living standards of African peoples;\n\n(l)   coordinate and harmonize the policies between the existing and\n      future Regional Economic Communities for the gradual attainment\n      of the objectives of the Union;\n\n(m) advance the development of the continent by promoting research in\n    DOO\u0003ÀHOGV\u000f\u0003LQ\u0003SDUWLFXODU\u0003LQ\u0003VFLHQFH\u0003DQG\u0003WHFKQRORJ\\\u001e\n\n(n)   work with relevant international partners in the eradication of\n      preventable diseases and the promotion of good health on the\n      continent.\n\n                                   Article 4\n                                   3ULQFLSOHV\nThe Union shall function in accordance with the following principles:\n\n(a)   sovereign equality and interdependence among Member States of\n      the Union;\n\n(b)   respect of borders existing on achievement of independence;\n\n(c)   participation of the African peoples in the activities of the Union;\n\n(d)   establishment of a common defence policy for the African\n      Continent;\n                              6\n\f                                             Constitutif Act of African Union\n\n H \u0003\u0003 SHDFHIXO\u0003UHVROXWLRQ\u0003RI\u0003FRQÁLFWV\u0003DPRQJ\u00030HPEHU\u00036WDWHV\u0003RI\u0003WKH\u00038QLRQ\u0003\n      through such appropriate means as may be decided upon by the\n      Assembly;\n\n(f)   prohibition of the use of force or threat to use force among Member\n      States of the Union;\n\n(g)   non-interference by any Member State in the internal affairs of\n      another;\n\n(h)   the right of the Union to intervene in a Member State pursuant\n      to a decision of the Assembly in respect of grave circumstances,\n      namely: war crimes, genocide and crimes against humanity;\n\n(i)   peaceful co-existence of Member States and their right to live in\n      peace and security;\n\n(j)   the right of Member States to request intervention from the Union\n      in order to restore peace and security;\n\n(k)   promotion of self-reliance within the framework of the Union;\n\n(l)   promotion of gender equality;\n\n(m) respect for democratic principles, human rights, the rule of law and\n    good governance;\n\n(n)   promotion of social justice to ensure balanced economic\n      development;\n\n(o)   respect for the sanctity of human life, condemnation and rejection\n      of impunity and political assassination, acts of terrorism and\n      subversive activities;\n\n(p)   condemnation and rejection of unconstitutional changes of\n      governments.\n\n                                   7\n\fConstitutif Act of African Union\n\n                                 Article 5\n                            2UJDQV\u0003RI\u0003WKH\u00038QLRQ\n1.      The organs of the Union shall be:\n       (a)   The Assembly of the Union;\n       (b)   The Executive Council;\n       (c)   The Pan-African Parliament;\n       (d)   The Court of Justice;\n       (e)   The Commission;\n       (f)   The Permanent Representatives Committee;\n       (g)   The Specialized Technical Committees;\n       (h)   The Economic, Social and Cultural Council;\n       (i)   The Financial Institutions;\n\n2.      Other organs that the Assembly may decide to establish.\n\n                                     Article 6\n                                   7KH\u0003$VVHPEO\\\n1.     The Assembly shall be composed of Heads of States and Government\n       or their duly accredited representatives.\n2.     The Assembly shall be the supreme organ of the Union.\n\n3.     The Assembly shall meet at least once a year in ordinary session.\n       At the request of any Member State and on approval by a two-\n       thirds majority of the Member States, the Assembly shall meet in\n       extraordinary session.\n\u0017\u0011\u0003\u0003   7KH\u0003 2IÀFH\u0003 RI\u0003 WKH\u0003 &KDLUPDQ\u0003 RI\u0003 WKH\u0003$VVHPEO\\\u0003 VKDOO\u0003 EH\u0003 KHOG\u0003 IRU\u0003 D\u0003\n       period of one year by a Head of State or Government elected after\n       consultations among the Member States.\n\n                                Article 7\n                        Decisions of the Assembly\n1.     The Assembly shall take its decisions by consensus or, failing\n       which, by a two-thirds majority of the Member States of the Union.\n                                    8\n\f                                               Constitutif Act of African Union\n\n     However, procedural matters, including the question of whether a\n     matter is one of procedure or not, shall be decided by a simple\n     majority.\n\n2.   Two-thirds of the total membership of the Union shall form a\n     quorum at any meeting of the Assembly.\n\n                            Article 8\n               5XOHV\u0003RI\u00033URFHGXUH\u0003RI\u0003WKH\u0003$VVHPEO\\\n\nThe Assembly shall adopt its own Rules of Procedure.\n\n                          Article 9\n             3RZHUV\u0003DQG\u0003)XQFWLRQV\u0003RI\u0003WKH\u0003$VVHPEO\\\n\n1.     The functions of the Assembly shall be to:\n\n     (a)   determine the common policies of the Union;\n\n     (b)   receive, consider and take decisions on reports and\n           recommendations from the other organs of the Union;\n\n     (c)   consider requests for Membership of the Union;\n\n     (d)   establish any organ of the Union;\n\n     (e)   monitor the implementation of policies and decisions of the\n           Union as well ensure compliance by all Member States;\n\n     (f)   adopt the budget of the Union;\n\n     (g)   give directives to the Executive Council on the management\n           RI\u0003 FRQÁLFWV\u000f\u0003 ZDU\u0003 DQG\u0003 RWKHU\u0003 HPHUJHQF\\\u0003 VLWXDWLRQV\u0003 DQG\u0003 WKH\u0003\n           restoration of peace;\n\n                                   9\n\fConstitutif Act of African Union\n\n      (h)    appoint and terminate the appointment of the judges of the\n             Court of Justice;\n\n      (i)    appoint the Chairman of the Commission and his or her\n             deputy or deputies and Commissioners of the Commission\n             DQG\u0003GHWHUPLQH\u0003WKHLU\u0003IXQFWLRQV\u0003DQG\u0003WHUPV\u0003RI\u0003RIÀFH\u0011\n\n2.    The Assembly may delegate any of its powers and functions to any\n      organ of the Union.\n\n                                Article 10\n                           7KH\u0003([HFXWLYH\u0003&RXQFLO\n\n1.    The Executive Council shall be composed of the Ministers of\n      Foreign Affairs or such other Ministers or Authorities as are\n      designated by the Governments of Member States.\n\n2.    The Executive Council shall meet at least twice a year in ordinary\n      session. It shall also meet in an extra-ordinary session at the request\n      of any Member State and upon approval by two-thirds of all Member\n      States.\n\n                               Article 11\n                   'HFLVLRQV\u0003RI\u0003WKH\u0003([HFXWLYH\u0003&RXQFLO\n\n1.    The Executive Council shall take its decisions by consensus or,\n      failing which, by a two-thirds majority of the Member States.\n      However, procedural matters, including the question of whether a\n      matter is one of procedure or not, shall be decided by a simple\n      majority.\n\n2.     Two-thirds of the total membership of the Union shall form a\n      quorum at any meeting of the Executive Council.\n\n                                    10\n\f                                              Constitutif Act of African Union\n\n                           Article 12\n           5XOHV\u0003RI\u00033URFHGXUH\u0003RI\u0003WKH\u0003([HFXWLYH\u0003&RXQFLO\nThe Executive Council shall adopt its own Rules of Procedure.\n\n                           Article 13\n               )XQFWLRQV\u0003RI\u0003WKH\u0003([HFXWLYH\u0003&RXQFLO\n\n1.   The Executive Council shall coordinate and take decisions on\n     policies in areas of common interest to the Member States, including\n     the following:\n     (a)   foreign trade;\n     (b)   energy, industry and mineral resources;\n     (c)   food, agricultural and animal resources, livestock production\n           and forestry;\n     (d)   water resources and irrigation;\n     (e)   environmental protection, humanitarian action and disaster\n           response and relief;\n     (f)   transport and communications;\n     (g)   insurance;\n     (h)   education, culture,       health   and     human       resources\n           development;\n     (i)   science and technology;\n     (j)   nationality, residency and immigration matters;\n     (k)   social security, including the formulation of mother and child\n           care policies, as well as policies relating to the disabled and\n           the handicapped;\n     (l)   establishment of a system of African awards,\n           medals and prizes.\n\n                                  11\n\fConstitutif Act of African Union\n\n2.    The Executive Council shall be responsible to the Assembly. It\n      shall consider issues referred to it and monitor the implementation\n      of policies formulated by the Assembly.\n\n3.    The Executive Council may delegate any of its powers and functions\n      mentioned in paragraph 1 of this Article to the Specialized Technical\n      Committees established under Article 14 of this Act.\n\n                               Article 14\n                 7KH\u00036SHFLDOL]HG\u00037HFKQLFDO\u0003&RPPLWWHHV\n                   (VWDEOLVKPHQW\u0003DQG\u0003&RPSRVLWLRQ\n1.    There is hereby established the following Specialized Technical\n      Committees, which shall be responsible to the Executive Council:\n\n      (a)    The Committee on Rural Economy and Agricultural\n             Matters;\n      (b)    The Committee on Monetary and Financial Affairs;\n\n      (c)    The Committee on Trade, Customs and Immigration\n             Matters;\n      (d)    The Committee on Industry, Science and Technology, Energy,\n             Natural Resources and Environment;\n\n      (e)    The Committee on Transport, Communications and\n             Tourism;\n      (f)    The Committee on Health, Labour and Social Affairs; and\n\n      (g)    The Committee on Education, Culture and Human\n             Resources.\n2.    The Assembly shall, whenever it deems appropriate, restructure the\n      existing Committees or establish other Committees.\n\n3.    The Specialized Technical Committees shall be composed of\n      0LQLVWHUV\u0003RU\u0003VHQLRU\u0003RIÀFLDOV\u0003UHVSRQVLEOH\u0003IRU\u0003VHFWRUV\u0003IDOOLQJ\u0003ZLWKLQ\u0003\n      their respective areas of competence.\n                                    12\n\f                                               Constitutif Act of African Union\n\n                           Article 15\n       )XQFWLRQV\u0003RI\u0003WKH\u00036SHFLDOL]HG\u00037HFKQLFDO\u0003&RPPLWWHHV\n(DFK\u0003&RPPLWWHH\u0003VKDOO\u0003ZLWKLQ\u0003LWV\u0003ÀHOG\u0003RI\u0003FRPSHWHQFH\u001d\n\n(a)   prepare projects and programmes of the Union and submit it to the\n      Executive Council;\n\n(b) ensure the supervision, follow-up and the evaluation of the\n     implementation of decisions taken by the organs of the Union;\n\n(c)   ensure the coordination and harmonization of projects and\n      programmes of the Union;\n\n(d)   submit to the Executive Council either on its own initiative or at the\n      request of the Executive Council, reports and recommendations on\n      the implementation of the provisions of this Act; and\n\n(e)   carry out any other functions assigned to it for the purpose of\n      ensuring the implementation of the provisions of this Act.\n\n                               Article 16\n                               0HHWLQJV\n\nSubject to any directives given by the Executive Council, each Committee\nshall meet as often as necessary and shall prepare its Rules of Procedure\nand submit them to the Executive Council for approval.\n\n                            Article 17\n                    7KH\u00033DQ\u0010$IULFDQ\u00033DUOLDPHQW\n\n1.    In order to ensure the full participation of African peoples in the\n      development and economic integration of the continent, a Pan-\n      African Parliament shall be established.\n\n2.    The composition, powers, functions and organization of the Pan-\n      $IULFDQ\u00033DUOLDPHQW\u0003VKDOO\u0003EH\u0003GHÀQHG\u0003LQ\u0003D\u0003SURWRFRO\u0003UHODWLQJ\u0003WKHUHWR\u0011\n                                   13\n\fConstitutif Act of African Union\n\n                                Article 18\n                            7KH\u0003&RXUW\u0003RI\u0003-XVWLFH\n1.      A Court of Justice of the Union shall be established;\n\n2.    The statute, composition and functions of the Court of Justice shall\n      EH\u0003GHÀQHG\u0003LQ\u0003D\u0003SURWRFRO\u0003UHODWLQJ\u0003WKHUHWR\u0011\n\n                               Article 19\n                        7KH\u0003)LQDQFLDO\u0003,QVWLWXWLRQV\n7KH\u00038QLRQ\u0003VKDOO\u0003KDYH\u0003WKH\u0003IROORZLQJ\u0003ÀQDQFLDO\u0003LQVWLWXWLRQV\u0003ZKRVH\u0003UXOHV\u0003DQG\u0003\nUHJXODWLRQV\u0003VKDOO\u0003EH\u0003GHÀQHG\u0003LQ\u0003SURWRFROV\u0003UHODWLQJ\u0003WKHUHWR\u001d\n\n(a) The African Central Bank;\n(b) The African Monetary Fund;\n(c) The African Investment Bank.\n\n                                  Article 20\n                               7KH\u0003&RPPLVVLRQ\n1.    There shall be established a Commission of the Union, which shall\n      be the Secretariat of the Union.\n\n2.    The Commission shall be composed of the Chairman, his or her\n      deputy or deputies and the Commissioners. They shall be assisted by\n      the necessary staff for the smooth functioning of the Commission.\n\n3.    The structure, functions and regulations of the Commission shall\n      be determined by the Assembly.\n\n                           Article 21\n             7KH\u00033HUPDQHQW\u00035HSUHVHQWDWLYHV\u0003&RPPLWWHH\n\n1.    There shall be established a Permanent Representatives Committee.\n      It shall be composed of Permanent Representatives to the Union\n      and other Plenipotentiaries of Member States.\n                                    14\n\f                                                 Constitutif Act of African Union\n\n2.   The Permanent Representatives Committee shall be charged with\n     the responsibility of preparing the work of the Executive Council and\n     acting on the Executive Council’s instructions. It may set up such\n     sub-committees or working groups as it may deem necessary.\n\n                          Article 22\n           7KH\u0003(FRQRPLF\u000f\u00036RFLDO\u0003DQG\u0003&XOWXUDO\u0003&RXQFLO\n\n1.   The Economic, Social and Cultural Council shall be an advisory\n     organ composed of different social and professional groups of the\n     Member States of the Union.\n\n2.   The functions, powers, composition and organization of the\n     Economic, Social and Cultural Council shall be determined by the\n     Assembly.\n\n                              Article 23\n                        ,PSRVLWLRQ\u0003RI\u00036DQFWLRQV\n\n1.   The Assembly shall determine the appropriate sanctions to be\n     imposed on any Member State that defaults in the payment of its\n     contributions to the budget of the Union in the following manner:\n     denial of the right to speak at meetings, to vote, to present candidates\n     IRU\u0003 DQ\\\u0003 SRVLWLRQ\u0003 RU\u0003 SRVW\u0003 ZLWKLQ\u0003 WKH\u0003 8QLRQ\u0003 RU\u0003 WR\u0003 EHQHÀW\u0003 IURP\u0003 DQ\\\u0003\n     activity or commitments, therefrom;\n\n2.   Furthermore, any Member State that fails to comply with the\n     decisions and policies of the Union may be subjected to other\n     sanctions, such as the denial of transport and communications links\n     with other Member States, and other measures of a political and\n     economic nature to be determined by the Assembly.\n\n                            Article 24\n                   7KH\u0003+HDGTXDUWHUV\u0003RI\u0003WKH\u00038QLRQ\n\n1.   The Headquarters of the Union shall be in Addis Ababa in the\n     Federal Democratic Republic of Ethiopia.\n                                     15\n\fConstitutif Act of African Union\n\n\u0015\u0011\u0003\u0003   7KHUH\u0003 PD\\\u0003 EH\u0003 HVWDEOLVKHG\u0003 VXFK\u0003 RWKHU\u0003 RIÀFHV\u0003 RI\u0003 WKH\u0003 8QLRQ\u0003 DV\u0003 WKH\u0003\n       Assembly may, on the recommendation of the Executive Council,\n       determine.\n                                Article 25\n                            :RUNLQJ\u0003/DQJXDJHV\n\nThe working languages of the Union and all its institutions shall be, if\npossible, African languages, Arabic, English, French and Portuguese.\n\n                                     Article 26\n                                   ,QWHUSUHWDWLRQ\nThe Court shall be seized with matters of interpretation arising from the\napplication or implementation of this Act. Pending its establishment,\nsuch matters shall be submitted to the Assembly of the Union, which\nshall decide by a two-thirds majority.\n\n                              Article 27\n                 6LJQDWXUH\u000f\u00035DWLÀFDWLRQ\u0003DQG\u0003$FFHVVLRQ\n\n\u0014\u0011\u0003\u0003   7KLV\u0003$FW\u0003VKDOO\u0003EH\u0003RSHQ\u0003WR\u0003VLJQDWXUH\u000f\u0003UDWLÀFDWLRQ\u0003DQG\u0003DFFHVVLRQ\u0003E\\\u0003\n       the Member States of the OAU in accordance with their respective\n       constitutional procedures.\n\n\u0015\u0011\u0003\u0003   7KH\u0003LQVWUXPHQWV\u0003RI\u0003UDWLÀFDWLRQ\u0003VKDOO\u0003EH\u0003GHSRVLWHG\u0003ZLWK\u0003WKH\u00036HFUHWDU\\\u0010\n       General of the OAU.\n\n3.     Any Member State of the OAU acceding to this Act after its\n       entry into force shall deposit the instrument of accession with the\n       Chairman of the Commission.\n\n                                 Article 28\n                               (QWU\\\u0003LQWR\u0003)RUFH\n\nThis Act shall enter into force thirty (30) days after the deposit of the\nLQVWUXPHQWV\u0003 RI\u0003 UDWLÀFDWLRQ\u0003 E\\\u0003 WZR\u0010WKLUGV\u0003 RI\u0003 WKH\u0003 0HPEHU\u0003 6WDWHV\u0003 RI\u0003 WKH\u0003\nOAU.\n                                     16\n\f                                              Constitutif Act of African Union\n\n                            Article 29\n                     $GPLVVLRQ\u0003WR\u00030HPEHUVKLS\n\n1.   Any African State may, at any time after the entry into force of\n     this Act, notify the Chairman of the Commission of its intention to\n     accede to this Act and to be admitted as a member of the Union.\n\n2.   The Chairman of the Commission shall, upon receipt of such\n     QRWLÀFDWLRQ\u000f\u0003WUDQVPLW\u0003FRSLHV\u0003WKHUHRI\u0003WR\u0003DOO\u00030HPEHU\u00036WDWHV\u0011\u0003$GPLVVLRQ\u0003\n     shall be decided by a simple majority of the Member States. The\n     decision of each Member State shall be transmitted to the Chairman\n     of the Commission who shall, upon receipt of the required number\n     of votes, communicate the decision to the State concerned.\n\n                              Article 30\n                             6XVSHQVLRQ\n\nGovernments which shall come to power through unconstitutional means\nshall not be allowed to participate in the activities of the Union.\n\n                            Article 31\n                     &HVVDWLRQ\u0003RI\u00030HPEHUVKLS\n\n1.   Any State which desires to renounce its membership shall forward\n     D\u0003 ZULWWHQ\u0003 QRWLÀFDWLRQ\u0003 WR\u0003 WKH\u0003 &KDLUPDQ\u0003 RI\u0003 WKH\u0003 &RPPLVVLRQ\u000f\u0003 ZKR\u0003\n     shall inform Member States thereof. At the end of one year from\n     WKH\u0003GDWH\u0003RI\u0003VXFK\u0003QRWLÀFDWLRQ\u000f\u0003LI\u0003QRW\u0003ZLWKGUDZQ\u000f\u0003WKH\u0003$FW\u0003VKDOO\u0003FHDVH\u0003\n     to apply with respect to the renouncing State, which shall thereby\n     cease to belong to the Union.\n\n2.   During the period of one year referred to in paragraph 1 of this\n     Article, any Member State wishing to withdraw from the Union\n     shall comply with the provisions of this Act and shall be bound\n     to discharge its obligations under this Act up to the date of its\n     withdrawal.\n\n                                   17\n\fConstitutif Act of African Union\n\n                              Article 32\n                         $PHQGPHQW\u0003DQG\u00035HYLVLRn\n\n1.    Any Member State may submit proposals for the amendment or\n      revision of this Act.\n2.    Proposals for amendment or revision shall be submitted to the\n      Chairman of the Commission who shall transmit same to Member\n      States within thirty (30) days of receipt thereof.\n\n3.    The Assembly, upon the advice of the Executive Council, shall\n      examine these proposals within a period of one year following\n      QRWLÀFDWLRQ\u0003RI\u00030HPEHU\u00036WDWHV\u000f\u0003LQ\u0003DFFRUGDQFH\u0003ZLWK\u0003WKH\u0003SURYLVLRQV\u0003\n      of paragraph 2 of this Article;\n\n4.    Amendments or revisions shall be adopted by the Assembly by\n      consensus or, failing which, by a two-thirds majority and submitted\n      IRU\u0003 UDWLÀFDWLRQ\u0003 E\\\u0003 DOO\u0003 0HPEHU\u0003 6WDWHV\u0003 LQ\u0003 DFFRUGDQFH\u0003 ZLWK\u0003 WKHLU\u0003\n      respective constitutional procedures. They shall enter into force\n      WKLUW\\\u0003 \u0016\u0013 \u0003GD\\V\u0003DIWHU\u0003WKH\u0003GHSRVLW\u0003RI\u0003WKH\u0003LQVWUXPHQWV\u0003RI\u0003UDWLÀFDWLRQ\u0003\n      with the Chairman of the Commission by a two-thirds majority of\n      the Member States.\n\n                            Article 33\n          7UDQVLWLRQDO\u0003$UUDQJHPHQWV\u0003DQG\u0003)LQDO\u00033URYLVLRQV\n\n1.    This Act shall replace the Charter of the Organization of African\n      Unity. However, the Charter shall remain operative for a transitional\n      period of one year or such further period as may be determined\n      by the Assembly, following the entry into force of the Act, for the\n      purpose of enabling the OAU/AEC to undertake the necessary\n      measures regarding the devolution of its assets and liabilities to the\n      Union and all matters relating thereto.\n\n2.    The provisions of this Act shall take precedence over and supersede\n      any inconsistent or contrary provisions of the Treaty establishing\n      the African Economic Community.\n                                    18\n\f                                             Constitutif Act of African Union\n\n3.   Upon the entry into force of this Act, all necessary measures\n     shall be undertaken to implement its provisions and to ensure\n     the establishment of the organs provided for under the Act in\n     accordance with any directives or decisions which may be adopted\n     in this regard by the Parties thereto within the transitional period\n     stipulated above.\n\n4.   Pending the establishment of the Commission, the OAU General\n     Secretariat shall be the interim Secretariat of the Union.\n\n5.   This Act, drawn up in four (4) original texts in the Arabic, English,\n     French and Portuguese languages, all four (4) being equally\n     authentic, shall be deposited with the Secretary-General of the\n     OAU and, after its entry into force, with the Chairman of the\n     &RPPLVVLRQ\u0003ZKR\u0003VKDOO\u0003WUDQVPLW\u0003D\u0003FHUWLÀHG\u0003WUXH\u0003FRS\\\u0003RI\u0003WKH\u0003$FW\u0003WR\u0003\n     the Government of each signatory State. The Secretary-General\n     of the OAU and the Chairman of the Commission shall notify all\n     signatory States of the dates of the deposit of the instruments of\n     UDWLÀFDWLRQ\u0003RU\u0003DFFHVVLRQ\u0003DQG\u0003VKDOO\u0003XSRQ\u0003HQWU\\\u0003LQWR\u0003IRUFH\u0003RI\u0003WKLV\u0003$FW\u0003\n     register the same with the Secretariat of the United Nations.\n\nIN WITNESS WHEREOF, WE have adopted this Act.\n\nDone at Lome, Togo, this 11th day of July, 2000.\n\n                                  19\n\fConstitutif Act of African Union\n\n      CONSTITUTIVE ACT OF THE AFRICAN UNION\n ADOPTED BY THE THIRTY-SIXTH ORDINARY SESSION OF\n THE ASSEMBLY OF HEADS OF STATE AND GOVERNMENT\n             11 JULY, 2000 - LOME, TOGO\n\n1.    People’s Democratic Republic of Algeria\n2.    Republic of Angola\n3.     Republic of Benin\n4.    Republic of Botswana\n5.    Burkina Faso\n6.     Republic of Burundi\n7.     Republic of Cameroon\n8.    Republic of Cape Verde\n9.    Central African Republic\n10.   Republic of Chad\n11.   Islamic Federal Republic of the Comoros\n12.   Republic of the Congo\n13.   Republic of Côte d’Ivoire\n14.   Democratic Republic of Congo\n15.   Republic of Djibouti\n16.   Arab Republic of Egypt\n17.   State of Eritrea\n18.   Federal Democratic Republic of Ethiopia\n19.   Republic of Equatorial Guinea\n20.   Republic of Gabon\n21.   Republic of The Gambia\n22.   Republic of Ghana\n23.   Republic of Guinea\n24.   Republic of Guinea Bissau\n25.   Republic of Kenya\n26.   Kingdom of Lesotho\n27.   Republic of Liberia\n\n                                   20\n\f                                            Constitutif Act of African Union\n\n28.   Great Socialist People’s Libyan Arab Jamahiriya\n29.   Republic of Madagascar\n30.   Republic of Malawi\n31.   Republic of Mali\n32.   Islamic Republic of Mauritania\n33.   Republic of Mauritius\n34.   Republic of Mozambique\n35.   Republic of Namibia\n36.   Republic of Niger\n37.   Federal Republic of Nigeria\n38.   Republic of Rwanda\n39.   Sahrawi Arab Democratic Republic\n40.   Republic of Sao Tome and Principe\n41.   Republic of Senegal\n42.   Republic of Seychelles\n43.   Republic of Sierra Leone\n44.   Republic of Somalia\n45.   Republic of South Africa\n46.   Republic of Sudan\n47.   Kingdom of Swaziland\n48.   United Republic of Tanzania\n49.   Republic of Togo\n50.   Republic of Tunisia\n51.   Republic of Uganda\n52.   Republic of Zambia\n53.   Republic of Zimbabwe\n\n                                 21"
+  }
+ ]
+}

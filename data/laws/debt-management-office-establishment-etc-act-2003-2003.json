@@ -7,6 +7,10 @@
  "status": "In force (LFN 2004 text)",
  "sources": [
   {
+   "name": "PLAC Laws of Nigeria compendium (LFN 2004)",
+   "url": "https://www.lawsofnigeria.placng.org/view2.php?sn=123"
+  },
+  {
    "name": "Text used (LFN dataset on GitHub)",
    "url": "https://github.com/mykeels/nigerian-laws/blob/master/2003/debt-management-office-establishment-etc-act-2003-no-18-2003.md"
   },

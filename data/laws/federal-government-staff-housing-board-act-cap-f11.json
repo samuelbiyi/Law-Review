@@ -7,6 +7,10 @@
  "status": "In force (LFN 2004 text)",
  "sources": [
   {
+   "name": "PLAC Laws of Nigeria compendium (LFN 2004)",
+   "url": "https://www.lawsofnigeria.placng.org/view2.php?sn=170"
+  },
+  {
    "name": "Text used (LFN dataset on GitHub)",
    "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/federal-government-staff-housing-board-act-cap-f11-lfn-2004.md"
   },
@@ -15,47 +19,47 @@
    "url": "https://lawsofnigeria.placng.org/index.php"
   }
  ],
- "text_hash": "3d3a7f7825dae3cf",
+ "text_hash": "1ea329daf27897f4",
  "sections": [
   {
    "num": "1",
    "heading": "Establishment of the Federal Government Staff Housing Board",
-   "text": "(1) There is hereby established a body to be known as the Federal Government Staff Housing Board (hereinafter referred to as \"the Board\").\n\n(2) The Board shall be a body corporate with perpetual succession and a common seal, and may sue and be sued in its own name."
+   "text": "(1) There is hereby established a body to be known as the Federal Government Staff Housing Board (hereinafter referred to as \"the Board\").\n(2) The Board shall be a body corporate with perpetual succession and a common seal, and may sue and be sued in its own name."
   },
   {
    "num": "2",
    "heading": "Duty of the Board",
-   "text": "It shall be the duty of the Board, within the limit of its resources and in accordance with regulations made by the Board under section 11 of this Act, to grant advances to persons eligible to receive them under this Act for the purpose of-\n\n(a) building a residential house in Nigeria for use of the applicant or of his family; or\n\n(b) purchasing a parcel of land in Nigeria on which such residential house is to be built; or\n\n(c) purchasing a residential house in Nigeria for the use of the applicant or his family; or\n\n(d) improving or extending a residential house in Nigeria for use by the applicant or his family being a house owned by the applicant and to which he has a valid and good title acceptable to the Board,\n\nandfor such other matters in connection with anyone or more of the foregoing as the Board may deem fit in the circumstances."
+   "text": "It shall be the duty of the Board, within the limit of its resources and in accordance with regulations made by the Board under section 11 of this Act, to grant advances to persons eligible to receive them under this Act for the purpose of-\n(a)           building a residential house in Nigeria for use of the applicant or of his family; or\n(b)           purchasing a parcel of land in Nigeria on which such residential house is to be built; or\n(c)           purchasing a residential house in Nigeria for the use of the applicant or his family; or\n(d)           improving or extending a residential house in Nigeria for use by the applicant or his family being a house owned by the applicant and to which he has a valid and good title acceptable to the Board,\nand for such other matters in connection with anyone or more of the foregoing as the Board may deem fit in the circumstances."
   },
   {
    "num": "3",
    "heading": "Composition of the Board",
-   "text": "(1) The Board shall consist of a chairman who shall be the Permanent Secretary, Federal Ministry of Works and Housing, or his deputy, and the following other members that is-\n\n(a) the Chief Federal Lands Officer or his representative;\n\n(b) the Chief Architect, Federal Ministry of Works and Housing, or his representative;\n\n(c) the Deputy Accountant-General of the Federation or his representative;\n\n(d) a Legal Adviser nominated by the Solicitor-General of the Federation;\n\n(e) a representative of the Staff side of the Federal Public Service Negotiating Council I;\n\n(f) a representative of the Staff side of the Federal Public Service Negotiating Council II;\n\n(g) a representative of the Staff side of the Federal Public Service Negotiating Council III;\n\n(h) the Permanent Secretary of the Federal Civil Service Commission, Establishment  Department; and\n\n(i) a representative of the Armed Forces.\n\n(2) The President may by order published m the Federal Gazette increase or reduce the membership of the Board."
+   "text": "(1) The Board shall consist of a chairman who shall be the Permanent Secretary, Federal Ministry of Works and Housing, or his deputy, and the following other members that is-\n[1977 No. 43.]\n(a)           the Chief Federal Lands Officer or his representative;\n(b)           the Chief Architect, Federal Ministry of Works and Housing, or his representative;\n(c)           the Deputy Accountant-General of the Federation or his representative;\n(d)           a Legal Adviser nominated by the Solicitor-General of the Federation;\n(e)           a representative of the Staff side of the Federal Public Service Negotiating Council I;\n(f)            a representative of the Staff side of the Federal Public Service Negotiating Council II;\n(g)           a representative of the Staff side of the Federal Public Service Negotiating Council III;\n(h)           the Permanent Secretary of the Federal Civil Service Commission, Establishment  Department; and\n(i)            a representative of the Armed Forces.\n(2) The President may by order published m the Federal Gazette increase or reduce the membership of the Board."
   },
   {
    "num": "4",
    "heading": "Proceedings of the Board",
-   "text": "(1) Subject to the provisions of this Act, the Board may regulate its own proceedings and its meetings shall be convened by the chairman as and when required.\n\n(2) The chairman shall preside at meetings of the Board but if the chairman is absent at any meeting the members present shall elect one of their number to preside at that meeting.\n\n(3) Four members of the Board, including the chairman, shall form a quorum."
+   "text": "(1) Subject to the provisions of this Act, the Board may regulate its own proceedings and its meetings shall be convened by the chairman as and when required.\n(2) The chairman shall preside at meetings of the Board but if the chairman is absent at any meeting the members present shall elect one of their number to preside at that meeting.\n(3) Four members of the Board, including the chairman, shall form a quorum."
   },
   {
    "num": "5",
    "heading": "Secretary and other officers and servants of the Board",
-   "text": "(1) There shall be appointed by the Board as Secretary, a member of the public service of the Federation who shall be the Chief Executive Officer of the Board and who shall have such qualifications and experience as are appropriate for a person required to perform the functions of his office by virtue of this Act.\n\n(2) The Board may appoint other persons who shall also be members of the public service of the Federation to be officers and employees of the Board as the Board may determine to assist the Secretary in the exercise of his functions.\n\n(3) The remuneration and tenure of office of the Secretary and other officers and servants of the Board shall be determined by the Board after consultation with the Minister."
+   "text": "(1) There shall be appointed by the Board as Secretary, a member of the public service of the Federation who shall be the Chief Executive Officer of the Board and who shall have such qualifications and experience as are appropriate for a person required to perform the functions of his office by virtue of this Act.\n(2) The Board may appoint other persons who shall also be members of the public service of the Federation to be officers and employees of the Board as the Board may determine to assist the Secretary in the exercise of his functions.\n(3) The remuneration and tenure of office of the Secretary and other officers and servants of the Board shall be determined by the Board after consultation with the Minister."
   },
   {
    "num": "6",
    "heading": "Power of Minister to give directions to the Board and to obtain information",
-   "text": "(1) The Minister may give to the Board directions of a general character or relating generally to particular matters (but not relating to any individual case) with regard to the exercise by the Board of its functions under this Act, and it shall be the duty of the Board to comply with such directions.\n\n(2) The Minister may by notice in writing, either generally or otherwise, require the Board or any of its officers or employees to furnish information with respect to the activities of the Board."
+   "text": "(1) The Minister may give to the Board directions of a general character or relating generally to particular matters (but not relating to any individual case) with regard to the exercise by the Board of its functions under this Act, and it shall be the duty of the Board to comply with such directions.\n(2) The Minister may by notice in writing, either generally or otherwise, require the Board or any of its officers or employees to furnish information with respect to the activities of the Board."
   },
   {
    "num": "7",
    "heading": "Persons eligible to receive advances",
-   "text": "(1) Subject to subsection (2) of this section, a person shall be eligible to receive an advance from the Board under this Act if-\n\n(a) he is a member of the public service of the Federation;\n\n(b) he holds a pensionable office in such service or is a contributor to a provident fund; and\n\n(c) he has been confirmed in the service.\n\n(2) In the case where a person has previously obtained a housing loan from public funds, such a person shall be eligible to receive an advance from the Board if-\n\n(a) he is in every other respect eligible for a loan under this Act; and\n\n(b) the loan being applied for would be expended on the residential house in respect of which a loan was previously granted from the public funds; and\n\n(c) the amount of the loan to be granted shall not be more than the difference between the present cost or value of the house (whichever is greater) and that person's current entitlement under this Act.\n\n(3) In this section, \"public service of the Federation\" means public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999 and includes-\n\n(a) service as a Justice of the Supreme Court, the Court of Appeal, the Federal High Court or any court established by a Federal enactment; and\n\n(b) service in the Nigerian Army, the Nigerian Navy, the Nigerian Air Force, the Nigerian Police Force and the Nigerian Prison Service."
+   "text": "(1) Subject to subsection (2) of this section, a person shall be eligible to receive an advance from the Board under this Act if-\n(a)           he is a member of the public service of the Federation;\n(b)           he holds a pensionable office in such service or is a contributor to a provident fund; and\n(c)           he has been confirmed in the service.\n(2) In the case where a person has previously obtained a housing loan from public funds, such a person shall be eligible to receive an advance from the Board if-\n(a)           he is in every other respect eligible for a loan under this Act; and\n(b)           the loan being applied for would be expended on the residential house in respect of which a loan was previously granted from the public funds; and\n(c)           the amount of the loan to be granted shall not be more than the difference between the present cost or value of the house (whichever is greater) and that person's current entitlement under this Act.\n(3) In this section,\n\"public service of the Federation\"\nmeans public service of the Federation within the meaning of the Constitution of the Federal Republic of Nigeria 1999 and includes-\n[Cap. C23.]\n(a)           service as a Justice of the Supreme Court, the Court of Appeal, the Federal High Court or any court established by a Federal enactment; and\n(b)           service in the Nigerian Army, the Nigerian Navy, the Nigerian Air Force, the Nigerian Police Force and the Nigerian Prison Service."
   },
   {
    "num": "8",
    "heading": "Funds of the Board",
-   "text": "(1) The funds of the Board shall consist of-\n\n(a) the funds vested in the Board under section 10 of this Act;\n\n(b) such funds as may from time to time be provided by the Federal Government; and\n\n(c) such other sums as may be collected or received by the Board in the execution of its functions under this Act.\n\n(2) Disbursements from the fund shall be made in accordance with the rules made under section 23 of the Finance (Control and Management) Act and, without prejudice to the foregoing, rule 17 of the Public Funds of the Federation (Disbursement) Rules shall continue in force and have effect as if made under this subsection."
+   "text": "(1) The funds of the Board shall consist of-\n(a) the funds vested in the Board under section 10 of this Act;\n(b) such funds as may from time to time be provided by the Federal Government; and\n(c) such other sums as may be collected or received by the Board in the execution of its functions under this Act.\n(2) Disbursements from the fund shall be made in accordance with the rules made under section 23 of the Finance (Control and Management) Act and, without prejudice to the foregoing, rule 17 of the Public Funds of the Federation (Disbursement) Rules shall continue in force and have effect as if made under this subsection.\n[Cap. F26.]"
   },
   {
    "num": "9",
@@ -65,22 +69,312 @@
   {
    "num": "10",
    "heading": "Vesting of assets, etc., in respect of the African Staff Housing Scheme",
-   "text": "All assets, liabilities, rights and obligations vested in the Board established under a scheme known as the African Staff Housing Scheme or vested in any person or authority (including the Government of the Federation) in respect of or in connection with the said Scheme (not being assets, liabilities, rights or obligations of a person on account of an advance received under the said Scheme) shall as from the commencement of this Act vest in the Board established by this Act and-\n\n(a) all pending applications under that Scheme;\n\n(b) all advances granted; and\n\n(c) anything whatsoever done,\n\nunder or in connection with the said Scheme shall be deemed to have been made, granted or done under this Act."
+   "text": "All assets, liabilities, rights and obligations vested in the Board established under a scheme known as the African Staff Housing Scheme or vested in any person or authority (including the Government of the Federation) in respect of or in connection with the said Scheme (not being assets, liabilities, rights or obligations of a person on account of an advance received under the said Scheme) shall as from the commencement of this Act vest in the Board established by this Act and-\n(a) all pending applications under that Scheme;\n(b) all advances granted; and\n(c) anything whatsoever done,\nunder or in connection with the said Scheme shall be deemed to have been made, granted or done under this Act."
   },
   {
    "num": "11",
    "heading": "Regulations",
-   "text": "The Board may, with the approval of the Minister, make regulations generally for the purposes of this Act; and without prejudice to the generality of the foregoing the regulations may-\n\n(a) provide for the making of applications for advances;\n\n(b) prescribe the amount of advance available in any particular case and the conditions  applicable to the granting of such advance;\n\n(c) specify the nature of title to land acceptable to the Board;\n\n(d) prescribe the manner of repayment of advances granted."
+   "text": "The Board may, with the approval of the Minister, make regulations generally for the purposes of this Act; and without prejudice to the generality of the foregoing the regulations may-\n(a)           provide for the making of applications for advances;\n(b)           prescribe the amount of advance available in any particular case and the conditions  applicable to the granting of such advance;\n(c)           specify the nature of title to land acceptable to the Board;\n(d)           prescribe the manner of repayment of advances granted."
   },
   {
    "num": "12",
    "heading": "Execution of documents by or on behalf of the Board, etc.",
-   "text": "(1) Any contract or instrument which, if entered into or executed by a person not being a body corporate, would not be required to be under seal, may be entered into or executed on behalf of the Board by any person generally or specifically authorised by it for the purpose.\n\n(2) The fixing of the seal of the Board shall be authenticated by the signature of the chairman or some other member authorised generally or specifically by the Board to act for that purpose.\n\n(3) Any document purporting to be a document duly executed under the seal of the Board shall be received in evidence and shall, unless the contrary is proved, be deemed to be so executed."
+   "text": "(1) Any contract or instrument which, if entered into or executed by a person not being a body corporate, would not be required to be under seal, may be entered into or executed on behalf of the Board by any person generally or specifically authorised by it for the purpose.\n(2) The fixing of the seal of the Board shall be authenticated by the signature of the chairman or some other member authorised generally or specifically by the Board to act for that purpose.\n(3) Any document purporting to be a document duly executed under the seal of the Board shall be received in evidence and shall, unless the contrary is proved, be deemed to be so executed."
   },
   {
    "num": "13",
    "heading": "Interpretation",
-   "text": "In this Act, unless the context otherwise requires-\n\n\"Board\" means the Federal Government Staff Housing Board established by section 1 of this Act;\n\n\"Minister\" means the Minister charged with responsibility for matters relating to works and housing;\n\n\"Secretary\"means the Secretary appointed pursuant to section 5 of this Act. 14. Short title\n\nThis Act may be cited as the Federal Government Staff Housing Board Act.\n\nFEDERAL GOVERNMENT STAFF HOUSING BOARD ACT\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/F/Federal-Government-Staff-Housing-Board-Act.php)"
+   "text": "In this Act, unless the context otherwise requires-\n\"Board\"\nmeans the Federal Government Staff Housing Board established by section 1 of this Act;\n\"Minister\"\nmeans the Minister charged with responsibility for matters relating to works and housing;\n\"Secretary\"\nmeans the Secretary appointed pursuant to section 5 of this Act. 14. Short title\nThis Act may be cited as the Federal Government Staff Housing Board Act.\nFEDERAL GOVERNMENT STAFF HOUSING BOARD ACT\nSUBSIDIARY LEGISLATION\nList of Subsidiary Legislation\n1.             Federal Government Staff Housing Board Regulations.\nFEDERAL GOVERNMENT STAFF HOUSING\nBOARD REGULATIONS\nARRANGEMENT OF REGULATIONS\nREGULATIONS\n1.             Application for advance.\n2.             Production of offer guaranteeing clear title or vacant possession.\n3.             Board to be satisfied as to general suitability of land or house.\n4.             Amount of advances.\n5.             Further advance.\n6.             Deposit where cost of building exceeds advance.\n7.             Mode of payment of advance.\n8.             Land or house to be mortgaged to the Board.\n9.             Plans, specifications, etc.\n10.          Interest on advances.\n11.          Repayment of advances.\n12.          Monthly instalments to be a charge on applicant's income.\n13.          Variation of monthly instalments."
+  },
+  {
+   "num": "14",
+   "heading": "Compounding of advances in certain cases.",
+   "text": ""
+  },
+  {
+   "num": "15",
+   "heading": "Deductions from pensions, gratuities.",
+   "text": ""
+  },
+  {
+   "num": "16",
+   "heading": "Resignation.",
+   "text": ""
+  },
+  {
+   "num": "17",
+   "heading": "Death.",
+   "text": ""
+  },
+  {
+   "num": "18",
+   "heading": "Special power to order repayment of advance.",
+   "text": ""
+  },
+  {
+   "num": "19",
+   "heading": "Insurance.",
+   "text": ""
+  },
+  {
+   "num": "20",
+   "heading": "Letting.",
+   "text": "2l.          Structural alterations."
+  },
+  {
+   "num": "22",
+   "heading": "House to be kept in proper repair",
+   "text": ""
+  },
+  {
+   "num": "23",
+   "heading": "Supplementary powers.",
+   "text": ""
+  },
+  {
+   "num": "24",
+   "heading": "Interpretation.",
+   "text": ""
+  },
+  {
+   "num": "25",
+   "heading": "Short title Schedule.",
+   "text": ""
+  },
+  {
+   "num": "Sch.0",
+   "heading": "SCHEDULE",
+   "text": "FEDERAL GOVERNMENT STAFF HOUSING\nBOARD REGULATIONS\n[L.N. 32 of 1974.]\nunder section 11\n[Commencement. ]                                                                              [10th May, 1974]"
+  },
+  {
+   "num": "Sch.1",
+   "heading": "Application for advance",
+   "text": "An application for an advance shall be in the form specified in the Schedule to these Regulations and shall be addressed to the Secretary through the applicant's Head of Department."
+  },
+  {
+   "num": "Sch.2",
+   "heading": "Production of offer guaranteeing clear title or vacant possession",
+   "text": "(1) An application for an advance to purchase land shall not be considered by the Board unless the applicant produces a written offer of sale from the vendor guaranteeing to transfer a clear title immediately upon completion of the purchase.\n(2) An application for an advance to purchase a house shall not be considered by the Board unless the applicant produces a written offer from the vendor guaranteeing vacant possession of the house to the applicant immediately upon completion of the purchase."
+  },
+  {
+   "num": "Sch.3",
+   "heading": "Board to be satisfied as to general suitability of land or house",
+   "text": "(1) The Board shall not grant an advance to purchase land or a house unless it is satisfied as to-\n(a)           the size, situation and general suitability of the land or house for residential purposes;\n(b)           the value of the land or house as assessed by or on behalf of the Board;\n(c)           in the case of a house, the state of repair of the house; and\n(d)           the adequacy of the title which the vendor is able to transfer to the applicant.\n(2) The Board shall not grant an advance to build a house unless it is satisfied that the applicant has a clear title to the land on which the house is to be built and that the site is suitable in size, location, healthiness and value.\n(3) The Board shall not grant an advance in any case in which it is satisfied, after taking into consideration the financial and other circumstances of the applicant, that it will be inexpedient for the Board to grant such advance."
+  },
+  {
+   "num": "Sch.4",
+   "heading": "Amount of advance",
+   "text": "(1) Without prejudice to paragraph (2) of this regulation, the amount of advances that may be granted shall be as follows-\n(a)           to build or improve a house, an amount equal to five times the applicant's annual salary or\nN\n20,000 whichever is less;\n(b)           to purchase a house, the value of the house as assessed by the Board or an amount  equal to five times the applicant's annual salary or\nN\n20,000 whichever of the three is                                               the least;\n(c)           to purchase land, the value of the land as assessed by the Board or an amount equal to  the applicant's annual salary, whichever is less.\n(2) Notwithstanding the provision of paragraph (1) of this regulation, where the applicant is not less than 45 years old, the advance may be further limited to an amount which the applicant is, in the opinion of the Board, in a position to refund in instalments equated to the number of years by which his age, at the date the advance is approved, falls short of 54 years.\n(3) Fees chargeable for stamp duties, registration of title, preparation of plans and other incidental expenses in respect of an advance, shall be payable by the borrower but the Board may, at the request of the borrower, pay such fees if the total loan to be granted does not exceed the amount of the advance to which the applicant is entitled under paragraph (1) of this regulation."
+  },
+  {
+   "num": "Sch.5",
+   "heading": "Further advance",
+   "text": "An applicant who has been granted an advance to purchase land may be granted a further advance to build a house thereon but the amount of the advance shall be such that the amount outstanding at any time shall not exceed a total of five times the applicant's annual salary or N20,000 whichever is less."
+  },
+  {
+   "num": "Sch.6",
+   "heading": "Deposit where cost of building exceeds advance",
+   "text": "Where an application is for an advance to build or complete the building of a house and the estimated completed cost of the house exceeds the amount of the advance to which the applicant is entitled under regulation 4 of these Regulations, the Board shall only grant the advance if-\n(a)           the difference between the advance required and the estimated cost of the building is deposited with the Board; or\n(b)           a certificate is received from an officer appointed by the Board that the value of the work executed and fixed in position is not less than the difference between the advance and the estimated completed cost of the building."
+  },
+  {
+   "num": "Sch.7",
+   "heading": "Mode of payment of advance",
+   "text": "Advances for the purpose of building, improving or extending a house shall be paid out in two instalments only."
+  },
+  {
+   "num": "Sch.8",
+   "heading": "Land or house to be mortgaged to the Board",
+   "text": "A person who has received an advance to purchase land or to build, improve or purchase a house under these Regulations, shall mortgage the land or building as a first mortgage to the Board and shall deposit the title deeds to the land or house with the Secretary."
+  },
+  {
+   "num": "Sch.9",
+   "heading": "Plans, specifications, etc.",
+   "text": "Plans, specifications and bills of quantities required for the purposes of these Regulations shall be prepared under the direction of an architect and shall be submitted to the Board for approval."
+  },
+  {
+   "num": "Sch.10",
+   "heading": "Interest on advances",
+   "text": "All advances made under these Regulations shall bear interest at a rate to be determined from time to time by the Accountant-General of the Federation."
+  },
+  {
+   "num": "Sch.11",
+   "heading": "Repayment of advances",
+   "text": "Advances under these Regulations shall be payable as follows-\n(a)           in the case of advances to purchase land, within a period of not more than five years,  the first instalment being paid in the month following the month of payment for the                                          land;\n(b)           in the case of advances to build, extend or purchase a house, within a period of not  more than 25 years, the first instalment being paid in the month following the                                                               completion, extension or improvement or purchase of the house:\nProvided that the Board may at its discretion, order the repayment of an advance or part thereof or any instalment repayment thereof at any stage before the completion or extension of the house or purchase of the land or house, if it considers that there is an unreasonable delay in the completion or extension of the house or transaction relating to the purchase of the land or house."
+  },
+  {
+   "num": "Sch.12",
+   "heading": "Monthly instalments to be a charge on applicant's income",
+   "text": "Repayment of an advance together with interest thereon shall be by consecutive equated monthly instalments and shall be a standing charge on the salary or income of the borrower over the period of the advance."
+  },
+  {
+   "num": "Sch.13",
+   "heading": "Variation of monthly instalments",
+   "text": "(1) The Board may, upon application by the borrower, agree that the amount of monthly repayment be increased so as to effect a speedier repayment but the method of repayment shall remain by consecutive equated monthly instalments.\n(2) Repayment of the advance in whole or in part, together with interest, may be made by the payment of lump sums, so however that if the repayment is not made in full, the amount of the monthly instalments of repayment of the balance shall be recomputed."
+  },
+  {
+   "num": "Sch.14",
+   "heading": "Compounding of advances in certain cases",
+   "text": "Where building operations are commenced within twelve months of the receipt of an advance to purchase land and a further advance is granted for the purpose of the building, the outstanding balance of the first advance shall, on the completion of the house, be compounded with the subsequent one and the compounded advance shall be repayable thereafter as though it were a single advance to build a house."
+  },
+  {
+   "num": "Sch.15",
+   "heading": "Deductions from pensions, gratuities",
+   "text": "(1) A pensionable officer shall be required by the Board to agree to deduction being made from any pension or gratuity which may be granted to him upon retirement if he retires before completing the repayment of any advance granted to him or from any gratuity which may be granted to his personal representatives in the event of his death whilst in the public service.\n(2) An officer who contributes to a provident fund shall be required by the Board to provide, as security for an advance to him, any sum outstanding to his credit in such provident fund."
+  },
+  {
+   "num": "Sch.16",
+   "heading": "Resignation",
+   "text": "In the event of a person resigning his appointment or being dismissed from the public service before any advance received is fully repaid, the Board may thereupon exercise its right of foreclosure under the mortgage unless-\n(a)           the outstanding balance of the advance is paid upon such resignation; or\n(b)           arrangements satisfactory to the Board are made by the borrower to liquidate the  advance."
+  },
+  {
+   "num": "Sch.17",
+   "heading": "Death",
+   "text": "In the event of an officer dying before the repayment of an advance granted to him is completed, the Board may exercise its right of foreclosure under the mortgage unless arrangements satisfactory to the Board are made by the officer's personal representatives for the repayment of the advance."
+  },
+  {
+   "num": "Sch.18",
+   "heading": "Special power to order repayment of advance",
+   "text": "Where it appears to the Board that any sum, being the whole or part of an advance, has not been applied for the purposes for which the advance was granted, the Board may order such sum to be repaid to the Board within the time mentioned in the order, and any sum so ordered to be repaid shall thereupon become a debt due to the Board."
+  },
+  {
+   "num": "Sch.19",
+   "heading": "Insurance",
+   "text": "(1) A house built, improved, extended or purchased under these Regulations shall be insured by the Board, at the borrower's expense, with the National Insurance Corporation of Nigeria (or any other insurance company sponsored by the Federal Government) against damage by fire, flood and lightning for its full established value or actual cost throughout the period of repayment of the advance.\n(2) The insurance policy shall be taken out in the joint names of the Board and the borrower.\n(3) The cost of the premiums in respect of the insurance shall be deducted from the salary of the borrower."
+  },
+  {
+   "num": "Sch.20",
+   "heading": "Letting",
+   "text": "(1) Where a borrower who has received an advance to build, improve or purchase a house lets or sublets the house or any part thereof when the advance has not been fully repaid, the Board may require him to enter into an agreement with the Board whereby a proportion of the rent collected may be paid to the Board.\n(2) Any sum paid to the Board pursuant to paragraph (1) of this regulation shall be credited to the borrower's account."
+  },
+  {
+   "num": "Sch.21",
+   "heading": "Structural alterations",
+   "text": "Except with the prior approval of the Board, no structural alteration to any house in respect of which an advance has been obtained shall be undertaken during the period when any part of the advance remains to be repaid."
+  },
+  {
+   "num": "Sch.22",
+   "heading": "House to be kept in proper repair",
+   "text": "A person who has received an advance from the Board to build, improve, extend or purchase a house, shall keep the house in a proper state of repair during the period of the repayment of the advance."
+  },
+  {
+   "num": "Sch.23",
+   "heading": "Supplementary powers",
+   "text": "Notwithstanding anything to the contrary in these Regulations, the Board may grant an advance for any of the purposes specified in these Regulations, subject to such other terms and conditions as the Board may at its discretion determine."
+  },
+  {
+   "num": "Sch.24",
+   "heading": "Interpretation",
+   "text": "In these Regulations, unless the context otherwise requires-\n\"applicant\"\nmeans an officer who has applied for an advance pursuant to these Regulations;\n\"the Board\"\nmeans the Federal Government Staff Housing Board established under section 1 of the Act;\n\"clear title\"\nmeans the best title obtainable in any particular case and is one which, in the opinion of the Board, is good and reasonable security for a loan under these Regulations;\n\"Secretary\"\nmeans the Secretary to the Federal Government Staff Housing Board appointed under section 5 of the Act."
+  },
+  {
+   "num": "Sch.25",
+   "heading": "Short title",
+   "text": "These Regulations may be cited as the Federal Government Staff Housing Board Regulations."
+  },
+  {
+   "num": "Sch.0",
+   "heading": "SCHEDULE",
+   "text": "Federal Government Staff Housing Board Application form\n[Regulation 1. (FGSHB 1).]"
+  },
+  {
+   "num": "Sch.1",
+   "heading": "(a) Surname ………………………………………………………………………………………….  Mr/Mrs/Miss)",
+   "text": "(a) Surname ………………………………………………………………………………………….  Mr/Mrs/Miss)\n(b) Other names (in full)…………………………………………………………………………………………………"
+  },
+  {
+   "num": "Sch.2",
+   "heading": "(a) Ministry or Department ……………………………………………………………………………………………",
+   "text": "(a) Ministry or Department ……………………………………………………………………………………………\n(b) Section/Division……………………………………………………………………………………………………….."
+  },
+  {
+   "num": "Sch.3",
+   "heading": "Date of birth……………………………………………………………………………………………………………………",
+   "text": ""
+  },
+  {
+   "num": "Sch.4",
+   "heading": "Age …………………………………………………………………………………………………………………………………",
+   "text": ""
+  },
+  {
+   "num": "Sch.5",
+   "heading": "(a) Date of original appointment………………………………………………………………………………………",
+   "text": "(a) Date of original appointment………………………………………………………………………………………\n(b) Is appointment pensionable, or subject to a contributory provident fund…………………\n(b) Number of years served in (b)………………………………………………………………………………………\n6            Rank…………………………………………………………………………………………………………………………………..."
+  },
+  {
+   "num": "Sch.7",
+   "heading": "(a) Present salary………………………………………………………………………………………………………………...",
+   "text": "(a) Present salary………………………………………………………………………………………………………………...\n(b) Salary scale ……………………………………………………………………………………………………………………..\n(c) Incremental date …………………………………………………………………………………………………………….."
+  },
+  {
+   "num": "Sch.8",
+   "heading": "If a married woman, state:",
+   "text": "(a) Name and official address of husband………………………………………………………………………………..\n(b) Whether or not husband is a civil servant……………………………………………………………………………\n(c)           Number of children………………………………………………………………………………………………………\n(d)           Ages……………………………………………………………………………………………………………………………….."
+  },
+  {
+   "num": "Sch.9",
+   "heading": "(a)           Whether confirmed in a pensionable appointment………………………………………………………..",
+   "text": "(a)           Whether confirmed in a pensionable appointment………………………………………………………..\n(b)           If so, Gazette or other particulars……………………………………………………………………………………."
+  },
+  {
+   "num": "Sch.10",
+   "heading": "If a contributor to the provident fund, please state:",
+   "text": "(a)           Name of provident fund ……………………………………………………………………………………………………….\n(b)           Registration number in provident fund………………………………………………………………………………….\n(c)           Amount standing to your credit in provident fund…………………………………………………................."
+  },
+  {
+   "num": "Sch.11",
+   "heading": "(a) Residential address …………………………………………………………………………………………………………",
+   "text": "(a) Residential address …………………………………………………………………………………………………………\n(b)           Name and address of landlord …………………………………………………..……………………………….\n(c)           Rent payable …………………………………………………………………………………………….………………"
+  },
+  {
+   "num": "Sch.12",
+   "heading": "Purpose for which advance is required: (Put X where appropriate):",
+   "text": "(a)           Building a residential house…………………………………………………………………………………\n(b)           Purchasing a residential house……………………………………………………………………………\n(c)           Completing the building of a residential house …………………………………………………\n(d)           Improving or extending your residential house             ……………………………………………….\n(e)           Purchasing a parcel of land…………………………………………………………………………………"
+  },
+  {
+   "num": "Sch.13",
+   "heading": "Amount of advance required…………………………………………………………………………………",
+   "text": ""
+  },
+  {
+   "num": "Sch.14",
+   "heading": "Number of years proposed for repayment of advance……………………………………………",
+   "text": ""
+  },
+  {
+   "num": "Sch.15",
+   "heading": "(a) Description of property ……………………………………………………………………………………",
+   "text": "(a) Description of property ……………………………………………………………………………………\n(b)           Town or village where situated         …………………………………………………………………………………………………..\n(c)           Division/province where situated ………………………………………………………………………………………………..\n(d)           State where situated ………………………………………………………………………………………………………."
+  },
+  {
+   "num": "Sch.16",
+   "heading": "Title to land:",
+   "text": "(a)           Freehold or leasehold ………………………………………………………………………………………………………\n(b)           Type of title hold (statutory, customary, etc.)  …………………………………………………………………\n(c)    Type of document (land certificate, deed of conveyance, certificate of occupancy, etc.)……\n(d)           Description and registration particulars of title-deeds ……………………………………………………."
+  },
+  {
+   "num": "Sch.17",
+   "heading": "Particulars of owner/vendor/lessor:",
+   "text": "(a)           Name ……………………………………………………………………………………………………………………………...\n(b)           Postal address ………………………………………………………………………………………………………………….."
+  },
+  {
+   "num": "Sch.18",
+   "heading": "Type of building or improvement/extension required ……………………………………………………………",
+   "text": ""
+  },
+  {
+   "num": "Sch.19",
+   "heading": "Have you, currently, an advance:",
+   "text": "(a)           To purchase a vehicle?  ………………………………………………………………………………………………………..\nIf so, please furnish:\n(i)            Repayment conditions …………………………………………………………………………………………..\n(ii)           Balance outstanding ……………………………………………………………………………………………....\n(iii)           Any other particulars ……………………………………………………………………………………………...\n(b)           For any other purpose?      .\nIf so, please furnish:\n(i)            Repayment conditions ………………………………………………………………………………………….\n(ii)           Balance outstanding ……………………………………………………………………………………………...\n(iii)   Any other particulars ………………………………………………………………………………………………..."
+  },
+  {
+   "num": "Sch.20",
+   "heading": "Do you-",
+   "text": "(a)           Own any landed property anywhere in the country?......................................................\nIf so, please furnish:\n(i)            Location and description ………………………………………………………………………………….\n(ii)           Amount of rent derived therefrom ………………………………………………………………….\n(b)           Have any source of income other than your salary? ………………………………………………………\n(c)           Hold an insurance policy on your life? …………………………………………………………………………….\nIf so, for what sum and with which company? ………………………………………………………………..."
+  },
+  {
+   "num": "Sch.21",
+   "heading": "Other particulars which may assist the Board in assessing the merits of your application  …",
+   "text": "Other particulars which may assist the Board in assessing the merits of your application                 ……………………………………………………………………………………………………………………………………………………..\nDeclaration of applicant\nI hereby declare that the particulars furnished in the above statement are true; that the house is required for the residential purpose of myself and/or family; that I fully understand the conditions under which the money will be advanced as embodied in the Regulations; that I will undertake not to sublet the house nor to make any alterations to the buildings without the Board's approval.\n……………………………………….                                                                                                                                                                                          Signature\nDate …………………………………………..\nRank …………………………………………….\nCertificate of head of department\nI CERTIFY that the particulars furnished by Mr/Mrs/Miss ……………………………………………………………………….\nin the above statement are true to the best of my knowledge and belief; that the work and conduct of the applicant have been uniformly satisfactory, and that I can recommend the applicant as being worthy in every respect of the loan for which he applies.\n.......……….......................\nSignature\nDate        …………………………………………...\nTitle        ……………………………………………."
   }
  ]
 }

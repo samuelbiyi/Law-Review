@@ -1,5 +1,49 @@
 {
  "laws": {
+  "2018-budget-passed-by-the-national-assembly-and-assented-by-president-muhammadu-buhari": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "2026-appropriation-act": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "abia-state-environmental-protection-agency-law-chapter-11-1994": {
+   "events": [
+    {
+     "year": 1994,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "abubakar-tafawa-balewa-university-bauchi-act-cap-a1": {
    "events": [
     {
@@ -17,6 +61,10 @@
    ],
    "provisions": {}
   },
+  "acquisition-of-land-by-aliens-law": {
+   "events": [],
+   "provisions": {}
+  },
   "acts-authentication-act-cap-a2": {
    "events": [
     {
@@ -28,6 +76,28 @@
    ],
    "provisions": {}
   },
+  "adamawa-state-water-supply-and-sanitation-services-law-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "administration-of-criminal-justice-act-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "administration-of-justice-commission-act-cap-a3": {
    "events": [
     {
@@ -35,6 +105,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "administrative-penalties-regulations-statutory-instrument-no-68-of-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -73,6 +154,23 @@
    ],
    "provisions": {}
   },
+  "advance-fee-fraud-and-other-fraud-related-offences-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    },
+    {
+     "year": 2006,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "advertising-practitioners-registration-etc-act-cap-a7": {
    "events": [
     {
@@ -80,6 +178,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "advertising-regulatory-council-of-nigeria-act-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -153,9 +262,49 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    },
+    {
+     "year": 2019,
+     "type": "amendment",
+     "label": "Amended by The Agricultural Credit Guarantee Scheme Fund (Amendment) Act, no. 7 of 2019",
+     "by_law": "the-agricultural-credit-guarantee-scheme-fund-amendment-act-no-7-of-2019",
+     "sections": [
+      "2",
+      "5",
+      "6"
+     ],
+     "source": "amending Act"
     }
    ],
-   "provisions": {}
+   "provisions": {
+    "2": [
+     {
+      "year": 2019,
+      "kind": "amended",
+      "by_law": "the-agricultural-credit-guarantee-scheme-fund-amendment-act-no-7-of-2019",
+      "by_section": "2",
+      "instruction": "Section 2 (2) of the Principal Act is amended by substituting for Amendment paragraph (a), a new paragraph “(a)\"\"— of section 2. “(a) the Minister shall appoint— (7) a chairman, (ii) a representative of the Nigerian Farmers, (iii) a representative of the Federal Ministry of Finance, and (iv) a representative of the Federal Ministry of Agriculture.”"
+     }
+    ],
+    "5": [
+     {
+      "year": 2019,
+      "kind": "amended",
+      "by_law": "the-agricultural-credit-guarantee-scheme-fund-amendment-act-no-7-of-2019",
+      "by_section": "3",
+      "instruction": "Section 5 of the Principal Act is amended by— Amendment oe es sare oe eae of section 3. (a) substituting for the words, “one hundred million Naira™, in line 1, the words, “fifty billion Naira” ; (5) inserting a new subsection “(2)”— “(2) The fund of fifty billion Naira may be increased by such amount as the Board may determine and that amount shall be contributed in a proportion as the"
+     }
+    ],
+    "6": [
+     {
+      "year": 2019,
+      "kind": "amended",
+      "by_law": "the-agricultural-credit-guarantee-scheme-fund-amendment-act-no-7-of-2019",
+      "by_section": "4",
+      "instruction": "Section 6 (1) of the Principal Act is amended— : Amendment (a) in paragraph (a), by substituting for the expression, “N-100,000”, in of section 6. line 1, the expression, “N50,000,000” ; and (b) by deleting paragraph (6). A 196 2019 No. 7 Agricultural Credit Guarantee Scheme Fund (Amendment) Act, 2019 Amendment 5. Sections 7 (1) 9, 14 (1), 16"
+     }
+    ]
+   }
   },
   "agricultural-research-council-of-nigeria-act-cap-a12": {
    "events": [
@@ -168,8 +317,46 @@
    ],
    "provisions": {}
   },
+  "agriculture-law-of-enugu-state-cap-10": {
+   "events": [],
+   "provisions": {}
+  },
   "ahmadu-bello-universitytransitional-provisions-act-cap-a14": {
    "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "allocation-of-revenue-abolition-of-dichotomy-in-the-application-of-the-principle-of-derivation": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "allocation-of-revenue-federation-account-etc-act": {
+   "events": [
+    {
+     "year": 1982,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
     {
      "year": 2004,
      "type": "consolidation",
@@ -192,6 +379,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "anambra-state-water-corporation-law-chapter-150-of-1976": {
+   "events": [
+    {
+     "year": 1976,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -226,6 +424,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "anti-torture-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -367,6 +576,28 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "avoidance-of-double-taxation-agreement-between-the-federal-republic-of-nigeria-and-the-kingdom-of-spain-domestication-an": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "avoidance-of-double-taxation-agreement-between-the-federal-republic-of-nigeria-dn-the-kingdom-of-spain-domestication-and": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -599,6 +830,111 @@
    ],
    "provisions": {}
   },
+  "border-communities-development-agency-establishment-etc-act": {
+   "events": [
+    {
+     "year": 2003,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    },
+    {
+     "year": 2006,
+     "type": "amendment",
+     "label": "Amended by Border Communities Development Agency (Establishment, etc.,) Amendment Act, 2006",
+     "by_law": "border-communities-development-agency-establishment-etc-amendment-act-2006",
+     "sections": [
+      "2",
+      "3",
+      "5",
+      "9",
+      "22",
+      "23"
+     ],
+     "source": "amending Act"
+    }
+   ],
+   "provisions": {
+    "2": [
+     {
+      "year": 2006,
+      "kind": "amended",
+      "by_law": "border-communities-development-agency-establishment-etc-amendment-act-2006",
+      "by_section": "2",
+      "instruction": "Section 2 of the Principal Act is amended: (a) in subsection (1) (c) thereof to include the following immediately after item (viii): “(ix) the Federal Ministry of Power and Steel; (x) the Federal Ministry of Science and Technology; (xi) the Federal Ministry of Environment; (xii) the Federal Ministry of Agriculture and Rural Development; and (xiii) the Ministry of Police Affairs;” (b) by inserting immediately after the existing subsection (1) (j) thereof the following subsection (1) (k): “ (k) the Executive Secretary of the Agency who shall serve as Secretary"
+     }
+    ],
+    "3": [
+     {
+      "year": 2006,
+      "kind": "amended",
+      "by_law": "border-communities-development-agency-establishment-etc-amendment-act-2006",
+      "by_section": "3",
+      "instruction": "Section 3 of the Principal Act is amended by deleting the word “ to” at the beginning of subsection (1) ( j). Amendment of Section 5"
+     }
+    ],
+    "5": [
+     {
+      "year": 2006,
+      "kind": "amended",
+      "by_law": "border-communities-development-agency-establishment-etc-amendment-act-2006",
+      "by_section": "4",
+      "instruction": "Section 5 of the Pricipal Act is amended: (a) in subsection (1) by substituting therefor the following new subsection: “ (1) There shall be for the Agency, an Executive Secretary who shall be a Member and Secretary to the Board and shall be appointed by the President of the Federal Republic of Nigeria;” (b) by inserting immediately after the existing subsection (3) thereof the following new subsections (4) and (5): “Removal of Executive Secretary from of ce by the President “(4) Notwithstanding the provisions of subsection (3) of this section, the Executive Secretary of"
+     }
+    ],
+    "9": [
+     {
+      "year": 2006,
+      "kind": "amended",
+      "by_law": "border-communities-development-agency-establishment-etc-amendment-act-2006",
+      "by_section": "5",
+      "instruction": "Section 9 of the Principal Act is amended by substituting therefor the following new section: “9. The Agency shall establish and maintain a fund into which shall be paid and credited: (a) a take-off grant from the Federal Government; https://lawyersonline.ng/lfn/lfn/border-communities-development-agency-act-establishment-etc-amendment-act-2006/ 3/6 1/17/2020 BORDER COMMUNITIES DEVELOPMENT AGENCY ACT (ESTABLISHMENT, ETC.,) (AMENDMENT) ACT, 2006 - Laws Of The F… (b) annual subvention from the Federal Government; "
+     }
+    ],
+    "22": [
+     {
+      "year": 2006,
+      "kind": "repealed",
+      "by_law": "border-communities-development-agency-establishment-etc-amendment-act-2006",
+      "by_section": "6",
+      "instruction": "(1) Section 22 of the Principal Act is deleted. (1) Section 22 of the Principal Act is deleted. (2) Accordingly, the existing sections 23, 24 and 25 are renumbered as sections 22, 23 and 24 respectively."
+     }
+    ],
+    "23": [
+     {
+      "year": 2006,
+      "kind": "amended",
+      "by_law": "border-communities-development-agency-establishment-etc-amendment-act-2006",
+      "by_section": "7",
+      "instruction": "Section 23 of the Principal Act is amended by deleting subsection (1) (c) thereof. Short Title"
+     }
+    ]
+   }
+  },
+  "border-communities-development-agency-establishment-etc-amendment-act-2006": {
+   "events": [
+    {
+     "year": 2006,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2006,
+     "type": "amends",
+     "label": "Amends Border Communities Development Agency (Establishment, Etc.) Act",
+     "by_law": "border-communities-development-agency-establishment-etc-act",
+     "source": "this Act"
+    }
+   ],
+   "provisions": {}
+  },
   "borstal-institutions-and-remand-centres-act-cap-b11": {
    "events": [
     {
@@ -633,6 +969,10 @@
    ],
    "provisions": {}
   },
+  "bud-rot-regulations": {
+   "events": [],
+   "provisions": {}
+  },
   "builders-registration-etc-act-cap-b13": {
    "events": [
     {
@@ -663,6 +1003,32 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "bush-burning-prohibition-law-chapter-19-no-9-of-1984": {
+   "events": [
+    {
+     "year": 1984,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "bush-burning-prohibition-law-of-enugu-state": {
+   "events": [],
+   "provisions": {}
+  },
+  "business-facilitation-miscellaneous-provisions-act-no-5-of-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -718,6 +1084,21 @@
    ],
    "provisions": {}
   },
+  "cattle-taxation-and-control-law": {
+   "events": [],
+   "provisions": {}
+  },
+  "cattle-taxation-and-control-law-chapter-20-of-1955": {
+   "events": [
+    {
+     "year": 1955,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "central-bank-of-nigeria-decree-no-24-of-1991-1991": {
    "events": [
     {
@@ -725,6 +1106,40 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "central-bank-of-nigeria-establishment-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    },
+    {
+     "year": 2007,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "centre-for-automotive-design-and-development-act": {
+   "events": [
+    {
+     "year": 1992,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
     }
    ],
    "provisions": {}
@@ -742,6 +1157,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "charterd-institute-of-local-government-and-public-administration-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -774,10 +1200,65 @@
    ],
    "provisions": {}
   },
+  "chartered-institute-of-certified-secretaries-and-reporters-of-nigeria-est-act-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "chartered-institute-of-local-government-and-public-administration-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "chartered-institute-of-professional-printers-of-nigeria-act-2007-2007": {
    "events": [
     {
      "year": 2007,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "chartered-institute-of-project-managers-of-nigeria-establishment-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "chartered-institute-of-social-work-practioners-establishment-act-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "chartered-institute-of-social-work-practitioners-establishment-act-2022": {
+   "events": [
+    {
+     "year": 2022,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -864,10 +1345,43 @@
    ],
    "provisions": {}
   },
+  "civil-aviation-act-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "civil-aviation-fire-and-security-measures-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "civil-aviation-repeal-and-re-enactment-act-2006-cap-c13": {
    "events": [
     {
      "year": 2006,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "climate-change-act-2021": {
+   "events": [
+    {
+     "year": 2021,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -892,10 +1406,25 @@
    ],
    "provisions": {}
   },
+  "co-operative-societies-law": {
+   "events": [],
+   "provisions": {}
+  },
   "coastal-and-inland-shipping-cabotage-act-2003": {
    "events": [
     {
      "year": 2003,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "cocoa-and-cocoa-products-regulations-2021-s-i-no-60-of-2021": {
+   "events": [
+    {
+     "year": 2021,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -971,6 +1500,23 @@
    ],
    "provisions": {}
   },
+  "community-health-practitioners-registration-etc-act": {
+   "events": [
+    {
+     "year": 1992,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "companies-and-allied-matters-act-cap-c20": {
    "events": [
     {
@@ -1004,10 +1550,75 @@
    ],
    "provisions": {}
   },
+  "compulsory-treatment-and-care-for-victims-of-gunshots-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "computer-professionals-registration-council-of-nigeria-act-cap-c22": {
    "events": [
     {
      "year": 1993,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "constitution-of-the-federal-republic-of-nigeria-1999": {
+   "events": [
+    {
+     "year": 1999,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-37-act-2023": {
+   "events": [
+    {
+     "year": 1999,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-act-2023": {
+   "events": [
+    {
+     "year": 1999,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "constitutive-act-of-the-african-union": {
+   "events": [],
+   "provisions": {}
+  },
+  "consular-conventions-act": {
+   "events": [
+    {
+     "year": 1950,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -1049,6 +1660,21 @@
    ],
    "provisions": {}
   },
+  "control-of-trade-cattle-regulations": {
+   "events": [],
+   "provisions": {}
+  },
+  "copyright-act-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "copyright-act-cap-c28": {
    "events": [
     {
@@ -1056,6 +1682,12 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by copyright act 2022",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -1185,6 +1817,55 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    },
+    {
+     "year": 2013,
+     "type": "amendment",
+     "label": "Amended by Court of Appeal Amendment Act 2013",
+     "by_law": "court-of-appeal-amendment-act-2013",
+     "sections": [
+      "1"
+     ],
+     "source": "amending Act"
+    }
+   ],
+   "provisions": {
+    "1": [
+     {
+      "year": 2013,
+      "kind": "amended",
+      "by_law": "court-of-appeal-amendment-act-2013",
+      "by_section": "2",
+      "instruction": "Section 1 of the Principal Act is amended by substituting section 1 for the word \"seventy\" in line 2, the word \"ninety\". Citation"
+     }
+    ]
+   }
+  },
+  "court-of-appeal-amendment-act-2013": {
+   "events": [
+    {
+     "year": 2013,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2013,
+     "type": "amends",
+     "label": "Amends Court of Appeal Act",
+     "by_law": "court-of-appeal-act-cap-c36",
+     "source": "this Act"
+    }
+   ],
+   "provisions": {}
+  },
+  "covid-19-regulations-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -1202,6 +1883,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "credit-reporting-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -1274,6 +1966,23 @@
    ],
    "provisions": {}
   },
+  "currency-conversion-freezing-orders-act-laws": {
+   "events": [
+    {
+     "year": 1971,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "currency-offences-act-cap-c44": {
    "events": [
     {
@@ -1308,10 +2017,38 @@
    ],
    "provisions": {}
   },
+  "customary-court-of-appeal-of-the-fct-abuja-jurisdiction-on-chieftaincy-matters-act-2011": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "customs-and-excise-management-act-cap-c45": {
    "events": [
     {
      "year": 1959,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "customs-and-excise-management-disposal-of-goods-act": {
+   "events": [
+    {
+     "year": 1970,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -1342,6 +2079,23 @@
    ],
    "provisions": {}
   },
+  "customs-duties-dumped-and-subsidized-goods-act": {
+   "events": [
+    {
+     "year": 1958,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "customs-excise-tariff-etc-consolidation-act-cap-c49": {
    "events": [
     {
@@ -1359,6 +2113,39 @@
    ],
    "provisions": {}
   },
+  "cyber-crime-prohibition-prevention-etc-act-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "cyber-crime-prohibition-preventionetc-act-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "cybercrimes-prohibition-prevention-etc-amendment-act-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "dangerous-drugs-act-cap-d1": {
    "events": [
     {
@@ -1372,6 +2159,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "debt-management-bureau-est-etc-act-2011": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -1447,6 +2245,17 @@
    "events": [
     {
      "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "defence-space-administration-establishment-act-2016": {
+   "events": [
+    {
+     "year": 2016,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -1533,6 +2342,14 @@
    ],
    "provisions": {}
   },
+  "disease-of-animals-law": {
+   "events": [],
+   "provisions": {}
+  },
+  "disease-of-animals-regulations": {
+   "events": [],
+   "provisions": {}
+  },
   "dishonoured-cheques-offences-act-cap-d11": {
    "events": [
     {
@@ -1546,6 +2363,43 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "dogs-law": {
+   "events": [],
+   "provisions": {}
+  },
+  "drug-and-related-product-labelling-regulations-2021-s-i-no-65-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "drug-and-related-products-advertisement-regulations-2021-s-i-no-63-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "drugs-and-related-products-registration-regulations-2021-s-i-no-64-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -1584,6 +2438,575 @@
    ],
    "provisions": {}
   },
+  "educational-correspondence-colleges-accreditation-act": {
+   "events": [
+    {
+     "year": 1987,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "ekiti-state-development-and-investment-promotion-agency-ekdipa-law-no-8-of-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ekiti-state-forestry-law-no-1-of-2016": {
+   "events": [
+    {
+     "year": 2016,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ekiti-state-freedom-of-information-law-no-4-of-2013": {
+   "events": [
+    {
+     "year": 2013,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ekiti-state-mineral-resources-development-agency-law-no-4-of-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ekiti-state-public-procurement-reenactment-law-no-4-of-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ekiti-state-urban-and-regional-planning-and-development-amendment-law-no-2-of-2013": {
+   "events": [
+    {
+     "year": 2013,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2013,
+     "type": "amends",
+     "label": "Amends Ekiti State Urban and Regional Planning and Development Law, no. 16 of 2011",
+     "by_law": "ekiti-state-urban-and-regional-planning-and-development-law-no-16-of-2011",
+     "source": "this Act"
+    }
+   ],
+   "provisions": {}
+  },
+  "ekiti-state-urban-and-regional-planning-and-development-law-no-16-of-2011": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2013,
+     "type": "amendment",
+     "label": "Amended by Ekiti State Urban and Regional Planning and Development (Amendment) Law, no. 2 of 2013",
+     "by_law": "ekiti-state-urban-and-regional-planning-and-development-amendment-law-no-2-of-2013",
+     "sections": [],
+     "source": "amending Act"
+    }
+   ],
+   "provisions": {}
+  },
+  "ekiti-state-water-supply-and-sanitation-law-no-8-of-2013": {
+   "events": [
+    {
+     "year": 2013,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "electoral-act-2010": {
+   "events": [
+    {
+     "year": 2010,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2010,
+     "type": "amendment",
+     "label": "Amended by Electoral Amendment Act 2010",
+     "by_law": "electoral-amendment-act-2010",
+     "sections": [
+      "3",
+      "10",
+      "15",
+      "19",
+      "23",
+      "25",
+      "27",
+      "31",
+      "33",
+      "43",
+      "47",
+      "77",
+      "78",
+      "82",
+      "85",
+      "87",
+      "88",
+      "90",
+      "91",
+      "94",
+      "108",
+      "121",
+      "122",
+      "124",
+      "131",
+      "133",
+      "134",
+      "140",
+      "144",
+      "151",
+      "157"
+     ],
+     "source": "amending Act"
+    },
+    {
+     "year": 2015,
+     "type": "amendment",
+     "label": "Amended by Electoral Amendment Act 2015",
+     "by_law": "electoral-amendment-act-2015",
+     "sections": [
+      "77",
+      "94",
+      "111",
+      "123",
+      "133",
+      "135",
+      "136"
+     ],
+     "source": "amending Act"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by electoral act 2026",
+     "source": "registry"
+    }
+   ],
+   "provisions": {
+    "3": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "2",
+      "instruction": "Section 3(2)(c) of the Principal Act is amended by substituting for the Amendment word \"aids\" and \"a coma\" in line 1, the words \"aid and\". of Section 3 of the Principal Act."
+     }
+    ],
+    "10": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "4",
+      "instruction": "Section 10 of the Principal Act is amended- Amendment of Section (a) in subsection (1), line 1, by substituting for the figures \"10(5)\" the 10 of the figures \"9(5)\" ; Principal . Act. (b) in subsection (4 ), line 2, by substituting for the figure \"31\" the figure \"30\"; and (c) in subsection (5), line 1, by substituting for the word \"by-election\" the word \"bye-election\"."
+     }
+    ],
+    "15": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "5",
+      "instruction": "Section 15 of the Principal Act is substituted for a new section \"15\"- Amendment of Section \"The Commission shall cause a voters' register for each State to be printed, 15 of the and any person or political party may obtain from the Commission, on payment Principal of such fees as may be determined by the Commission, a certified copy of any Act. voters' register for the State or for a Local Government or Area Council or registration area within it.\" A 1220 2010 No. 10 Electoral (Amendment) Act Amendment 6. Section 19 of th"
+     }
+    ],
+    "19": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "5",
+      "instruction": "6. Section 19 of the Principal Act is amended by substituting for the of Section figures \"16( 1)\", in line 1, the figure \"9( 5)\". 19 of the Principal Act. Amendment 7. Section 23 (c) of the Principal Act is amended by inserting a semi- of Section 23 colon- \";\"immediately after the word person in line 2. of the Principal Act. Substittion 8. Section 25 of the Principal Act is substituted for a new section \"25\"- for Section 25 of the Principal Act. \"Days of 25 (1) Election to each House of the National Assembly shall hold election on a"
+     }
+    ],
+    "23": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "5",
+      "instruction": "7. Section 23 (c) of the Principal Act is amended by inserting a semi- of Section 23 colon- \";\"immediately after the word person in line 2. of the Principal Act. Substittion 8. Section 25 of the Principal Act is substituted for a new section \"25\"- for Section 25 of the Principal Act. \"Days of 25 (1) Election to each House of the National Assembly shall hold election on a date to be appointed by the Independent National Electoral Commission in accordance with the Constitution and this Act. (2) The da"
+     }
+    ],
+    "25": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "5",
+      "instruction": "8. Section 25 of the Principal Act is substituted for a new section \"25\"- for Section 25 of the Principal Act. \"Days of 25 (1) Election to each House of the National Assembly shall hold election on a date to be appointed by the Independent National Electoral Commission in accordance with the Constitution and this Act. (2) The date mentioned in subsection (1) of this section shall not be earlier than 150 days and not later than 30 days before the House stands dissolved, or where t"
+     }
+    ],
+    "27": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "9",
+      "instruction": "Section 27 of the Principal Act is amended- Amendment of Section (a) in subsection (2)(h), by deleting the word \"who\" in line 1. 27 of the (b) by a new subsection \"(3)\" Principal Act. (c) renumbering subsection (2)(h) as a new subsection \"(3)\" \"(3) The Chief Electoral Commissioner shall be the Returning Officer at the Presidential election\"."
+     }
+    ],
+    "31": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "10",
+      "instruction": "Section 31 of the Principal Act is amended- Amendment of Section ( a) by substituting for subsection (1), a new subsection (1)- 31 of the Principal \"(l)Every political party shall, not later than 60 days before the date Act. appointed for a general election under the provisions of this Act, submit to the Commission, in the prescribed forms, the list of the candidates the party proposes to sponsor at the elections, provided that t"
+     }
+    ],
+    "33": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "11",
+      "instruction": "Section 33 of the Principal Act is amended by substituted for a new Substitution section \"33 \"- for Section 33 of the Political \"33. A political party shall not be allowed to change or substitute its Principal Parties Act. changing candidate whose name has been submitted pursuant to section 31 candidates of this Act,"
+     }
+    ],
+    "43": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "12",
+      "instruction": "Section 43 of the Principal Act is amended by substituting for Amendment subsection (4) a new subsection \"(4)\"- of Section 43 of the \"(4) The Polling Agent shall be entitled to be present at the distribution of Principal election materials, voting, counting, collation and the announcement of election Act. results\". A 1222 2010 No.10 Electoral (Amendment) Act Substitution 13. Section 47 of the"
+     }
+    ],
+    "47": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "12",
+      "instruction": "13. Section 47 of the Principal Act is substituted for a new section \"47\"- for Section Hour of \"47 Voting in any particular election under this Act shall take 47 of the Polls Principal place on the date and time appointed by the Commission throughout Act. the Federation\". Amendment 14. Section 77 of the Principal Act is amended in subsection (2), line 4, of Section by deleting the words \"Access to election documents\". 77 of the Principal Act. Amendment 15. Section 78 of the Principal Act is amended"
+     }
+    ],
+    "77": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "12",
+      "instruction": "14. Section 77 of the Principal Act is amended in subsection (2), line 4, of Section by deleting the words \"Access to election documents\". 77 of the Principal Act. Amendment 15. Section 78 of the Principal Act is amended by inserting a new of Section subsection \"(7a)\" immediately after the existing subsection 6- 78 of the Principal \"(7a) The Commission shall have power to deregister political parties on Act. the following grounds- (i) breach of any of the requirements for registration, and (ii) for failure to"
+     },
+     {
+      "year": 2015,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2015",
+      "by_section": "11",
+      "instruction": "Section 77 of the Principal Act is amended by substituting for Amendment of section 77 subsection (1), anew subsection “(1)”: “(1) The Resident Electoral Commissioner, in a State where an election is conducted, shall, within 14 days after an application is made to him by any of the parties to an election petition, cause a certified true copy of such document to be issued to the said"
+     }
+    ],
+    "78": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "12",
+      "instruction": "15. Section 78 of the Principal Act is amended by inserting a new of Section subsection \"(7a)\" immediately after the existing subsection 6- 78 of the Principal \"(7a) The Commission shall have power to deregister political parties on Act. the following grounds- (i) breach of any of the requirements for registration, and (ii) for failure to win Presidential or Governorship election or a seat in the National or State Assembly election. Amendment 16. Section 82 of the Principal Act is amended in subsect"
+     }
+    ],
+    "82": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "12",
+      "instruction": "16. Section 82 of the Principal Act is amended in subsection (3)(b ), lines of Section 1 and 2, by deleting the words \"or independent candidate\". 82 of the Principal Au. Amendment 17. Section 85 of the Principal Act is amended by substituting for of Section subsection (2) a new subsection \"(2)\"- 85 of the Principal \"(2) The Commission may, with or without prior notice to the political Act. party attend and observe any convention, congress, conference or meeting which is convened by a political party for the purpose of-"
+     }
+    ],
+    "85": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "12",
+      "instruction": "17. Section 85 of the Principal Act is amended by substituting for of Section subsection (2) a new subsection \"(2)\"- 85 of the Principal \"(2) The Commission may, with or without prior notice to the political Act. party attend and observe any convention, congress, conference or meeting which is convened by a political party for the purpose of- (a) electing members of its executive committees or other governing bodies; (b) nominating candidates for an election at any level ; and"
+     }
+    ],
+    "87": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "12",
+      "instruction": "19. Section 87 of the Principal Act is substituted for a new section for Section \"87\"- 87 of the Principal Act. Electoral (Amendment) Act 2010 No. 10 A 1223 Nomination \"(87) (1) A political party seeking to nominate candidates for of can d\"d 1 a 1cs elections under this Act shall hold primaries for aspirants to all by parties elective positions. (2) The procedure for the nomination of candidates by political party for the various elective positions shall be by direct or indirect primarie"
+     }
+    ],
+    "88": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "20",
+      "instruction": "Section 88 of the Principal Act is substituted for a new section \"88\"- Substitution for Section 0ffences in \"88 Any Political Party that- 88 of the relation to Principal finances of a political Act. party (a) holds or possesses any fund outside Nigelia in contravention of section 225 (3) (a) of the Constitution, commits an offence and shall on conviction forfeit the funds or"
+     }
+    ],
+    "90": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "21",
+      "instruction": "Section 90 of the Principal Act is amended by deleting the impression Amendment \"(1)\" in line I. of Section 90 of the Principal Act."
+     }
+    ],
+    "91": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "22",
+      "instruction": "Section 91 of the Principal Act is amended by- Amendment of Section 91 (a) substituting for subsection (4), a new subsection \"(4)\"- of the Principal \"(4) The maximum amount of election expenses to be incurred by a Act. candidate in respect of Senatorial and House of Representatives seats shall be N40,000,000 and N20,000,000 respectively\" ; (b) in subsection (lO)"
+     }
+    ],
+    "94": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "23",
+      "instruction": "Section 94 of the Principal Act is amended in subsection (3), line 5, Amendment by deleting the words \"Conduct at political rallies, and processions, etc.\". of Section 94 of the Principal Act."
+     },
+     {
+      "year": 2015,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2015",
+      "by_section": "12",
+      "instruction": "Section 94 of the Principal Act is amended by inserting after Amendment ofsection 94 subsection (3), new subsections “(4)” and “(5)”: '(4) Notwithstanding any provision in the Police Act, the Public Order Act and any regulation made thereunder or any other law to the contrary, the role of the Nigeria Police Force in political rallies, processions and meetings shall be limited to the provision of adequate security as"
+     }
+    ],
+    "108": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "25",
+      "instruction": "26. Section 108 of the Principal Act is amended- of section 108 of the ( a) in subsection (2), line 1, by substituting for the word \"by-election\" the Principal word \"bye-election\" ; and Act. (b) in subsection (3), line 2, by substituting for the figure \"90\" the figure \"30\". Amendment 27. Section 121 of the Principal Act is amended in subsection (1)- of section 121 of the (a) by inserting immediately after the word \"of\", in line 1, the word Principal \"conveying\" ; and Act. (b) in subsection (2), by insert"
+     }
+    ],
+    "121": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "25",
+      "instruction": "27. Section 121 of the Principal Act is amended in subsection (1)- of section 121 of the (a) by inserting immediately after the word \"of\", in line 1, the word Principal \"conveying\" ; and Act. (b) in subsection (2), by inserting a semi colon\";\" immediately after the word \"section\" in line 2. Amendment 28. Section 122 of the Principal Act is amended by substituting for of section subsection (2), a new subsection \"(2)\"- 122 of the Principal \"(2) Any person who commits the offence of impersonation or who aids, Act."
+     }
+    ],
+    "122": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "25",
+      "instruction": "28. Section 122 of the Principal Act is amended by substituting for of section subsection (2), a new subsection \"(2)\"- 122 of the Principal \"(2) Any person who commits the offence of impersonation or who aids, Act. abets, counsels or procures the commission of that offence, shall be liable on conviction to a maximum fine of -N500,000 or imprisonment for 12 months or both.\" Amendment 29. Section 124 (1) of the Principal Act is amended by deleting paragraph of section (a), and renumbering the paragraphs appropri"
+     }
+    ],
+    "124": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "25",
+      "instruction": "29. Section 124 (1) of the Principal Act is amended by deleting paragraph of section (a), and renumbering the paragraphs appropriately. 124 of the Principal Act. Amendment 30. Section 131 of the Principal Act is amended- of section 131 ofthe (a) by deleting the impression \"(1)\" in line 1 ; and Principal (b) in paragraph (d), by substituting for the words \"by preventing\" in Act. line 1, the word \"prevents\" ; and (c) in paragraph (d), by inserting a semi colon\";\" immediately after the word \"election\""
+     }
+    ],
+    "131": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "25",
+      "instruction": "30. Section 131 of the Principal Act is amended- of section 131 ofthe (a) by deleting the impression \"(1)\" in line 1 ; and Principal (b) in paragraph (d), by substituting for the words \"by preventing\" in Act. line 1, the word \"prevents\" ; and (c) in paragraph (d), by inserting a semi colon\";\" immediately after the word \"election\" in line 3. Amendment 31. Section 133 (2)(a) of the Principal Act is amended by deleting the of section words \"or Governorship\" in line 1. , 133 of the ,Principal Act. Del"
+     }
+    ],
+    "133": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "25",
+      "instruction": "31. Section 133 (2)(a) of the Principal Act is amended by deleting the of section words \"or Governorship\" in line 1. , 133 of the ,Principal Act. Deletion of 32. Section 134 of the Principal Act is deleted. section 134 of the Principal Act. Electoral (Amendment) Act 2010 No. 10 A 1227"
+     },
+     {
+      "year": 2015,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2015",
+      "by_section": "16",
+      "instruction": "Section 133 (3) of the Principal Act is amended, in paragraph (a) Amendment ofsection 133 by substituting the figure, “14”, the figure, “30”. . G3)"
+     }
+    ],
+    "134": [
+     {
+      "year": 2010,
+      "kind": "repealed",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "25",
+      "instruction": "32. Section 134 of the Principal Act is deleted. section 134 of the Principal Act. Electoral (Amendment) Act 2010 No. 10 A 1227"
+     }
+    ],
+    "140": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "33",
+      "instruction": "Section 140 of the Principal Act is amended- Amendment of section (a) in the marginal note, by substituting for the word \"Notification\" the 140 of the word \"Nullification\" ; Principal (b) by substituting for subsection (2) a new subsection \"(2)\"- Act. \"(2) Where an election tribunal or court nullifies an election on the ground that the person who obtained the highest votes at the"
+     }
+    ],
+    "144": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "34",
+      "instruction": "Section 144 of the Principal Act is amended- Amendment of section (a) by substituting for subsection (1), a new subsection \"(1)\"- 144 of the \"(1) Where the Commission has been joined as a respondent in an election Principal Act. petition, a Legal Officer of the Commission or a Legal Practitioner engaged by the Commission shall represent the Commission at the Tribunal or Court\"; (b) in subsection (3), line 4, by deleting the words \"Legal r"
+     }
+    ],
+    "151": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "35",
+      "instruction": "Section 151 (2) of the Principal Act is amended by deleting the Amendment words \"but shall not otherwise be open for inspection\" in line 6. of section 151 of the Principal Act."
+     }
+    ],
+    "157": [
+     {
+      "year": 2010,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2010",
+      "by_section": "36",
+      "instruction": "37. Section 157 of the Principal Act is amended by substituting the existing of section section with the following new provision- 157 of the Principal \"The Electoral Act 2006 is hereby repealed\" Act. Amendment 38. The First Schedule to the Electoral Act, 2010 is amended- of the First"
+     }
+    ],
+    "111": [
+     {
+      "year": 2015,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2015",
+      "by_section": "12",
+      "instruction": "3. Section 111 of the Principal Act is amended, in subsections (3), Amendment ofsection 111 (6) and (7), by substituting for the figure “7”, the figure “14”."
+     }
+    ],
+    "123": [
+     {
+      "year": 2015,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2015",
+      "by_section": "15",
+      "instruction": "Section 123 of the Principal Act is amended by inserting after Amendment of section 123 subsection (3), a new subsection “(3A)”: “(3A) Any Polling Officer, Political Party or Party Agent who conspires to make false declaration of result of an election commits an offence and is liable on conviction to a maximum fine of $500,000:00 or 12 months imprisonment or both.”"
+     }
+    ],
+    "135": [
+     {
+      "year": 2015,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2015",
+      "by_section": "17",
+      "instruction": "Section 135 of the Principal Act is amended by inserting new amendment of section 135 subsections “(4)” and “(5)”: “(4) The Chairman and other members of the Area Council Election Tribunal shall be appointed by the Chief Judge of the High Court of the Federal Capital Territory, Abuja. (5) The Area Council Election Tribunal shall - (a) be constituted not later than 21 days before the ' election; and (b) when constituted, open t"
+     }
+    ],
+    "136": [
+     {
+      "year": 2015,
+      "kind": "amended",
+      "by_law": "electoral-amendment-act-2015",
+      "by_section": "18",
+      "instruction": "Section 136 of the Principal Act is amended by inserting new Amendment of section 136 subsections “(5)”, “(6)” and “(7)”: “(5) The Chairman and other members of the Area Council Election Appeal Tribunal shall be appointed by the Chief Judge of the High Court of the Federal Capital Territory, Abuja. (6) The Area Council Election Appeal Tribunal shall- (a) be constituted not later than 14 days before the election; and (b) when cons ti tu"
+     }
+    ]
+   }
+  },
+  "electoral-act-2010-updated": {
+   "events": [
+    {
+     "year": 2010,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "electoral-act-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by electoral act 2026",
+     "source": "registry"
+    }
+   ],
+   "provisions": {}
+  },
+  "electoral-act-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "electoral-act-cap-e6": {
    "events": [
     {
@@ -1591,6 +3014,81 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by electoral act 2026",
+     "source": "registry"
+    }
+   ],
+   "provisions": {}
+  },
+  "electoral-amendment-act-2010": {
+   "events": [
+    {
+     "year": 2010,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2010,
+     "type": "amends",
+     "label": "Amends Electoral Act 2010",
+     "by_law": "electoral-act-2010",
+     "source": "this Act"
+    }
+   ],
+   "provisions": {}
+  },
+  "electoral-amendment-act-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2015,
+     "type": "amends",
+     "label": "Amends Electoral Act 2010",
+     "by_law": "electoral-act-2010",
+     "source": "this Act"
+    }
+   ],
+   "provisions": {}
+  },
+  "electoral-amendment-act-no-2011": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "electricity-act-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "employees-compensation-act-2010": {
+   "events": [
+    {
+     "year": 2010,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -1602,6 +3100,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by employees compensation act 2010",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -1685,6 +3189,23 @@
    ],
    "provisions": {}
   },
+  "energy-commission-of-nigeria-act": {
+   "events": [
+    {
+     "year": 1979,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "engineers-registration-etc-act-cap-e11": {
    "events": [
     {
@@ -1698,6 +3219,48 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "enugu-state-agricultural-development-project-law": {
+   "events": [],
+   "provisions": {}
+  },
+  "enugu-state-agricultural-loans-scheme-law": {
+   "events": [],
+   "provisions": {}
+  },
+  "enugu-state-grains-production-agency-law": {
+   "events": [],
+   "provisions": {}
+  },
+  "enugu-state-oil-palm-development-agency-law": {
+   "events": [
+    {
+     "year": 1991,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "enugu-state-rural-development-authority-law": {
+   "events": [],
+   "provisions": {}
+  },
+  "enugu-state-rural-water-supply-and-sanitation-agency-law": {
+   "events": [],
+   "provisions": {}
+  },
+  "enugu-state-water-corporation-law": {
+   "events": [
+    {
+     "year": 1991,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -1719,6 +3282,28 @@
    ],
    "provisions": {}
   },
+  "environmental-impact-assessment-procedures-and-charges-regulations-statutory-instrument-no-109-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "environmental-protection-agency-law-chapter-51-of-1991": {
+   "events": [
+    {
+     "year": 1991,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "estate-surveyors-and-valuers-registration-etc-act-cap-e13": {
    "events": [
     {
@@ -1732,6 +3317,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "evidence-act-2011": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -1770,6 +3366,23 @@
    ],
    "provisions": {}
   },
+  "exclusive-economic-zone-act": {
+   "events": [
+    {
+     "year": 1978,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "exclusive-economic-zones-act-cap-e17": {
    "events": [
     {
@@ -1783,6 +3396,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "executive-order-no-20-of-2024-for-the-establishment-adoption-and-implementation-of-framework-for-responsible-and-inclusi": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -1860,6 +3484,23 @@
    ],
    "provisions": {}
   },
+  "external-loans-rehabilitation-reconstruction-and-development-act": {
+   "events": [
+    {
+     "year": 1969,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "external-trade-letters-of-creditcontrol-act-cap-e24": {
    "events": [
     {
@@ -1885,6 +3526,17 @@
      "label": "Commencement",
      "source": "Act's commencement line"
     },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "extradition-treaty-between-the-government-of-the-federal-rebublic-of-nigeria-and-the-government-of-the-rebuplic-of-south": {
+   "events": [
     {
      "year": 2004,
      "type": "consolidation",
@@ -1962,6 +3614,45 @@
    ],
    "provisions": {}
   },
+  "family-support-trust-fund-act-laws": {
+   "events": [
+    {
+     "year": 1995,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "fats-and-oils-regulations-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "fct-2017-statutory-appropriation-act": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "federal-airports-authority-of-nigeria-act-cap-f5": {
    "events": [
     {
@@ -2018,6 +3709,17 @@
    ],
    "provisions": {}
   },
+  "federal-capital-territory-water-board-establishment-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "federal-character-commission-establishment-etc-act-cap-f7": {
    "events": [
     {
@@ -2065,6 +3767,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "federal-competition-and-consumer-protection-act-2018": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -2204,6 +3917,23 @@
    ],
    "provisions": {}
   },
+  "federal-roads-maintenance-agency-establishment-etc-act": {
+   "events": [
+    {
+     "year": 2002,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "federal-savings-bank-act-cap-f20": {
    "events": [
     {
@@ -2306,6 +4036,17 @@
    ],
    "provisions": {}
   },
+  "finance-act-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "finance-control-and-management-act-cap-f26": {
    "events": [
     {
@@ -2330,6 +4071,17 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "financial-year-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
     }
    ],
    "provisions": {}
@@ -2407,6 +4159,17 @@
    ],
    "provisions": {}
   },
+  "flags-and-coats-of-arms-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "flags-of-nigerian-ships-act-cap-f31": {
    "events": [
     {
@@ -2420,6 +4183,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "food-additives-regulations-2021-s-i-no-66-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -2458,6 +4232,50 @@
    ],
    "provisions": {}
   },
+  "food-fortification-regulations-2021-s-i-no-67-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "food-grade-table-or-cooking-salt-regulations-2021-s-i-no-68-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "food-irradiation-regulations-2021-s-i-no-69-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "food-products-advertisement-regulations-2021-s-i-no-70-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "foreign-exchange-monitoring-and-miscellaneous-provisions-act-cap-f34": {
    "events": [
     {
@@ -2486,6 +4304,73 @@
    ],
    "provisions": {}
   },
+  "foreign-judgments-reciprocal-enforcement-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "forest-law": {
+   "events": [],
+   "provisions": {}
+  },
+  "forest-law-chapter-49-e-r-n-no-41-of-1955": {
+   "events": [
+    {
+     "year": 1955,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "forest-regulations": {
+   "events": [],
+   "provisions": {}
+  },
+  "forestry-law-1998": {
+   "events": [
+    {
+     "year": 1998,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "freedom-of-information-act-2011": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "fruit-juice-and-nectar-regulation-2021-s-i-no-71-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "fund-for-rural-development-law": {
+   "events": [],
+   "provisions": {}
+  },
   "gaming-machines-prohibition-act-cap-g1": {
    "events": [
     {
@@ -2499,6 +4384,39 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "gas-distribution-system-regulations-statutory-instrument-no-9-of-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "gas-pricing-and-domestic-demand-regulations-statutory-instrument-no-7-of-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -2537,6 +4455,28 @@
    ],
    "provisions": {}
   },
+  "good-distribution-practice-for-pharmaceutical-products-regulations-2021-s-i-no-72-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "good-manufacturing-practice-for-medicinal-products-regulations-2021-s-i-no-73-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "government-promissory-notes-act-cap-g4": {
    "events": [
     {
@@ -2569,6 +4509,43 @@
      "source": "LFN 2004"
     }
    ],
+   "provisions": {}
+  },
+  "herbal-medicine-and-related-products-labelling-regulations-2021-s-i-no-76-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "herbal-medicine-and-related-products-registration-regulations-2021-s-i-no-77-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "herbal-medicines-and-related-products-advertisement-regulations-2021-s-i-no-75-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "hides-and-skins-regulations": {
+   "events": [],
    "provisions": {}
   },
   "hire-purchase-act-cap-h4": {
@@ -2616,6 +4593,17 @@
    ],
    "provisions": {}
   },
+  "immigration-act-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "immigration-act-cap-i1": {
    "events": [
     {
@@ -2624,6 +4612,34 @@
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
     },
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by immigration act 2015",
+     "source": "registry"
+    }
+   ],
+   "provisions": {}
+  },
+  "immigration-and-prisons-services-board-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "immigtation-act-2015": {
+   "events": [
     {
      "year": 2015,
      "type": "commencement",
@@ -2752,7 +4768,52 @@
    ],
    "provisions": {}
   },
+  "inland-fisheries-law-chapter-103-of-1999": {
+   "events": [
+    {
+     "year": 1999,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "institute-for-peace-and-conflict-resolution-establishment-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    },
+    {
+     "year": 2007,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "institute-of-chartered-accountants-act-cap-i11": {
+   "events": [
+    {
+     "year": 1965,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "institute-of-chartered-accountants-of-nigeria-act": {
    "events": [
     {
      "year": 1965,
@@ -2804,6 +4865,23 @@
    "provisions": {}
   },
   "institute-of-medical-laboratory-science-and-technology-act-cap-i14-lfn-2004-repealed-by-medical-laboratory-science-counc": {
+   "events": [
+    {
+     "year": 1992,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "institute-of-personnel-management-of-nigeria-act": {
    "events": [
     {
      "year": 1992,
@@ -2872,6 +4950,23 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "international-centre-for-settlement-of-investment-disputes-enforcement-of-awards-act": {
+   "events": [
+    {
+     "year": 1967,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
     }
    ],
    "provisions": {}
@@ -2994,6 +5089,76 @@
    ],
    "provisions": {}
   },
+  "kaduna-investment-promotion-agency-law-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "kaduna-master-plan-law-2016": {
+   "events": [
+    {
+     "year": 2016,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "kaduna-state-community-and-social-development-agency-law-no-4-0f-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "kaduna-state-forestry-law-2019-29th-may-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "kaduna-state-livestock-regulatory-authority-law-no-14-of-2018": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "karu-local-government-council-bye-law-2018-l-n-no-7-of-2018": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "kola-tenancies-law": {
+   "events": [],
+   "provisions": {}
+  },
   "labour-act-cap-l1": {
    "events": [
     {
@@ -3035,6 +5200,39 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "lagos-state-infectious-diseases-emergency-prevention-regulations-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "land-instruments-preparation-and-registration-law-chapter-75-of-1917": {
+   "events": [
+    {
+     "year": 1917,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "land-instruments-registration-regulations-no-29-of-1924": {
+   "events": [
+    {
+     "year": 1924,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -3140,6 +5338,17 @@
    ],
    "provisions": {}
   },
+  "legislative-houses-powers-and-privileges-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "legislative-houses-powers-and-privileges-act-cap-l12": {
    "events": [
     {
@@ -3153,6 +5362,12 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by legislative houses powers and privileges act 2017",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -3174,6 +5389,25 @@
    ],
    "provisions": {}
   },
+  "licensing-of-boats-state-inland-waters-regulations-no-2-of-1935": {
+   "events": [
+    {
+     "year": 1935,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "liquor-law": {
+   "events": [],
+   "provisions": {}
+  },
+  "liquor-licensing-regulations": {
+   "events": [],
+   "provisions": {}
+  },
   "live-fish-control-of-importation-act-cap-l14": {
    "events": [
     {
@@ -3182,6 +5416,17 @@
      "label": "Commencement",
      "source": "Act's commencement line"
     },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "loan-act": {
+   "events": [
     {
      "year": 2004,
      "type": "consolidation",
@@ -3339,6 +5584,12 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by marriage act 1990",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -3356,6 +5607,23 @@
   },
   "medical-and-dental-practitioners-act-cap-m8": {
    "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "medical-laboratory-science-council-of-nigeria-act": {
+   "events": [
+    {
+     "year": 2003,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
     {
      "year": 2004,
      "type": "consolidation",
@@ -3416,6 +5684,94 @@
    ],
    "provisions": {}
   },
+  "merchant-shipping-pilot-ladders-rules-statutory-instrument-no-13-of-2010": {
+   "events": [
+    {
+     "year": 2010,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "merchant-shipping-timber-deck-rules-statutory-instrument-no-11-of-2010": {
+   "events": [
+    {
+     "year": 2010,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "midstream-and-downstream-environmental-remediation-fund-regulations-statutory-instrument-no-36-of-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "midstream-and-downstream-petroleum-alternative-dispute-resolution-regulations-statutory-instrument-no-10-of-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "midstream-and-downstream-petroleum-environmental-regulations-statutory-instrument-no-34-of-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "midstream-and-downstream-petroleum-safety-regulations-statutory-instrument-no-33-of-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "midstream-gas-flare-regulations-statutory-instrument-no-11-of-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "milk-and-dairy-product-regulations-2021-s-i-no-80-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "ministers-statutory-powers-and-duties-miscellaneous-provisions-act-cap-m14": {
    "events": [
     {
@@ -3467,6 +5823,23 @@
    ],
    "provisions": {}
   },
+  "miscellaneous-offences-act": {
+   "events": [
+    {
+     "year": 1983,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "miscellaneous-offences-act-formerly-special-tribunal-miscellaneous-offences-act-cap-m17": {
    "events": [
     {
@@ -3474,6 +5847,28 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "money-laundering-act-2011": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "money-laundering-prevention-and-prohibition-act-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -3639,6 +6034,17 @@
    ],
    "provisions": {}
   },
+  "national-agency-for-the-great-green-wall-establishment-act-no-3-of-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "national-agricultural-land-development-authority-act-cap-n4": {
    "events": [
     {
@@ -3721,10 +6127,38 @@
    ],
    "provisions": {}
   },
+  "national-agricultural-seeds-council-act-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "national-archives-act-cap-n6": {
    "events": [
     {
      "year": 1992,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-assembly-service-commission-act": {
+   "events": [
+    {
+     "year": 2000,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -3755,6 +6189,23 @@
    ],
    "provisions": {}
   },
+  "national-automotive-council-act": {
+   "events": [
+    {
+     "year": 1993,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "national-board-for-technical-education-act-cap-n9": {
    "events": [
     {
@@ -3768,6 +6219,23 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-boundary-commission-establishment-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    },
+    {
+     "year": 2006,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -3891,6 +6359,23 @@
    ],
    "provisions": {}
   },
+  "national-commission-for-mass-literacy-adult-and-non-formal-education-act": {
+   "events": [
+    {
+     "year": 1990,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "national-commission-for-mass-literacy-adult-and-non-formal-education-act-national-automotive-council-amendment-act-2007-": {
    "events": [
     {
@@ -3968,6 +6453,34 @@
    "events": [
     {
      "year": 1989,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-committee-on-geographical-names-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-council-for-arts-and-culture-act": {
+   "events": [
+    {
+     "year": 1975,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -4183,10 +6696,362 @@
    ],
    "provisions": {}
   },
+  "national-environmental-air-quality-regulations-2014-s-i-no-64-2014": {
+   "events": [
+    {
+     "year": 2014,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-base-metals-iron-and-steel-manufacturing-recycling-industries-sector-regulations-2011-s-i-no-14-9": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-chemicals-and-pesticides-regulations-statutory-instrument-no-92-of-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-coastal-and-marine-area-protection-regulations-2011-s-i-no-18-of-2011": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-control-of-alien-and-invasive-species-regulations-2013-s-i-no-32-of-2013": {
+   "events": [
+    {
+     "year": 2013,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-control-of-bush-forest-fire-and-open-burning-regulations-2011-s-i-no-15-of-2011": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-control-of-charcoal-production-and-export-regulations-2014-s-i-no-62-2014": {
+   "events": [
+    {
+     "year": 2014,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-control-of-vehicular-emissions-from-petrol-and-diesel-engines-regulations-2011-s-i-no-20-2011": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-dams-and-reservoirs-regulations-2014-s-i-no-66-2014": {
+   "events": [
+    {
+     "year": 2014,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-desertification-control-and-drought-mitigation-regulations-2011-s-i-no-13-of-2011": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-electrical-and-electronic-sector-regulations-statutory-instrument-no-79-of-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-energy-sector-regulations-2014-s-i-no-63-2014": {
+   "events": [
+    {
+     "year": 2014,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-food-beverages-and-tobacco-sector-regulations-2009": {
+   "events": [
+    {
+     "year": 2009,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-hazardous-chemicals-and-pesticides-regulations-2014-s-i-no-65-2014": {
+   "events": [
+    {
+     "year": 2014,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-healthcare-waste-control-regulations-2021-s-i-no-44-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-mining-and-processing-of-coal-ores-and-industrial-minerals-regulations-2009-s-i-no-31-of-2009": {
+   "events": [
+    {
+     "year": 2009,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-motor-vehicle-and-miscellaneous-assembly-sector-regulations-2013-s-i-no-35-2013": {
+   "events": [
+    {
+     "year": 2013,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-noise-standards-and-control-regulations-2009-s-i-288-of-2009": {
+   "events": [
+    {
+     "year": 2009,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-permitting-and-licensing-system-regulations-2009-s-i-no-29-2009": {
+   "events": [
+    {
+     "year": 2009,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-polychlorinated-biphenyls-pcbs-control-and-disposal-regulations-statutory-instrument-no-2-of-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-protection-of-watershed-mountainous-hilly-and-catchment-areas-regulations-2009-s-i-no-27-of-2011": {
+   "events": [
+    {
+     "year": 2009,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-quarrying-and-blasting-operations-regulations-2013-s-i-no-33-2013": {
+   "events": [
+    {
+     "year": 2013,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-sanitation-and-wastes-control-regulations-2009": {
+   "events": [
+    {
+     "year": 2009,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "national-environmental-standards-and-regulations-enforcement-agency-establishment-act-2007-2007": {
    "events": [
     {
      "year": 2007,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2018,
+     "type": "amendment",
+     "label": "Amended by The National Environmental Standards and Regulations Enforcement Agency (Establishment) (Amendment), Act no. 26 of 2018",
+     "by_law": "the-national-environmental-standards-and-regulations-enforcement-agency-establishment-amendment-act-no-26-of-2018",
+     "sections": [
+      "3",
+      "7",
+      "8",
+      "9",
+      "13",
+      "33"
+     ],
+     "source": "amending Act"
+    }
+   ],
+   "provisions": {
+    "3": [
+     {
+      "year": 2018,
+      "kind": "amended",
+      "by_law": "the-national-environmental-standards-and-regulations-enforcement-agency-establishment-amendment-act-no-26-of-2018",
+      "by_section": "2",
+      "instruction": "Section 3 (1) of the Principal Act is amended in— Amendment , : - : nua of section 3. (a) paragraph (b), by inserting after the word, “representative, In line 2, the words, “who is not below the rank of a Director” ; (b) paragraph (c), by substituting for subparagraph (vi/), a new subparagraph “(vii)”: “(vii) a representative of the Federal Ministry of Health” ; and (c) paragraph (e), by inserting after the word, “interest”, in line 1, the words, “with relevan"
+     },
+     {
+      "year": 2018,
+      "kind": "inserted",
+      "by_law": "the-national-environmental-standards-and-regulations-enforcement-agency-establishment-amendment-act-no-26-of-2018",
+      "by_section": "6",
+      "instruction": "of Za) payee 2), a new subsection “(3)\"— ol ou} * URY} SS2],. ‘spJoM (q) ns kq ‘(¢) uorsasqns “pJOM oY} JOJ Surjnyysq «7 SUT] Ul ©, SUIPS99X2,, JoM ot}"
+     }
+    ],
+    "7": [
+     {
+      "year": 2018,
+      "kind": "amended",
+      "by_law": "the-national-environmental-standards-and-regulations-enforcement-agency-establishment-amendment-act-no-26-of-2018",
+      "by_section": "3",
+      "instruction": "Section 7 of the Principal Act is amended, in-— Amendment (a) paragraph (c), line 3, by the deleting the words, “oil and gas” ; ae (b) paragraph (7), by inserting after the word, “by”, in line 1, the words, “the Government” ; and (c) paragraph (A), by substituting for the word, “conduct”, in line 1, the words, “review and certify”."
+     }
+    ],
+    "8": [
+     {
+      "year": 2018,
+      "kind": "amended",
+      "by_law": "the-national-environmental-standards-and-regulations-enforcement-agency-establishment-amendment-act-no-26-of-2018",
+      "by_section": "4",
+      "instruction": "Section 8 (g) of the Principal Act is amended by inserting after the Amendment word, “services”, in line 1, the words, “including administrative fees”. of section 8."
+     }
+    ],
+    "9": [
+     {
+      "year": 2018,
+      "kind": "amended",
+      "by_law": "the-national-environmental-standards-and-regulations-enforcement-agency-establishment-amendment-act-no-26-of-2018",
+      "by_section": "5",
+      "instruction": "Section 9 of the Principal Act is amended by inserting, after the word, Amendment “functions”, in the marginal note, the words, “and powers”. of section 9,"
+     }
+    ],
+    "13": [
+     {
+      "year": 2018,
+      "kind": "amended",
+      "by_law": "the-national-environmental-standards-and-regulations-enforcement-agency-establishment-amendment-act-no-26-of-2018",
+      "by_section": "6",
+      "instruction": "Section 13 of the Principal Act is amended by inserting after subsection Amendment of Za) payee 2), a new subsection “(3)\"— ol ou} * URY} SS2],. ‘spJoM (q) ns kq ‘(¢) uorsasqns “pJOM oY} JOJ Surjnyysq «7 SUT]"
+     }
+    ],
+    "33": [
+     {
+      "year": 2018,
+      "kind": "inserted",
+      "by_law": "the-national-environmental-standards-and-regulations-enforcement-agency-establishment-amendment-act-no-26-of-2018",
+      "by_section": "6",
+      "instruction": "of Za) payee 2), a new subsection “(3)\"— ol ou} * URY} SS2],. ‘spJoM (q) ns kq ‘(¢) uorsasqns “pJOM oY} JOJ Surjnyysq «7 SUT] Ul ©, SUIPS99X2,, JoM ot}"
+     }
+    ]
+   }
+  },
+  "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-environmental-wetlands-river-banks-and-lake-shores-protection-regulations-2009-s-i-no-26-of-2009": {
+   "events": [
+    {
+     "year": 2009,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -4195,6 +7060,23 @@
    "provisions": {}
   },
   "national-examination-council-neco-establishment-act-cap-n37": {
+   "events": [
+    {
+     "year": 2002,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-examinations-council-neco-establishment-act": {
    "events": [
     {
      "year": 2002,
@@ -4269,6 +7151,23 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-hajj-commission-of-nigeria-nahcon": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    },
+    {
+     "year": 2006,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -4485,6 +7384,23 @@
    ],
    "provisions": {}
   },
+  "national-industrial-court-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    },
+    {
+     "year": 2006,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "national-information-technology-development-agency-act-2007-no-28-act-2007-2007": {
    "events": [
     {
@@ -4509,6 +7425,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-institute-for-cancer-research-and-treatment-establishment-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -4547,6 +7474,23 @@
    ],
    "provisions": {}
   },
+  "national-institute-for-labour-studles-act": {
+   "events": [
+    {
+     "year": 1984,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "national-institute-for-legislative-studies-act-2011-2011": {
    "events": [
     {
@@ -4554,6 +7498,64 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": 2017,
+     "type": "amendment",
+     "label": "Amended by National Institute For Legislative Studies Amendment Act 2017",
+     "by_law": "national-institute-for-legislative-studies-amendment-act-2017",
+     "sections": [
+      "2",
+      "24",
+      "25"
+     ],
+     "source": "amending Act"
+    }
+   ],
+   "provisions": {
+    "2": [
+     {
+      "year": 2017,
+      "kind": "amended",
+      "by_law": "national-institute-for-legislative-studies-amendment-act-2017",
+      "by_section": "3",
+      "instruction": "Section 2 of the Principal Act is amended — Amendment of (a) in subsection (3) — section 2 (i) paragraph (a), by inserting, after the word, “democracy”, the words, “and legislative prac"
+     }
+    ],
+    "24": [
+     {
+      "year": 2017,
+      "kind": "amended",
+      "by_law": "national-institute-for-legislative-studies-amendment-act-2017",
+      "by_section": "3",
+      "instruction": "tution,” Section 24 of the Principal Act is amended by inserting, after the word, Amendment “Legislative” in the interpretation of the Institute, the words, “and Demo cratic”, of section 24 Section 25 of the Principal Act is amended by inserting, after the word, Amendment “legislative”, th"
+     }
+    ],
+    "25": [
+     {
+      "year": 2017,
+      "kind": "amended",
+      "by_law": "national-institute-for-legislative-studies-amendment-act-2017",
+      "by_section": "3",
+      "instruction": "ction 24 Section 25 of the Principal Act is amended by inserting, after the word, Amendment “legislative”, the words, “and democratic ”, of section 25 This Act may be cited as the National Institute for Legislative Studies Citation (Amendment) Act, 2017, I, CERTIFY, IN ACCORDANCE WITH SECTION 2 (1) OF THE ACTS AUTHENTICATION ACT CAP"
+     }
+    ]
+   }
+  },
+  "national-institute-for-legislative-studies-amendment-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2017,
+     "type": "amends",
+     "label": "Amends National Institute for Legislative Studies Act 2011",
+     "by_law": "national-institute-for-legislative-studies-act-2011-2011",
+     "source": "this Act"
     }
    ],
    "provisions": {}
@@ -4650,6 +7652,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-intelligence-agency-pensions-establishment-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -4842,6 +7855,17 @@
    ],
    "provisions": {}
   },
+  "national-office-for-technology-acquisition-and-promotion-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "national-oil-spill-detection-and-response-agency-establishment-act-2006-2006": {
    "events": [
     {
@@ -4849,6 +7873,17 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-oil-spill-detection-response-agency": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
     }
    ],
    "provisions": {}
@@ -4938,6 +7973,17 @@
    ],
    "provisions": {}
   },
+  "national-programme-on-immunisation-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "national-programme-on-immunization-act-cap-n71": {
    "events": [
     {
@@ -5006,6 +8052,39 @@
    ],
    "provisions": {}
   },
+  "national-senior-citizens-centre-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-social-investment-programe-agency-act-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-social-investment-programme-agency-act-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "national-space-research-and-development-agency-act-2010-2010": {
    "events": [
     {
@@ -5047,6 +8126,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "national-strategic-stocks-regulations-statutory-instrument-no-13-of-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -5102,6 +8192,17 @@
    ],
    "provisions": {}
   },
+  "national-tobacco-control-act-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "national-universities-commission-act-cap-n81": {
    "events": [
     {
@@ -5136,8 +8237,73 @@
    ],
    "provisions": {}
   },
+  "national-water-resources-institute-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "national-youth-service-corps-act-cap-n84": {
    "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "natural-gas-pipeline-tariff-regulations-statutory-instrument-no-5-of-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "navigation-inland-waters-law-chapter-95-of-1917": {
+   "events": [
+    {
+     "year": 1917,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "navigation-inland-waterways-power-driven-small-craft-rules-no-26-of-1966": {
+   "events": [
+    {
+     "year": 1966,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "navigation-state-inland-waters-regulations": {
+   "events": [],
+   "provisions": {}
+  },
+  "news-agency-of-nigeria-act": {
+   "events": [
+    {
+     "year": 1976,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
     {
      "year": 2004,
      "type": "consolidation",
@@ -5160,6 +8326,94 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    },
+    {
+     "year": 2017,
+     "type": "amendment",
+     "label": "Amended by Niger Delta Development Commission Establishment Etc Amendment Act 2017",
+     "by_law": "niger-delta-development-commission-establishment-etc-amendment-act-2017",
+     "sections": [
+      "14"
+     ],
+     "source": "amending Act"
+    }
+   ],
+   "provisions": {
+    "14": [
+     {
+      "year": 2017,
+      "kind": "amended",
+      "by_law": "niger-delta-development-commission-establishment-etc-amendment-act-2017",
+      "by_section": "1",
+      "instruction": "00 2, Section 14 (2) of the Principal Act is amended, by substituting for Amendment of section 14 paragraph (b), a new paragraph “(b)”: “(b) 3 percent of: @ the total annual budget of any oil producing company operating onshore and offshore, in the Niger Delta area; and Gi) the total annual budget of any gas processing company in the Niger Delta area, excluding the cost of f"
+     }
+    ]
+   }
+  },
+  "niger-delta-development-commission-establishment-etc-amendment-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2017,
+     "type": "amends",
+     "label": "Amends Niger Delta Development Commission Establishment etc. Act",
+     "by_law": "niger-delta-development-commission-establishment-etc-act-cap-n86",
+     "source": "this Act"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigeria-centre-for-disease-control-and-prevention-establishment-act-2018-no-18-of-2018": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigeria-christian-pilgrim-commission-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    },
+    {
+     "year": 2007,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigeria-customs-service-act-no-35-of-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigeria-data-protection-act-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -5175,6 +8429,23 @@
    ],
    "provisions": {}
   },
+  "nigeria-extractive-industries-transparency-initiative": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    },
+    {
+     "year": 2007,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "nigeria-hydrological-services-agency-establishment-act-2010-2010": {
    "events": [
     {
@@ -5182,6 +8453,51 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigeria-lng-fiscal-incentives-guarantees-and-assurances-act": {
+   "events": [
+    {
+     "year": 1989,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigeria-police-act-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigeria-security-and-civil-defence-corps-act": {
+   "events": [
+    {
+     "year": 2003,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
     }
    ],
    "provisions": {}
@@ -5221,6 +8537,34 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigeria-startup-act-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigerian-accounting-standards-board-act": {
+   "events": [
+    {
+     "year": 2003,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
     }
    ],
    "provisions": {}
@@ -5354,6 +8698,23 @@
    ],
    "provisions": {}
   },
+  "nigerian-college-of-aviation-technology-act": {
+   "events": [
+    {
+     "year": 1965,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "nigerian-college-of-aviation-technology-act-formerly-nigerian-civil-aviation-training-centre-act-cap-n96": {
    "events": [
     {
@@ -5371,10 +8732,10 @@
    ],
    "provisions": {}
   },
-  "nigerian-council-for-management-development-act-cap-n99": {
+  "nigerian-communications-act": {
    "events": [
     {
-     "year": 1976,
+     "year": 2003,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -5388,6 +8749,62 @@
    ],
    "provisions": {}
   },
+  "nigerian-correctional-service-act-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigerian-council-for-management-development-act-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigerian-council-for-management-development-act-cap-n99": {
+   "events": [
+    {
+     "year": 1976,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by nigerian council for management development act 2022",
+     "source": "registry"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigerian-council-of-food-science-and-technology-establishment-act-no-11-of-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "nigerian-council-of-registered-insurance-brokers-act-2003-2003": {
    "events": [
     {
@@ -5395,6 +8812,23 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigerian-customs-service-board-act": {
+   "events": [
+    {
+     "year": 1992,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
     }
    ],
    "provisions": {}
@@ -5478,6 +8912,40 @@
    ],
    "provisions": {}
   },
+  "nigerian-export-import-bank-act": {
+   "events": [
+    {
+     "year": 1991,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigerian-export-promotion-council-act": {
+   "events": [
+    {
+     "year": 1987,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "nigerian-film-corporation-act-cap-n109": {
    "events": [
     {
@@ -5542,6 +9010,23 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigerian-institute-of-animal-science-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    },
+    {
+     "year": 2007,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -5647,6 +9132,17 @@
    ],
    "provisions": {}
   },
+  "nigerian-law-reform-commission-act-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "nigerian-law-reform-commission-act-cap-n118": {
    "events": [
     {
@@ -5660,6 +9156,12 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by nigerian law reform commission act 2022",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -5685,6 +9187,62 @@
    "events": [
     {
      "year": 2007,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigerian-maritime-labour-act": {
+   "events": [
+    {
+     "year": 2003,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigerian-meteorological-agency": {
+   "events": [
+    {
+     "year": 2003,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigerian-meteorological-agency-est-act-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nigerian-meteorological-agency-establishment-act-2022": {
+   "events": [
+    {
+     "year": 2022,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -5902,6 +9460,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by nigerian shippers council act",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -6009,6 +9573,94 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "non-nutritive-sweeteners-in-drug-products-prohibition-regulations-2021-s-i-no-81-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "non-nutritive-sweeteners-in-food-products-regulations-2021-s-i-no-82-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "north-central-development-commision-establishment-act-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "north-central-development-commission-establishment-act-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "north-east-development-commission-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "north-east-development-commission-act-2017n": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "north-east-development-commission-establishment-act-no-7-of-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "north-west-development-commission-establishment-act-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -6141,6 +9793,17 @@
    ],
    "provisions": {}
   },
+  "official-gazette-electoral-act-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "official-secrets-act-cap-o3": {
    "events": [
     {
@@ -6175,6 +9838,17 @@
    ],
    "provisions": {}
   },
+  "oil-palm-development-agency-law-a-s-n-no-9-of-1989-chapter-99": {
+   "events": [
+    {
+     "year": 1989,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "oil-pipelines-act-1990-1990": {
    "events": [
     {
@@ -6193,6 +9867,12 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by oil pipelines act 1990",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -6210,6 +9890,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "order-no-nerc-nerc-182-2019-on-the-mandatory-dispatch-of-hydro-power-plants-in-the-nigerian-electricity-supply-industry": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -6235,6 +9926,23 @@
    "events": [
     {
      "year": 1990,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "passport-miscellaneous-provisions-act": {
+   "events": [
+    {
+     "year": 1985,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -6293,6 +10001,51 @@
    ],
    "provisions": {}
   },
+  "pension-rights-of-judges-act": {
+   "events": [
+    {
+     "year": 1985,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 1985,
+     "type": "amendment",
+     "label": "Amended by Pension Rights of Judges Amendment Decree",
+     "by_law": "pension-rights-of-judges-amendment-decree-1991",
+     "sections": [],
+     "source": "amending Act"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    },
+    {
+     "year": 2017,
+     "type": "amendment",
+     "label": "Amended by Pension Rights of Judges Amendment Act 2017",
+     "by_law": "pension-rights-of-judges-amendment-act-2017-2017",
+     "sections": [
+      "4"
+     ],
+     "source": "amending Act"
+    }
+   ],
+   "provisions": {
+    "4": [
+     {
+      "year": 2017,
+      "kind": "amended",
+      "by_law": "pension-rights-of-judges-amendment-act-2017-2017",
+      "by_section": "2",
+      "instruction": "Section 4 of the Principal Act is amended by substituting for the definition of “judicial officer”, a new definition— “judicial officer” means the holder of the office of the Chief Justice of Nigeria or a Justice of the Supreme Court, the President or Justice of the Court of Appeal, the Federal High Court, the office of the President or Judges of the National Industrial Court, the office of the Chief Judge or Judge of the High Court of the Federal Capital Territory, Abuja, the office of the Chief Judge of a State or Judge of the High Court of a State, a Grand Kadi of the Sharia Court of Appeal"
+     }
+    ]
+   }
+  },
   "pension-rights-of-judges-amendment-act-2017-2017": {
    "events": [
     {
@@ -6300,6 +10053,13 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": 2017,
+     "type": "amends",
+     "label": "Amends Pension Rights of Judges Act",
+     "by_law": "pension-rights-of-judges-act",
+     "source": "this Act"
     }
    ],
    "provisions": {}
@@ -6311,6 +10071,13 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": 1985,
+     "type": "amends",
+     "label": "Amends Pension Rights of Judges Act",
+     "by_law": "pension-rights-of-judges-act",
+     "source": "this Act"
     }
    ],
    "provisions": {}
@@ -6366,6 +10133,17 @@
    ],
    "provisions": {}
   },
+  "personal-income-tax-amendment-act-2011": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "pest-control-of-produce-special-powers-act-cap-p9": {
    "events": [
     {
@@ -6379,6 +10157,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "pesticide-registration-regulations-2021-s-i-no-83-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -6411,10 +10200,38 @@
    ],
    "provisions": {}
   },
+  "petroleum-industry-act-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "petroleum-production-and-distribution-anti-sabotage-act-cap-p12": {
    "events": [
     {
      "year": 1975,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "petroleum-products-pricing-regulatory-agency-establishment-etc-act": {
+   "events": [
+    {
+     "year": 2003,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -6490,6 +10307,17 @@
    ],
    "provisions": {}
   },
+  "pharmacy-council-of-nigeria-establishment-act-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "piers-act-cap-p18": {
    "events": [
     {
@@ -6503,6 +10331,28 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "plant-variety-protection-act-2021-act-no-5-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "police-act-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -6535,6 +10385,23 @@
    ],
    "provisions": {}
   },
+  "ports-related-offences-etc-act": {
+   "events": [
+    {
+     "year": 1996,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "posts-and-telecommunications-proceedings-act-cap-p24": {
    "events": [
     {
@@ -6548,6 +10415,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "pre-packaged-food-water-and-ice-labelling-regulations-2018": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -6644,6 +10522,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "proceeds-of-crime-recovery-and-management-act-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -6760,6 +10649,17 @@
    ],
    "provisions": {}
   },
+  "prohibition-of-cattle-and-other-ruminants-grazing-in-ekiti-state-law-no-4-of-2016": {
+   "events": [
+    {
+     "year": 2016,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "psychiatric-hospitals-management-board-act-cap-p34": {
    "events": [
     {
@@ -6818,6 +10718,32 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "public-health-law": {
+   "events": [],
+   "provisions": {}
+  },
+  "public-health-law-chapter-139-of-1917": {
+   "events": [
+    {
+     "year": 1917,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "public-health-rules-legal-notice-no-47-of-1951": {
+   "events": [
+    {
+     "year": 1951,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -6923,6 +10849,17 @@
    ],
    "provisions": {}
   },
+  "railway-load-international-bank-repeal-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "railway-loaninternational-bank-act-cap-r2": {
    "events": [
     {
@@ -6940,6 +10877,17 @@
    ],
    "provisions": {}
   },
+  "raw-materials-research-and-development-council-act-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "raw-materials-research-and-development-council-act-cap-r3": {
    "events": [
     {
@@ -6953,6 +10901,12 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by raw materials research and development council act 2022",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -6974,6 +10928,38 @@
    ],
    "provisions": {}
   },
+  "regional-centre-for-international-commercial-arbitration-act": {
+   "events": [
+    {
+     "year": 1999,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "regulation": {
+   "events": [],
+   "provisions": {}
+  },
+  "regulation-for-the-feed-milling-industry-in-nigeria-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "remuneration-of-former-presidents-and-heads-of-state-and-other-ancillary-matters-act-cap-r6": {
    "events": [
     {
@@ -6987,6 +10973,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "research-institutes-establishment-etc-order-of-1975": {
+   "events": [
+    {
+     "year": 1975,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -7059,6 +11056,10 @@
    ],
    "provisions": {}
   },
+  "sale-of-food-law": {
+   "events": [],
+   "provisions": {}
+  },
   "same-sex-marriage-prohibition-act-2014-2014": {
    "events": [
     {
@@ -7121,10 +11122,82 @@
    ],
    "provisions": {}
   },
+  "scientiflc-and-industrial-research-act": {
+   "events": [
+    {
+     "year": 1959,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "sea-fisheries-fishing-regulations-1972-l-n-no-99-of-1971": {
+   "events": [
+    {
+     "year": 1972,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sea-fisheries-licensing-regulations-1971": {
+   "events": [
+    {
+     "year": 1971,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "secured-transactions-in-movable-assets-act-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "secured-transactions-in-movable-assets-act-2017-collateral-registry-act-2017": {
    "events": [
     {
      "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sewage-disposal-system-law": {
+   "events": [
+    {
+     "year": 1991,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sewage-disposal-system-law-chapter-124-a-s-n-no-13-of-1987": {
+   "events": [
+    {
+     "year": 1987,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -7160,6 +11233,17 @@
    ],
    "provisions": {}
   },
+  "small-and-medium-scale-enterprises-development-agency-amendment-act-2016": {
+   "events": [
+    {
+     "year": 2016,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "social-development-act-cap-s7": {
    "events": [
     {
@@ -7173,6 +11257,61 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "soft-drinks-regulations-2021-s-i-no-85-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "south-east-development-commission-establishment-act-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "south-south-development-commission-establishment-act-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "south-west-development-commission-establishment-act-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "spirit-drinks-regulations-2021-s-i-no-56-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -7203,6 +11342,68 @@
    "events": [
     {
      "year": 1970,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by standards organisation of nigeria act 2015",
+     "source": "registry"
+    }
+   ],
+   "provisions": {}
+  },
+  "state-lands-allocation-regulations-no-15-of-1977": {
+   "events": [
+    {
+     "year": 1977,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "state-lands-law-chapter-137-of-1918": {
+   "events": [
+    {
+     "year": 1918,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "statistics-act": {
+   "events": [
+    {
+     "year": 1957,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "statutory-corporations-etc-special-provisions-act": {
+   "events": [
+    {
+     "year": 1969,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -7267,6 +11468,17 @@
    ],
    "provisions": {}
   },
+  "students-loans-access-to-higher-education-act-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "students-union-activities-control-and-regulation-act-cap-s14": {
    "events": [
     {
@@ -7301,6 +11513,23 @@
    ],
    "provisions": {}
   },
+  "supreme-court-additional-original-jurisdiction-act": {
+   "events": [
+    {
+     "year": 2002,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "survey-co-ordination-act-cap-s17": {
    "events": [
     {
@@ -7316,6 +11545,32 @@
      "source": "LFN 2004"
     }
    ],
+   "provisions": {}
+  },
+  "survey-law-chapter-132-of-1953": {
+   "events": [
+    {
+     "year": 1953,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sustainable-development-goals-law-no-2-of-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "swollen-shoot-regulations": {
+   "events": [],
    "provisions": {}
   },
   "taxes-and-levies-approved-list-for-collection-act-cap-t2": {
@@ -7494,6 +11749,127 @@
    ],
    "provisions": {}
   },
+  "terrorism-prevention-and-prohibition-act-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "the-adamawa-state-small-towns-water-supply-and-sanitation-agency-law-no-8-of-2011": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "the-agricultural-credit-guarantee-scheme-fund-amendment-act-no-7-of-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2019,
+     "type": "amends",
+     "label": "Amends Agricultural Credit Guarantee Scheme Fund Act",
+     "by_law": "agricultural-credit-guarantee-scheme-fund-act-cap-a11",
+     "source": "this Act"
+    }
+   ],
+   "provisions": {}
+  },
+  "the-bauchi-state-budget-monitoring-price-intelligence-and-public-procurement-agency-law": {
+   "events": [],
+   "provisions": {}
+  },
+  "the-bauchi-state-geographic-information-service-law": {
+   "events": [],
+   "provisions": {}
+  },
+  "the-national-biosafety-implementation-etc-regulations-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "the-national-biosafety-management-agency-amendment-act-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "the-national-environmental-ozone-layer-protection-and-hydrofluorocarbons-phase-down-regulations-statutory-instrument-no-": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "the-national-environmental-standards-and-regulations-enforcement-agency-establishment-amendment-act-no-26-of-2018": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2018,
+     "type": "amends",
+     "label": "Amends National Environmental Standards and Regulations Enforcement Agency Establishment Act 2007",
+     "by_law": "national-environmental-standards-and-regulations-enforcement-agency-establishment-act-2007-2007",
+     "source": "this Act"
+    }
+   ],
+   "provisions": {}
+  },
+  "the-national-fertilizer-quality-control-act-no-23-of-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "the-nigeria-agricultural-quarantine-service-establishment-act-2018": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "tobacco-smoking-control-act-cap-t6": {
    "events": [
     {
@@ -7507,6 +11883,17 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "town-and-country-planning-law-chapter-136-of-1946": {
+   "events": [
+    {
+     "year": 1946,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -7606,6 +11993,28 @@
    ],
    "provisions": {}
   },
+  "trafficking-in-persons-enforcement-and-administration-act-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "transfer-of-convicted-offenders-act-2013": {
+   "events": [
+    {
+     "year": 2013,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "transfer-of-convicted-offenders-enactment-and-enforcement-act-cap-t16": {
    "events": [
     {
@@ -7619,6 +12028,32 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    },
+    {
+     "year": 2013,
+     "type": "amendment",
+     "label": "Amended by Transfer of Convicted Offenders (Enactment and Enforcement) (Amendment) Act, 2013 →",
+     "by_law": "transfer-of-convicted-offenders-enactment-and-enforcement-amendment-act-2013",
+     "sections": [],
+     "source": "amending Act"
+    }
+   ],
+   "provisions": {}
+  },
+  "transfer-of-convicted-offenders-enactment-and-enforcement-amendment-act-2013": {
+   "events": [
+    {
+     "year": 2013,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2013,
+     "type": "amends",
+     "label": "Amends Transfer of Convicted Offenders Enactment and Enforcement Act",
+     "by_law": "transfer-of-convicted-offenders-enactment-and-enforcement-act-cap-t16",
+     "source": "this Act"
     }
    ],
    "provisions": {}
@@ -7747,6 +12182,17 @@
    ],
    "provisions": {}
   },
+  "united-nations-convention-on-carriage-of-goods-by-sea-ratification-and-enforcement-act": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "university-college-hospital-act-cap-u1": {
    "events": [
     {
@@ -7850,6 +12296,23 @@
    "provisions": {}
   },
   "university-of-illorin-act-cap-u7": {
+   "events": [
+    {
+     "year": 1979,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "university-of-ilorin-act": {
    "events": [
     {
      "year": 1979,
@@ -8002,6 +12465,23 @@
    ],
    "provisions": {}
   },
+  "usmanu-dan-fodio-university-sokoto-act": {
+   "events": [
+    {
+     "year": 1979,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "usumanu-dan-fodio-university-act-cap-u14": {
    "events": [
     {
@@ -8111,6 +12591,14 @@
    ],
    "provisions": {}
   },
+  "vegetable-oil-refining-licensing-and-control-law": {
+   "events": [],
+   "provisions": {}
+  },
+  "vegetable-oil-refining-regulations": {
+   "events": [],
+   "provisions": {}
+  },
   "venture-capital-incentives-act-cap-v2": {
    "events": [
     {
@@ -8141,6 +12629,54 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    },
+    {
+     "year": 2016,
+     "type": "amendment",
+     "label": "Amended by Veterinary Surgeons (Amendment) Act, 2016",
+     "by_law": "veterinary-surgeons-amendment-act-2016",
+     "sections": [
+      "2",
+      "15"
+     ],
+     "source": "amending Act"
+    }
+   ],
+   "provisions": {
+    "2": [
+     {
+      "year": 2016,
+      "kind": "amended",
+      "by_law": "veterinary-surgeons-amendment-act-2016",
+      "by_section": "1",
+      "instruction": "2. Section 2 (1) of the Principal Act is amended by - Amendment of section 2 (1) (a) deleting paragraph (e); and \\ (b) re-numbering the paragraph appropriately,"
+     }
+    ],
+    "15": [
+     {
+      "year": 2016,
+      "kind": "amended",
+      "by_law": "veterinary-surgeons-amendment-act-2016",
+      "by_section": "3",
+      "instruction": "Section 15 (4) of the Principal Act is amended by substituting for the expression, Amendment of \"Nl,000\", the expression, \"Nl00,000\". · section 15 {4)"
+     }
+    ]
+   }
+  },
+  "veterinary-surgeons-amendment-act-2016": {
+   "events": [
+    {
+     "year": 2016,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2016,
+     "type": "amends",
+     "label": "Amends Veterinary Surgeons Act",
+     "by_law": "veterinary-surgeons-act-cap-v3",
+     "source": "this Act"
     }
    ],
    "provisions": {}
@@ -8196,6 +12732,28 @@
    ],
    "provisions": {}
   },
+  "water-board-law-chapter-142-of-1992": {
+   "events": [
+    {
+     "year": 1992,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "water-quality-regulations-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "water-resources-act-cap-w2": {
    "events": [
     {
@@ -8209,6 +12767,21 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "water-sector-law": {
+   "events": [],
+   "provisions": {}
+  },
+  "water-use-and-licence-regulations-2016-as-amended-2020": {
+   "events": [
+    {
+     "year": 2016,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -8241,6 +12814,23 @@
    ],
    "provisions": {}
   },
+  "west-african-examinations-council-act": {
+   "events": [
+    {
+     "year": 1973,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    },
+    {
+     "year": 2004,
+     "type": "consolidation",
+     "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
+     "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
   "west-african-gas-pipeline-project-act-2005": {
    "events": [
     {
@@ -8251,18 +12841,96 @@
     }
    ],
    "provisions": {}
+  },
+  "wild-animals-law-chapter-174-no-8-of-1965": {
+   "events": [
+    {
+     "year": 1965,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "wild-animals-law-hunting-licences-regulations-1975": {
+   "events": [
+    {
+     "year": 1975,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "wild-animals-law-trophies-regulations-1975": {
+   "events": [
+    {
+     "year": 1975,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "wild-animals-preservation-law": {
+   "events": [
+    {
+     "year": 1991,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "wild-animals-preservation-licence-regulations": {
+   "events": [],
+   "provisions": {}
+  },
+  "wild-animals-preservation-licences-regulations-no-12-of-1916": {
+   "events": [
+    {
+     "year": 1916,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "wild-animals-preservation-prohibition-of-dazzle-regulations": {
+   "events": [],
+   "provisions": {}
+  },
+  "wine-regulations-2021-s-i-no-57-of-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
   }
  },
  "unmatched_amending_acts": [
   "Bee Import Control and Management Amendment Act 2016",
+  "Cybercrimes Prohibition Prevention Etc Amendment Act 2024",
+  "Electoral Amendment Act No. 2011",
   "Fiscal Responsibility Commission Act Amendment Act 2011",
   "International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage 1971 As Amended Ratification Act 2006",
   "National Commission for Mass Literacy Adult and Non Formal Education Act National Automotive Council Amendment Act 2007",
   "National Film and Video Censors Board Amendment Act 2017",
-  "Pension Rights of Judges Amendment Act 2017",
-  "Pension Rights of Judges Amendment Decree",
+  "Personal Income Tax Amendment Act 2011",
   "Prevention of Crime Amendment Act 2016",
   "Quality Surveyors Registration Amendment Act 2016",
-  "Tribunals Certain Consequential Amendments Act"
+  "Small and Medium Scale Enterprises Development Agency (Amendment) Act, 2016",
+  "The National Biosafety Management Agency (Amendment) Act, 2019",
+  "Tribunals Certain Consequential Amendments Act",
+  "Water Use and Licence Regulations 2016 (As Amended) 2020"
  ]
 }

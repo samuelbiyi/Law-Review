@@ -7,6 +7,10 @@
  "status": "In force (LFN 2004 text)",
  "sources": [
   {
+   "name": "PLAC Laws of Nigeria compendium (LFN 2004)",
+   "url": "https://www.lawsofnigeria.placng.org/view2.php?sn=197"
+  },
+  {
    "name": "Text used (LFN dataset on GitHub)",
    "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/joint-admissions-and-matriculation-board-act-cap-j1-lfn-2004.md"
   },
@@ -15,67 +19,147 @@
    "url": "https://lawsofnigeria.placng.org/index.php"
   }
  ],
- "text_hash": "d41dea8a9719b83d",
+ "text_hash": "13a816f64d0d3830",
  "sections": [
   {
-   "num": "1",
-   "heading": "Subject to this Act and section 27 of the Interpretation Act (which provides for decisions…",
-   "text": "Subject to this Act and section 27 of the Interpretation Act (which provides for decisions of a statutory body to be taken by a majority of its members and for the person presiding to have a second or casting vote), the Board may make standing orders regulating the proceedings of the Board or any committee thereof."
-  },
-  {
-   "num": "2",
-   "heading": "Every meeting of the Board shall be presided over by the Chair-man and if the Chairman is …",
-   "text": "Every meeting of the Board shall be presided over by the Chair-man and if the Chairman is unable to attend any particular meeting, a member may be appointed by the members present to act as chairman for that particular meeting."
-  },
-  {
    "num": "3",
-   "heading": "A quorum at a meeting of the Board shall consist of ten members at least three of whom sha…",
-   "text": "A quorum at a meeting of the Board shall consist of ten members at least three of whom shall be members appointed under paragraph (b) of section 2(1) of this Act.\n\n4      Where standing orders made under paragraph 1 of this Schedule provide for the Board to co-opt persons who are not members of the Board, such persons may advise the Board on any matter referred to them by the Board, but shall not be entitled to vote at a meeting of the Board or count towards a quorum.\n\nCommittees"
+   "heading": "Tenure of office",
+   "text": "(1) The chairman shall hold office for a period of three years and shall be eligible for\nre-appointment for a further period of three years.\n(2) A person appointed to be a member of the Board, not being public officer, shall\nhold office for a period of three years and shall be eligible for re-appointment for a fur-\nther period of three years.\n(3) Any member, not being a public officer, may resign his appointment by a letter\nunder his hand addressed 10 the Minister.\n(4) Members of the Board, not being public officers, shall be paid such remuneration\nand allowances as the President may, from time to time, determine."
+  },
+  {
+   "num": "4",
+   "heading": "Removal from office of member of the Board",
+   "text": "(1) The Minister may, with the approval of the President, at any time remove any\nmember of the Board from office if the Minister is of the opinion that it is not in the in-\nterest of the Board for the member to continue in office and shall notify the member in\nwriting to that effect.\n(2) Where the Board is satisfied that the continued presence on the Board of any\nmember is not in the national interest or the interest of the Board, the Board may recom-\nmend to the Minister that the member concerned be removed from his office and if the\nMinister, after making such inquires as he considers necessary, approves of the recom-\nmendation, he may in writing declare the office of the member vacant."
   },
   {
    "num": "5",
-   "heading": "Subject to its standing orders, the Board may appoint such number of standing and ad-hoc c…",
-   "text": "Subject to its standing orders, the Board may appoint such number of standing and ad-hoc committees as it thinks fit to consider and report on any matter with which the Board is concerned."
-  },
-  {
-   "num": "6",
-   "heading": "Every committee appointed under the foregoing provisions of this paragraph shall be presid…",
-   "text": "Every committee appointed under the foregoing provisions of this paragraph shall be presided over by a member of the Board and shall be made up of such number of persons, not necessarily members of the Board, as the Board may determine in each case."
-  },
-  {
-   "num": "7",
-   "heading": "The quorum of any committee set up by the Board shall be as may be determined by the Board.",
-   "text": ""
+   "heading": "Functions of the Board",
+   "text": "(1) Notwithstanding the provisions of any other enactment, the Board shall be re-\nsponsible for-\n(a)\nthe general control of the conduct of matriculation examinations for admissions into all Universities, Polytechnics (by whatever name called) and Colleges of   Education (by whatever name called) in Nigeria;\n(b)\nthe appointment of examiners, moderators, invigilators, members of subject panels and committees and other persons with respect to matriculation exami-\nnations and any other matter incidental thereto or connected therewith;\n(\nc\n)\nthe placement of suitably qualified candidates in collaboration with the tertiary institutions after taking into account-\n[1993 No. 4.]\n(i)    the vacancies available in each tertiary institution;\n(ii)      the guidelines approved for each tertiary institution by its proprietor or other competent authority;\n(iii)      the preferences expressed or otherwise indicated by candidates for certain tertiary institutions and courses; and\n(iv)    such other matters as the Board may be directed by the Minister to consider, or the Board itself may consider appropriate in the circumstances;\n(d\n)\nthe collection and dissemination of information on all matters relating to admissions into tertiary institutions or to any other matter relevant to the dis-\ncharge of the functions of the Board under this Act; and\n(e)\nthe carrying out of such other activities as are necessary or expedient for the full discharge of all or any of the functions conferred on it under or pursuant to\nthis Act.\n(2) For the avoidance of doubt, the Board shall be responsible for determining matriculation requirements and conducting examinations leading to undergraduate admis-\nsions and also for admissions to National Diploma and Nigerian Certificate in Education courses, but shall not be responsible for examinations or any other selective processes for\npostgraduate courses and any other courses offered by the tertiary institutions.\nPower of Minister to give directives\nSubject to the provisions of this Act, the Minister may give the Board directives of a\ngeneral character or relating generally to particular matters with regard to the exercise by\nthe Board of its functions under this Act and it shall be the duty of the Board to comply\nwith such directives.\nRegistrar to the Board\n(1) The President shall, on the recommendation of the Minister, appoint for the\nBoard, a Registrar who shall have appropriate qualifications.\n(2) The Registrar shall be the chief executive of the Board and shall be responsible\nfor the execution of the policy of the Board and the day-to-day running of the affairs of\nthe Board.\n(3) The Registrar shall hold office in the first instance for a period of five years and\nshall be eligible for re-appointment for such further periods as the President may, from\ntime to time, determine.\n(4) Subject to this section, the Registrar shall hold office on such terms as to emolu-\nments and otherwise as may be specified in his letter of appointment, and as may, from\ntime to time, be approved by the President."
   },
   {
    "num": "8",
-   "heading": "Where standing orders made pursuant to paragraph 1 of this Sche­dule provide for a committ…",
-   "text": "Where standing orders made pursuant to paragraph 1 of this Sche­dule provide for a committee of the Board to consist of or to co-opt persons who are not members of the Board, the committee may advise the Board on any matter referred to it by the Board."
+   "heading": "Other staff of the Board",
+   "text": "(1) The Board may appoint such other employees of the Board to assist the Registrar\nin the exercise of his functions under this Act.\n(2) The remuneration and tenure of office of the other employees of the Board shall\nbe determined by the Board after consultation with the Federal Civil Service Commis-\nsion.\n(3) Notwithstanding the provisions of subsection (1) of this section, employees of the\nBoard may be appointed by the Board by way of transfer or secondment from the public\nservice of the Federation or of any of the States."
   },
   {
    "num": "9",
+   "heading": "Application of Pensions Act",
+   "text": "(1) It is hereby declared that service in the Board shall be pensionable under the Pen-\nsions Act, and accordingly, employees of the Board shall, in respect of their services in\nthe Board, be entitled to pensions, gratuities and other retirement benefits as are pre-\nscribed thereunder.\n(Cap. P4.)\n(2) Notwithstanding the provisions of subsection (1) of this section, nothing in this\nAct shall prevent the appointment of a person to any office on terms which preclude the\ngrant of a pension or gratuity in respect of that office.\n(3) For the purposes of the application of the Pensions Act, any power exercisable thereunder by a Minister or authority of the Federal Government (not being the power to make regulations under section 23 thereof) is hereby vested in and shall be exercisable by the Board and not by any other person or authority.\n(4) Subject to subsection (2) of this section, the Pensions Act shall, in its application\nby virtue of the subsection (1) of this section to any office, have effect as if the office\nwere in the civil service of the Federation within the meaning of the Constitution of the\nFederal Republic of Nigeria 1999."
+  },
+  {
+   "num": "10",
+   "heading": "Fund of the Board",
+   "text": "The Board shall establish and maintain a fund which shall consist of-\n(\na\n)\nsuch sums as may be provided by the Federal Government for the running expenses of the Board; and\n(b\n)\nsuch other sums as may be collected or received by the Board from other sources either in the execution of its functions or in respect of any property vested in the Board or otherwise howsoever."
+  },
+  {
+   "num": "11",
+   "heading": "Expenditure of the Board",
+   "text": "The Board may, from time to time, apply the proceeds of the fund established in pursuance of section 10 of this Act-\n(\na)\nto the cost of administration of the Board;\n(\nb\n)\nfor reimbursing members of the Board or of any committee set up by the Board for such expenses as may be expressly authorised by the Board in ac-\ncordance with such rates as may be approved, from time to time, by the President;\n(c)\nto the payment of salaries, fees or other remuneration or allowances, pensions, superannuation allowances and gratuities payable to the employees of the\nBoard and of fees to agents, so however that no payment of any kind under this paragraph (except such as may be expressly authorised) shall be made to any\nperson who is in receipt of emoluments from the Government of the Federation or of a State;\n(\nd\n)\nfor the maintenance of any property acquired or vested in the Board; and\n(\ne\n)\nfor and in connection with all or any of the functions of the Board under or pursuant to this Act."
+  },
+  {
+   "num": "12",
+   "heading": "Annual estimates, accounts and",
+   "text": "audit\n(1) The Board shall submit to the Minister, not later than 30 September in each year\nan estimate of its expenditure and income during the next succeeding year.\n(2) The Board shall keep proper accounts and proper records in relation thereto and\nshall prepare in respect of each year a statement of accounts in such form as it may think\nappropriate.\n(3) The accounts of the Board shall be audited, not later than six months after the end\nof the year to which such accounts relate, by auditors appointed by the Board from the\nlist and in accordance with the guidelines supplied by the Auditor-General for the Federation."
+  },
+  {
+   "num": "13",
+   "heading": "Annual report",
+   "text": "The Board shall prepare and submit to the President, through the Minister, not later than 30 June in each year, a report in such form as the Minister may direct on the activi-\nties of the Board during the immediately preceding year, and shall include in such report a copy of the audited accounts of the Board for the year and the auditors' report thereon."
+  },
+  {
+   "num": "14",
+   "heading": "Power to obtain information",
+   "text": "(1) For the purpose of carrying out the functions conferred on the Board under this\nAct, the Registrar or any other employee of the Board authorised in that behalf-\n(a\n)\nshall have a right of access to all relevant records of any tertiary institution to\nwhich this Act applies;\n(b)\nmay by notice in writing served on any person in charge of any such tertiary institution require that person to furnish or cause to be furnished information\non such matters as may be specified in the notice.\n(2) It shall be the duty of any person required to furnish information pursuant to subsection (1) of this section to comply with the notice within a reasonable period of time."
+  },
+  {
+   "num": "15",
+   "heading": "Regulations",
+   "text": "The Minister may make regulations for carrying into effect the provisions of this Act."
+  },
+  {
+   "num": "16",
+   "heading": "Repeal, savings and transfer of liabilities, staff, etc.",
+   "text": "(1) The Joint Admissions and Matriculation Board Act 1978 is hereby repealed, and\naccordingly, the Board established under that Act is hereby dissolved.\n[1978 No. 2.]\n(2) Without prejudice to section 6 of the Interpretation Act, the repeal of the Joint\nAdmissions and Matriculation Board Act 1978 (in this section referred to as \"the repealed\nAct\") shall not affect anything done under or pursuant to the repealed Act.\n[Cap. I23.)\n(3) By virtue of this Act and without further assurance, there shall be vested in the\nBoard established by this Act all assets, funds, resources and other movable or immov-\nable property which immediately before this Act were vested in the Board established by\nthe repealed Act.\n(4) The rights, interests, obligations and liabilities of the Board established by the re-\npealed Act existing before this Act under any contract or instrument, or in law or in eq-\nuity, apart from any contract or instrument shall, by virtue of this Act, be assigned to and\nvested in the Board established by this Act.\n(5) Any contract or instrument as is mentioned in subsection (4) of this section shall\nbe of the same force and effect against or in favour of the Board established by this Act\nand shall be enforceable as fully and effecti vely as if instead of that Board, the Board\nestablished by this Act has been named therein or had been a party thereto.\n(6) The Board shall be subject to all the obligations and liabilities to which the Board established under the repealed Act was subject to immediately before this Act and all other persons shall have the same rights, powers and remedies against the Board as they had against the Board immediately before this Act.\n(7) Any proceedings pending or cause of action existing immediately before the\ncommencement of this Act by or against the Board, in respect of any right, interest, obli-\ngation or liability of the Board may be continued or, as the case may be, commenced in\nany court of law, tribunal or before any other authority or person; and any determination\nof a court of law, tribunal or any authority or person may be enforced by or against the\nBoard to the same extent that such proceedings or cause of action or determination might\nhave been continued, commenced or enforced by or against the Board established under\nthe repealed Act.\n(8) Notwithstanding the repeal of the enactment referred to in this section, if the\nBoard established by the Act thinks it expedient that any vacancy in the Board should be\nfilled by a person holding office at the commencement of this Act in the Board dissolved\nby this section, it may employ such person by way of transfer to the Board established by\nthis Act and the previous service in that Board by such person shall count as service for\nthe purposes of any pension subsequently payable by the Board established by this Act."
+  },
+  {
+   "num": "17",
+   "heading": "Interpretation",
+   "text": "(1) In this Act, unless the context otherwise requires-\n\"Board\"\nmeans the Joint Admissions and Matriculation Board established by sec-\ntion 1 of this Act;\n\"chairman\"\nmeans the chairman of the Board;\n\"member\"\nmeans a member of the Board and includes the chairman;\n\"Minister\"\nmeans the Minister charged, from time to time, with responsibility for\nmatters relating to higher education;\n\"Registrar\"\nmeans the Registrar of the Board appointed pursuant to section 6 of this\nAct;\n\"tertiary institutions\"\nmeans any tertiary institution in Nigeria and includes any\nother institution in Nigeria providing courses leading to the award of first desrees.\n(2) It is hereby declared, for the avoidance of doubt, that this Act is wnnout prejudice\nto the application of any enactment or law setting up any tertiary institution, so however\nthat where any of the provisions of any such enactment or law is inconsistent with any\nprovision of this Act, this Act shall prevail."
+  },
+  {
+   "num": "18",
+   "heading": "Short title",
+   "text": "This Act may be cited as the Joint Admissions and Matriculation Board Act."
+  },
+  {
+   "num": "Sch.0",
+   "heading": "SCHEDULE",
+   "text": "[Section 2 (2).]\nSupplementary provisions relating to the Board\nProceedings"
+  },
+  {
+   "num": "Sch.1",
+   "heading": "Subject to this Act and section 27 of the Interpretation Act (which provides for decisions",
+   "text": "of a statutory body to be taken by a majority or its members and for the person presiding at\nany meeting, when a vote is ordered, to have a second or casting vote), the Board may make\nstanding orders regulating the proceedings of the Board or any committee thereof.\n[Cap. I23.]"
+  },
+  {
+   "num": "Sch.2",
+   "heading": "Every meeting of the Board shall be presided over by the chairman and if the chairman is",
+   "text": "unable to attend any particular meeting, a member may be appointed by the members present\nto act as chairman for that particular meeting."
+  },
+  {
+   "num": "Sch.3",
+   "heading": "A quorum at a meeting or the Board shall consist of eight members at least three of whom",
+   "text": "shall be members appointed under paragraph\n(b)\nof section 2 (1) of this Act."
+  },
+  {
+   "num": "Sch.4",
+   "heading": "Where standing orders made under paragraph 1 of this Schedule provide for the Board to",
+   "text": "eo-opt persons who are not members of the Board, such persons may advise the Board on any\nmatter referred to them by the Board, but shall not be entitled to vote at a meeting of the\nBoard or count towards a quorum.\nCommittees"
+  },
+  {
+   "num": "Sch.5",
+   "heading": "Subject to its standing orders, the Board may appoint such number of standing and",
+   "text": "ad-h\noc\ncommittees as it thinks fit to consider and report on any matter with which the Board is con-\ncerned."
+  },
+  {
+   "num": "Sch.6",
+   "heading": "Every committee appointed under the foregoing provisions of this paragraph shall be pre-",
+   "text": "sided over by a member of the Board and shall be made up of such number of persons, not\nnecessarily members of the Board, as the Board may determine in each case."
+  },
+  {
+   "num": "Sch.7",
+   "heading": "The quorum of any committee set up by the Board shall be as may be determined by the",
+   "text": "Board."
+  },
+  {
+   "num": "Sch.8",
+   "heading": "Where standing orders made pursuant to paragraph 1 of this Schedule provide for a com-",
+   "text": "mittee of the Board to consist of or to eo-opt persons who are not members of the Board, the\ncommittee may advise the Board on any matter referred to it by the Board."
+  },
+  {
+   "num": "Sch.9",
    "heading": "A decision of a committee shall be of no effect until it is confirmed by the Board.",
    "text": "Miscellaneous"
   },
   {
-   "num": "10",
-   "heading": "The fixing of the seal of the Board shall be authenticated by the signature of the Chairman and of any other person authorised in that behalf by the Board.",
-   "text": ""
+   "num": "Sch.10",
+   "heading": "The fixing of the seal of the Board shall be authenticated by the signature of the chairman",
+   "text": "and of any other person authorised in that behalf by the Board."
   },
   {
-   "num": "11",
-   "heading": "Any contract or instrument which, if made or executed by any person not being corporate wo…",
-   "text": "Any contract or instrument which, if made or executed by any person not being corporate would not be required to be under seal, may be made or executed on behalf of the Board by any person generally or specially authorised to act for that purpose by the Board."
+   "num": "Sch.11",
+   "heading": "Any contract or instrument which, if made or executed by any person not being corporate",
+   "text": "would not be required to be under seal, may be made or executed on behalf of the Board by\nany person generally or specially authorised to act for that purpose by the Board."
   },
   {
-   "num": "12",
-   "heading": "Any document purporting to be a contract, instrument or other document duly signed or seal…",
-   "text": "Any document purporting to be a contract, instrument or other document duly signed or sealed on behalf of Board shall be received in evidence and shall, unless the contrary is proved, be presumed to have been so signed and sealed."
+   "num": "Sch.12",
+   "heading": "Any document purporting to be a contract, instrument or other document duly signed or",
+   "text": "sealed on behalf of the Board shall be received in evidence and shall, unless the contrary is\nproved, be presumed to have been so signed and sealed."
   },
   {
-   "num": "13",
+   "num": "Sch.13",
    "heading": "The validity of any proceedings of the Board shall not be affected by-",
-   "text": "(a) any vacancy in the membership of the Board; or\n\n(b) any defect in the appointment of a member of the Board; or\n\n(c) reason that a person not entitled to do so took part in the proceedings of the Board.\n\n## Reference\n\nThis document was obtained from [this Law Nigeria web page](http://www.lawnigeria.com/LFN/J/Joint-Admissions-and-Matriculation-Board-Act.php)"
+   "text": "(a)\nany vacancy in the membership of the Board; or\n(b)\nany defect in the appointment of a member of the Board; or\n(c\n)\nreason that a person not entitled to do so took part in the proceedings of the\nBoard.\nJOINT ADMISSIONS AND MATRICULATION BOARD ACT\nSUBSIDIARY LEGISLATION\nNo Subsidiary Legislation"
   }
  ]
 }

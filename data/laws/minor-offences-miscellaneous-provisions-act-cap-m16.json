@@ -7,6 +7,10 @@
  "status": "In force (LFN 2004 text)",
  "sources": [
   {
+   "name": "PLAC Laws of Nigeria compendium (LFN 2004)",
+   "url": "https://www.lawsofnigeria.placng.org/view2.php?sn=255"
+  },
+  {
    "name": "Text used (LFN dataset on GitHub)",
    "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/minor-offences-miscellaneous-provisions-act-cap-m16-lfn-2004.md"
   },

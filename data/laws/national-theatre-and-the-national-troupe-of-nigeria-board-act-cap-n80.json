@@ -7,6 +7,10 @@
  "status": "In force (LFN 2004 text)",
  "sources": [
   {
+   "name": "PLAC Laws of Nigeria compendium (LFN 2004)",
+   "url": "https://www.lawsofnigeria.placng.org/view2.php?sn=341"
+  },
+  {
    "name": "Text used (LFN dataset on GitHub)",
    "url": "https://github.com/mykeels/nigerian-laws/blob/master/2004/national-theatre-and-the-national-troupe-of-nigeria-board-act-cap-n80-lfn-2004.md"
   },
