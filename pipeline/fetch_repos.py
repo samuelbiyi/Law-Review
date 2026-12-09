@@ -127,6 +127,33 @@ def ngf_items():
             return
 
 
+NASS = "https://nass.gov.ng/documents/download/{}"
+NASS_TOP = int(os.environ.get("NASS_TOP", "11400"))
+
+
+def nass_items(st, budget):
+    """National Assembly documents are numbered; walk the numbers down from the newest, reading only
+    each file's name from the response headers, and keep the ones that are Acts (not Bills)."""
+    import requests
+    cur = st.get("nass_cursor", NASS_TOP)
+    tried = 0
+    while cur > 0 and tried < budget and time.time() - T0 < MINUTES * 60:
+        url = NASS.format(cur)
+        cur -= 1; tried += 1
+        try:
+            r = requests.get(url, stream=True, timeout=20, headers={"User-Agent": "NigeriaLawAudit/0.1 (research; contact via repo)"})
+            cd = r.headers.get("content-disposition", "")
+            r.close()
+        except Exception:
+            continue
+        m = re.search(r'filename\*?=(?:UTF-8\'\')?"?([^";]+)', cd)
+        name = re.sub(r"[_-]+", " ", m.group(1)) if m else ""
+        if name and re.search(r"\bact\b", name, re.I) and not re.search(r"\bbill\b", name, re.I):
+            yield re.sub(r"\.pdf$", "", name, flags=re.I).strip(), url
+    st["nass_cursor"] = cur
+    st["nass_done"] = cur <= 0
+
+
 def run():
     reg = registry()
     st = load_json(STATE, {"seen": [], "priority_done": []})
@@ -137,7 +164,7 @@ def run():
     def consider(title, fetch_url, show_url, src):
         nonlocal got, n
         key = sha(show_url)
-        if key in seen or not LAWLIKE.search(title) or re.search(r"\bbill\b|amendment", title, re.I):
+        if key in seen or not LAWLIKE.search(title) or re.search(r"\bbill\b", title, re.I):
             return
         seen.add(key)
         yr = re.search(r"\b(1[89]\d\d|20[0-4]\d)\b", title)
@@ -171,6 +198,10 @@ def run():
                 capped = True
                 break
             consider(title, pdf, pdf, "Nigeria Governors' Forum repository")
+        for title, url in nass_items(st, int(os.environ.get("NASS_PER_RUN", "3000"))):
+            consider(title, url, url, "National Assembly of Nigeria")
+        if not st.get("nass_done"):
+            capped = True
     finally:
         st["more"] = capped
         st["seen"] = sorted(seen)

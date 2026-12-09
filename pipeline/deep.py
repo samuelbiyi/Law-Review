@@ -176,11 +176,12 @@ def main():
         else:
             added += add_results(findings, res, m)
             state["done"] += [v[0] for v in m.values()]
-    left = requests(reg, state, limit=10**6, priority_only=True) if not state["pending"] else [1]
-    state["priority_remaining"] = len(left)
+    left = requests(reg, state, limit=10**6) if not state["pending"] else [1]
+    # keep chaining runs only while this month's budget allows another batch
+    state["priority_remaining"] = len(left) if review.spent() < review.MONTHLY_CAP - 2 else 0
     save_json(DATA / "findings.json", findings)
     save_json(STATE, state)
-    print(f"deep read: {len(left)} passages of priority laws still to read;", end=" ")
+    print(f"deep read: {len(left)} passages still to read across all laws;", end=" ")
     print(f"deep read: {added} findings added; {len(state['done'])} passages read so far")
 
 
