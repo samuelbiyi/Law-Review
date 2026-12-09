@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-12-09 · Green
+- Palette and logo moved from navy to a deep Nigerian green (#0e4a33) with a matching green chart ramp.
+
 ## 2026-12-09 · Fines, logo, charts
 - Fines judged in today's money against the minimum wage: too low to deter, or possibly disproportionate for individuals, each with a written explanation.
 - New logo: navy monogram seal with a serif N, and an uppercase letter-spaced wordmark in Cormorant Garamond.

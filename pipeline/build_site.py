@@ -545,11 +545,11 @@ def main():
     cl = sorted(clusters.items(), key=lambda kv: -(max(x["scores"]["urgency"] for x in kv[1]) + 0.15 * min(len(kv[1]), 10)))
 
     PHRASE = {"vague_offence": "{n} offence{s} rest on undefined words", "warrantless_power": "{n} power{s} to act without a warrant",
-              "unfettered_discretion": "{n} provision{s} give open-ended discretion", "eroded_penalty": "{n} fine{s} worn away by inflation",
+              "unfettered_discretion": "{n} provision{s} give open-ended discretion", "eroded_penalty": "{n} fine{s} too low to deter today",
               "reverse_burden": "{n} provision{s} shift the burden of proof to the accused", "immunity": "{n} provision{s} shield officials from suit",
               "ouster": "Courts shut out of review", "death_penalty": "{n} offence{s} carry the death penalty", "corporal_punishment": "{n} provision{s} allow whipping or caning",
               "military_era": "Still refers to military-era bodies", "colonial_era": "Still refers to colonial institutions", "obsolete_currency": "Sums still stated in pounds and shillings",
-              "spent_deadline": "{n} deadline{s} that have already passed", "broken_xref": "{n} reference{s} to sections that do not exist", "unused_definition": "{n} defined term{s} never used",
+              "spent_deadline": "{n} deadline{s} that have already passed", "fine_excessive": "{n} fine{s} that may be disproportionate", "broken_xref": "{n} reference{s} to sections that do not exist", "unused_definition": "{n} defined term{s} never used",
               "unresolved_law": "Refers to laws we do not yet hold", "old_instrument": "Cites Decrees and Ordinances by their old form", "hard_labour": "Still provides for hard labour", "text_slip": "Drafting slips"}
 
     def cluster_card(key, fs, r):
@@ -590,11 +590,11 @@ def main():
              ("edit", "Impact simulator", "Change a section and see what else breaks.", "reform/simulator.html"),
              ("map", "One country, different laws", "How the states treat the same issue.", "intelligence.html#states"),
              ("news", "Law in the news", "Reporting linked to the laws it is about.", "news.html")]
-    SHORT = {"unfettered_discretion": "Open-ended discretion", "eroded_penalty": "Fines eroded by inflation", "unresolved_law": "Refs to missing laws",
+    SHORT = {"unfettered_discretion": "Open-ended discretion", "eroded_penalty": "Fines too low today", "unresolved_law": "Refs to missing laws",
              "reverse_burden": "Reversed burden of proof", "warrantless_power": "Without a warrant", "immunity": "Immunity from suit",
              "spent_deadline": "Deadlines passed", "broken_xref": "Broken cross-references", "vague_offence": "Vague offences",
              "unused_definition": "Unused definitions", "death_penalty": "Death penalty", "old_instrument": "Old Decree references",
-             "military_era": "Military-era bodies", "corporal_punishment": "Whipping or caning", "colonial_era": "Colonial institutions"}
+             "military_era": "Military-era bodies", "fine_excessive": "Possibly excessive fines", "corporal_punishment": "Whipping or caning", "colonial_era": "Colonial institutions"}
     pri = Counter("High" if f["scores"]["urgency"] >= 7 else "Medium" if f["scores"]["urgency"] >= 5 else "Low" for f in F)
     INVh = load_json(DATA / "inventory.json", {"items": {}})["items"]
     known = len(INVh) or len(reg)

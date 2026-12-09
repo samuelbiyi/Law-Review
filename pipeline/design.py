@@ -1,6 +1,6 @@
 """Design system v2: clean, quiet, search-first. See DESIGN_SYSTEM.md."""
 
-LOGO = """<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="3" fill="#1f3a5f"/><rect x="4" y="4" width="24" height="24" rx="1" fill="none" stroke="#c9d3df" stroke-width=".8"/><text x="16" y="23.2" text-anchor="middle" font-family="'NLC Logo',Georgia,serif" font-weight="600" font-size="21" fill="#ffffff">N</text></svg>"""
+LOGO = """<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="3" fill="#0e4a33"/><rect x="4" y="4" width="24" height="24" rx="1" fill="none" stroke="#b8d3c3" stroke-width=".8"/><text x="16" y="23.2" text-anchor="middle" font-family="'NLC Logo',Georgia,serif" font-weight="600" font-size="21" fill="#ffffff">N</text></svg>"""
 
 ICON = {
     "search": '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
@@ -106,10 +106,10 @@ CSS3 = """
 @font-face{font-family:Inter;src:url(/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Source Serif";src:url(/fonts/serif.woff2) format("woff2");font-weight:200 900;font-display:swap}
 :root{--bg:#f7f6f3;--panel:#ffffff;--panel2:#fbfaf8;--soft:#f1efeb;--ink:#15181b;--ink2:#41464c;--mut:#737980;--line:#e6e3dd;--line2:#d5d1c9;
---c1:#1f3a5f;--c2:#5b7493;--c3:#a7b6c8;--c4:#d9e0e8;--acc:#1f3a5f;--acc-ink:#ffffff;--acc2:#e9edf3;--amb:#8a5a12;--amb2:#f5eee2;--red:#8f2a2a;--red2:#f6e9e7;--blue:#55708f;--vio:#6b5b73;--sage:#4d6b5d;
+--c1:#0e4a33;--c2:#3d7a5e;--c3:#93b8a5;--c4:#d6e6dd;--acc:#0e4a33;--acc-ink:#ffffff;--acc2:#e7f0ea;--amb:#8a5a12;--amb2:#f5eee2;--red:#8f2a2a;--red2:#f6e9e7;--blue:#3d7a5e;--vio:#6b7a70;--sage:#93b8a5;
 --sans:Geist,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--display:"Instrument Serif",Georgia,serif;--serif:Newsreader,Georgia,serif;--mono:ui-monospace,SFMono-Regular,Menlo,monospace;--r:10px}
 :root.dark{--bg:#111315;--panel:#171a1d;--panel2:#1b1e22;--soft:#1f2327;--ink:#ebe8e2;--ink2:#bdbab3;--mut:#8b8e92;--line:#262a2f;--line2:#33383e;
---c1:#c9d6e6;--c2:#8ea4bf;--c3:#5b7290;--c4:#36475c;--acc:#9fb4cf;--acc-ink:#111315;--acc2:#1f2833;--amb:#cfa560;--amb2:#2a2419;--red:#d28a82;--red2:#2c1f1e;--blue:#8a9fb8;--vio:#a596ab;--sage:#93ab9e}
+--c1:#b9dcc8;--c2:#7fb497;--c3:#4f8268;--c4:#2f5240;--acc:#93c8aa;--acc-ink:#111315;--acc2:#1b2a22;--amb:#cfa560;--amb2:#2a2419;--red:#d28a82;--red2:#2c1f1e;--blue:#8a9fb8;--vio:#a596ab;--sage:#93ab9e}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.55 var(--sans);font-feature-settings:"tnum";letter-spacing:-.003em;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
