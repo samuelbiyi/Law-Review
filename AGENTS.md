@@ -11,7 +11,7 @@ Read in this order: `MASTER_PLAN.md` → `TASK_BOARD.md` → `BLOCKERS.md` → `
 - Primary wording of laws is never replaced with generated text. Summaries sit beside it.
 - British English. Plain wording. No marketing phrases.
 - Copy: never use "corpus" or stock AI wording (insights, unlock, leverage, seamless, robust, empower, harness, cutting-edge); say "the laws we hold" and similar plain words.
-- Design: serious and restrained; no gradients, glows or bright "crypto dashboard" colours (see DESIGN_SYSTEM.md).
+- Design: serious and premium. Default dark; glass surfaces, soft shadows and quiet motion are wanted (owner, 9 Dec 2026). Keep colour to the #007345 green family; no bright "crypto dashboard" colours or loud glows (see DESIGN_SYSTEM.md).
 - Copy: no pedantic process notes or "to confirm" labels in public copy.
 
 ## Layout

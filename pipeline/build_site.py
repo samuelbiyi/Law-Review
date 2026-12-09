@@ -102,8 +102,8 @@ button.copy{font:13px var(--sans);border:1px solid var(--line2);background:var(-
 footer{border-top:1px solid var(--line);font-size:13px;color:var(--mut)}footer div{max-width:1160px;margin:auto;padding:26px 20px;display:flex;gap:30px;flex-wrap:wrap;justify-content:space-between}
 """
 
-from design import CSS3, CSS_MOBILE, LOGO, ICON_APP, ICON, SHELL_JS, MOBILE_JS, sidebar, tabbar  # design system v3 (dashboard) + mobile app
-CSS = CSS3 + CSS_MOBILE
+from design import CSS3, CSS4, CSS_MOBILE, LOGO, ICON_APP, ICON, SHELL_JS, SHELL_JS4, MOBILE_JS, sidebar, tabbar  # v3 shell + v4 elevation + mobile app
+CSS = CSS3 + CSS4 + CSS_MOBILE
 
 NAV = [("Explore Laws", "laws/index.html"), ("Findings", "findings/index.html"), ("Cases & Enforcement", "cases.html"),
        ("Intelligence", "intelligence.html"), ("Bills & Reform", "reform.html"), ("Coverage", "coverage.html")]
@@ -127,7 +127,7 @@ if(q){q.addEventListener('input',run);q.form&&q.form.addEventListener('submit',e
 </script>"""
 
 
-ON_MAP = {"Explore Laws": "Explore laws", "Findings": "Findings", "Cases & Enforcement": "Cases & enforcement", "Coverage": "Coverage", "Bills & Reform": "Bills & reform"}
+ON_MAP = {"Explore Laws": "Explore laws", "Findings": "Findings", "Issues": "Issues", "Cases & Enforcement": "Cases & enforcement", "Coverage": "Coverage", "Bills & Reform": "Bills & reform"}
 
 
 def page(title, body, depth=0, on=None, desc=""):
@@ -143,8 +143,8 @@ def page(title, body, depth=0, on=None, desc=""):
         on2 = {"Ask the Law": "Ask the Law", "Law in the news": "Law in the news", "Methodology": "Methodology"}[title]
     fav = ICON_APP.replace("#", "%23").replace('"', "'")
     return f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)} · {NAME}</title><meta name="description" content="{e(desc or 'Nigerian law, checked section by section.')}"><meta name="theme-color" content="#f7f6f3">
-<script>try{{if(localStorage.getItem('nlc_theme')==='dark')document.documentElement.classList.add('dark')}}catch(e){{}}</script>
+<title>{e(title)} · {NAME}</title><meta name="description" content="{e(desc or 'Nigerian law, checked section by section.')}"><meta name="theme-color" content="#0a0d0c">
+<script>(function(){{let t=null;try{{t=localStorage.getItem('nlc_theme')}}catch(e){{}}if(t!=='light')document.documentElement.classList.add('dark')}})()</script>
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/display.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{r}style.css"><link rel="icon" href="data:image/svg+xml,{fav}"></head>
 <body data-root="{r}"><a class="skip" href="#main">Skip to content</a>
 <header class="mbar"><a href="{r}index.html" style="display:flex;align-items:center;gap:10px">{LOGO}<span class="mt">nigeria<b>law</b>check</span></a><button id="msearch" aria-label="Search">{ICON['search']}</button></header>
@@ -155,10 +155,92 @@ def page(title, body, depth=0, on=None, desc=""):
 <button class="mclose" id="mclose">Cancel</button><div id="tres" class="tres"></div><div class="tright"><button class="iconbtn" id="theme" aria-label="Switch theme">{ICON['sun']}</button><a class="btn" href="{r}ask.html">{ICON['search']}<span class="lbl">Ask the Law</span></a></div></div>
 <main id="main">{body}</main></div></div>
 <nav class="tabbar" aria-label="Main">{tabbar(r, on2)}</nav>
-<div class="msheet" id="msheet"><div><div class="grab"></div>{sidebar(r, on2)}<a class="nl" id="mtheme" href="javascript:void 0">{ICON['sun']}Light or dark</a></div></div>{SEARCH_JS}{TM_JS}{SHELL_JS}{MOBILE_JS}</body></html>"""
+<div class="msheet" id="msheet"><div><div class="grab"></div>{sidebar(r, on2)}<a class="nl" id="mtheme" href="javascript:void 0">{ICON['sun']}Light or dark</a></div></div>{SEARCH_JS}{TM_JS}{SHELL_JS}{SHELL_JS4}{MOBILE_JS}</body></html>"""
 
 
 CODE_LAWS = set()  # Acts whose substance is a Code in the Schedule (Criminal Code, Penal Code)
+
+
+def attention(F, NEWS, CASES):
+    """Blend public attention into reform priority: reporting on the law (more weight for reports of arrests,
+    charges, misuse or court action, and for reports that name the section) and published judgments citing it.
+    priority = 0.35 impact + 0.35 abuse + 0.15 vagueness + 0.15 obsolescence, plus up to 2.5 for attention."""
+    import math
+    yr = date.today().year
+    nl, nm, ns = Counter(), Counter(), Counter()
+    for a in NEWS:
+        if (a.get("date") or "0")[:4] >= str(yr - 6):
+            nl[a["law_id"]] += 1
+            if set(a.get("kinds", [])) & {"misuse", "enforcement", "judicial"}:
+                nm[a["law_id"]] += 1
+            if a.get("section"):
+                ns[(a["law_id"], a["section"])] += 1
+    cs = Counter()
+    for c in CASES.values():
+        for k in c.get("sections", {}):
+            l, n = k.split("|", 1)
+            cs[(l, n)] += 1
+    for f in F:
+        s = f["scores"]
+        key = (f["law_id"], re.sub(r"^Sch\.", "", str(f["section"] or "")))
+        att = min(10, 1.6 * math.log2(1 + nl[f["law_id"]]) + 2.2 * math.log2(1 + nm[f["law_id"]]) + 3 * math.log2(1 + ns[key]) + 1.5 * math.log2(1 + cs[key]))
+        s["attention"] = round(att, 1)
+        s["news"], s["news_misuse"], s["judgments"] = nl[f["law_id"]], nm[f["law_id"]], cs[key]
+        base = 0.35 * s["consequence"] + 0.35 * s["abuse_risk"] + 0.15 * s["vagueness"] + 0.15 * s["obsolescence"]
+        s["urgency"] = round(min(10, base + 0.25 * att), 1)
+
+
+THEMES = [
+    ("Rights and liberty", ["overbroad_offence", "vague_offence", "warrantless_power", "suspicion_arrest", "privacy_intrusion", "reverse_burden",
+                            "rights_conflict", "gender_bias", "discrimination", "corporal_punishment", "hard_labour", "ouster", "immunity", "short_limitation"]),
+    ("Power and accountability", ["unfettered_discretion", "excessive_delegation", "clashing_authorities", "competence_conflict", "retroactivity"]),
+    ("Conflicts between and within laws", ["inter_law_conflict", "contradiction", "international_obligation", "broken_xref"]),
+    ("Penalties", ["eroded_penalty", "fine_excessive", "disproportionate_penalty", "obsolete_currency"]),
+    ("Out of date", ["military_era", "colonial_era", "obsolete_body", "old_instrument", "spent_deadline"]),
+    ("Drafting", ["drafting_error", "unused_definition", "duplicate_section", "other"]),
+]
+ISSUE_DESC = {
+    "overbroad_offence": "Offences worded so widely they can catch ordinary or protected conduct such as speech, reporting or protest.",
+    "vague_offence": "Criminal liability that turns on words the law never defines, such as “annoyance” or “insult”.",
+    "warrantless_power": "Powers to arrest, search or seize without a warrant or court order, held by someone other than the police acting in the moment.",
+    "suspicion_arrest": "Arrest or detention on bare suspicion, with no standard of reasonableness.",
+    "privacy_intrusion": "Interception, data retention or disclosure without judicial approval, limits or remedies.",
+    "reverse_burden": "The accused must prove innocence on a key element of the offence.",
+    "rights_conflict": "Provisions in tension with the fundamental rights in Chapter IV of the Constitution.",
+    "gender_bias": "Different treatment of women and men: marital status, pregnancy, a husband’s consent, bars on women’s work or service.",
+    "discrimination": "Different treatment by religion, ethnicity, state of origin or disability (section 42 of the Constitution).",
+    "corporal_punishment": "Whipping, flogging or caning as punishment.",
+    "hard_labour": "Imprisonment with hard labour.",
+    "ouster": "Clauses that stop the courts from reviewing a decision.",
+    "immunity": "Officials shielded from being sued, without a good-faith condition.",
+    "short_limitation": "Very short deadlines to sue a public body.",
+    "unfettered_discretion": "Open-ended discretion (“as he thinks fit”) attached to coercive powers.",
+    "excessive_delegation": "Law-making handed to a Minister or agency without limits, sometimes including power to amend the Act itself.",
+    "clashing_authorities": "Two bodies given the same power or mandate, inviting turf wars and forum shopping.",
+    "competence_conflict": "Laws on matters outside the legislature’s competence under the Constitution’s legislative lists.",
+    "retroactivity": "Offences or charges that reach back in time.",
+    "inter_law_conflict": "Provisions of different laws that contradict each other, define the same thing differently or regulate the same conduct twice.",
+    "contradiction": "Provisions of the same law that contradict each other.",
+    "international_obligation": "Provisions at odds with treaties Nigeria has ratified.",
+    "broken_xref": "References to sections that do not exist.",
+    "eroded_penalty": "Fines inflation has made too small to deter, measured against today’s minimum wage.",
+    "fine_excessive": "Fines on individuals that may be out of proportion.",
+    "disproportionate_penalty": "Punishment out of proportion to the conduct.",
+    "obsolete_currency": "Sums still stated in pounds and shillings.",
+    "military_era": "References to military-era bodies and offices.",
+    "colonial_era": "References to colonial institutions.",
+    "obsolete_body": "References to bodies that no longer exist.",
+    "old_instrument": "Decrees and Ordinances cited in their old form.",
+    "spent_deadline": "Deadlines in the text that have already passed.",
+}
+
+
+ISSUE_ICON = {"Rights and liberty": "shield", "Power and accountability": "scale", "Conflicts between and within laws": "conflict",
+              "Penalties": "coin", "Out of date": "clock", "Drafting": "edit"}
+
+
+def theme_of(c):
+    return next((t for t, cs in THEMES if c in cs), "Drafting")
 
 
 def slugify_j(j):
@@ -197,7 +279,7 @@ def headline(f):
 def item(f, r):
     u = f["scores"]["urgency"]
     lab, cls = STATUS[f["status"]]
-    where = f"{f['law_title']}" + (f", {secl(f['section'], f['law_id'])}" if f["section"] else "")
+    where = f"{f['law_title']}" + (f", {secl(f['section'], f['law_id'])}" if f["section"] else "") + (f" and {f.get('other_law_title')}, {secl(f.get('other_section'))}" if f.get("other_law") else "")
     return f"""<div class="item"><div class="sc {urg_cls(u)}" title="Reform priority, provisional, out of 10">Priority {u:g}</div><div>
 <h3><a href="{r}findings/{f['id']}.html">{e(headline(f))}</a></h3><div class="meta"><span class="pill {cls}">{lab}</span>{e(where)}</div></div></div>"""
 
@@ -261,17 +343,49 @@ def related_laws(lid, law_out, law_in, reg):
 
 
 
-def timeline(v, reg):
-    ev = v.get("events", [])
-    if not ev:
+TL_ICON = {"commencement": "flag", "consolidation": "layers", "amendment": "edit", "amends": "arrow", "replaced": "alert", "news": "news", "case": "court"}
+TL_LABEL = {"commencement": "In force", "consolidation": "Consolidated", "amendment": "Amended", "amends": "Amends another law", "replaced": "Replaced"}
+
+
+def timeline(v, reg, news=None, cases=None):
+    """A designed lifeline: a horizontal strip of the law's life, then the events in order."""
+    ev = [x for x in v.get("events", [])]
+    yrs = [x["year"] for x in ev if x.get("year")]
+    news = news or []
+    nyears = Counter((a.get("date") or "")[:4] for a in news if (a.get("date") or "")[:4].isdigit())
+    if not ev and not nyears:
         return '<p class="empty">No dated events recorded yet.</p>'
+    y0 = min(yrs + [int(y) for y in nyears] + [date.today().year - 1])
+    y1 = date.today().year
+    span = max(1, y1 - y0)
+    pos = lambda y: 2 + 96 * (y - y0) / span
+    dots = "".join(f'<a class="tl-dot t-{x["type"]}" style="left:{pos(x["year"]):.1f}%;--i:{i}" href="#ev-{i}" title="{x["year"]}: {e(x["label"])}"></a>' for i, x in enumerate(ev) if x.get("year"))
+    mx = max(nyears.values()) if nyears else 1
+    heat = "".join(f'<i style="left:{pos(int(y)):.1f}%;height:{6 + 26 * n / mx:.0f}px" title="{y}: {n} news report{"s" if n != 1 else ""}"></i>' for y, n in nyears.items() if int(y) >= y0)
+    ticks = "".join(f'<span style="left:{pos(y):.1f}%">{y}</span>' for y in range(y0 - y0 % 10 + 10, y1 + 1, 10) if y > y0)
+    strip = f'<div class="lifeline"><div class="tl-heat">{heat}</div><div class="tl-line"><i style="width:100%"></i></div>{dots}<div class="tl-ticks"><span style="left:2%">{y0}</span>{ticks}<span style="left:98%">Now</span></div></div>'
+    legend = '<div class="legend tl-legend"><span><i class="t-commencement"></i>In force</span><span><i class="t-consolidation"></i>Consolidated</span><span><i class="t-amendment"></i>Amended</span><span><i class="t-replaced"></i>Replaced</span>' + ('<span><i class="t-news"></i>News volume</span>' if heat else '') + '</div>'
     rows = ""
-    for x in ev:
+    for i, x in enumerate(ev):
         link = f' <a href="{x["by_law"]}.html">{e(reg[x["by_law"]]["title"])}</a>' if x.get("by_law") in reg and x["type"] in ("amendment", "amends") else ""
-        secs = f'<div class="meta">Sections: {", ".join(x["sections"][:20])}</div>' if x.get("sections") else ""
-        rows += f'<div class="item"><div class="sc">{x["year"] or "–"}</div><div><h3>{e(x["label"]) if not link else e(x["label"].split(" by ")[0].split(" ")[0])}{link}</h3>{secs}<div class="meta">{e(x["source"])}</div></div></div>'
+        secs = f'<div class="meta">Sections: {", ".join(x["sections"][:20])}{" …" if len(x["sections"]) > 20 else ""}</div>' if x.get("sections") else ""
+        title = (TL_LABEL.get(x["type"], x["label"]) + (" by" if x["type"] == "amendment" else "")) if link else e(x["label"])
+        rows += f'<li id="ev-{i}" class="t-{x["type"]}" style="--i:{i}"><span class="tl-y">{x["year"] or "–"}</span><span class="tl-n">{ICON.get(TL_ICON.get(x["type"], "info"), ICON["info"])}</span><div class="tl-c"><h3>{title}{link}</h3>{secs}<div class="meta">{e(x["source"])}</div></div></li>'
     n = len(v.get("provisions", {}))
-    return rows + (f'<p class="meta">{n} provision{"s" if n != 1 else ""} amended, repealed or inserted by later Acts held here. Consolidated wording after amendment is not reconstructed; each provision page lists the amending instructions.</p>' if n else "")
+    return strip + legend + f'<ol class="vtl">{rows}</ol>' + (f'<p class="meta">{n} provision{"s" if n != 1 else ""} amended, repealed or inserted by later Acts held here. Each provision page lists the amending instructions.</p>' if n else "")
+
+
+def impact_block(im, lid, num):
+    if not im:
+        return ""
+    def col(t, xs, cls):
+        return f'<div class="{cls}"><h4>{t}</h4>' + "".join(f"<p>{e(x)}</p>" for x in xs or []) + "</div>"
+    rp, am = im.get("repeal") or {}, im.get("amend") or {}
+    return f"""<h2>If this provision changed</h2><div class="repercussions"><div class="seg2"><button class="on" data-r="a">Amended</button><button data-r="r">Repealed</button></div>
+<div data-rp="a"><p class="meta">{e(am.get('what', ''))}</p><div class="g g2">{col('Likely benefits', am.get('positive'), 'pos')}{col('Risks and costs', am.get('negative'), 'neg')}</div></div>
+<div data-rp="r" hidden><div class="g g2">{col('Likely benefits', rp.get('positive'), 'pos')}{col('Risks and costs', rp.get('negative'), 'neg')}</div></div>
+<p class="meta">AI reading prepared in advance. <a href="../../reform/simulator.html?act={lid}&sec={e(num)}">Test your own wording in the simulator</a>.</p></div>
+<script>document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{{document.querySelectorAll('[data-r]').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('[data-rp]').forEach(p=>p.hidden=p.dataset.rp!==b.dataset.r)}})</script>"""
 
 
 def history_block(lid, s, law, v, meta, reg):
@@ -331,26 +445,32 @@ def inventory_block(INV):
 <details><summary>Known but not yet acquired ({n - a:,})</summary><table><tr><th>Title</th><th>Jurisdiction</th><th>Listed by</th></tr>{rows}</table></details>"""
 
 
-def col_chart(pairs, h=170, w=560):
+def col_chart(pairs, h=190, w=560, links=None):
     if not pairs:
         return '<p class="empty">No data yet.</p>'
     mx = max(v for _, v in pairs) or 1
     n = len(pairs); bw = (w - 30) / n
-    bars = "".join(f'<rect x="{30 + i * bw + bw * .18:.1f}" y="{h - 22 - (h - 40) * v / mx:.1f}" width="{bw * .64:.1f}" height="{(h - 40) * v / mx:.1f}" rx="1.5" fill="var(--acc)"><title>{l}: {v}</title></rect><text x="{30 + i * bw + bw / 2:.1f}" y="{h - 6}" text-anchor="middle">{l}</text>' for i, (l, v) in enumerate(pairs))
+    bars = ""
+    for i, (l, v) in enumerate(pairs):
+        x, bh = 30 + i * bw + bw * .2, (h - 40) * v / mx
+        rect = f'<rect class="col" style="--i:{i}" x="{x:.1f}" y="{h - 22 - bh:.1f}" width="{bw * .6:.1f}" height="{bh:.1f}" rx="3"/><text class="cv" x="{x + bw * .3:.1f}" y="{h - 28 - bh:.1f}" text-anchor="middle">{v:,}</text><text x="{30 + i * bw + bw / 2:.1f}" y="{h - 6}" text-anchor="middle">{l}</text><title>{l}: {v:,}</title>'
+        bars += f'<a href="{links[i]}">{rect}</a>' if links else f"<g>{rect}</g>"
     grid = "".join(f'<line class="gl" x1="30" x2="{w}" y1="{h - 22 - (h - 40) * f:.1f}" y2="{h - 22 - (h - 40) * f:.1f}"/><text x="0" y="{h - 18 - (h - 40) * f:.1f}">{int(mx * f)}</text>' for f in (0, .5, 1))
-    return f'<svg class="chart" viewBox="0 0 {w} {h}" width="100%" role="img" aria-label="Column chart">{grid}{bars}</svg>'
+    return f'<svg class="chart cols" viewBox="0 0 {w} {h}" width="100%" role="img" aria-label="Column chart">{grid}{bars}</svg>'
 
 
 def donut(parts, total_label):
-    tot = sum(v for _, v, _ in parts) or 1
+    parts = [p if len(p) == 4 else (*p, None) for p in parts]
+    tot = sum(p[1] for p in parts) or 1
     r, c = 52, 2 * 3.14159 * 52
     off, segs = 0, ""
-    for lab, v, col in parts:
+    for i, (lab, v, col, href) in enumerate(parts):
         L = c * v / tot
-        segs += f'<circle r="{r}" cx="70" cy="70" fill="none" stroke="{col}" stroke-width="14" stroke-dasharray="{L:.1f} {c - L:.1f}" stroke-dashoffset="{-off:.1f}" transform="rotate(-90 70 70)"><title>{lab}: {v}</title></circle>'
+        seg = f'<circle class="seg" style="--i:{i};--L:{L:.1f};--C:{c:.1f}" r="{r}" cx="70" cy="70" fill="none" stroke="{col}" stroke-width="14" stroke-dasharray="{L:.1f} {c - L:.1f}" stroke-dashoffset="{-off:.1f}" transform="rotate(-90 70 70)"><title>{lab}: {v:,}</title></circle>'
+        segs += f'<a href="{href}">{seg}</a>' if href else seg
         off += L
-    leg = "".join(f'<span><i style="background:{col}"></i>{lab} · {v:,}</span>' for lab, v, col in parts)
-    return f'<div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap"><svg class="chart" viewBox="0 0 140 140" width="150" role="img" aria-label="Donut chart"><circle r="{r}" cx="70" cy="70" fill="none" stroke="var(--soft)" stroke-width="16"/>{segs}<text x="70" y="70" text-anchor="middle" style="font:400 26px var(--display);fill:var(--ink)">{tot:,}</text><text x="70" y="86" text-anchor="middle">{total_label}</text></svg><div class="legend" style="flex-direction:column;gap:8px">{leg}</div></div>'
+    leg = "".join((f'<a href="{h}">' if h else "<span>") + f'<i style="background:{col}"></i>{lab} · {v:,}' + ("</a>" if h else "</span>") for lab, v, col, h in parts)
+    return f'<div class="donutwrap"><svg class="chart donut" viewBox="0 0 140 140" width="150" role="img" aria-label="Donut chart"><circle r="{r}" cx="70" cy="70" fill="none" stroke="var(--soft)" stroke-width="16"/>{segs}<text x="70" y="70" text-anchor="middle" class="dt">{tot:,}</text><text x="70" y="86" text-anchor="middle">{total_label}</text></svg><div class="legend">{leg}</div></div>'
 
 
 def link_xrefs(text, law_id, nums, r):
@@ -385,6 +505,9 @@ def main():
             CODE_LAWS.add(lid)
     ALLF = [f for f in load_json(DATA / "findings.json", []) if f["status"] in LIVE and f["law_id"] in reg]
     F = [f for f in ALLF if f.get("kind", "issue") == "issue"]
+    NEWS = sorted(load_json(DATA / "news.json", {"articles": {}})["articles"].values(), key=lambda a: a.get("date") or "", reverse=True)
+    CASES = load_json(DATA / "cases.json", {"cases": {}})["cases"]
+    attention(F, NEWS, CASES)
     feat_by_sec = defaultdict(list)
     for f in ALLF:
         if f.get("kind") == "feature" and f["section"]:
@@ -393,6 +516,9 @@ def main():
     by_law, by_cat, by_sec = defaultdict(list), defaultdict(list), defaultdict(list)
     for f in F:
         by_law[f["law_id"]].append(f)
+        if f.get("other_law") in reg:
+            by_law[f["other_law"]].append(f)
+            by_sec[(f["other_law"], f.get("other_section"))].append(f)
         by_cat[f["category"]].append(f)
         by_sec[(f["law_id"], f["section"])].append(f)
     checked = [f for f in F if f["status"] in ("cross_checked", "verified")]
@@ -414,7 +540,7 @@ def main():
         for term, num in d.items():
             terms_at[(lid, num)].append(term)
     V = load_json(DATA / "versions.json", {"laws": {}})["laws"]
-    CASES = load_json(DATA / "cases.json", {"cases": {}})["cases"]
+    IMP = load_json(DATA / "impacts.json", {"items": {}})["items"]
     cases_by_law, cases_by_sec = defaultdict(list), defaultdict(list)
     for c in CASES.values():
         for l in c["acts"]:
@@ -424,7 +550,6 @@ def main():
             l, n = k.split("|", 1)
             if l in reg:
                 cases_by_sec[(l, n)].append((c, snip))
-    NEWS = sorted(load_json(DATA / "news.json", {"articles": {}})["articles"].values(), key=lambda a: a.get("date") or "", reverse=True)
     news_by_law = defaultdict(list)
     for a in NEWS:
         if a["law_id"] in reg:
@@ -463,6 +588,7 @@ def main():
 <p class="meta">Text from: {", ".join(f'<a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a>' for x in law["sources"][:1])}</p>
 <h2>Findings on this provision</h2>{''.join(item(f, '../../') for f in sf if f.get("kind", "issue") == "issue") or '<p class="empty">No issues found.</p>'}
 {('<h3 class="rule">Characteristics</h3><p class="meta" style="margin-bottom:8px">Notable features of this provision. These are policy choices or common legal standards, not defects.</p><div class="chips">' + ''.join(f'<span class="chip" title="{e(x.get("detail") or "")}">{e(x["label"])}</span>' for x in feat_by_sec.get((lid, s["num"]), [])) + '</div>') if feat_by_sec.get((lid, s["num"])) else ''}
+{impact_block(IMP.get(f"{lid}|{s['num']}"), lid, s["num"])}
 {history_block(lid, s, law, V.get(lid, {}), meta, reg)}
 {power_block(p_by_sec.get((lid, s["num"]), []), "../../")}
 {rel_block(lid, s, inbound, outbound_ext, uses, terms_at, G["defs"].get(lid, {}), reg)}
@@ -472,18 +598,33 @@ def main():
             if s["heading"] and not s["num"].endswith(".0"):
                 search.append({"t": f"{law['title']}, {secl(s['num'], lid)}", "u": f"laws/{lid}/{slug_sec(s['num'])}.html", "k": "Provision", "s": s["heading"][:140]})
         toc = "".join(f'<div><a href="{lid}/{slug_sec(s["num"])}.html">{e(secl(s["num"], lid))}</a> {e(s["heading"][:80])}</div>' for s in secs)
+        pdf = next((x["url"] for x in law["sources"] if re.search(r"\.pdf($|\?)|/bitstreams/|/download/", x["url"], re.I)), None)
+        ftoc = "".join(f'<a href="#s-{slug_sec(x["num"])}"><b>{e(secl(x["num"], lid))}</b> {e(real_heading(x)[:60] or x["text"][:50])}</a>' for x in secs)
+        fbody = "".join(f"""<section class="fsec" id="s-{slug_sec(x['num'])}"><div class="fsh"><a class="fnum" href="{slug_sec(x['num'])}.html">{e(secl(x['num'], lid))}</a>{f'<h3>{e(real_heading(x))}</h3>' if real_heading(x) else ''}{f'<a class="fbadge" href="{slug_sec(x["num"])}.html">{len(by_sec[(lid, x["num"])])} issue{"s" if len(by_sec[(lid, x["num"])]) != 1 else ""}</a>' if by_sec.get((lid, x["num"])) else ''}</div>
+<div class="ftext">{link_xrefs(e(x['text']), lid, nums, '../../')}</div></section>""" for x in secs)
+        doc_tab = (f'<div class="pdfwrap"><iframe src="{e(pdf)}#view=FitH" title="Original document" loading="lazy"></iframe></div><p class="meta">If the document does not display, <a href="{e(pdf)}" rel="noopener">open the original PDF</a>.</p>'
+                   if pdf else f'<p class="empty">The text here comes from {e(law["sources"][0]["name"]) if law["sources"] else "the source listed"}, which is not a PDF. <a href="{e(law["sources"][0]["url"]) if law["sources"] else "#"}" rel="noopener">Open the source</a>.</p>')
+        tbody = f"""<div class="crumbs"><a href="../index.html">Laws</a> › <a href="../{lid}.html">{e(law['title'])}</a> › Full text</div>
+<p class="kick">{e(law.get('jurisdiction') or 'Federal')} · {e(meta['status'])}</p><h1>{e(law['title'])}</h1>
+<nav class="tabs seg"><a href="../{lid}.html">Overview</a><a class="on" href="#" data-tab="read">Full text</a><a href="#" data-tab="doc">Original document</a><button class="copy" onclick="window.print()">Print</button></nav>
+<div data-pane="read" class="reader"><aside class="ftoc"><div class="ftoc-in"><input type="search" placeholder="Find a section" oninput="const q=this.value.toLowerCase();this.parentNode.querySelectorAll('a').forEach(a=>a.style.display=a.textContent.toLowerCase().includes(q)?'':'none')">{ftoc}</div></aside><article class="ftextwrap">{fbody}</article></div>
+<div data-pane="doc" hidden>{doc_tab}</div>
+<script>document.querySelectorAll('[data-tab]').forEach(t=>t.onclick=ev=>{{ev.preventDefault();document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('on',x===t));document.querySelectorAll('[data-pane]').forEach(p=>p.hidden=p.dataset.pane!==t.dataset.tab)}});
+if(location.hash==='#document')document.querySelector('[data-tab=doc]').click();</script>"""
+        (SITE / "laws" / lid / "text.html").write_text(page(f"{law['title']}: full text", tbody, 2, "Explore Laws"))
         cats = Counter(f["category"] for f in fs)
         overview = " · ".join(f"{n} {CATS[c][0].lower()}" for c, n in cats.most_common(4))
         lb = f"""<div class="crumbs"><a href="index.html">Laws</a> › {e(law['title'])}</div>
 <p class="kick">{e(law.get('jurisdiction') or 'Federal')} · {e(law.get('collection') or '')}{f' · c. {law["year"]}' if law.get('year') else ''}</p><h1>{e(law['title'])}</h1>
 <p><span class="pill st-det">{e(meta['status'])}</span> <span class="cite">{e(cite)}</span></p>
 <p class="meta">Subjects: {", ".join(f'<a href="../subjects/{s}.html">{e(SUBJ_LABEL[s])}</a>' for s in subj[lid])} · {len(secs)} provisions · Last checked {TODAY}</p>
-<nav class="tabs"><a href="#findings">Findings ({len(fs)})</a><a href="#text">Full text</a><a href="#cases">Cases &amp; Enforcement</a><a href="#news">News</a><a href="#history">History</a><a href="#related">Related laws</a><a href="#sources">Sources</a></nav>
+<div class="actions"><a class="btn" href="{lid}/text.html">{ICON['book']}Read the full text</a>{f'<a class="btn ghost" href="{lid}/text.html#document">{ICON["file"]}Original document</a>' if pdf else ''}<a class="btn ghost" href="../reform/simulator.html?act={lid}">{ICON['edit']}Simulate a change</a></div>
+<nav class="tabs"><a href="#findings">Findings ({len(fs)})</a><a href="#text">Contents</a><a href="#cases">Cases &amp; Enforcement</a><a href="#news">News</a><a href="#history">History</a><a href="#related">Related laws</a><a href="#sources">Sources</a></nav>
 <h2 id="findings">Findings</h2>{f'<p class="meta">{e(overview)}</p>' if overview else ''}{''.join(item(f, '../') for f in fs[:40]) or '<p class="empty">None detected.</p>'}
-<h2 id="text">Full text</h2><div class="toc">{toc}</div>
+<h2 id="text">Contents</h2><div class="toc">{toc}</div>
 <h2 id="cases">Cases &amp; Enforcement</h2>{law_cases(cases_by_law.get(lid, []), "../")}
 <h2 id="news">Law in the news</h2>{news_list(news_by_law.get(lid, []), "../", 20, False)}
-<h2 id="history">History</h2>{timeline(V.get(lid, {}), reg)}
+<h2 id="history">History</h2>{timeline(V.get(lid, {}), reg, news_by_law.get(lid, []))}
 <h2 id="related">Related laws</h2>{related_laws(lid, law_out, law_in, reg)}
 <h2 id="sources">Sources</h2><ul>{src}</ul>"""
         (SITE / "laws" / f"{lid}.html").write_text(page(law["title"], lb, 1, "Explore Laws"))
@@ -499,12 +640,15 @@ def main():
     for j, ids in by_jur.items():
         lst = "".join(f'<div class="item"><div class="sc">{len(by_law.get(i, []))}</div><div><h3><a href="../laws/{i}.html">{e(reg[i]["title"])}</a></h3><div class="meta">{reg[i].get("year") or ""} · {e(reg[i]["status"])} · {reg[i]["sections"]} provisions</div></div></div>' for i in sorted(ids, key=lambda i: reg[i]["title"]))
         (SITE / "jurisdictions" / f"{slugify_j(j)}.html").write_text(page(j, f'<div class="crumbs"><a href="../laws/index.html">Laws</a> › Jurisdiction</div><h1>{e(j)}</h1><p class="meta">{len(ids)} laws · number shows issues found</p>{lst}', 1, "Explore Laws"))
-    rows = "".join(f"<tr><td><a href='{lid}.html'>{e(v['title'])}</a></td><td>{v.get('year') or ''}</td><td class='cite'>{e(v.get('cap') or '')}</td><td>{len(by_law.get(lid, []))}</td></tr>"
+    rows = "".join(f"<tr data-y='{v.get('year') or ''}' data-t='{e(v['title'].lower())}'><td><a href='{lid}.html'>{e(v['title'])}</a></td><td>{v.get('year') or ''}</td><td class='cite'>{e(v.get('cap') or '')}</td><td class='n'>{len(by_law.get(lid, []))}</td></tr>"
                    for lid, v in sorted(reg.items(), key=lambda kv: kv[1]["title"]))
     (SITE / "laws" / "index.html").write_text(page("Explore laws", f"""<p class="kick">Explore laws</p><h1>Nigerian legislation</h1>
 <p class="lede">{len(reg)} laws, {nsec:,} provisions: {", ".join(f"{n} {j}" for j, n in Counter(v.get("jurisdiction", "Federal") for v in reg.values()).most_common())}. More are added with every run; see <a href="../coverage.html">coverage</a>.</p>
 <form class="search left" role="search">{ICON['search']}<input id="q" type="search" placeholder="Search laws and provisions" aria-label="Search"><button aria-label="Search">{ICON['arrow']}</button></form><div class="res" id="res"></div>
-<h2>By jurisdiction</h2><div class="grid4">{jur_tiles}</div><h2>By subject</h2><div class="grid4">{tiles}</div><h2>All laws</h2><table><tr><th>Law</th><th>Year</th><th>Cap.</th><th>Findings</th></tr>{rows}</table>""", 1, "Explore Laws"))
+<h2>By jurisdiction</h2><div class="grid4">{jur_tiles}</div><h2>By subject</h2><div class="grid4">{tiles}</div><h2 id="all">All laws <span class="meta" id="lfilt"></span></h2><div class="panel" style="padding:0"><div class="tfilter">{ICON['search']}<input id="lq" type="search" placeholder="Filter by title"></div><table class="sortable"><thead><tr><th>Law</th><th>Year</th><th>Cap.</th><th class="n">Issues</th></tr></thead><tbody id="lrows">{rows}</tbody></table></div>
+<script>(function(){{const p=new URLSearchParams(location.search),d=+p.get('decade')||0,rows=[...document.querySelectorAll('#lrows tr')],q=document.getElementById('lq'),lab=document.getElementById('lfilt');
+function f(){{const t=(q.value||'').toLowerCase();let n=0;rows.forEach(r=>{{const y=+r.dataset.y||0;const ok=(!d||(y>=d&&y<d+10))&&r.dataset.t.includes(t);r.style.display=ok?'':'none';n+=ok}});lab.innerHTML=d?`· made in the ${{d}}s (${{n}}) <a href="index.html#all">clear</a>`:''}}
+q.oninput=f;f();if(d)document.getElementById('all').scrollIntoView()}})();</script>""", 1, "Explore Laws"))
     for s, ids in by_subj.items():
         lst = "".join(f'<div class="item"><div class="sc">{len(by_law.get(i, []))}</div><div><h3><a href="../laws/{i}.html">{e(reg[i]["title"])}</a></h3><div class="meta">{reg[i].get("year") or ""} · {reg[i]["sections"]} provisions</div></div></div>'
                       for i in sorted(ids, key=lambda i: -len(by_law.get(i, []))))
@@ -520,7 +664,7 @@ def main():
         chk = [("Machine-detected", True), ("First reading", bool(rv)), ("Second reading (adversarial)", bool(f["checks"].get("second_reader"))),
                ("Checked against official text", bool(f["checks"].get("official_text"))), ("Human legal review", False)]
         chks = "".join(f'<span class="chk {"y" if v else ""}">{"✓" if v else "○"} {n}</span>' for n, v in chk)
-        dims = [("Reform priority", s["urgency"]), ("Abuse potential", s["abuse_risk"]), ("Practical impact", s["consequence"]), ("Vagueness", s["vagueness"]), ("Obsolescence", s["obsolescence"])]
+        dims = [("Reform priority", s["urgency"]), ("Abuse potential", s["abuse_risk"]), ("Practical impact", s["consequence"]), ("Vagueness", s["vagueness"]), ("Obsolescence", s["obsolescence"]), ("Public attention", s.get("attention", 0))]
         same = [x for x in by_law[f["law_id"]] if x["id"] != f["id"]][:5]
         body = f"""<div class="crumbs"><a href="index.html">Findings</a> › <a href="../laws/{law['id']}.html">{e(law['title'])}</a></div>
 <p class="kick">{e(f['label'])}{' · Heightened review' if f.get('escalated') else ''}</p><h1>{e(headline(f))}</h1>
@@ -529,12 +673,14 @@ def main():
 {f'<h2>What is wrong</h2><p>{e(rv["what_is_wrong"])}</p>' if rv.get('what_is_wrong') else (f'<h2>What was detected</h2><p>{e(f["detail"])}</p>' if f.get('detail') else '')}
 {f'<h2>Why it matters</h2><p>{e(rv["why_it_matters"])}</p>' if rv.get('why_it_matters') else ''}
 {f'<p><b>Constitutional tension:</b> {e(rv["constitutional_tension"])}</p>' if rv.get('constitutional_tension') else ''}
-<h2>What the law says</h2><div class="statute">{e(f['quote'])}</div>
+<h2>What the law says</h2>{f'<p class="meta">{e(law["title"])}, {sec_link}</p>' if f.get("other_law") else ''}<div class="statute">{e(f['quote'])}</div>
+{f'<p class="meta" style="margin-top:14px"><a href="../laws/{f["other_law"]}.html">{e(f.get("other_law_title") or "")}</a>, <a href="../laws/{f["other_law"]}/{slug_sec(f["other_section"])}.html">{e(secl(f["other_section"]))}</a></p><div class="statute">{e(f.get("other_quote", ""))}</div>' if f.get("other_law") else ''}
+{f'<h2>Which is likely to prevail</h2><p>{e(rv["which_prevails"])}</p>' if rv.get('which_prevails') else ''}
 {f'<h2>Suggested intervention</h2><p>{e(rv["suggested_fix"])}</p><p class="meta">A proposal, not settled drafting.</p>' if rv.get('suggested_fix') else ''}
 {f'<h2>Counter-view</h2><p>{e(r2.get("reason",""))}</p>' if r2 and f["status"] == "disputed" else ''}
 <h2>How it has been used</h2>{courts_block(cases_by_sec.get((law["id"], re.sub(r"^Sch\.", "", f["section"] or "_")), []), "../")}
 </div><aside><h3 class="rule">Assessment</h3>{''.join(f'<div style="display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:7px 0;font-size:14px"><span>{n}</span><b>{v:g}/10</b></div>' for n, v in dims)}
-<div style="display:flex;justify-content:space-between;padding:7px 0;font-size:14px;color:var(--mut)"><span>Rights impact · Enforcement evidence · Safeguards</span><span>not assessed</span></div>
+<p class="meta" style="margin-top:8px">Attention: {s.get("news", 0)} news report{"s" if s.get("news", 0) != 1 else ""} on this law in six years, {s.get("news_misuse", 0)} about arrests, charges, misuse or court action; {s.get("judgments", 0)} published judgment{"s" if s.get("judgments", 0) != 1 else ""} citing the provision.</p>
 <h3 class="rule">How sure we are</h3><div class="checks">{chks}</div>
 <h3 class="rule">Check the source</h3><ul>{"".join(f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a></li>' for x in law["sources"])}</ul>
 <h3 class="rule">More in this law</h3>{''.join(item(x, '../') for x in same) or '<p class="empty">None.</p>'}</aside></div>"""
@@ -543,6 +689,52 @@ def main():
     for f in F:
         (SITE / "findings" / f"{f['id']}.html").write_text(fpage(f))
         search.append({"t": headline(f) + f" — {f['law_title']}", "u": f"findings/{f['id']}.html", "k": "Finding", "s": f["quote"][:50]})
+    # ---------- issues: every law that suffers from each issue ----------
+    (SITE / "issues").mkdir()
+    law_count = {c: len({x["law_id"] for x in v} | {x["other_law"] for x in v if x.get("other_law")}) for c, v in by_cat.items()}
+
+    def issue_card(c, r, big=False):
+        v = by_cat[c]
+        hi = sum(1 for x in v if x["scores"]["urgency"] >= 7)
+        mx_l = max(law_count.values()) if law_count else 1
+        return f"""<a class="card icard" href="{r}issues/{c}.html"><div class="ihead"><span class="ic">{ICON.get(ISSUE_ICON.get(theme_of(c), 'alert'), ICON['alert'])}</span><span class="meta">{e(theme_of(c))}</span></div>
+<h3>{e(CATS[c][0])}</h3><div class="inum"><b data-count="{law_count[c]}">{law_count[c]:,}</b> law{'s' if law_count[c] != 1 else ''}<span>{len(v):,} provision{'s' if len(v) != 1 else ''}{f' · {hi} high priority' if hi else ''}</span></div>
+<div class="meter"><i style="--w:{100 * law_count[c] / mx_l:.0f}%"></i></div>{f'<p>{e(ISSUE_DESC.get(c, ""))}</p>' if big else ''}</a>"""
+
+    for c, v in by_cat.items():
+        laws_c = defaultdict(list)
+        for x in v:
+            laws_c[x["law_id"]].append(x)
+            if x.get("other_law") in reg:
+                laws_c[x["other_law"]].append(x)
+        rows = ""
+        for lid, fs in sorted(laws_c.items(), key=lambda kv: (-max(x["scores"]["urgency"] for x in kv[1]), -len(kv[1]))):
+            top = max(x["scores"]["urgency"] for x in fs)
+            secs = ", ".join(f'<a href="../findings/{x["id"]}.html">{e(secl(x["section"] if x["law_id"] == lid else x.get("other_section"), lid)) if (x["section"] if x["law_id"] == lid else x.get("other_section")) else "whole Act"}</a>' for x in fs[:10]) + (f" +{len(fs) - 10}" if len(fs) > 10 else "")
+            att = max(x["scores"].get("attention", 0) for x in fs)
+            rows += f'<tr data-t="{e(reg[lid]["title"].lower())}"><td><a href="../laws/{lid}.html">{e(reg[lid]["title"])}</a><div class="meta">{e(reg[lid].get("jurisdiction", "Federal"))}{" · " + str(reg[lid]["year"]) if reg[lid].get("year") else ""}</div></td><td>{secs}</td><td class="n">{len(fs)}</td><td class="n">{"<span class=\"att\" title=\"Public attention\">" + format(att, "g") + "</span>" if att else "–"}</td><td class="n"><span class="sc {urg_cls(top)}">{top:g}</span></td></tr>'
+        others = "".join(issue_card(x, "../") for x in sorted(by_cat, key=lambda x: -law_count[x]) if x != c and theme_of(x) == theme_of(c))[:20000]
+        body = f"""<div class="crumbs"><a href="index.html">Issues</a> › {e(theme_of(c))}</div><div class="phead"><div><p class="kick">{e(theme_of(c))}</p><h1>{e(CATS[c][0])}</h1>
+<p class="lede">{e(ISSUE_DESC.get(c, ""))}</p></div></div>
+<div class="kpis k3"><div class="kpi"><div class="l"><i></i>Laws affected</div><div class="v" data-count="{len(laws_c)}">{len(laws_c):,}</div></div>
+<div class="kpi"><div class="l"><i></i>Provisions</div><div class="v" data-count="{len(v)}">{len(v):,}</div></div>
+<div class="kpi"><div class="l"><i></i>High priority</div><div class="v" data-count="{sum(1 for x in v if x['scores']['urgency'] >= 7)}">{sum(1 for x in v if x['scores']['urgency'] >= 7):,}</div></div></div>
+<div class="panel" style="margin-top:14px;padding:0"><div class="tfilter">{ICON['search']}<input type="search" placeholder="Filter these laws" oninput="const q=this.value.toLowerCase();this.closest('.panel').querySelectorAll('tr[data-t]').forEach(r=>r.style.display=r.dataset.t.includes(q)?'':'none')"></div>
+<table class="sortable"><thead><tr><th>Law</th><th>Where</th><th class="n">Provisions</th><th class="n">Attention</th><th class="n">Priority</th></tr></thead><tbody>{rows}</tbody></table></div>
+{f'<h2>Related issues</h2><div class="grid3">{others}</div>' if others else ''}"""
+        (SITE / "issues" / f"{c}.html").write_text(page(CATS[c][0], body, 1, "Issues", ISSUE_DESC.get(c, "")))
+        search.append({"t": CATS[c][0], "u": f"issues/{c}.html", "k": "Issue", "s": f"{len(laws_c)} laws"})
+    themes_html = ""
+    for t, cs in THEMES:
+        present = [c for c in cs if c in by_cat] + ([c for c in by_cat if theme_of(c) == t and c not in cs] if t == "Drafting" else [])
+        if present:
+            themes_html += f'<h2>{e(t)}</h2><div class="grid3">{"".join(issue_card(c, "../", True) for c in sorted(present, key=lambda c: -law_count[c]))}</div>'
+    tot_laws = len({x["law_id"] for x in F})
+    (SITE / "issues" / "index.html").write_text(page("Issues", f"""<div class="phead"><div><p class="kick">Issues</p><h1>What is wrong, across the law</h1>
+<p class="lede">Every kind of defect we look for, with the number of laws that have it. Open an issue to see every law and provision affected.</p></div></div>
+<div class="kpis k3"><div class="kpi"><div class="l"><i></i>Issue types found</div><div class="v" data-count="{len(by_cat)}">{len(by_cat)}</div></div><div class="kpi"><div class="l"><i></i>Laws with at least one issue</div><div class="v" data-count="{tot_laws}">{tot_laws:,}</div></div><div class="kpi"><div class="l"><i></i>Provisions flagged</div><div class="v" data-count="{len(F)}">{len(F):,}</div></div></div>
+{themes_html}""", 1, "Issues"))
+
     # clusters: category x law
     clusters = defaultdict(list)
     for f in F:
@@ -567,10 +759,11 @@ def main():
 
     cat_rows = "".join(f'<div><a href="#{c}">{e(CATS[c][0])}</a><span class="b" style="width:{min(100, 100 * len(v) / max(len(x) for x in by_cat.values())):.0f}%"></span><span>{len(v)}</span></div>'
                        for c, v in sorted(by_cat.items(), key=lambda kv: -len(kv[1])))
-    cat_secs = "".join(f'<h2 id="{c}">{e(CATS[c][0])} <span class="meta">({len(v)})</span></h2>' + "".join(item(f, "../") for f in v[:25]) for c, v in sorted(by_cat.items(), key=lambda kv: -max(x["scores"]["urgency"] for x in kv[1])))
+    cat_secs = "".join(f'<h2 id="{c}">{e(CATS[c][0])} <span class="meta">({len(v)})</span></h2>' + "".join(item(f, "../") for f in v[:12]) + f'<p><a href="../issues/{c}.html">Every law with this issue ({law_count[c]}) →</a></p>' for c, v in sorted(by_cat.items(), key=lambda kv: -max(x["scores"]["urgency"] for x in kv[1])))
     (SITE / "findings" / "index.html").write_text(page("Findings", f"""<p class="kick">Findings</p><h1>What needs fixing</h1>
 <p class="lede">Issues detected across federal law, grouped by type. {len(checked)} have been machine cross-checked; the rest are machine-detected and awaiting review.</p>
-<h2>Grouped by law and issue</h2>{''.join(cluster_card(k, v, '../') for k, v in cl[:30])}<h2>By issue type</h2><div class="bars">{cat_rows}</div>{cat_secs}""", 1, "Findings"))
+{''.join(f'<h2 id="{k}">{lab} priority <span class="meta">({len(fs_):,})</span></h2>' + ''.join(item(f, "../") for f in fs_[:20]) for k, lab, fs_ in (("high", "High", [f for f in F if f["scores"]["urgency"] >= 7]), ("medium", "Medium", [f for f in F if 5 <= f["scores"]["urgency"] < 7]), ("low", "Low", [f for f in F if f["scores"]["urgency"] < 5])))}
+<h2>By issue</h2><div class="grid3">{''.join(issue_card(c, '../') for c in sorted(by_cat, key=lambda c: -law_count[c])[:12])}</div><p style="margin-top:12px"><a href="../issues/index.html">All {len(by_cat)} issue types →</a></p>{cat_secs}""", 1, "Findings"))
 
     # ---------- home ----------
     hist = Counter((reg[f["law_id"]].get("year") or 0) // 10 * 10 for f in F if reg[f["law_id"]].get("year"))
@@ -608,6 +801,7 @@ def main():
     cat_top = sorted(by_cat.items(), key=lambda kv: -len(kv[1]))[:8]
     mxc = max((len(v) for _, v in cat_top), default=1)
     jur = Counter(v.get("jurisdiction", "Federal") for v in reg.values())
+    news_top = Counter(a["law_id"] for a in NEWS if a["law_id"] in reg and (a.get("date") or "0")[:4] >= str(date.today().year - 6)).most_common(8)
     home = f"""<div class="phead"><div><p class="kick">Overview</p><h1>The state of Nigerian law</h1><p class="lede">Every law we hold, read section by section for what is broken, outdated or open to abuse.</p></div>
 <div class="chips"><a class="chip" href="intelligence/time-machine.html">Set a research date</a><a class="chip" href="coverage.html">Coverage</a></div></div>
 <div class="kpis">
@@ -617,14 +811,16 @@ def main():
 <div class="kpi"><div class="l"><i></i>Cross-checked</div><div class="v">{len(checked):,}</div><div class="d">two AI readings agree</div></div>
 <div class="kpi"><div class="l"><i></i>Judgments linked</div><div class="v">{len(CASES):,}</div><div class="d">Supreme Court, Appeal and more</div></div>
 <div class="kpi"><div class="l"><i></i>Powers mapped</div><div class="v">{len(P):,}</div><div class="d">across {len(set(p['institution'] for p in P))} institutions</div></div></div>
-<div class="g g21" style="margin-top:12px"><div class="panel"><h2>Issues by decade the law was made</h2><div class="sub">Issues found, grouped by when each law was made</div>{col_chart(dec_pairs)}</div>
-<div class="panel"><h2>Issues by priority</h2><div class="sub">Provisional, out of 10</div>{donut([("High (7+)", pri.get('High', 0), "var(--c1)"), ("Medium (5–7)", pri.get('Medium', 0), "var(--c2)"), ("Low", pri.get('Low', 0), "var(--c3)")], "issues")}</div></div>
-<div class="g g21" style="margin-top:12px"><div class="panel"><h2>What needs fixing</h2><div class="sub">The most serious issue of each kind</div>{''.join(cluster_card(k, v, '') for k, v in home_cl)}<p style="margin:12px 0 0"><a href="findings/index.html">All findings →</a></p></div>
-<div class="panel"><h2>Issues by type</h2><div class="sub">Found automatically, not yet reviewed</div><div class="bars">{''.join(f'<div><a href="findings/index.html#{c}" title="{e(CATS[c][0])}">{e(SHORT.get(c, CATS[c][0]))}</a><span class="b" style="width:{100 * len(v) / mxc:.0f}%"></span><span>{len(v):,}</span></div>' for c, v in cat_top)}</div></div></div>
-<div class="g g2" style="margin-top:12px"><div class="panel" style="padding:0"><div style="padding:18px 18px 4px"><h2>Laws with the most serious issues</h2></div>
-<table><tr><th>Law</th><th class="n">Issues</th><th class="n">Top priority</th></tr>{''.join(f'<tr><td><a href="laws/{l}.html">{e(reg[l]["title"])}</a></td><td class="n">{len(fs)}</td><td class="n"><span class="sc {urg_cls(max(x["scores"]["urgency"] for x in fs))}">{max(x["scores"]["urgency"] for x in fs):g}</span></td></tr>' for l, fs in top_laws)}</table></div>
-<div class="panel"><h2>Coverage</h2><div class="sub">Laws held, by jurisdiction</div>{donut([(j, n, c) for (j, n), c in zip(jur.most_common(4), ["var(--c1)", "var(--c2)", "var(--c3)", "var(--c4)"])], "laws")}
-<p class="meta" style="margin-top:14px">Federal law is furthest along. State laws, regulations and case law are being added with every run. <a href="coverage.html">Full coverage</a></p></div></div>
+<div class="g g21" style="margin-top:12px"><div class="panel"><h2>Issues by decade the law was made</h2><div class="sub">Click a column to see the laws made in that decade</div>{col_chart(dec_pairs, links=[f"laws/index.html?decade={d}" for d in decades])}</div>
+<div class="panel"><h2>Issues by priority</h2><div class="sub">Provisional, out of 10</div>{donut([("High (7+)", pri.get('High', 0), "var(--c1)", "findings/index.html#high"), ("Medium (5–7)", pri.get('Medium', 0), "var(--c2)", "findings/index.html#medium"), ("Low", pri.get('Low', 0), "var(--c3)", "findings/index.html#low")], "issues")}</div></div>
+<div class="sechead"><h2>Issues across the law</h2><a href="issues/index.html">All {len(by_cat)} issue types →</a></div>
+<div class="grid3">{''.join(issue_card(c, '') for c in sorted((c for c in by_cat if c not in ("unused_definition", "text_slip")), key=lambda c: (-sum(x["scores"]["urgency"] >= 7 for x in by_cat[c]), -law_count[c]))[:9])}</div>
+<div class="g g2" style="margin-top:12px"><div class="panel"><h2>Laws affected, by issue</h2><div class="sub">Click a bar to see every law with that issue</div><div class="bars">{''.join(f'<a class="brow" href="issues/{c}.html" title="{e(CATS[c][0])}"><span>{e(SHORT.get(c, CATS[c][0]))}</span><span class="b" style="--w:{100 * law_count[c] / max(law_count.values()):.0f}%"></span><span>{law_count[c]:,}</span></a>' for c in sorted(by_cat, key=lambda c: -law_count[c])[:10])}</div></div>
+<div class="panel" style="padding:0"><div style="padding:18px 18px 4px"><h2>Laws with the most serious issues</h2><div class="sub">Priority includes public attention</div></div>
+<table><tr><th>Law</th><th class="n">Issues</th><th class="n">Top priority</th></tr>{''.join(f'<tr class="rowlink" onclick="location.href=this.querySelector(\'a\').href"><td><a href="laws/{l}.html">{e(reg[l]["title"])}</a></td><td class="n">{len(fs)}</td><td class="n"><span class="sc {urg_cls(max(x["scores"]["urgency"] for x in fs))}">{max(x["scores"]["urgency"] for x in fs):g}</span></td></tr>' for l, fs in top_laws)}</table></div></div>
+<div class="g g2" style="margin-top:12px"><div class="panel"><h2>Coverage</h2><div class="sub">Laws held, by jurisdiction</div>{donut([(j, n, c, f"jurisdictions/{slugify_j(j)}.html") for (j, n), c in zip(jur.most_common(4), ["var(--c1)", "var(--c2)", "var(--c3)", "var(--c4)"])], "laws")}
+<p class="meta" style="margin-top:14px">Federal law is furthest along. State laws, regulations and case law are being added with every run. <a href="coverage.html">Full coverage</a></p></div>
+<div class="panel"><h2>Most in the news</h2><div class="sub">Laws named in reporting over the last six years</div><div class="bars">{''.join(f'<a class="brow" href="laws/{l}.html#news"><span>{e(reg[l]["title"][:44])}</span><span class="b" style="--w:{100 * n / max(1, news_top[0][1]):.0f}%"></span><span>{n:,}</span></a>' for l, n in news_top) or '<p class="empty">News is gathered on each run.</p>'}</div></div></div>
 <h2>Tools</h2><div class="grid3">{''.join(f'<a class="card" href="{u}"><div class="ic">{ICON[i]}</div><h3>{n}</h3><p>{d}</p></a>' for i, n, d, u in tools)}</div>
 {f'<h2>The law in the news</h2><div class="panel">{news_list(NEWS, "", 6, True, reg)}</div>' if NEWS else ''}
 <h2>Browse by subject</h2><div class="chips">{''.join(f'<a class="chip" href="subjects/{s}.html">{e(SUBJ_LABEL[s])} · {len(by_subj[s])}</a>' for s in sorted(by_subj, key=lambda s: -len(by_subj[s])) if s != "other")}</div>"""
@@ -677,19 +873,35 @@ def main():
         am = sorted({a.get("year") for lst in vv.get("provisions", {}).values() for a in lst if a.get("year")})
         tmdata.append({"t": v["title"], "u": f"laws/{lid}.html", "s": v.get("year"), "b": 2004 if v.get("collection") == "LFN 2004" else v.get("year"), "a": am, "r": str(v.get("status", "")).startswith("superseded")})
     (SITE / "time.json").write_text(json.dumps(tmdata, ensure_ascii=False, separators=(",", ":")))
-    tmb = f"""<div class="crumbs"><a href="../intelligence.html">Intelligence</a> › Legal Time Machine</div><p class="kick">Legal Time Machine</p><h1>Read the law as it stood on a date.</h1>
-<p class="lede">Pick a year. Every law and provision page then tells you whether the wording shown applied in that year, and what changed afterwards.</p>
-<form id="tmf" class="search" style="max-width:420px"><input id="yr" type="number" min="1900" max="{date.today().year}" placeholder="Year, e.g. 2015" aria-label="Year"><button>Set date</button></form>
-<p class="meta" id="cur"></p><div id="tmres"></div>
-<h2>What this can and cannot tell you yet</h2><p>Dates come from each Act's commencement line, the 2004 consolidation and amending Acts we hold. Wording before 2004 and consolidated wording after an amendment are not yet held; where that matters, pages say so instead of guessing.</p>
+    made = Counter(x["s"] for x in tmdata if x["s"])
+    amyrs = Counter(y for x in tmdata for y in x["a"])
+    y0, y1 = 1900, date.today().year
+    mxm = max(made.values()) if made else 1
+    hist = "".join(f'<i data-y="{y}" style="height:{4 + 60 * made.get(y, 0) / mxm:.0f}px;left:{100 * (y - y0) / (y1 - y0):.2f}%" title="{y}: {made.get(y, 0)} Acts in force from this year{", " + str(amyrs[y]) + " amended" if amyrs.get(y) else ""}"></i>' for y in range(y0, y1 + 1) if made.get(y) or amyrs.get(y))
+    tmb = f"""<div class="crumbs"><a href="../intelligence.html">Intelligence</a> › Legal Time Machine</div>
+<div class="tm-hero glass"><div class="tm-top"><div><p class="kick">Legal Time Machine</p><h1 class="tm-h">The law as it stood in <span id="ybig">{y1}</span></h1>
+<p class="lede">Drag through time. See which laws were in force, which were made or amended that year, and carry the date onto every law and provision page.</p></div>
+<div class="tm-ctl"><button class="btn ghost" id="play">{ICON['play']}<span>Play</span></button><button class="btn" id="apply">{ICON['clock']}<span>Apply to every page</span></button></div></div>
+<div class="tm-scale"><div class="tm-hist" id="hist">{hist}</div><input type="range" id="yr" min="{y0}" max="{y1}" value="{y1}" aria-label="Year"><div class="tl-ticks">{''.join(f'<span style="left:{100 * (y - y0) / (y1 - y0):.1f}%">{y}</span>' for y in range(y0, y1 + 1, 20))}</div></div>
+<p class="meta" id="cur"></p></div>
+<div class="kpis k4" id="tmk" style="margin-top:14px"></div>
+<nav class="tabs seg" style="margin-top:18px"><a href="#" class="on" data-l="made">Made that year</a><a href="#" data-l="changed">Amended that year</a><a href="#" data-l="inforce">In force</a><a href="#" data-l="later">Wording from later only</a></nav>
+<div class="panel" style="padding:0"><div class="tfilter">{ICON['search']}<input id="tq2" type="search" placeholder="Filter"></div><div id="tmres" class="tmlist"></div></div>
+<h2>What this can and cannot tell you yet</h2><p class="meta">Dates come from each Act's commencement line, the 2004 consolidation and amending Acts we hold. Wording before 2004, and consolidated wording after an amendment, are not yet held; where that matters, pages say so instead of guessing.</p>
 <script>
-(async function(){{const f=document.getElementById('tmf'),yr=document.getElementById('yr'),res=document.getElementById('tmres'),cur=document.getElementById('cur');let y=null;try{{y=localStorage.getItem('nlc_year')}}catch(e){{}}
-const d=await (await fetch('../time.json')).json();
-function show(y){{if(!y){{cur.textContent='No date set.';res.innerHTML='';return}}cur.innerHTML=`Researching <b>${{y}}</b>. <a href="#" id="clr">Clear</a>`;document.getElementById('clr').onclick=e=>{{e.preventDefault();try{{localStorage.removeItem('nlc_year')}}catch(e){{}};show(null)}};
-const inforce=d.filter(x=>x.s&&x.s<=y&&!x.r),unknown=d.filter(x=>!x.s),changed=inforce.filter(x=>x.a.some(a=>a<=y)),pre=inforce.filter(x=>x.b>y);
-res.innerHTML=`<div class="grid4"><div class="stat"><div class="fig">${{inforce.length}}</div><div class="figl">Acts already in force</div></div><div class="stat"><div class="fig">${{changed.length}}</div><div class="figl">of those amended by ${{y}}</div></div><div class="stat"><div class="fig">${{pre.length}}</div><div class="figl">where only later wording is held</div></div><div class="stat"><div class="fig">${{unknown.length}}</div><div class="figl">with no commencement date found</div></div></div>`+
-'<h2>Amended by '+y+'</h2>'+(changed.map(x=>`<div class="item"><div class="sc m">${{x.a.filter(a=>a<=y).join(', ')}}</div><div><h3><a href="../${{x.u}}#history">${{x.t}}</a></h3></div></div>`).join('')||'<p class="empty">None recorded.</p>')}}
-f.addEventListener('submit',e=>{{e.preventDefault();const v=+yr.value;if(v>=1900){{try{{localStorage.setItem('nlc_year',v)}}catch(e){{}};show(v)}}}});show(y?+y:null)}})();
+(async function(){{const d=await (await fetch('../time.json')).json();const R=document.getElementById('yr'),Y=document.getElementById('ybig'),K=document.getElementById('tmk'),L=document.getElementById('tmres'),Q=document.getElementById('tq2'),cur=document.getElementById('cur');let list='made',timer=null,saved=null;try{{saved=localStorage.getItem('nlc_year')}}catch(e){{}}
+if(saved)R.value=saved;
+function sets(y){{const inforce=d.filter(x=>x.s&&x.s<=y&&!x.r),made=d.filter(x=>x.s===y),changed=d.filter(x=>x.a.includes(y)),later=inforce.filter(x=>x.b>y),unknown=d.filter(x=>!x.s);return{{inforce,made,changed,later,unknown}}}}
+function kpi(l,v,sub){{return `<div class="kpi"><div class="l"><i></i>${{l}}</div><div class="v">${{v.toLocaleString()}}</div><div class="d">${{sub}}</div></div>`}}
+function render(){{const y=+R.value;Y.textContent=y;const S=sets(y);K.innerHTML=kpi('In force',S.inforce.length,'Acts we hold')+kpi('Made',S.made.length,'came into force in '+y)+kpi('Amended',S.changed.length,'changed in '+y)+kpi('Later wording only',S.later.length,'earlier text not held');
+document.querySelectorAll('#hist i').forEach(i=>i.classList.toggle('on',+i.dataset.y===y));R.style.setProperty('--p',(100*(y-R.min)/(R.max-R.min))+'%');
+const q=(Q.value||'').toLowerCase();const items=S[list].filter(x=>x.t.toLowerCase().includes(q));L.innerHTML=items.slice(0,300).map(x=>`<a class="tmrow" href="../${{x.u}}#history"><span>${{x.t}}</span><span class="meta">${{x.s||'date unknown'}}${{x.a.length?' · amended '+x.a.join(', '):''}}</span></a>`).join('')||'<p class="empty" style="margin:14px">Nothing recorded for '+y+'.</p>';
+cur.innerHTML=saved?`Every law and provision page is set to <b>${{saved}}</b>. <a href="#" id="clr">Clear</a>`:'Set a year and apply it to see each page as it stood then.';const c=document.getElementById('clr');if(c)c.onclick=e=>{{e.preventDefault();try{{localStorage.removeItem('nlc_year')}}catch(_){{}};saved=null;render()}}}}
+R.oninput=render;Q.oninput=render;document.querySelectorAll('[data-l]').forEach(t=>t.onclick=e=>{{e.preventDefault();list=t.dataset.l;document.querySelectorAll('[data-l]').forEach(x=>x.classList.toggle('on',x===t));render()}});
+document.getElementById('hist').onclick=e=>{{const i=e.target.closest('i');if(i){{R.value=i.dataset.y;render()}}}};
+document.getElementById('apply').onclick=()=>{{try{{localStorage.setItem('nlc_year',R.value)}}catch(e){{}};saved=R.value;render()}};
+document.getElementById('play').onclick=function(){{if(timer){{clearInterval(timer);timer=null;this.querySelector('span').textContent='Play';return}}if(+R.value>=+R.max)R.value=1960;this.querySelector('span').textContent='Pause';timer=setInterval(()=>{{if(+R.value>=+R.max){{clearInterval(timer);timer=null;document.querySelector('#play span').textContent='Play';return}}R.value=+R.value+1;render()}},140)}};
+render()}})();
 </script>"""
     (SITE / "intelligence" / "time-machine.html").write_text(page("Legal Time Machine", tmb, 1, "Intelligence"))
     # ---------- honest feature pages ----------
@@ -758,18 +970,19 @@ f.addEventListener('submit',e=>{{e.preventDefault();const v=+yr.value;if(v>=1900
                 "defs": G["defs"].get(lid, {}), "uses": usesm,
                 "powers": {p["section"]: [p["institution"], CAT_LABEL[p["category"]]] for p in P if p["law_id"] == lid},
                 "findings": {f["section"]: [f["label"], f["id"]] for f in by_law.get(lid, []) if f["section"]},
-                "amended": {k: len(v) for k, v in V.get(lid, {}).get("provisions", {}).items()}}
+                "amended": {k: len(v) for k, v in V.get(lid, {}).get("provisions", {}).items()},
+                "impact": {k.split("|", 1)[1]: {kk: vv for kk, vv in v.items() if kk != "h"} for k, v in IMP.items() if k.startswith(lid + "|")}}
         (SITE / "sim" / f"{lid}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
     opts = "".join(f'<option value="{lid}">{e(v["title"])}</option>' for lid, v in sorted(reg.items(), key=lambda kv: kv[1]["title"]))
     simb = f"""<div class="crumbs"><a href="../reform.html">Bills &amp; Reform</a> › Legislative Impact Simulator</div><p class="kick">Legislative Impact Simulator</p>
-<h1>Change a provision. See what else moves.</h1><p class="lede">Pick an Act and a section, then repeal it, renumber it or rewrite it. The simulator lists what follows directly from the text and the links between laws, and checks your new wording for known problems.</p>
+<h1>Change a provision. See what follows.</h1><p class="lede">Pick an Act and a section, then repeal it, renumber it or rewrite it. You get the likely legal repercussions, good and bad, what breaks in the text and the links between laws, and a check of your new wording for known problems.</p>
 <div class="grid2"><div><label class="kick" for="act">Act</label><select id="act" style="width:100%;padding:10px;font-size:15px"><option value="">Choose an Act…</option>{opts}</select>
 <label class="kick" for="sec" style="display:block;margin-top:14px">Section</label><select id="sec" style="width:100%;padding:10px;font-size:15px"></select>
 <label class="kick" style="display:block;margin-top:14px">Change</label><div style="font-size:15px"><label><input type="radio" name="op" value="edit" checked> Rewrite</label> &nbsp; <label><input type="radio" name="op" value="repeal"> Repeal</label> &nbsp; <label><input type="radio" name="op" value="renumber"> Renumber</label></div>
-<textarea id="txt" rows="12" style="width:100%;margin-top:10px;font:15px/1.6 var(--serif);padding:12px;background:var(--paper);color:var(--ink);border:1px solid var(--line2)"></textarea>
-<p><button id="run" class="askbtn" style="background:var(--ink);color:var(--bg);cursor:pointer">Run analysis</button> <button id="exp" class="copy">Download report</button></p></div>
+<textarea id="txt" rows="12" style="width:100%;margin-top:10px;font:15.5px/1.65 var(--serif);padding:14px 16px"></textarea>
+<p class="actions"><button id="run" class="btn">{ICON['play']}Run analysis</button> <button id="exp" class="btn ghost">{ICON['file']}Download report</button></p></div>
 <div id="out"><p class="empty">Results appear here.</p></div></div>
-<p class="meta" style="margin-top:30px">Direct consequences come from cross-references, definitions and powers found in the laws we hold. Interpretive effects, policy outcomes and court reactions are not predicted. Links from laws we do not yet hold (the Constitution, state laws, regulations) are not counted.</p>
+<p class="meta" style="margin-top:30px">Direct consequences come from cross-references, definitions and powers found in the laws we hold. Legal repercussions are an AI reading prepared in advance for each section, not a prediction of how courts or people will respond. Links from laws we do not yet hold (the Constitution, state laws, regulations) are not counted.</p>
 <script>
 (function(){{const A=document.getElementById('act'),S=document.getElementById('sec'),T=document.getElementById('txt'),O=document.getElementById('out');let D=null,report='';
 const P=[["Offence turns on an undefined, subjective word",/\\b(annoyance|annoy|insult|indecent|immoral|obscene|public morality|disaffection|ill[- ]will|hatred or contempt|prejudicial to|likely to cause a breach of the peace|false news|disrepute|ridicule)\\b/i],
@@ -795,11 +1008,17 @@ if(/\\bshall\\b/.test(T.value)&&!/\\bshall\\b/.test(s[3]))interp.push('New wordi
 if(/commits an offence|guilty of an offence|liable on conviction/i.test(T.value)&&!/commits an offence|guilty of an offence|liable on conviction/i.test(s[3]))conf.push('New wording creates criminal liability.')}}
 if(op==='repeal')interp.push('No transitional provision is included. Consider savings for pending proceedings, licences and appointments made under this section.');
 if(fd)interp.push(`An existing finding concerns this section: ${{fd[0]}}.`);
-const blk=(h,a)=>`<h3 class="rule">${{h}}</h3>`+(a.length?a.map(x=>`<p>${{esc(x)}}</p>`).join(''):'<p class="empty">None found.</p>');
-O.innerHTML=blk('Direct consequences',direct)+blk('Indirect dependencies',indirect)+blk('Potential conflicts',conf)+blk('Matters needing interpretation',interp);
-report=`# Impact assessment\\n\\n${{D.title}}, ${{s[1]}}: ${{op}}\\n\\n## Direct consequences\\n${{direct.map(x=>'- '+x).join('\\n')||'- None found'}}\\n\\n## Indirect dependencies\\n${{indirect.map(x=>'- '+x).join('\\n')||'- None found'}}\\n\\n## Potential conflicts\\n${{conf.map(x=>'- '+x).join('\\n')||'- None found'}}\\n\\n## Matters needing interpretation\\n${{interp.map(x=>'- '+x).join('\\n')||'- None'}}\\n\\n## Proposed wording\\n${{op==='edit'?T.value:'('+op+')'}}\\n\\nGenerated by Nigeria Law Check. Not legal advice.\\n`}};
+const blk=(h,a,ic)=>`<div class="simblk"><h3 class="rule">${{h}}</h3>`+(a.length?a.map(x=>`<p>${{esc(x)}}</p>`).join(''):'<p class="empty">None found.</p>')+'</div>';
+const im=D.impact[num];let rep='';const R=im?(op==='repeal'?im.repeal:op==='edit'?im.amend:null):null;
+if(R){{rep=`<div class="repercussions"><div class="rh"><h3>Legal repercussions</h3><span class="meta">${{op==='repeal'?'If this section is repealed':'If this section is amended'+(R.what?': '+esc(R.what):'')}}</span></div>
+<div class="g g2"><div class="pos"><h4>Likely benefits</h4>${{(R.positive||[]).map(x=>`<p>${{esc(x)}}</p>`).join('')||'<p class="empty">None identified.</p>'}}</div><div class="neg"><h4>Risks and costs</h4>${{(R.negative||[]).map(x=>`<p>${{esc(x)}}</p>`).join('')||'<p class="empty">None identified.</p>'}}</div></div>
+${{im.affected&&im.affected.length?`<p class="meta"><b>Who is affected:</b> ${{im.affected.map(esc).join('; ')}}</p>`:''}}${{im.transition?`<p class="meta"><b>Transition:</b> ${{esc(im.transition)}}</p>`:''}}${{im.constitutional?`<p class="meta"><b>Constitution:</b> ${{esc(im.constitutional)}}</p>`:''}}
+<p class="meta">Prepared in advance by an AI reading of this section and the provisions that depend on it, for a typical ${{op==='repeal'?'repeal':'amendment'}}. Your own wording is checked by the rules below. Not legal advice.</p></div>`}}
+else if(op!=='renumber')rep='<div class="repercussions"><div class="rh"><h3>Legal repercussions</h3></div><p class="empty">Not yet analysed for this section. Analysis is added with each run, starting with the laws that matter most.</p></div>';
+O.innerHTML=rep+'<div class="g g2">'+blk('Direct consequences',direct)+blk('Indirect dependencies',indirect)+blk('Potential conflicts',conf)+blk('Matters needing interpretation',interp)+'</div>';O.classList.remove('fadein');void O.offsetWidth;O.classList.add('fadein');
+report=`# Impact assessment\\n\\n${{D.title}}, ${{s[1]}}: ${{op}}\\n\\n${{R?'## Legal repercussions\\n### Benefits\\n'+(R.positive||[]).map(x=>'- '+x).join('\\n')+'\\n### Risks\\n'+(R.negative||[]).map(x=>'- '+x).join('\\n')+'\\n\\n':''}}## Direct consequences\\n${{direct.map(x=>'- '+x).join('\\n')||'- None found'}}\\n\\n## Indirect dependencies\\n${{indirect.map(x=>'- '+x).join('\\n')||'- None found'}}\\n\\n## Potential conflicts\\n${{conf.map(x=>'- '+x).join('\\n')||'- None found'}}\\n\\n## Matters needing interpretation\\n${{interp.map(x=>'- '+x).join('\\n')||'- None'}}\\n\\n## Proposed wording\\n${{op==='edit'?T.value:'('+op+')'}}\\n\\nGenerated by Nigeria Law Check. Not legal advice.\\n`}};
 document.getElementById('exp').onclick=()=>{{if(!report)return;const b=new Blob([report],{{type:'text/markdown'}});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='impact-assessment.md';a.click()}};
-const q=new URLSearchParams(location.search);if(q.get('act')){{A.value=q.get('act');A.onchange().then?.(()=>{{}})}}}})();
+const q=new URLSearchParams(location.search);if(q.get('act')){{A.value=q.get('act');A.onchange().then(()=>{{const i=D.secs.findIndex(x=>x[0]===q.get('sec'));if(i>=0){{S.value=i;S.onchange()}}}})}}}})();
 </script>"""
     (SITE / "reform" / "simulator.html").write_text(page("Legislative Impact Simulator", simb, 1, "Bills & Reform"))
     # ---------- Law in the news ----------
@@ -849,7 +1068,7 @@ const q=new URLSearchParams(location.search);if(q.get('act')){{A.value=q.get('ac
 <p><b>News.</b> Reporting is gathered from open news feeds and Nigerian publishers' own search feeds, under the names people use for each law. An article counts when the law is named anywhere in it; where the publisher's page can be read we check the text ourselves. We keep the headline, publisher, date and link, never the article.</p>
 <p><b>Challenge.</b> A second, separate AI reading tries to disprove it. Only issues that survive are marked machine cross-checked. Serious rights issues get a stronger model and are marked for heightened review.</p>
 <p><b>Human review.</b> No finding is marked human-reviewed until a qualified Nigerian lawyer has approved it. AI checks are never described as legal review.</p>
-<p><b>Priority.</b> Provisional reform priority = 35% practical impact + 35% abuse potential + 15% vagueness + 15% obsolescence. Rights impact, enforcement evidence and safeguards are added as they are measured; until then pages say they are not assessed.</p>
+<p><b>Priority.</b> Provisional reform priority = 35% practical impact + 35% abuse potential + 15% vagueness + 15% obsolescence, raised by up to 2.5 points for public attention (out of 10). Public attention measures how often the law has been in the news in the last six years, with extra weight for reports of arrests, charges, misuse or court action, for reports naming the section, and for published judgments citing it. A defect in a law that is being used against people ranks above the same defect in a dormant law.</p>
 <p class="meta">Not legal advice. The linked source is authoritative.</p>""", 0, None))
     core = [x for x in search if x["k"] != "Provision"]
     prov = [{"t": x["t"], "u": x["u"], "k": x["k"], "s": x["s"][:70]} for x in search if x["k"] == "Provision"]

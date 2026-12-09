@@ -21,3 +21,12 @@ Source of truth: `pipeline/design.py` (CSS3, sidebar, SHELL_JS). Owner direction
 - **Mark**: an N whose final stroke rises past the cap height as a tick (the law, checked), drawn as one filled shape with serif-style contrast (thin stems, heavy diagonal). It sits in a hairline frame left open at the top right, where the tick breaks out. Path in `design.MARK_PATH`.
 - **Wordmark**: "NIGERIA / LAW CHECK" in Cormorant Garamond 600, uppercase, letter-spacing 0.17–0.18em, stacked.
 - **App icon and favicon**: white mark on a `#007345` rounded square (`assets/icon.svg`).
+
+
+## v4 (9 December 2026, owner direction)
+- Dark is the default; light remains available from the theme button.
+- Surfaces are glass: translucent panels with backdrop blur, a hairline edge and soft layered shadows instead of plain borders. The page background carries a faint green ambient light and a dot grid so the glass reads.
+- Custom duotone icon set (`ICON` in `pipeline/design.py`): a soft filled shape under a fine stroke.
+- Motion: content fades up on load; bars, columns, donut segments and timelines draw in; KPI figures count up; everything is switched off under `prefers-reduced-motion`.
+- Charts are clickable: decade columns open the laws of that decade, donut segments open the matching list, issue bars open the issue page.
+- Timelines: a lifeline strip (commencement, consolidation, amendments, replacement, with news volume behind it) above a vertical event list.

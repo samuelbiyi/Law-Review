@@ -31,3 +31,9 @@ Not every notable provision is a defect. Patterns are judged in context:
 Judged against today's money, whatever the year of enactment, using the national minimum wage (₦70,000 a month since 2024) as the yardstick:
 - Highest fine below ₦50,000 for an offence: issue, "Fine too low to deter today", with the share of a month's minimum wage and an inflation-adjusted figure where price data exists.
 - Fine of ₦50 million or more on an individual (not a company): issue, "Fine that may be disproportionate", with the equivalent in years of minimum-wage income. The reviewer decides whether the sum suits the offence (large fines for money laundering can be justified).
+
+
+## Reform priority (from 9 December 2026)
+priority = 0.35 × practical impact + 0.35 × abuse potential + 0.15 × vagueness + 0.15 × obsolescence + 0.25 × public attention, capped at 10.
+
+Public attention (0–10) = 1.6·log2(1 + reports on the law in six years) + 2.2·log2(1 + reports of arrests, charges, misuse or court action) + 3·log2(1 + reports naming the section) + 1.5·log2(1 + published judgments citing the section), capped at 10. Computed at build time in `pipeline/build_site.py` (`attention`).

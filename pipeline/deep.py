@@ -31,6 +31,13 @@ interception, data retention or seizure without judicial warrant, notice, time l
 proportion to the conduct or out of date in today's money; reverse burdens; immunity or ouster clauses that block
 redress; conflicts with Chapter IV of the 1999 Constitution (as altered) or with other provisions of the same law;
 broken or circular cross-references; institutions or offices that no longer exist; deadlines long spent.
+Also look hard for: treatment of women and men differently (marital status, pregnancy, husband's consent, bars on
+women's work or service, unequal penalties); discrimination by religion, ethnicity, state of origin, indigeneship or
+disability (s.42 of the Constitution); two bodies given the same power or a power given to a body that another law
+gives elsewhere; matters outside the National Assembly's competence under the Exclusive and Concurrent Lists (or a
+state law on an Exclusive List matter); open-ended delegation of law-making to a Minister or agency (including power
+to amend the Act itself); retrospective offences or charges (s.36(8)); clashes with treaties Nigeria has ratified
+(African Charter, CEDAW, CRC, ICCPR, ECOWAS protocols).
 Judge like a fair-minded lawyer comparing Nigeria with the UK, Ghana, Kenya, South Africa and India: do NOT report a
 mainstream policy choice as a defect (death penalty as such, good-faith immunity, arrest on reasonable suspicion,
 pre-action notice to public bodies, proof of lawful excuse for possession). Where courts or the ECOWAS Court have ruled
@@ -39,7 +46,8 @@ Report nothing rather than something weak. Each finding must rest on words in th
 Reply with JSON only:
 {"findings":[{"section":"<section number as given>","category":"overbroad_offence|vague_offence|privacy_intrusion|
 warrantless_power|disproportionate_penalty|eroded_penalty|reverse_burden|immunity|ouster|rights_conflict|contradiction|
-broken_xref|obsolete_body|spent_deadline|drafting_error|other","quote":"exact words copied from the section, 6-30 words",
+broken_xref|obsolete_body|spent_deadline|drafting_error|gender_bias|discrimination|clashing_authorities|competence_conflict|
+excessive_delegation|retroactivity|international_obligation|other","quote":"exact words copied from the section, 6-30 words",
 "headline":"<=14 words, plain English","what_is_wrong":"2-4 sentences","why_it_matters":"2-3 sentences, incl. who could
 misuse it","suggested_fix":"concrete amendment or action","constitutional_tension":"section(s) of the 1999 Constitution or
 empty","scores":{"consequence":0-10,"abuse_risk":0-10,"vagueness":0-10,"obsolescence":0-10},"confidence":0-10}]}"""

@@ -35,6 +35,14 @@ CATS = {
     "obsolete_body": ("Refers to a body that no longer exists", 4, 2, 3, 8),
     "drafting_error": ("Drafting error", 4, 2, 5, 3),
     "other": ("Other defect found on a full reading", 5, 4, 4, 3),
+    "gender_bias": ("Treats women and men differently", 7, 6, 2, 7),
+    "discrimination": ("Discriminates by religion, ethnicity, origin or disability", 8, 7, 3, 5),
+    "clashing_authorities": ("Two bodies claim the same power", 7, 5, 5, 4),
+    "inter_law_conflict": ("Conflicts with another law", 7, 5, 6, 4),
+    "competence_conflict": ("Outside the legislature's constitutional competence", 7, 5, 4, 4),
+    "excessive_delegation": ("Hands law-making power to the executive without limits", 6, 6, 5, 3),
+    "retroactivity": ("Takes effect retrospectively", 6, 5, 3, 3),
+    "international_obligation": ("At odds with Nigeria's treaty obligations", 6, 5, 3, 5),
     "corporal_punishment": ("Provides for whipping, flogging or caning", 8, 7, 1, 9),
     "hard_labour": ("Provides for imprisonment with hard labour", 4, 3, 1, 8),
     "death_penalty": ("Carries the death penalty", 0, 0, 0, 0),
@@ -74,6 +82,9 @@ PAT = {
     "immunity": re.compile(r"no (suit|action|proceedings?)[^.]{0,40}shall (lie|be (instituted|commenced|brought|maintained))[^.]{0,60}against", re.I),
     "corporal_punishment": re.compile(r"\b(whipping|flogging|caning|strokes of the cane|lashes)\b", re.I),
     "hard_labour": re.compile(r"hard labour", re.I),
+    "gender_bias": re.compile(r"married woman|unmarried woman|consent of (her|the) husband|husband'?s consent|correcti(on|ng) (of )?(his )?wife|chastis\w* (his )?wife|"
+                              r"wom[ae]n shall not be employed|no wom[ae]n shall|female (employees?|officers?|persons?) shall not|"
+                              r"wife (of|or) (a|the) (police|officer|soldier)|(pregnant|unmarried) (woman|women|officer)s?[^.]{0,60}(dismiss|discharg|shall not)", re.I),
     "death_penalty": re.compile(r"(sentenced to|punish(ed|able) with|liable to) death", re.I),
     "slip": re.compile(r"\b(the|a|an|of|to|and|or|in|shall|be|be be|is)\s+\1\b", re.I),
 }
@@ -172,7 +183,7 @@ def run():
                 continue
             off = bool(OFFENCE.search(t))
             for cat in ("military_era", "colonial_era", "old_instrument", "obsolete_currency",
-                        "ouster", "corporal_punishment", "hard_labour"):
+                        "ouster", "corporal_punishment", "hard_labour", "gender_bias"):
                 m = PAT[cat].search(t)
                 if m:
                     add(law, s, cat, t, m, offence=off)
@@ -283,7 +294,7 @@ def run():
     out = sorted(uniq.values(), key=lambda f: -f["scores"]["urgency"])
     prev = {f["id"]: f for f in load_json(DATA / "findings.json", [])}
     live = {l for l in reg}
-    out += [f for f in prev.values() if f.get("method") == "deep_read" and f["law_id"] in live and f["id"] not in uniq]
+    out += [f for f in prev.values() if f.get("method") in ("deep_read", "conflict_read") and f["law_id"] in live and f.get("other_law", f["law_id"]) in live and f["id"] not in uniq]
     for f in out:  # keep review results from earlier runs
         if f["id"] in prev and prev[f["id"]].get("status") != "candidate":
             f.update({k: prev[f["id"]][k] for k in ("status", "checks", "review", "scores", "label", "detail", "escalated", "second_reader") if k in prev[f["id"]]})

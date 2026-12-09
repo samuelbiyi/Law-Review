@@ -77,3 +77,13 @@
 - Full reading (`pipeline/deep.py`): priority laws are read whole by Reader 1 with a constitutional-lawyer brief; every issue must quote the text or it is dropped; results go to Reader 2. About 1,000 passages, roughly $17 in total, within the monthly cap.
 - New sources (`pipeline/fetch_repos.py`): priority Acts list (CAMA 2020, the four 2025 tax Acts, ISA 2025, CBN Act 2007, NHIA 2022, VAPP 2015), National Repository of Nigeria (National Library) and the Nigeria Governors' Forum repository.
 - News rewritten: Google News, Bing News, GDELT and the search feeds of 17 Nigerian publishers, searched under common names (e.g. "Cybercrimes Act", "ACJA"); year-by-year history back to 2008; saves as it goes and stops before its time limit (the old step timed out and saved nothing).
+
+
+## 2026-12-09 (2) — Issues, conflicts, repercussions, full text, design v4
+- Issues: an index of every issue type with the number of laws affected; each issue page lists every law and provision with it. Homepage and Findings lead with issues instead of hand-picked clusters.
+- Reform priority now includes public attention: news volume over six years, reports of arrests, charges, misuse or court action, reports naming the section, and judgments citing it (up to +2.5 points).
+- Conflicts between laws (`pipeline/conflicts.py`): sections of different laws sharing uncommon phrases are read together; contradictions, clashing authorities, double regulation and inconsistent definitions are reported with which law likely prevails. Both quotes must be found in the texts.
+- New issue types in the full reading: gender bias, discrimination, clashing authorities, competence under the legislative lists, open-ended delegation, retrospective effect, treaty obligations. Mechanical check for gendered provisions.
+- Impact Simulator: legal repercussions, good and bad, of repealing or amending each important provision (`pipeline/impact.py`), also shown on provision pages.
+- Full text reader for every law with section finder, print, and the original PDF where the source is a PDF.
+- Design v4: default dark, glass, depth, duotone icons, motion, clickable charts, designed timelines, rebuilt Time Machine (year slider over a histogram of laws, play-through, lists by year).

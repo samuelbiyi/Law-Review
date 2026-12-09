@@ -75,10 +75,16 @@ def section_text(f):
     law = load_json(LAWS / f"{f['law_id']}.json")
     if f["section"] is None:
         return law, "\n".join(s["heading"] for s in law["sections"][:40])
+    txt = ""
     for s in law["sections"]:
         if s["num"] == f["section"]:
-            return law, f"Section {s['num']}. {s['heading']}\n{s['text']}"[:9000]
-    return law, ""
+            txt = f"Section {s['num']}. {s['heading']}\n{s['text']}"[:9000]
+    if f.get("other_law"):  # a conflict between two laws: show both provisions
+        other = load_json(LAWS / f"{f['other_law']}.json") or {}
+        for s in other.get("sections", []):
+            if s["num"] == f.get("other_section"):
+                txt = f"Provision A ({law['title']}):\n{txt}\n\nProvision B ({other.get('title')}), section {s['num']}:\n{s['text'][:7000]}"
+    return law, txt
 
 
 def r1_request(f):

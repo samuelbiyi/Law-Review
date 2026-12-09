@@ -107,10 +107,22 @@ jobs:
         timeout-minutes: 90
         run: set -o pipefail; python pipeline/deep.py 2>&1 | tee -a data/run_log.txt
 
+      - name: Conflicts between laws
+        if: env.ANTHROPIC_API_KEY != ''
+        continue-on-error: true
+        timeout-minutes: 75
+        run: set -o pipefail; python pipeline/conflicts.py 2>&1 | tee -a data/run_log.txt
+
       - name: Two-reader model review
         if: env.ANTHROPIC_API_KEY != ''
         continue-on-error: true
         run: set -o pipefail; python pipeline/review.py 2>&1 | tee -a data/run_log.txt
+
+      - name: Legal repercussions for the simulator
+        if: env.ANTHROPIC_API_KEY != ''
+        continue-on-error: true
+        timeout-minutes: 75
+        run: set -o pipefail; python pipeline/impact.py 2>&1 | tee -a data/run_log.txt
 
       - name: Backfill status
         id: backfill

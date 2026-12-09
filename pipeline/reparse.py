@@ -40,6 +40,9 @@ def dedupe(reg):
                 other = load_json(LAWS / f"{k}.json")
                 urls = {s["url"] for s in law.get("sources", [])}
                 law["sources"] = law.get("sources", []) + [s for s in other.get("sources", []) if s["url"] not in urls]
+                # a record marked superseded by its own duplicate takes the duplicate's status
+                if str(reg[keep].get("status", "")).lower().startswith("superseded") and not str(reg[k].get("status", "")).lower().startswith("superseded"):
+                    reg[keep]["status"] = law["status"] = reg[k].get("status", "In force")
                 save_json(LAWS / f"{keep}.json", law)
                 del reg[k]
                 (LAWS / f"{k}.json").unlink(missing_ok=True)
