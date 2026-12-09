@@ -4703,6 +4703,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by finance act 2020: official gazette",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -5789,6 +5795,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by investments and securities act, 2025",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -5854,6 +5866,12 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by joint admissions and matriculation board act, 1989 no. 33.",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -8694,6 +8712,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by national library decree 1970 supplement to official gazette no. 27, vol. 57 14th may, 1970 (part a)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -9302,6 +9326,4054 @@
   },
   "navigation-state-inland-waters-regulations": {
    "events": [],
+   "provisions": {}
+  },
+  "ncc-10-addendum-to-draft-guidelines-on-use-of-tvws-in-nigeria": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-10-addendum-to-draft-guidelines-on-use-of-tvws-in-nigeria-public-notice": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2-1ghz-spectrum-assignments-2023-06": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2-3-ghz-spectrum-auction-information-memorandum-information-memorandum-for-the-2-3-ghz-spectrum-auction-by": {
+   "events": [
+    {
+     "year": 2013,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2-3ghz-assignments-202306": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2-6ghz-assignments": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2021-year-end-annual-questionnaire-fixed-wired-wireless-and-pnl-operators-form-for-collecting-information-": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2021-year-end-annual-questionnaire-infrastructure-sharing-and-collocation-services-form-for-information-re": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2021-year-end-annual-questionnaire-isps-this-document-is-an-information-request-notice-addressed-to-all-in": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2021-year-end-annual-questionnaire-mobile-gsm-voip-operators-information-request-notice-for-all-mobile-tel": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2021-year-end-annual-questionnaire-others-information-request-notice-for-service-providers-under-nigerian-": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2021-year-end-annual-questionnaire-value-added-services-information-request-notice-for-value-added-service": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2023-fixed-wired-wireless-and-pnl-operators-year-end-annual-questionnaire-year-end-annual-questionnaire-fo": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2023-mobile-gsm-voip-operators-year-end-annual-questionnaire-pdf": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2023-other-operators-year-end-annual-questionnaire-year-end-annual-questionnaire-for-service-providers-in-": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2023-year-end-isp-questionnaire-year-end-questionnaire-for-internet-service-providers-in-2023-based-on-nig": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2025-yearend-annual-questionnaire-fixed-wired-wireless-and-pnl-operators": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2025-yearend-annual-questionnaire-infrastructure-sharing-and-collocation-services": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2025-yearend-annual-questionnaire-isps": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2025-yearend-annual-questionnaire-mobile-gsm-voip-operators": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2025-yearend-annual-questionnaire-other-operators": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-2025-yearend-annual-questionnaire-value-added-services": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-3-5ghz-assignments-assignment-of-3-5ghz-spectrum-bands-to-different-states-and-companies-in-nigeria-3-5-gh": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-a-study-on-internet-protocol-ip-the-winning-technology-in-the-current-telecommunications-world": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-a-study-on-the-impact-of-dnd-service-2442-short-code-in-effective-telecoms-consumer-complaints-management-": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-a2p-licence-framework-licence": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-address-by-dr-aminu-maida-evc-ncc-in-commemoration-of-the-2026-customer-service-week": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-address-by-dr-aminu-maida-evc-ncc-in-commemoration-of-the-2026-customer-service-week-667e8": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-amended-conditions-for-offering-cug-services-cug-services": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-analyze-network-access-and-performance-in-underserved-areas": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-analyze-network-access-and-performance-in-underserved-areas-abf7e": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-application-form-for-virtual-network-operator": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-baseline-study-on-level-of-digital-skills-on-nigeria-women-youth-and-the-physically-challenged": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-baseline-study-on-the-level-of-indigenous-content-in-the-nigerian-telecom-sector": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-battery-consumption-and-thermal-status-analysis": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-battery-consumption-and-thermal-status-analysis-032e0": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-business-rules-for-interconnection-of-networks-regulations-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-business-rules-for-mvno-operations-in-nigeria-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-business-rules-for-the-registration-of-communications-subscribers-regulations-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-capacity-limitation-detection-and-its-impact-on-qos": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-capacity-limitation-detection-and-its-impact-on-qos-40590": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-capacity-limitation-detection-and-its-impact-on-qos-performance-report": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-capacity-limitation-detection-and-its-impact-on-qos-performance-report-77885": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-checklist-of-disaster-recovery-plan-a-checklist-outlining-provisions-and-items-to-be-covered-in-a-disaster": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-commercial-satellite-communication-guidelines-2018-legal-guidelines-for-commercial-satellite-communication": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-communications-networks-interconnection-regulations-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-communique-issued-at-the-end-of-the-109th-board-meeting-of-the-nigerian-communications-commission-held-on-": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-communique-issued-at-the-end-of-the-110th-board-meeting-of-the-nigerian-communications-commission-held-on-": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-communique-issued-at-the-end-of-the-110th-board-meeting-of-the-nigerian-communications-commission-held-on--a7d27": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-comparative-assessment-of-network": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-comparative-assessment-of-network-qos-qoe": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-comparative-assessment-of-network-qos-qoe-performance-report": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-comparative-assessment-of-qos-qoe": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-comparative-assessment-of-qos-qoe-cc9cd": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-competition-practices-regulations-2023-official-gazette-publication-of-the-nigerian-communications-act-com": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-competition-practices-regulations-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-conditions-for-approval-new-tariff-plans-modifications-of-tariff-plans": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-connected-but-underserved-the-signal-quality-gap": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-connectivity-on-the-move-major-roads-network": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-connectivity-report-geospatial-urban-rural-performance": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-connectivity-report-geospatial-urban-rural-performance-0d198": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-connectivity-report-geospatial-urban-rural-performance-performance-report": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultancy-on-teaching-learning-and-research-in-nigeria-s-tertiary-institution-post-pandemic-covid-final-": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultancy-study-on-5g-the-evolved-telecommunication-technology-of-the-future": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultancy-study-on-adoption-of-coworking-space-strategy-startups-and-incubation-centres-acceleration-in-": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultancy-study-on-developing-sustainable-digital-entrepreneurship-business-model-in-a-digital-nigeria": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultancy-study-on-development-of-a-national-innovation-index-consultancy-study-report-on-the-developmen": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultancy-study-on-machine-learning-data-analytics-final-report-on-machine-learning-and-data-analytics-f": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultancy-study-on-sectoral-adoptions-and-investments-in-ict-innovations-within-the-nigerian-economy-stu": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultancy-study-on-the-emerging-role-of-data-and-fintech-in-the-development-of-digital-economy-in-nigeri": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultancy-study-on-the-level-and-impact-of-telecommunications-based-research-innovations-in-nigerian-ter": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultation-guidelines-of-the-nigerian-communications-commission-2007-guidelines-related-to-consultations": {
+   "events": [
+    {
+     "year": 2007,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultation-on-dominance-in-the-mobile-telephony-and-international-internet-connectivity-markets-submissi": {
+   "events": [
+    {
+     "year": 2009,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultation-paper-on-an-investment-oriented-spectrum-management-in-nigeria-consultation-paper": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultation-paper-on-satellite-direct-to-device-consultation-paper": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultation-paper-on-telecoms-identity-risk-management-system-tirms-consultation-paper": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultation-paper-on-the-enforcement-processes-regulations-consultation-paper": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultation-paper-on-the-internet-code-of-practice-consultation-paper": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultation-paper-on-the-licensing-regulations-consultation-paper": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultation-paper-on-the-review-of-the-national-telecommunications-policy-2000-consultation-paper": {
+   "events": [
+    {
+     "year": 2000,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consultation-paper-on-zero-rated-access-to-educational-platforms-consultation-paper": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-consumer-insights-industry-trends": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-covid-19-research-grant-proposal-database-micro-data-center-smaller-in-size-easier-to-design-deploy-access": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-cyber-resilience-framework-for-nigeria-communication-sector": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-cyber-resilience-framework-for-nigeria-communication-sector-guidance-notes": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-design-and-construction-of-customer-identification-system-by-their-voices-in-telecommunications-industry-t": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-design-and-construction-of-power-line-communications-plc-modem-for-domestic-lan-the-project-involves-the-d": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-design-and-fabrication-of-wireless-power-transmission-through-resonant-coupling-for-charging-small-cpes-a-": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-design-fabrication-and-experimental-characterisation-of-plastic-optical-fibre-cable-and-exploitation-of-it": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-determination-implementation-of-an-accounting-separation-framework-for-the-nigerian-telecoms-industry-this": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-determination-notification-accounting-separation": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-determination-of-benchmark-selling-price-for-mvno-services-in-nigeria": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-determination-of-mobile-voice-international-rate-amended": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-determination-of-mobile-voice-termination-rate-for-special-numbering-services-segment-this-document-issued": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-determination-of-ussd-pricing-amended-issued-by-the-nigerian-communications-commission-on-july-24-2020-reg": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-determination-of-voice-and-sms-interconnection-rate-document-issued-by-the-nigerian-communications-commiss": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-determination-of-voice-interconnection-rates-document-issued-by-the-nigerian-communications-commission-reg": {
+   "events": [
+    {
+     "year": 2013,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-development-of-a-low-cost-gsm-telephone-system-for-rural-areas-final-report-for-the-ncc-grant-on-the-devel": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-development-of-a-new-numbering-plan-for-nigeria-draft-final-report-numbering-plan-nigeria-draft-final-repo": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-development-of-report-best-practices-information-infrastructure-security-management-publication-pages": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-device-model-adoption-performance-benchmarking": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-device-model-adoption-performance-benchmarking-b1d6d": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-device-model-adoption-performance-benchmarking-performance-report": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-device-model-adoption-performance-benchmarking-performance-report-3ff62": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-draft-business-rules-for-mobile-virtual-network-operations-in-nigeria": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-draft-enforcement-processes-regulations-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-draft-general-authorization-framework-in-the-nigerian-communications-sector": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-draft-guidance-on-unutilized-and-unclaimed-subscribers-recharges-in-the-nigerian-communications-sector-dra": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-draft-guidelines-for-the-use-of-60-ghz-license-exempt-band-for-multi-gigabit-wireless-systems": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-draft-guidelines-for-the-use-of-60-ghz-license-exempt-band-for-multi-gigabit-wireless-systems-af1cb": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-draft-guidelines-on-corporate-governance": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-draft-license-framework-for-a2p-messaging-pdf": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-draft-licensing-regulations-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-draft-numbering-plan-regulations-2023-draft-regulations-related-to-numbering-in-nigeria-under-the-nigerian": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-draft-quality-of-service-regulations-2023-draft-quality-of-service-regulations-for-the-nigerian-communicat": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-draft-spectrum-roadmap-for-the-communications-sector-2025-to-2030": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-emerging-technologies-competition-2019-list-of-project-proposals-submitted-for-the-emerging-technologies-c": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-emf-health-implication-of-the-mounting-of-telecomunications-mast-pdf": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-enforcement-2015q2-activities-summary-summary-of-the-commission-s-compliance-monitoring-and-enforcement-ac": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-enforcement-activities-summary-for-quarter-four-4-2014-summary-of-the-commission-s-compliance-monitoring-a": {
+   "events": [
+    {
+     "year": 2014,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-enforcement-process-regulations-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-establishment-of-mobile-virtual-network-operators-in-nigeria-framework": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-ethical-and-societal-impact-of-artificial-intelligence-ai-this-document-discusses-the-ethical-and-societal": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-evc-keynote-address-at-post-nigeria-national-broadband-plan": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-evc-public-inquiry-transfer-of-licence-from-visafone-to-mtn-nigeria-pdf": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-evc-remark-at-the-public-inquiry-on-e-waste-regulations-and-pdf": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-evc-s-welcome-address-at-the-2018-annual-worshop-for-judges-on-legal-issues-in-telecommunications-pdf": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-evc-s-welcome-address-at-the-2018-annual-worshop-for-judges-on-legal-issues-in-telecommunications-pdf-1fd76": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-executive-summary-on-next-generation-networks-ngn-iot-consultancy-study-on-next-generation-networks-and-in": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-fixed-wireless-wired-telephony-services-form-requesting-information-from-fixed-telephony-operators-regardi": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-framework-for-the-use-of-the-lower-parts-of-the-6ghz-5925-6425-mhz-framework": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-framework-for-zero-rated-access-to-educational-platforms-and-content-in-nigeria": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-frequency-spectrum-fees-and-pricing-etc-regulations-2004-official-gazette-detailing-the-frequency-spectrum": {
+   "events": [
+    {
+     "year": 2004,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-frequency-spectrum-regulations-2021-draft-document-outlining-regulations-related-to-frequency-spectrum-lic": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-general-authorization-framework-application-form": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-general-authorization-framework-licensing-framework": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-goodwill-message-at-the-national-roundtable-on-the-state-of-the-economy-and-the-compelling-need-for-divers": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-goodwill-message-by-the-evc-ncc-at-the-35th-years-anniversary-celebration-of-the-corporate-affairs-commiss": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-goodwill-message-by-the-evc-ncc-dr-aminu-maida-at-the-2025-business-journal-annual-lecture-organized-by-th": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-goodwill-message-by-the-evc-ncc-dr-aminu-maida-at-the-nigeria-internet-governance-forum-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-goodwill-message-by-the-executive-vice-chairman-ncc-dr-aminu-maida-at-the-3mtt-impact-summit": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-guidance-notes-on-the-internet-code-of-practice-2026-guidance-notes-internet-code-of-practice-guidelines": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-guidance-on-the-simplification-of-tariffs-in-the-nigerian-communications-sector": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-guidelines-for-the-use-of-the-60ghz-band-for-multi-gigabit-wireless": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-guidelines-on-corporate-governance": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-guidelines-on-disconnection-of-communications-operators-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-guidelines-on-national-roaming-in-nigeria-2021-document-providing-guidelines-on-national-roaming-in-nigeri": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-guidelines-on-short-code-operations-in-nigeria-2023-guidelines-on-shortcode-operation-in-nigeria-for-the-y": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-guidelines-on-spectrum-trading-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-guidelines-on-technical-specifications-for-the-deployment-of-infrastructure-in-the-communications-sector-2": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-incubation-and-mentoring-program-for-prize-winners-final-report-submitted-by-skyquest-concept-projects-lim": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-infrastructure-investment-planning-tools-to-optimize-regulatory-intervention": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-infrastructure-investment-planning-tools-to-optimize-regulatory-intervention-328b0": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-infrastructure-sharing-and-collocation-services-year-end-annual-questionnaire-information-request-notice-f": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-innovative-geothermal-energy-source-for-clean-energy-generation-the-need-of-nigerian-telecommunications-in": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-intelligent-and-autonomous-multi-uavs-multiple-drones-swarm-monitoring-for-effective-surveillance-and-situ": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-internet-code-of-practice-2026-internet-code-of-practice-guidelines": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-internet-code-practice-pdf-publication-pages": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-internet-service-providers-document-containing-an-information-request-notice-to-all-internet-service-provi": {
+   "events": [
+    {
+     "year": 2003,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-internet-service-provision-licence": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-introduction-to-internet-governance-publication-pages": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-isp-form": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-isp-quarterly-questionnaire-2022-quarterly-subscriber-data-information-request-form-for-internet-service-p": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-keynote-address-ai-ready-africa-building-the-foundations-for-the-next-digital-leap-africa-hyperscalers": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-keynote-address-by-dr-aminu-maida-at-the-rural-connectivity-summit": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-keynote-address-by-engr-abraham-oshadami-executive-commissioner-technical-services-ncc-at-the-gsma-ministe": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-keynote-address-on-compliance-governance-and-quality-of-experience-building-trust-and-service-excellence-i": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-lawful-interception-of-communications-regulations-2019-official-gazette-supplement-containing-the-lawful-i": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-co-location-and-infrastructure-sharing-guidelines-2021-guidelines-on-co-location-and-infrastructure-": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-determination-consultation-dominance-ericsson-paper-comments-on-ncc-s-dominance-consultation-by-lm-e": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-determination-consultation-dominance-globacom-paper-comments-from-globacom-on-ncc-s-consultation-pap": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-determination-consultation-dominance-mtn-paper": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-determination-consultation-dominance-mtn-reply": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-determination-consultation-dominance-smile-paper-response-to-the-consultation-paper-on-dominance-in-": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-determination-consultation-dominance-zoom-paper-comments-on-the-consultation-paper-on-dominance-in-s": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-determination-consultation-licensee-capital-structure-consultation-paper-on-determination-of-capital": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-determination-mobile-voice-termination-rate-2018-determination-of-mobile-voice-termination-rate-by-t": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-determination-of-dominance-in-selected-markets-analysis-of-dominance-in-selected-communications-mark": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-determination-of-dominance-in-selected-markets-analysis-of-dominance-in-selected-communications-mark-bdb0b": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-determination-of-interconnection-rate-2006-determination-of-interconnection-rate-issued-by-nigerian-": {
+   "events": [
+    {
+     "year": 2006,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-draft-guidelines-on-the-use-of-television-white-spaces-2019-draft-guidelines-outlining-regulations-a": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-enforcement-2013q2-activities-summary-summary-of-the-nigerian-communications-commission-s-compliance": {
+   "events": [
+    {
+     "year": 2013,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-enforcement-2014q1-activities-summary-summary-of-the-commission-s-compliance-monitoring-and-enforcem": {
+   "events": [
+    {
+     "year": 2014,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-enforcement-2014q2-activities-summary-summary-of-the-commission-s-compliance-monitoring-and-enforcem": {
+   "events": [
+    {
+     "year": 2014,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-enforcement-activities-summary-for-quarter-three-q3-2013-summary-of-the-compliance-monitoring-and-en": {
+   "events": [
+    {
+     "year": 2013,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-enforcement-activities-summary-summary-of-the-commission-s-compliance-monitoring-and-enforcement-act": {
+   "events": [
+    {
+     "year": 2013,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-guidelines-business-rules-sim-replacement-2022-document-outlining-the-business-rules-and-operational": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-guidelines-dispute-resolution-arbitration-scheme-document-outlining-the-arbitration-scheme-mediation": {
+   "events": [
+    {
+     "year": 2003,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-guidelines-dispute-resolution-guidelines-for-dispute-resolution-issued-by-the-nigerian-communication": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-guidelines-dispute-resolution-neutrals-panel-document-outlining-the-establishment-of-a-dispute-resol": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-guidelines-for-deployment-of-broadband-services-on-the-5-2-5-9-ghz-band-regulatory-guidelines-for-th": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-guidelines-for-external-line-plant-using-copper-cables-this-document-provides-technical-standards-an": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-guidelines-for-isps-guidelines-for-the-provision-of-internet-service-published-by-the-nigerian-commu": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-guidelines-for-the-use-of-2-4ghz-ism-band-for-commercial-telecom-services-regulatory-guidelines-for-": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-guidelines-on-international-gateway-access-and-voip-guidelines-issued-by-the-nigerian-communications": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-guidelines-on-sim-replacement-guidelines-on-sim-replacement-for-april-2022-legal-guidelines-sim-repl": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-guidelines-on-the-use-of-short-range-devices-in-nigeria-guidelines-on-the-use-of-short-range-devices": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legal-guidelines-technical-standards-on-interconnectivity-this-document-outlines-technical-standards-for-t": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-legislation-nigerian-communications-act-2003": {
+   "events": [
+    {
+     "year": 2003,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licence-framework-for-value-added-services-licensing-framework": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-3g-auction-procedure-document-providing-information-about-the-auction-procedure-for-licensing-sp": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-800mhz-auction-procedure-auction-procedure-for-3-carriers-3-75mhz-in-the-800mhz-spectrum-band-wi": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-800mhz-information-memorandum-information-memorandum-for-800mhz-spectrum-auction-by-nigerian-com": {
+   "events": [
+    {
+     "year": 2007,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-800mhz-q-a": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-auction-2-6ghz-information-memorandum-document-providing-information-about-the-2-6-ghz-spectrum-": {
+   "events": [
+    {
+     "year": 2016,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-central-equipment-identity-registry": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-electronic-directory-information-services": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-framework-uasl": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-frequency-spectrum-general-conditions": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-infrastruture-sharing-collocation-services": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-interconnect-exchange": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-international-data-access-gateway": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-international-gateway": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-internet-exchange": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-national-carrier": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-regulations-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-submarine-cable-landing": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-unified-access-service": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-usage-70-80ghz-e-band-framework": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-licensing-vas-aggregator-license": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-lrd-enforcement-process-regulations": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-lrd-licensing-regulations-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-metropolitan-cable-licence": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-mitigating-the-effect-of-talent-exodus-and-its-impact-on-the-growth-of-nigeria-s-telecommunications-at-the": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-mobile-gsm-cdma-telephony-services-document-containing-information-request-notice-to-mobile-telephony-oper": {
+   "events": [
+    {
+     "year": 2003,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-mobile-number-portability-regulations-2014-legal-regulations-related-to-mobile-number-portability-in-niger": {
+   "events": [
+    {
+     "year": 2014,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-mobile-virtual-network-operator-tier-1": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-mobile-virtual-network-operator-tier-2": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-mobile-virtual-network-operator-tier-3": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-mobile-virtual-network-operator-tier-4": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-mobile-virtual-network-operator-tier-5": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-ncc-cyber-security-awareness-tips-publication-pages": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-ncc-cybersecurity-awareness": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-ncc-draft-dispute-resolution-guidelines-2024-draft-dispute-resolution-guidelines-for-small-claims-consumer": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-ncc-draft-guidelines-on-procedure-for-granting-approval-to-disconnect-2024-draft-guidelines-outlining-the-": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-ncc-draft-telecommunications-networks-interconnection-regulations-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-ncc-fpbw-pg": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-ncc-fpbw-pg1": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-ncc-fut-minna-seamless-data-and-voice-connection-using-multiple-operators-enabled-sim-moes-and-gsm-communi": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-ncc-organisational-structure": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-ncc-s-vision-to-impact-nigeria-s-economic-recovery-at-world-stage-economic-summit-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-network-impact-on-battery-life-device-temperature-in-nigeria": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-network-impact-on-battery-life-device-temperature-in-nigeria-94db2": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-network-impact-on-battery-life-device-temperature-in-nigeria-d4b00": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-network-performance": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-network-performance-5g-opportunity-analysis": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-network-performance-5g-reality": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-network-performance-5g-reality-report": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-network-performance-d1823": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-network-performance-performance-report": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-nigeria-data-protection-act-2023-an-official-gazette-containing-the-nigeria-data-protection-act-of-2023-ni": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-nigerian-communications-enforcement-process-etc-regulations-2019-official-gazette-containing-the-nigerian-": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-nmis-activities-hausa": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-notification-to-itu-of-existing-mobile-itu-t-e-164-numbers-in-national-numbering-plan-nnp-description-of-e": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-notification-to-itu-of-new-itu-t-e-164-numbers-in-national-numbering-plan-nnp-notification-to-itu-of-new-i": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-notification-to-itu-on-changes-in-itu-t-e-164-numbers-in-national-numbering-plan-nnp-changes-in-nigeria-s-": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-numbering-regulations-2008-regulations-related-to-numbering-in-nigeria-as-published-in-the-official-gazett": {
+   "events": [
+    {
+     "year": 2008,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-online-safety-activity-book-teacher-s-guide-publication-pages": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-other-operators-service-providers-information-request-notice-for-other-operators-and-service-providers-pur": {
+   "events": [
+    {
+     "year": 2003,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-public-inquiry-on-enforcement-processes-regulations-public-inquiry": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-public-inquiry-on-licensing-regulations-public-inquiry": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-public-inquiry-on-satellite-network-filing-processes-procedures-public-inquiry": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-public-notice-extension-of-interest-extension-of-date-for-submission-of-expression-of-interest-for-the-exe": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-quality-of-service-business-rules-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-quality-of-service-regulation-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-quality-of-service-regulations-2013-legal-regulations-related-to-quality-of-service-under-the-nigerian-com": {
+   "events": [
+    {
+     "year": 2013,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-quarterly-subscriber-data-information-request-metadata-related-to-indicators-and-subscriber-information-fo": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-questions-and-answers-on-2-6-ghz-information-memorandum-im-the-content-provides-questions-and-answers-rela": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-rd-covid19-proposals-community": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-rd-covid19-proposals-education-covid-19-research-grant-proposals-related-to-education-focusing-on-e-learni": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-regional-private-network": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-registration-of-communications-subsribers-regulations-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-report-of-public-inquiry-on-the-draft-mvno-business-rules-2026-public-inquiry": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-report-of-stakeholders-forum-on-draft-guidance-on-unclaimed-recharges-public-inquiry": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-report-of-the-public-inquiry-on-mobile-number-portability-regulations-public-inquiry": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-report-of-the-public-inquiry-on-subsidiary-legislations-december-2025-public-inquiry": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-report-of-the-public-inquiry-on-the-draft-communications-network-interconnection-regulations-as-amended-th": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-report-of-the-public-inquiry-on-the-draft-guidelines-on-dispute-resolution-as-amended-public-inquiry": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-report-of-the-public-inquiry-on-the-draft-guidelines-on-procedure-for-granting-approval-to-disconnect-comm": {
+   "events": [
+    {
+     "year": 2003,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-report-of-the-stakeholders-forum-on-the-telecommunications-identity-risk-management-system-tirms-report": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-report-on-general-authorization-framework-stakeholder-engagement-forum": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-report-on-provision-of-over-the-top-services-an-overview-of-the-provision-of-over-the-top-ott-services-by-": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-research-challenges-technology-penetration-in-nigeria-a-study-on-the-challenges-of-technology-penetration-": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-research-compendium-taxes-levies-and-fees-on-telecoms-services-in-nigeria-a-compendium-of-taxes-levies-and": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-research-emerging-role-of-data-in-fintech-development-in-digital-economy-this-pdf-discusses-the-emerging-r": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-research-fellowship-programme-concept-note-concept-note-for-a-research-fellowship-programme-initiated-by-t": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-research-isp-licensees-nigerian-telecom-sector-an-exploratory-study-on-the-challenges-and-survivability-of": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-research-on-parental-control-measures-for-mobile-telecommunications-networks-this-document-is-a-research-r": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-roadmap-for-commercialization-of-telecommunications-based-research-outputs-prototypes-document-outlining-t": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-roadmap-for-commercialization-of-telecommunications-based-research-outputs-prototypes-document-outlining-t-3fccd": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-schedule-1-guidelines-on-technical-specifications-for-the-deployment-of-infrastructure-in-the-communicatio": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-10-5ghz-assignments": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-1800mhz-assignments-assignment-of-1800mhz-spectrum-frequencies-to-different-operators-and-states-": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-2-1ghz-assignments": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-2-3ghz-assignments": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-2-3ghz-assignments-6e737": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-2-6ghz-assignments": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-2-6ghz-assignments-f4a5d": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-3-5ghz-assignments": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-3-5ghz-assignments-8ae48": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-3-5ghz-information-memorandum-information-memorandum-for-the-licensing-of-3-5ghz-spectrum-for-imt": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-5-4ghz-assignments": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-70-80ghz-link-deployment-register-document-containing-information-on-70-80-ghz-link-deployment-re": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-70-80ghz-link-deployment-register-register-containing-details-of-70-80-ghz-link-deployment-includ": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-70-80ghz-link-deployment-register-register-containing-details-of-70-80-ghz-link-deployment-includ-0f9e4": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-700mhz-assignments": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-800mhz-assignments": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-900mhz-assignments": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-application-70-80ghz-eband-assignment-ebll-01": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-application-microwave-systems": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-application-private-mobile-radio": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-application-renewal-frequency": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-application-surrender-frequency": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-application-wireless-local-loop": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-assignments-1800mhz-list-of-operators-and-frequency-assignments-for-the-1800mhz-band-in-various-s": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-assignments-202208-10-5ghz": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-assignments-202208-700mhz": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-assignments-800mhz-list-of-cdma-channel-assignments-in-various-states-and-mtn-s-frequency-bands-i": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-assignments-900mhz-list-of-states-and-frequency-assignments-for-operators-in-the-900mhz-band-spec": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-assignments-details-of-spectrum-assignments-for-various-regions-and-states-spectrum-assignments-f": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-comments-received-3-5-ghz-auction-stakeholder-forum-compiled-comments-received-from-stakeholders-": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-draft-3-5ghz-information-memorandum-q-as-comments-received-from-stakeholders-and-the-commission-s": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-faq-on-2-3ghz-auction-2014-questions-and-answers-regarding-the-2-3-ghz-spectrum-purchase-and-auct": {
+   "events": [
+    {
+     "year": 2014,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-faq-on-2-3ghz-auction-questions-and-answers-regarding-the-2-3-ghz-spectrum-auction-and-related-pr": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-information-memorandum-on-3-5-ghz-spectrum-auction-information-memorandum-issued-by-the-nigerian-": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-license-license-granted-by-the-nigerian-communications-commission-for-the-establishment-and-opera": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-roadmap-2026-2030-spectrum-roadmap": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-roadmap-for-the-communications-sector-2026-to-2030-spectrum-roadmap": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-trading-form-trade-application-form-for-spectrum-trading-including-requirements-for-sellers-and-b": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-spectrum-trading-guidelines-2022-guidelines-for-trading-spectrum-in-march-2022-including-eligibility-crite": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-standards-application-numbering-plan": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-standards-application-short-code-202210": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-standards-national-numbering-plan-202210": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-standards-national-numbering-shortcode-harmonization-final-report-on-the-harmonization-of-short-codes-in-u": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-strategic-management-plan-aspire-2020-2024": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-strategic-management-plan-smp-2014-2018-strategic-management-plan-smp-for-the-nigerian-communications-comm": {
+   "events": [
+    {
+     "year": 2014,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-strategic-vision-plan-svp-2023-2025-a-document-detailing-the-strategic-vision-plan-for-the-years-2023-to-2": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-study-on-impact-of-national-farmers-help-line-centers-by-farmers-in-north-east-nigeria": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-study-on-young-children-and-digital-technology-a-survey-across-nigeria-final-report-of-a-study-examining-t": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-technical-framework-for-the-use-of-social-media-networks-in-nigeria-publication-pages": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-technical-standard-ispc-application-form": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-technology-segmentation-across-2g-3g-4g-and-5g-spectrum-bands-performance-report": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-technology-segmentation-across-2g-3g-4g-and-5g-spectrum-bands-performance-report-8acf5": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-the-5g-reality-check-closing-the-gap-between-coverage-and-usage": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-the-great-divide-urban-vs-rural-speeds": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-the-role-of-the-ncc-in-the-digital-transformation-of-nigeria-at-digital-pay-expo-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-the-technology-driving-your-connection": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-type-approval-business-rules-2024-business-rules-related-to-type-approval-issued-pursuant-to-the-type-appr": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-type-approval-guidelines-guidelines-for-type-approval-issued-pursuant-to-the-type-approval-regulations-200": {
+   "events": [
+    {
+     "year": 2007,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-type-approval-regulations-2022-draft-of-the-type-approval-regulations-for-nigeria-published-in-the-officia": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-type-approval-regulations-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-unified-access-service-licence-uas-this-document-is-a-unified-access-service-licence-granted-by-the-nigeri": {
+   "events": [
+    {
+     "year": 2003,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-universal-access-and-universal-service-regulations-2007-official-gazette-containing-the-universal-access-a": {
+   "events": [
+    {
+     "year": 2007,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-unpacking-network-capacity": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-urban-vs-rural-analysis": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-urban-vs-rural-analysis-1956b": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-ussd-determination-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-value-added-service-aggregator": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-value-added-services-year-end-annual-questionnaire-year-end-annual-questionnaire-for-value-added-service-p": {
+   "events": [
+    {
+     "year": 2003,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-welcome-address-by-evc-at-nban-launch": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-welcome-address-by-the-dr-aminu-maida-evc-ncc-at-the-stakeholders-consultative-forum-on-spectrum-roadmap-2": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-welcome-address-delivered-at-the-industry-focused-stakeholder-s-engagement-session-of-the-uspf": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-wholesale-wireless-access-licence": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-yearend-questionnaire-2020-fixed-wired-wireless-and-pnl-operators-information-request-notice-for-year-end-": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-yearend-questionnaire-2020-isps-form-for-collecting-information-from-internet-service-providers-for-year-e": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-yearend-questionnaire-2020-mobile-gsm-voip-operators-form-for-information-request-notice-to-mobile-telepho": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-yearend-questionnaire-2020-others-form-for-collecting-information-from-operators-and-service-providers-at-": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "ncc-yearend-questionnaire-2020-others-form-for-collecting-information-from-operators-and-service-providers-at--8cda1": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
    "provisions": {}
   },
   "ndic-quarterly-vol-35-no-12-2020-article-mediating-role-of-central-bank-of-nigeria-s-regulations-on-the-agent-banking-an": {
@@ -11146,6 +15218,12 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by pension reform act, 2014",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -11157,6 +15235,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by pension reform act, 2014",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -11168,6 +15252,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by pension reform act, 2014",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -12393,6 +16483,2355 @@
    "events": [
     {
      "year": 1971,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-1-october-18-sec-ng-approved-rules": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-2nd-pre-registration-examination-for-sponsored-individuals-published-july-17-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-activities-of-finafrica-investment-limited-chinmark-group-published-december-25-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-activities-of-poyoyo-investment-pilvest-nigeria-limited-published-december-24-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-activities-of-some-unregistered-investments-schemes-published-march-17-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-activities-of-unlawful-market-operators-published-march-26-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-amendment-to-the-investment-and-securities-exemption-of-state-government-etc-order-2019-published-septembe": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-approved-rules-on-credit-enhancement-facility-providers-g9yubf1": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-blacklisting-of-four-4-italian-e-commerce-companies-published-december-22-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-call-for-membership-into-cmmp-working-groups-published-september-11-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-cbex-crypto-bridge-exchange-super-technology-st-technologies-international-ltd-published-april-17-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-cease-and-desist-directives-on-misleading-and-manipulative-solicitations-promotional-and-pre-marketing-act": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-audited-accounts-of-collective-investment-schemes-published-october-22-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-on-designation-of-ten-individuals-and-three-entities-by-the-national-sanctions-committee-and-addi": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-on-first-registration-meeting-for-2025-published-april-3-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-on-mandatory-registration-of-collateral-management-companies-warehouse-operators-and-warehouses-p": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-on-periodic-updates-of-registered-farmers-cooperatives-and-warehouses-linked-to-commodity-exchang": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-on-processing-fee-for-fairness-review-of-mergers-takeovers-and-acquisitions-by-the-securities-and": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-on-q1-2025-pre-registration-training-and-examinations-published-march-4-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-on-review-and-processing-of-applications-for-commercial-papers-published-june-25-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-on-the-activities-of-binance-nigeria-limited-published-june-9-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-on-the-commencement-of-regulatory-fee-on-fixed-income-bonds-secondary-market-transactions-publish": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-on-the-expiration-of-the-companies-income-tax-exemption-of-bonds-and-short-term-government-securi": {
+   "events": [
+    {
+     "year": 2011,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-on-the-implementation-of-a-new-settlement-cycle-for-equities-transactions-in-the-nigerian-capital": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-on-the-renewal-of-registration-published-march-23-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-on-the-sec-regulatory-incubation-program-published-june-16-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-on-warehousing-and-collateral-management-published-march-29-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-all-brokers-dealers-published-december-3-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-all-capital-market-operators-published-october-22-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-all-prospective-capital-market-operators-on-pre-registration-training-and-examination-publishe": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-all-prospective-capital-market-operators-on-q2-2026-pre-registration-training-and-examination-": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-all-public-companies-and-capital-market-operators-on-the-transmutation-of-independent-non-exec": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-all-public-companies-publication-of-periodic-returns-on-company-websites-published-november-17": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-all-registered-fund-portfolio-managers-on-annual-regulatory-and-supervision-fees-published-dec": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-all-regulated-entities-and-the-market-published-march-31-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-all-regulated-entities-and-the-market-update-on-covid-19-published-may-11-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-capital-market-stakeholders-on-covid-19-published-march-24-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-fund-portfolio-managers-on-payment-of-supervisory-and-regulatory-fees-published-december-31-20": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-issuing-houses-on-no-objection-for-transactions-published-march-3-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-paying-companies-capital-market-stakeholders-and-the-general-public-on-the-treatment-of-unclai": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-regulated-entities-and-capital-market-stakeholders-published-december-18-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-clarification-on-prohibition-of-gifts-at-general-meetings-agms-egms-published-march-26-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-clarification-on-the-implementation-of-the-t-1-settlement-cycle-in-the-nigerian-capital-market-published-a": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-click-here-to-download-the-template-for-reporting-compliance-sec-form-01-pdf-318-7-kb": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-cmc-chairmans-opening-remark-pdf-644-3-kb-september-11-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-commencement-of-full-electronic-registration-e-registration-on-the-commission-s-eportal-published-july-29-": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-commodies-ecosystem-implementation-tc-pdf-536-2-kb-september-11-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-conduct-of-illegal-fund-management-by-famzhi-interbiz-limited-published-december-18-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-corporate-governance-crisis-in-the-tourist-company-of-nigeria-tcn-plc-published-july-28-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-corrigendum-prequalification-and-expression-of-interest-eoi-project-id-no-p-ng-hz0-007-published-january-1": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-dangote-petroleum-refinery-and-petrochemicals-initial-public-offering-published-september-14-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-designation-of-individuals-and-entities-by-the-nigeria-sanctions-committee-nsc-published-august-12-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-disclaimer-on-activity-of-alpha-trust-investment-club-atic-published-june-26-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-download-file-pdf-81-2-kb": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-download-full-document-pdf-208-2-kb": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-download-full-document-pdf-253-8-kb": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-download-full-document-revised-minimum-capital-for-regulated-entities-guidelines-pdf-236-9-kb": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-download-proposed-rules-here-pdf-544-8-kb": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-download-the-circular-pdf-641-6-kb": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-download-the-full-document-here-20-10-15-expression-of-interest-sec-nigeria-digital-transformation-residen": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-download-the-full-investment-and-securities-act-2007-pdf-1-1-mb": {
+   "events": [
+    {
+     "year": 2007,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-download-the-full-investment-and-securities-act-2025-pdf-1-4-mb": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-download-the-full-policy-briefing-pdf-906-5-kb": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-download-the-full-ri-guidelines-of-fintechs-here-pdf-415-6-kb": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-download-the-full-sec-guideline-document-on-sec-60-63-of-isa-2007-pdf-774-2-kb": {
+   "events": [
+    {
+     "year": 2007,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-download-the-full-sustainable-finance-principles-here-pdf-384-8-kb": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-download-the-policy-recommendations-pdf-695-7-kb": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-download-tor-sec-nigeria-digital-transformation": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-eccs-vote-of-thanks-pdf-281-8-kb-september-11-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-executed-rules-and-amendments-march-1": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-executed-rules-dec-4": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-executed-rules-may-4-1": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-explore-the-full-nccg-2018-guidelines-here-pdf-841-9-kb": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-federal-republic-of-nigeria-official-gazette-vol-11-no-6-3april-3": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-fg-s-official-gazzette-on-proscription-of-banditry-and-screening-of-clients-against-sanction-lists-publish": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-final-report-of-e-dividend-committee-to-the-cmc-may-2025-pdf-501-8-kb-september-11-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-financial-literacy-technical-committee-final-report-to-cmc-pdf-682-8-kb-september-11-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-financial-literacy-technical-committee-presents-a-timely-webinar-on-fintech-and-the-capital-market-publish": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-fmdq-group-plc-1st-2025-cmc-presentat-pdf-1-4-mb-september-11-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-for-a-comprehensive-understanding-of-these-guidelines-for-rating-agencies-we-invite-you-to-download-the-fu": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-guidance-note-to-capital-market-operators-and-public-companies-on-the-circular-regarding-board-appointment": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-guidance-on-the-implementation-of-sections-60-63-of-the-investments-and-securities-act-2007-extension-of-c": {
+   "events": [
+    {
+     "year": 2007,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-guidance-on-the-implementation-of-sections-60-63-of-the-investments-and-securities-act-2007-published-marc": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-illegal-operator-alert-cbex-crypto-bridge-exchange-super-technology-st-technologies-international-ltd-publ": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-illegal-operator-alert-marino-fx-ltd-published-november-25-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-illegal-operator-alert-my-shares-and-uyj-multitrade-limited-published-march-6-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-illegal-operator-alert-provest-published-march-6-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-illegal-operator-alert-punisher-coin-published-june-5-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-illegal-operator-alert-sapphire-scents-limited-published-june-19-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-illegal-operator-alert-silverkuun-investment-cooperative-society-silverkuun-limited-published-may-28-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-illegal-operator-alert-zugacoin-and-samzuga-gpt-published-june-17-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-illegal-operator-cmtrading-published-june-20-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-implementation-of-enterprise-risk-management-published-june-14-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-implementation-of-fatf-statements-on-high-risk-jurisdictions-subject-to-a-call-for-action-and-jurisdiction": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-implementation-of-the-ifrs-sustainability-disclosure-standards-in-nigeria-published-september-23-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-interoperability-framework-final-version-approved-on-june-1": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-interpretative-guidance-note-on-private-equity-fund-rules-published-october-2-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-investment-and-securities-act-nigeria-2025-1-pdf-2-4-mb-september-11-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-investor-alert-davido-meme-coin-disclaimer-published-june-14-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-investor-s-data-and-consent-form": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-invitation-for-expression-of-interest-eoi-from-qualified-event-management-organisation-firms-for-the-plann": {
+   "events": [
+    {
+     "year": 2027,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-jan-1-executed-rules": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-judgement-of-the-federal-high-court-in-respect-of-bara-finance-investment-ltd-and-its-management-promoters": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-june-17-sec-executed-rules-regulations": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-launch-of-the-sec-s-redesigned-website-published-august-29-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-lcfe-cmc-2025-may-pdf-1-1-mb-september-11-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-list-of-approvred-commercial-papers-as-at-23-october-2025-published-october-30-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-major-amendments-to-the-sec-nigeria-rules-6-april-1": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-mandatory-audit-firm-rotation-in-public-companies-joint-audit-published-march-1-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-minutes-of-second-cmc-meeting-of-2024-pdf-367-5-kb-september-11-2025": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-motion-for-injunction-and-stay-engr-patrick-ajudua-vs-sec-without-exhibits-1": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-nasd-cmc-meeting-report-may-2025-pdf-417-7-kb-september-11-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-ncx-cmc-25-pdf-865-1-kb-september-11-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-new-numbering-format-for-fixed-lines-new-contact-lines-for-the-commission-published-may-5-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-new-rules-and-amendments-executed-3-august-1": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-new-rules-and-sundry-amendments-april-5": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-new-rules-and-sundry-amendments-as-at-1-september": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-new-rules-and-sundry-amendments-august-1-19": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-new-rules-relating-collective-investment-schemes-in-december-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-ng-clearing-limited-cmc-may-2025-pdf-568-0-kb-september-11-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-ngx-group-cmc-q1-2025-1-pdf-1-1-mb-september-11-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-nigeria-commemorates-world-investor-week-published-october-14-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-nigerian-investment-promotion-nipc-pdf-575-8-kb-september-11-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notice-of-acceptance-of-applications-for-the-regulatory-incubation-ri-program-published-april-28-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notice-of-cancellation-of-registration-of-mainland-trust-limited-published-march-14-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notice-of-cmc-postponement-published-november-1-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notice-of-extension-technology-adoption-survey-for-capital-market-operators-cmos-published-may-29-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notice-to-all-capital-market-operators-cmos-for-renewal-of-2023-registration-published-december-12-2022": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notice-to-all-capital-market-operators-cmos-on-2022-renewal-of-registration-published-december-16-2021": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notice-to-all-capital-market-operators-cmos-on-2024-renewal-of-registration-published-december-22-2023": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notice-to-all-capital-market-operators-cmos-on-2026-renewal-of-registration-published-december-12-2025": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notice-to-the-public-on-crowdyvest-halal-fund-published-may-31-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notification-for-2020-first-cmc-webinar-meeting-published-august-10-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notification-for-2021-first-cmc-webinar-meeting-published-february-17-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notification-for-2021-third-cmc-webinar-meeting-published-october-20-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notification-for-2023-first-cmc-webinar-meeting-published-march-22-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notification-for-the-2023-capital-market-committee-2nd-webinar-meeting-published-june-7-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notification-for-the-2024-capital-market-committee-1st-webinar-meeting-published-march-25-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notification-for-the-second-cmc-meeting-in-2024-published-july-19-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notification-for-the-second-cmc-meeting-in-2024-venue-change-published-august-6-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notification-for-the-third-cmc-meeting-in-2023-published-october-19-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notification-for-third-cmc-meeting-in-2022-and-the-launch-of-the-nigerian-capital-market-masterplan-2021-2": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notification-of-first-capital-market-committee-cmc-meeting-of-2025-published-april-17-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notification-second-cmc-2025-published-october-18-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-oando-plc-enters-into-a-settlement-with-the-securities-and-exchange-commission-published-july-19-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-official-disclaimer-on-alleged-resignation-of-ms-mary-uduk-as-sec-dg-published-june-14-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-official-disclaimer-on-fake-sec-websites-published-may-12-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-official-disclaimer-on-sec-registration-of-mba-capital-and-trading-limited-published-june-22-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-postponement-of-first-capital-market-committee-cmc-meeting-of-2025-published-may-3-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-postponement-of-q2-2026-pre-registration-training-and-examination-for-capital-market-operators-published-j": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-pre-notice-on-cancellation-withdrawal-of-certificates-of-registration-of-inactive-capital-market-operators": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-press-statement-published-february-24-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-proliferation-of-unregistered-online-investment-and-trading-platforms-facilitating-access-to-trading-in-se": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-public-notice-afriquantumx-published-october-7-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-public-notice-property-world-africa-network-pwan-pwanmax-published-may-6-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-public-notice-tofro-com-published-april-30-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-public-notice-unregistered-online-investment-schemes-published-may-14-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-public-statement-on-recent-reports-on-seplat-energy-plc-published-march-29-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-december-3-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-february-24-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-january-30-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-january-30-2026-270b1": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-january-6-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-march-2-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-march-5-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-november-13-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-november-13-2026-e7c4d": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-november-17-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-november-2-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-november-20-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-october-27-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-october-27-2026-5b860": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-october-27-2026-7e8f5": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-published-september-20-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-q4-2025-pre-registration-training-and-examination-published-october-28-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-r-hub-published-december-5-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-re-activities-of-an-illegal-operator-ibsmartify-nigeria-published-june-26-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-re-notice-to-all-capital-market-operators-cmos-on-2022-renewal-of-registration-published-january-21-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-re-warning-against-investing-with-unregistered-investments-crowdfunding-platforms-published-august-4-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-relocation-of-monitoring-and-enforcement-departments-published-january-22-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-request-for-expression-of-interest-consulting-services-firms-published-august-16-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-request-for-expressions-of-interest-consulting-services-firms-published-december-2-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-request-for-expressions-of-interest-consulting-services-firms-published-december-22-2022": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-request-for-submission-of-q2-2026-balance-of-payments-capital-flows-returns-and-ownership-structure-inform": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-requirement-for-additional-information-on-all-prospectuses-issued-to-the-public-published-june-18-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-revamped-e-dividend-mandate-management-system-portal-published-july-2-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-revised-schedule-for-the-2023-capital-market-committee-2nd-webinar-meeting-published-august-10-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-risk-based-supervision-framework-implementation-and-capacity-development-project": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-rules-for-demutualization-of-securities-exchanges-in-nigeria-april-27-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-rules-for-exposure-july-6-1": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-rules-for-upload-october-19-final": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-rules-july-17-final-for-execution-11-1-17": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-rules-on-infrastructure-funds-foreign-collective-investment-schemes-and-sundry-amendments-may-12-2014": {
+   "events": [
+    {
+     "year": 2014,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-rules-on-issuance-offering-and-custody-of-digital-assets": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-rules-on-securitization-april-13-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-rules-on-shariah-advisory-services-for-non-interest-capital-market-products-and-services-pdf-241-6-kb": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-rules-on-trading-in-unlisted-securities-april-13-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-rules-relating-to-the-complaints-management-framework-of-the-nigerian-capital-market-february-12-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-sec-2nd-bi-annual-regulator-fintech-clinic-published-september-29-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-sec-amlcftcpf-regulations-1-may": {
+   "events": [
+    {
+     "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-sec-approved-rules-nov-17-batch-b": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-sec-clears-further-2-additional-vasp-s-for-admission-into-the-accelerated-regulatory-incubation-programme-": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-sec-clears-seven-new-fintech-firms-for-admission-into-the-accelerated-regulatory-incubation-programme-arip": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-sec-consolidated-june-13-signedwebsite-1": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-sec-new-rules-and-ammendments-3-december-19": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-sec-ng-approved-major-ammendments-to-rules-dec-1-v": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-sec-nigeria-constitutes-regulatory-incubation-advisory-committee-to-strengthen-governance-of-digital-asset": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-sec-nigeria-takes-over-leadership-of-the-west-africa-securities-regulators-association-wasra-published-jun": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-sec-statement-on-digital-assets-and-their-classification-and-treatment-of-september-11-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-settlement-cycle-review-committee-report-pdf-1-4-mb-september-11-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-social-bond-rule-new-october-9-1": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-specific-procurement-notice-market-surveillance-system-published-september-18-2023": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-statement-on-digital-assets-and-their-classification-and-treatment-published-september-14-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-sundry-amendments-to-sec-rules-and-regulations-april-13-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-suspected-activities-tunbosayo-okekunle-strategic-alpha-fund-tosaf-published-january-15-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-suspected-fraudulent-activities-of-wayvepay-published-october-10-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-technology-adoption-survey-for-capital-market-operators-published-may-5-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-template-on-sec-corporate-governance-guideline-revised-form-1-1": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-the-investments-and-securities-tribunal-ist-restrains-unregistered-fintech-company-from-stock-trading-publ": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-the-nigerian-capital-market-community-launches-initiative-to-support-the-fight-against-covid-19-published-": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-the-sec-regulatory-incubation-program-call-for-applications-into-cohort-002-24-published-february-16-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-the-supreme-court-affirms-the-jurisdiction-of-the-investments-and-securities-tribunal-over-capital-market-": {
+   "events": [
+    {
+     "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-time-change-notification-for-the-second-cmc-meeting-in-2024-published-august-9-2024": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-to-delve-deeper-into-these-guidelines-for-shareholders-associations-and-ensure-your-full-compliance-we-inv": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-to-delve-into-the-comprehensive-guidelines-for-trustees-and-their-vital-role-we-invite-you-to-download-the": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-transition-to-t-1-settlement-cycle-in-the-nigerian-capital-market-published-may-15-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-update-on-enforcement-portal-of-the-sec-website-published-june-7-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-update-on-on-q4-2025-pre-registration-training-and-examination-published-october-30-2025": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-update-on-renewal-of-registration-by-capital-market-operators-published-august-13-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-update-on-renewal-of-registration-for-capital-market-operators-published-may-10-2021": {
+   "events": [
+    {
+     "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-us-sanctions-on-1-nigerian-citizen-and-3-nigerian-companies-published-august-14-2026": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-warning-against-investing-with-binance-published-july-28-2023": {
+   "events": [
+    {
+     "year": 2023,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -14310,11 +20749,26 @@
   "National Commission for Mass Literacy Adult and Non Formal Education Act National Automotive Council Amendment Act 2007",
   "National Film and Video Censors Board Amendment Act 2017",
   "National mathematical centre act 2004 - proposed amendment",
+  "Amended Conditions for Offering CUG Services CUG Services (NCC)",
+  "DETERMINATION OF MOBILE VOICE INTERNATIONAL RATE AMENDED (NCC)",
+  "DETERMINATION OF USSD PRICING (AMENDED) Issued by The Nigerian Communications Commission on July 24, 2020 regarding the pricing of USSD services. USSD Pricing Amended Nigerian Communications Commissio (NCC)",
+  "REPORT OF THE PUBLIC INQUIRY ON THE DRAFT COMMUNICATIONS NETWORK INTERCONNECTION REGULATIONS (AS AMENDED) The Nigerian Communications Commission (the Commission) amended the Communications Network Int (NCC)",
+  "Report of the Public Inquiry on the Draft Guidelines on Dispute Resolution (As Amended) Public Inquiry (NCC)",
+  "REPORT OF THE PUBLIC INQUIRY ON THE DRAFT GUIDELINES ON PROCEDURE FOR GRANTING APPROVAL TO DISCONNECT COMMUNICATIONS OPERATORS (AS AMENDED) The Nigerian Communications Commission (the Commission) purs (NCC)",
   "Nigeria's constitution of 1999 with amendments through 2011:",
   "Personal Income Tax Amendment Act 2011",
   "Prevention of Crime Amendment Act 2016",
   "Proposed Economic And Financial Crimes Amendment Act 2017",
   "Quality Surveyors Registration Amendment Act 2016",
+  "Amendment to the Investment and Securities (Exemption of State Government etc.) Order, 2019 Published: September 27, 2022",
+  "Executed Rules and Amendments March 1 (SEC)",
+  "Major Amendments to the SEC NIGERIA rules 6 April 1",
+  "New Rules and Amendments Executed 3 August 1 (SEC)",
+  "New Rules and sundry amendments April 5 (SEC)",
+  "New Rules and Sundry Amendments as at 1 September (SEC)",
+  "New Rules and Sundry Amendments August 1 19 (SEC)",
+  "Rules on Infrastructure Funds, Foreign Collective Investment Schemes and Sundry Amendments - May 12, 2014 (SEC)",
+  "Sundry Amendments to SEC Rules and Regulations - April 13, 2015",
   "Small and Medium Scale Enterprises Development Agency (Amendment) Act, 2016",
   "Tax Planning Possibilities In The New Personal Income Tax (Amendment) ACT, 2011",
   "TERRORISM (PREVENTION) ACT 2011 (AS AMENDED)",

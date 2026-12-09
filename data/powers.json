@@ -220,6 +220,38 @@
   "status": "candidate"
  },
  {
+  "id": "d25e6f345f837798",
+  "law_id": "ncc-draft-enforcement-processes-regulations-2025",
+  "law_title": "Draft Enforcement Processes Regulations 2025 (NCC)",
+  "section": "5",
+  "actor": "Commission",
+  "institution": "Draft Enforcement Processes Regulations  (NCC) (Commission)",
+  "category": "property",
+  "action": "seal off or seize and detain in its custody for such period and on such terms as it may consider expedient or necessary to carry out and conclude the relevant monitoring and enfor",
+  "wording": "(a) demand the testing or operation or use howsoever of any radio communication station or apparatus or other communication equipment or facilities by the person in whose custody the equipment or facility is ; and (b) subject to sub-regulations (2) and (3) of this regulation, the Commission may seal off or seize and detain in its custody for such period and on such terms as it may consider expedient or necessary to carry out and conclude the relevant monitoring and enforcement procedure of any— (i) radio communication station or apparatus or other communications equipment or facilities, (ii) building or premises, or (iii) book, record, document or other information storage system.",
+  "trigger": "subjective",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": true,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false,
+   "compensation": false
+  },
+  "safeguard_score": 12,
+  "breadth": 90,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "a42973f92d35d97b",
   "law_id": "child-s-rights-act-2003-2003",
   "law_title": "Child's Rights Act 2003",
@@ -275,6 +307,38 @@
   "breadth": 90,
   "act_level": {
    "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "1a2e0a219b9d3853",
+  "law_id": "ncc-nigerian-communications-enforcement-process-etc-regulations-2019-official-gazette-containing-the-nigerian-",
+  "law_title": "Nigerian Communications (Enforcement Process, etc) Regulations, 2019 Official Gazette containing the Nigerian Communications (Enforcement Process, etc) Regulations, 2019 Legal Regulations Enforcement  (NCC)",
+  "section": "2",
+  "actor": "Commission",
+  "institution": "Nigerian Communications (Enforcement Process, etc) Regulations,  Official Gazette containing the Nigerian Communications (Enforcement Process, etc) Regulations,  Legal Regulations Enforcement  (NCC) (Commission)",
+  "category": "property",
+  "action": "seal off or seize and detain in its custody for such period and on such terms as it may consider expedient or necessary to carry out and conclude the relevant monitoring and enfor",
+  "wording": "(b) subject to sub-regulations (2) and (3) of this regulation, the Commission may seal off or seize and detain in its custody for such period and on such terms as it may consider expedient or necessary to carry out and conclude the relevant monitoring and enforcement procedure of any— (i) radio communication station or apparatus or other communications equipment or facilities, B 87 (ii) building or premises, or (iii) book, record, document or other information storage system.",
+  "trigger": "subjective",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": true,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false,
+   "compensation": false
+  },
+  "safeguard_score": 38,
+  "breadth": 90,
+  "act_level": {
+   "delegation": false,
    "immunity": false,
    "ouster": false
   },
@@ -1537,68 +1601,6 @@
   "status": "candidate"
  },
  {
-  "id": "e53905abfcba133f",
-  "law_id": "pension-reform-act-2004",
-  "law_title": "Pension Reform Act",
-  "section": "92",
-  "actor": "Commission",
-  "institution": "Pension Reform (Commission)",
-  "category": "search_entry",
-  "action": "at any time, authorise one or more of the officers of the Commission or agent to inspect, examine or investigate any aspect of the activities of any Pension Fund Administrator, P",
-  "wording": "(2) Notwithstandingthe provisions of subsection (1) of this section, the Commission may, at any time, authorise one or more of the officers of the Commission or agent to inspect, examine or investigate any aspect of the activities of any Pension Fund Administrator, Pension Fund Custodian, Federal Government Pension Transitional Arrangements Directorate, Federal Capital Territory Pension Transitional Arrangements Directorate, any pension department, board of trustee, employer or body relating to pension funds or assets.",
-  "trigger": "stated conditions or none",
-  "without_warrant": false,
-  "safeguards": {
-   "warrant_or_court": false,
-   "reasons": false,
-   "notice": false,
-   "hearing": false,
-   "time_limit": false,
-   "appeal": false,
-   "oversight": false
-  },
-  "safeguard_score": 0,
-  "breadth": 75,
-  "act_level": {
-   "delegation": false,
-   "immunity": true,
-   "ouster": false
-  },
-  "method": "rule-based",
-  "status": "candidate"
- },
- {
-  "id": "84fe80e81c8d5c60",
-  "law_id": "pension-reform-act-2004-2f55b",
-  "law_title": "PENSION REFORM ACT, 2004",
-  "section": "79",
-  "actor": "Commission",
-  "institution": "PENSION REFORM ACT (Commission)",
-  "category": "search_entry",
-  "action": "at any time, authorise one or more of the officers of the Commission or agent to inspect, examine or investigate any aspect of the activities of any pension fund administrator, c",
-  "wording": "(2) Without prejudice to the provisions of subsection (1) of this section, the Commission may, at any time, authorise one or more of the officers of the Commission or agent to inspect, examine or investigate any aspect of the activities of any pension fund administrator, custodian, Pension Department, board of trustee, employer or body relating to pension funds or assets.",
-  "trigger": "stated conditions or none",
-  "without_warrant": false,
-  "safeguards": {
-   "warrant_or_court": false,
-   "reasons": false,
-   "notice": false,
-   "hearing": false,
-   "time_limit": false,
-   "appeal": false,
-   "oversight": false
-  },
-  "safeguard_score": 0,
-  "breadth": 75,
-  "act_level": {
-   "delegation": false,
-   "immunity": false,
-   "ouster": false
-  },
-  "method": "rule-based",
-  "status": "candidate"
- },
- {
   "id": "458db1ee377ed00c",
   "law_id": "pension-reform-act-2014",
   "law_title": "PENSION REFORM ACT, 2014",
@@ -2406,6 +2408,37 @@
   "status": "candidate"
  },
  {
+  "id": "94fac970c55c1530",
+  "law_id": "ncc-legislation-nigerian-communications-act-2003",
+  "law_title": "Legislation Nigerian Communications Act 2003 (NCC)",
+  "section": "145",
+  "actor": "Commission",
+  "institution": "Legislation Nigerian Communications   (NCC) (Commission)",
+  "category": "licensing",
+  "action": "— (a) suspend the licence of any licensee, take temporary control of any service or network facilities owned or provided by a licensee in any manner as the Commission deems fit ;",
+  "wording": "Emergency 148.—(1) On the occurrence of any public emergency or in the interest of provisions. public safety, the Commission may— (a) suspend the licence of any licensee, take temporary control of any service or network facilities owned or provided by a licensee in any manner as the Commission deems fit ;",
+  "trigger": "subjective",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 70,
+  "act_level": {
+   "delegation": false,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "b19845c480bc55ef",
   "law_id": "nigeria-christian-pilgrim-commission-act",
   "law_title": "Nigeria Christian Pilgrim Commission Act",
@@ -2685,6 +2718,68 @@
   "status": "candidate"
  },
  {
+  "id": "5807b6a6c30fb903",
+  "law_id": "sec-download-the-full-investment-and-securities-act-2025-pdf-1-4-mb",
+  "law_title": "Download the Full Investment and Securities Act, 2025 pdf • 1.4 MB",
+  "section": "164",
+  "actor": "Commission",
+  "institution": "Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)",
+  "category": "licensing",
+  "action": "suspend or revoke the registration of the participant, or take any other action as it may deem fit.",
+  "wording": "(3) In addition to the penalty prescribed under subsection (2) — (a) the person referred to in subsections (1) and (2), shall be liable to restitute to the client the loss suffered with interest at the prevailing commercial bank rate; and (b) the Commission may suspend or revoke the registration of the participant, or take any other action as it may deem fit.",
+  "trigger": "subjective",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 70,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "676b2dec4345c616",
+  "law_id": "sec-investment-and-securities-act-nigeria-2025-1-pdf-2-4-mb-september-11-2025",
+  "law_title": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA-2025 (1) pdf • 2.4 MB September 11, 2025",
+  "section": "164",
+  "actor": "Commission",
+  "institution": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)",
+  "category": "licensing",
+  "action": "suspend or revoke the registration of the participant, or take any other action as it may deem fit.",
+  "wording": "(3) In addition to the penalty prescribed under subsection (2) — (a) the person referred to in subsections (1) and (2), shall be liable to restitute to the client the loss suffered with interest at the prevailing commercial bank rate; and (b) the Commission may suspend or revoke the registration of the participant, or take any other action as it may deem fit.",
+  "trigger": "subjective",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 70,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "5f4bd68fa360e73b",
   "law_id": "companies-income-tax-act-cap-c21",
   "law_title": "Companies Income Tax Act",
@@ -2725,6 +2820,68 @@
   "category": "licensing",
   "action": "suspend or remove the executive officer from office.",
   "wording": "Investments and Securities Act, 2025 2025 No. 2 A 59 (3) Where the Commission, after giving an executive officer of a securities exchange, an opportunity of being heard, is satisfied that such officer has contravened, failed or refused to comply with the provisions of this Act or any regulations made under it or the rules of the securities exchange, the Commission may suspend or remove the executive officer from office.",
+  "trigger": "subjective",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": true,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 43,
+  "breadth": 70,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "8016afd8acf7f078",
+  "law_id": "sec-download-the-full-investment-and-securities-act-2025-pdf-1-4-mb",
+  "law_title": "Download the Full Investment and Securities Act, 2025 pdf • 1.4 MB",
+  "section": "31",
+  "actor": "Commission",
+  "institution": "Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)",
+  "category": "licensing",
+  "action": "suspend or remove the executive officer from office.",
+  "wording": "Investments and Securities Act, 2025 2025 No. 2 A 59 (3) Where the Commission, after giving an executive officer of a securities exchange, an opportunity of being heard, is satisfied that such officer has contravened, failed or refused to comply with the provisions of this Act or any regulations made under it or the rules of the securities exchange, the Commission may suspend or remove the executive officer from office.",
+  "trigger": "subjective",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": true,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 43,
+  "breadth": 70,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "d643c17d0a80cc3c",
+  "law_id": "sec-investment-and-securities-act-nigeria-2025-1-pdf-2-4-mb-september-11-2025",
+  "law_title": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA-2025 (1) pdf • 2.4 MB September 11, 2025",
+  "section": "31",
+  "actor": "Commission",
+  "institution": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)",
+  "category": "licensing",
+  "action": "suspend or remove the executive officer from office.",
+  "wording": "Investment and Securities Act, 2025 2025 No. 2 A 59 (3) Where the Commission, after giving an executive officer of a securities exchange, an opportunity of being heard, is satisfied that such officer has contravened, failed or refused to comply with the provisions of this Act or any regulations made under it or the rules of the securities exchange, the Commission may suspend or remove the executive officer from office.",
   "trigger": "subjective",
   "without_warrant": false,
   "safeguards": {
@@ -3421,6 +3578,161 @@
   "status": "candidate"
  },
  {
+  "id": "8d7c132ae6a5e103",
+  "law_id": "ncc-draft-licensing-regulations-2025",
+  "law_title": "Draft Licensing Regulations 2025 (NCC)",
+  "section": "43",
+  "actor": "Commission",
+  "institution": "Draft Licensing Regulations  (NCC) (Commission)",
+  "category": "licensing",
+  "action": "— (a) refuse to renew the licence at the expiration of term of the Frequency licence ; or (b) impose time-bound obligations or sanctions on the licensee.",
+  "wording": "(3) Where there is under-utilisation or non-utilisation of an assigned spectrum, the Commission may— (a) refuse to renew the licence at the expiration of term of the Frequency licence ; or (b) impose time-bound obligations or sanctions on the licensee.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "d9652b193f0f565f",
+  "law_id": "ncc-legislation-nigerian-communications-act-2003",
+  "law_title": "Legislation Nigerian Communications Act 2003 (NCC)",
+  "section": "23",
+  "actor": "Council",
+  "institution": "Legislation Nigerian Communications   (NCC) (Council)",
+  "category": "licensing",
+  "action": "at any time, at their discretion or at the instance of the NFM Council, withdraw members who are representing their organisations and simultaneously replace them with some other p",
+  "wording": "(2) The organisations that are represented on the Council may at any time, at their discretion or at the instance of the NFM Council, withdraw members who are representing their organisations and simultaneously replace them with some other persons.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "ed4000f74200adf4",
+  "law_id": "ncc-legislation-nigerian-communications-act-2003",
+  "law_title": "Legislation Nigerian Communications Act 2003 (NCC)",
+  "section": "115",
+  "actor": "USP Board",
+  "institution": "USP Board",
+  "category": "licensing",
+  "action": "at any time, at their discretion or at the instance of the USP Board, withdraw members who are representing their organisations and simultaneously replace them with some other per",
+  "wording": "(3) The appointment of the USP Board members in subsection (1)(g) of this section shall be subject to confirmation by the Senate (4) Subject to subsections (5) and (6) of this section, the organisations that are represented on the USP Board may at any time, at their discretion or at the instance of the USP Board, withdraw members who are representing their organisations and simultaneously replace them with some other persons.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "bd3964d094f4a651",
+  "law_id": "ncc-mobile-number-portability-regulations-2014-legal-regulations-related-to-mobile-number-portability-in-niger",
+  "law_title": "Mobile Number Portability Regulations, 2014 Legal regulations related to mobile number portability in Nigeria as published in the Official Gazette in July 2014. Legal Regulations Mobile Number Portabi (NCC)",
+  "section": "22",
+  "actor": "Commission",
+  "institution": "Mobile Number Portability Regulations,  Legal regulations related to mobile number portability in Nigeria as published in the Official Gazette in July . Legal Regulations Mobile Number Portabi (NCC) (Commission)",
+  "category": "licensing",
+  "action": "revoke the MNP Licence where the NPC Administrator fails to— Administrator.",
+  "wording": "MNP Licence, the Commission may revoke the MNP Licence where the NPC Administrator fails to— Administrator.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "6b9fe1daa79bd50a",
+  "law_id": "ncc-spectrum-license-license-granted-by-the-nigerian-communications-commission-for-the-establishment-and-opera",
+  "law_title": "Spectrum License License granted by the Nigerian Communications Commission for the establishment and operation of radio transmitting and receiving stations Spectrum License Nigerian Communications Com (NCC)",
+  "section": "6",
+  "actor": "Commission",
+  "institution": "Spectrum License License granted by the Nigerian Communications Commission for the establishment and operation of radio transmitting and receiving stations Spectrum License Nigerian Communications Com (NCC)",
+  "category": "licensing",
+  "action": "refuse to renew this Licence.",
+  "wording": "Not later than 6 (six) months prior to the expiration of this Licence, the Licensee shall pay such licence renewal fees as shall be determined by the Commission, without set-off or counter-claim, failing which the Commission may refuse to renew this Licence.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "39ec6ca0d66bf907",
   "law_id": "neiti-act-2007",
   "law_title": "NEITI ACT 2007",
@@ -3607,99 +3919,6 @@
   "status": "candidate"
  },
  {
-  "id": "f94bfc4e6deef729",
-  "law_id": "pension-reform-act-2004",
-  "law_title": "Pension Reform Act",
-  "section": "79",
-  "actor": "Commission",
-  "institution": "Pension Reform (Commission)",
-  "category": "licensing",
-  "action": "suspend or direct the resignation and/or sack of any Chief Executive Officer Director or Management staff of any Pension Fund Administrator or Pension Fund Custodianfound to have",
-  "wording": "(3) Notwithstandingsubsections (1) and (2) of this section, the Commission may suspend or direct the resignation and/or sack of any Chief Executive Officer Director or Management staff of any Pension Fund Administrator or Pension Fund Custodianfound to have grossly disregarded the provisions of this Act.",
-  "trigger": "stated conditions or none",
-  "without_warrant": false,
-  "safeguards": {
-   "warrant_or_court": false,
-   "reasons": false,
-   "notice": false,
-   "hearing": false,
-   "time_limit": false,
-   "appeal": false,
-   "oversight": false
-  },
-  "safeguard_score": 0,
-  "breadth": 60,
-  "act_level": {
-   "delegation": false,
-   "immunity": true,
-   "ouster": false
-  },
-  "method": "rule-based",
-  "status": "candidate"
- },
- {
-  "id": "f12ed94a9980becd",
-  "law_id": "pension-reform-act-2004-2004-act-no-2",
-  "law_title": "Pension Reform Act 2004 (2004 Act No. 2)",
-  "section": "64",
-  "actor": "Commission",
-  "institution": "Pension Reform   (  No. 2) (Commission)",
-  "category": "licensing",
-  "action": "revoke the license of the pension fund administrator or the custodian, in the case of persistent contravention of any of the sections referred to in subsection (1) of this section",
-  "wording": "(2) In addition to the penalty specified in subsection (1) of this section, the Commission may revoke the license of the pension fund administrator or the custodian, in the case of persistent contravention of any of the sections referred to in subsection (1) of this section.",
-  "trigger": "stated conditions or none",
-  "without_warrant": false,
-  "safeguards": {
-   "warrant_or_court": false,
-   "reasons": false,
-   "notice": false,
-   "hearing": false,
-   "time_limit": false,
-   "appeal": false,
-   "oversight": false
-  },
-  "safeguard_score": 0,
-  "breadth": 60,
-  "act_level": {
-   "delegation": false,
-   "immunity": false,
-   "ouster": false
-  },
-  "method": "rule-based",
-  "status": "candidate"
- },
- {
-  "id": "d5f83f9ec7dc5903",
-  "law_id": "pension-reform-act-2004-2f55b",
-  "law_title": "PENSION REFORM ACT, 2004",
-  "section": "64",
-  "actor": "Commission",
-  "institution": "PENSION REFORM ACT (Commission)",
-  "category": "licensing",
-  "action": "revoke the licence of the Pension Fund Administrator or the Custodian in the case of persistent contravention of any of the sections referred to in subsection (1) of this section.",
-  "wording": "(2) In addition to the penalty specified in subsection (1) of this section, the Commission may revoke the licence of the Pension Fund Administrator or the Custodian in the case of persistent contravention of any of the sections referred to in subsection (1) of this section.",
-  "trigger": "stated conditions or none",
-  "without_warrant": false,
-  "safeguards": {
-   "warrant_or_court": false,
-   "reasons": false,
-   "notice": false,
-   "hearing": false,
-   "time_limit": false,
-   "appeal": false,
-   "oversight": false
-  },
-  "safeguard_score": 0,
-  "breadth": 60,
-  "act_level": {
-   "delegation": false,
-   "immunity": false,
-   "ouster": false
-  },
-  "method": "rule-based",
-  "status": "candidate"
- },
- {
   "id": "0d5402c918ce3974",
   "law_id": "petroleum-industry-act-2021",
   "law_title": "Petroleum Industry Act 2021",
@@ -3740,6 +3959,316 @@
   "category": "licensing",
   "action": "revoke the direction and may make the uddit ‘ssses sments oF repa of ym tax as en may t be necessary to give effect (4) Where the acquiring company makesa subseque acquired withi",
   "wording": "(3) i the even of failure bythe comp any or companies selling to folie conditions, the Service may revoke the direction and may make the uddit ‘ssses sments oF repa of ym tax as en may t be necessary to give effect (4) Where the acquiring company makesa subseque acquired within the steceeding three years afier the date of acqu concession enjoyed under ths subs ectoa shall be rescinded and the comp be treated as if it did not qualify for the concession reorganisation (5) Wheres rade or business of petroleum incorporated under any law in any force in Nigeria is sold or tran company and any asset employed in that trade or business isso sold or trans and the Service is satisied thatthe companie s are not connected and thet none Control aver the other or both has, are not controlled by another (@) transa shall be ct dealt io with n under section 266 (1) (c); and (b) accounting period ofthe ne",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "81f999b2e84ccf3e",
+  "law_id": "sec-download-the-full-investment-and-securities-act-2025-pdf-1-4-mb",
+  "law_title": "Download the Full Investment and Securities Act, 2025 pdf • 1.4 MB",
+  "section": "77",
+  "actor": "Commission",
+  "institution": "Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)",
+  "category": "licensing",
+  "action": "revoke the registration of the regulated entity, and take reasonable steps to protect the assets of investors.",
+  "wording": "Notwithstanding anything contained in any law or memorandum and regulated articles of association of a regulated entity, where the Commission or an appointed entity with person has assumed control of a regulated entity whose paid-up capital is lost, lost paid up capital the Commission may revoke the registration of the regulated entity, and take reasonable steps to protect the assets of investors.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "e6c59e201b716a73",
+  "law_id": "sec-download-the-full-investment-and-securities-act-2025-pdf-1-4-mb",
+  "law_title": "Download the Full Investment and Securities Act, 2025 pdf • 1.4 MB",
+  "section": "138",
+  "actor": "Commission",
+  "institution": "Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)",
+  "category": "licensing",
+  "action": "suspend or withdraw the registration of such person if the person is a capital market operator, or member of a securities exchange or financial market infrastructure.",
+  "wording": "(4) In addition to subsection (3), the Commission may suspend or withdraw the registration of such person if the person is a capital market operator, or member of a securities exchange or financial market infrastructure.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "e5e177d16f5a7582",
+  "law_id": "sec-download-the-full-investment-and-securities-act-2025-pdf-1-4-mb",
+  "law_title": "Download the Full Investment and Securities Act, 2025 pdf • 1.4 MB",
+  "section": "303",
+  "actor": "Commission",
+  "institution": "Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)",
+  "category": "sanctions",
+  "action": "— (i) impose a penalty of not less than N5,000,000 on each defaulting party and N25,000 for every day the violation continues, (ii) require the person in breach to take such steps",
+  "wording": "(b) where the person in breach of the provisions of this Part is an appropriate officer of the issuer, the Commission shall require the person to take such steps as it may direct to remedy or mitigate the effect of the breach, and this provision shall apply notwithstanding that the appropriate officer has ceased to hold office; or (c) where the person in breach is the Registrar, trustee, issuing house, custodian or other professional party to the issue under this Part, the Commission may — (i) impose a penalty of not less than N5,000,000 on each defaulting party and N25,000 for every day the violation continues, (ii) require the person in breach to take such steps as it may direct to remedy the breach or mitigate the effect of such breach, (iii) prohibit the defaulting party from participating in other capital market transactions until the breach is remedied and the penalty paid, and (iv",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "8105a1e5e2fc46ea",
+  "law_id": "sec-download-the-full-investment-and-securities-act-2025-pdf-1-4-mb",
+  "law_title": "Download the Full Investment and Securities Act, 2025 pdf • 1.4 MB",
+  "section": "346",
+  "actor": "Commission",
+  "institution": "Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)",
+  "category": "sanctions",
+  "action": "impose a penalty on a person or an entity, it may impose a penalty and in addition, may publish a statement to the effect that the person or entity has engaged in market abuse or",
+  "wording": "(4) Where the Commission is empowered to impose a penalty on a person or an entity, it may impose a penalty and in addition, may publish a statement to the effect that the person or entity has engaged in market abuse or violation under this Act.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "52e596df0b265c22",
+  "law_id": "sec-download-the-full-investment-and-securities-act-2025-pdf-1-4-mb",
+  "law_title": "Download the Full Investment and Securities Act, 2025 pdf • 1.4 MB",
+  "section": "355",
+  "actor": "Commission",
+  "institution": "Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)",
+  "category": "licensing",
+  "action": "amend or revoke rules or regulations for purpose of giving effect to the provisions of this Act and the rules and regulations made under it.",
+  "wording": "(4) Notwithstanding the provisions of subsection (1) the Commission may amend or revoke rules or regulations for purpose of giving effect to the provisions of this Act and the rules and regulations made under it.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "dc12fec90fb5ff23",
+  "law_id": "sec-investment-and-securities-act-nigeria-2025-1-pdf-2-4-mb-september-11-2025",
+  "law_title": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA-2025 (1) pdf • 2.4 MB September 11, 2025",
+  "section": "77",
+  "actor": "Commission",
+  "institution": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)",
+  "category": "licensing",
+  "action": "revoke the registration of the regulated entity, and take reasonable steps to protect the assets of investors.",
+  "wording": "Notwithstanding anything contained in any law or memorandum and regulated articles of association of a regulated entity, where the Commission or an appointed entity with person has assumed control of a regulated entity whose paid-up capital is lost, lost paid up capital the Commission may revoke the registration of the regulated entity, and take reasonable steps to protect the assets of investors.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "87006109db127f82",
+  "law_id": "sec-investment-and-securities-act-nigeria-2025-1-pdf-2-4-mb-september-11-2025",
+  "law_title": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA-2025 (1) pdf • 2.4 MB September 11, 2025",
+  "section": "138",
+  "actor": "Commission",
+  "institution": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)",
+  "category": "licensing",
+  "action": "suspend or withdraw the registration of such person if the person is a capital market operator, or member of a securities exchange or financial market infrastructure.",
+  "wording": "(4) In addition to subsection (3), the Commission may suspend or withdraw the registration of such person if the person is a capital market operator, or member of a securities exchange or financial market infrastructure.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "41d2a308483e225b",
+  "law_id": "sec-investment-and-securities-act-nigeria-2025-1-pdf-2-4-mb-september-11-2025",
+  "law_title": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA-2025 (1) pdf • 2.4 MB September 11, 2025",
+  "section": "303",
+  "actor": "Commission",
+  "institution": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)",
+  "category": "sanctions",
+  "action": "— (i) impose a penalty of not less than N5,000,000 on each defaulting party and N25,000 for every day the violation continues, (ii) require the person in breach to take such steps",
+  "wording": "(b) where the person in breach of the provisions of this Part is an appropriate officer of the issuer, the Commission shall require the person to take such steps as it may direct to remedy or mitigate the effect of the breach, and this provision shall apply notwithstanding that the appropriate officer has ceased to hold office; or (c) where the person in breach is the Registrar, trustee, issuing house, custodian or other professional party to the issue under this Part, the Commission may — (i) impose a penalty of not less than N5,000,000 on each defaulting party and N25,000 for every day the violation continues, (ii) require the person in breach to take such steps as it may direct to remedy the breach or mitigate the effect of such breach, (iii) prohibit the defaulting party from participating in other capital market transactions until the breach is remedied and the penalty paid, and (iv",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "d95f0b689e59981d",
+  "law_id": "sec-investment-and-securities-act-nigeria-2025-1-pdf-2-4-mb-september-11-2025",
+  "law_title": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA-2025 (1) pdf • 2.4 MB September 11, 2025",
+  "section": "346",
+  "actor": "Commission",
+  "institution": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)",
+  "category": "sanctions",
+  "action": "impose a penalty on a person or an entity, it may impose a penalty and in addition, may publish a statement to the effect that the person or entity has engaged in market abuse or",
+  "wording": "(4) Where the Commission is empowered to impose a penalty on a person or an entity, it may impose a penalty and in addition, may publish a statement to the effect that the person or entity has engaged in market abuse or violation under this Act.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "1dea35193c8366be",
+  "law_id": "sec-investment-and-securities-act-nigeria-2025-1-pdf-2-4-mb-september-11-2025",
+  "law_title": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA-2025 (1) pdf • 2.4 MB September 11, 2025",
+  "section": "355",
+  "actor": "Commission",
+  "institution": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)",
+  "category": "licensing",
+  "action": "amend or revoke rules or regulations for purpose of giving effect to the provisions of this Act and the rules and regulations made under it.",
+  "wording": "(4) Notwithstanding the provisions of subsection (1) the Commission may amend or revoke rules or regulations for purpose of giving effect to the provisions of this Act and the rules and regulations made under it.",
   "trigger": "stated conditions or none",
   "without_warrant": false,
   "safeguards": {
@@ -4351,6 +4880,161 @@
   "status": "candidate"
  },
  {
+  "id": "3dfee7dfb54640ab",
+  "law_id": "ncc-draft-licensing-regulations-2025",
+  "law_title": "Draft Licensing Regulations 2025 (NCC)",
+  "section": "47",
+  "actor": "Commission",
+  "institution": "Draft Licensing Regulations  (NCC) (Commission)",
+  "category": "licensing",
+  "action": "give the licensee additional time within which to comply or withdraw the approval-in-principle.",
+  "wording": "(4) Where a licensee fails to meet the conditions attached to the approval-in-principle, the Commission may give the licensee additional time within which to comply or withdraw the approval-in-principle.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "ebf6ad221429f085",
+  "law_id": "ncc-draft-licensing-regulations-2025",
+  "law_title": "Draft Licensing Regulations 2025 (NCC)",
+  "section": "49",
+  "actor": "Commission",
+  "institution": "Draft Licensing Regulations  (NCC) (Commission)",
+  "category": "licensing",
+  "action": "at its discretion revoke the licence of the licensee or impose a fine not exceeding N20,000,000.",
+  "wording": "(2) Where a licensee fails to obtain the approval of the Commission in respect of sub- regulation (1) of this regulation, the Commission may at its discretion revoke the licence of the licensee or impose a fine not exceeding N20,000,000.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "d23e1a24fd0ab6d3",
+  "law_id": "ncc-licensing-international-gateway",
+  "law_title": "Licensing International Gateway (NCC)",
+  "section": "30",
+  "actor": "Commission",
+  "institution": "Licensing International Gateway (NCC) (Commission)",
+  "category": "licensing",
+  "action": "at any time revoke this Licence by 3 (three) months notice in writing given to the Licensee at its registered office in any of the following circumstances:",
+  "wording": "any time revoke this Licence by 12 (twelve) months notice in writing given to the Licensee at its registered office where the Licensee is in breach of any or some of the Conditions attached to this Licence and the breaches or any of them has not been rectified within 21 (twenty one) days after the Commission had notified the Licensee of the breach. 30.2 Notwithstanding any contrary provision of this Licence, the Commission may at any time revoke this Licence by 3 (three) months notice in writing given to the Licensee at its registered office in any of the following circumstances:",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "960a8773eaebf7e4",
+  "law_id": "ncc-licensing-submarine-cable-landing",
+  "law_title": "Licensing Submarine Cable Landing (NCC)",
+  "section": "20",
+  "actor": "Commission",
+  "institution": "Licensing Submarine Cable Landing (NCC) (Commission)",
+  "category": "licensing",
+  "action": "at any time revoke this Licence by twelve (12) months’ notice in writing given to the Licensee at its registered office where the Licensee is in breach of any of the Conditions at",
+  "wording": "Condition 21 Suspension and Revocation 21.1 Notwithstanding any contrary provision in this Licence contained, the Commission may at any time revoke this Licence by twelve (12) months’ notice in writing given to the Licensee at its registered office where the Licensee is in breach of any of the Conditions attached to this Licence and the breach has not been rectified in accordance with provisions of the Act and Conditions to this Licence.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "b2b0c82895f9bb1f",
+  "law_id": "ncc-universal-access-and-universal-service-regulations-2007-official-gazette-containing-the-universal-access-a",
+  "law_title": "Universal Access and Universal Service Regulations 2007 Official Gazette containing the Universal Access and Universal Service Regulations 2007 for Nigeria Regulations Universal Access Universal Servi (NCC)",
+  "section": "56",
+  "actor": "Commission",
+  "institution": "Universal Access and Universal Service Regulations  Official Gazette containing the Universal Access and Universal Service Regulations  for Nigeria Regulations Universal Access Universal Servi (NCC) (Commission)",
+  "category": "licensing",
+  "action": "terminate the USP Project Agreement and without revoke the USP Licence without compensation.",
+  "wording": "If evidence of any of the activities referred to in regulation 56 is disclosed and revoca- after the USP Project Agreement and USP Licence have been awarded, the USP Board, tion of USP Licence in consultation with the Commission, may terminate the USP Project Agreement and without revoke the USP Licence without compensation.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "5d6db490fdc42e06",
   "law_id": "nigeria-child-rights-act-no-26-of-2003",
   "law_title": "Nigeria - Child Rights Act No. 26 of 2003",
@@ -4630,6 +5314,99 @@
   "status": "candidate"
  },
  {
+  "id": "ceb3fea415496146",
+  "law_id": "sec-download-the-full-investment-and-securities-act-2025-pdf-1-4-mb",
+  "law_title": "Download the Full Investment and Securities Act, 2025 pdf • 1.4 MB",
+  "section": "229",
+  "actor": "Commission",
+  "institution": "Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)",
+  "category": "licensing",
+  "action": "suspend or remove such officer from office in the public interest or for the protection of investors.",
+  "wording": "officers of a commodities exchange shall be subject to the prior written approval of the Commission. of chief (2) The Commission may, in writing, direct a commodities exchange to remove the chief executive or an officer performing the functions of a chief executive and where the commodities exchange fails to comply with the directive of the Commission, the Commission may suspend or remove such officer from office in the public interest or for the protection of investors.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": true,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "acedc8c6e9647b5b",
+  "law_id": "sec-investment-and-securities-act-nigeria-2025-1-pdf-2-4-mb-september-11-2025",
+  "law_title": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA-2025 (1) pdf • 2.4 MB September 11, 2025",
+  "section": "229",
+  "actor": "Commission",
+  "institution": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)",
+  "category": "licensing",
+  "action": "suspend or remove such officer from office in the public interest or for the protection of investors.",
+  "wording": "officers of a commodities exchange shall be subject to the prior written approval of the Commission. of chief (2) The Commission may, in writing, direct a commodities exchange to remove the chief executive or an officer performing the functions of a chief executive and where the commodities exchange fails to comply with the directive of the Commission, the Commission may suspend or remove such officer from office in the public interest or for the protection of investors.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": true,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "173041db302e5156",
+  "law_id": "sec-jan-1-executed-rules",
+  "law_title": "Jan 1 Executed Rules (SEC)",
+  "section": "8",
+  "actor": "Commission",
+  "institution": "Jan 1 Executed Rules (SEC) (Commission)",
+  "category": "licensing",
+  "action": "revoke the registration of a Crowdfunding Intermediary where:",
+  "wording": "Revocation of Registration (a) Without prejudice to the provisions of the SEC Rules and Regulations, the Commission may revoke the registration of a Crowdfunding Intermediary where:",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": true,
+   "oversight": false
+  },
+  "safeguard_score": 14,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "ec5761e39901dfc3",
   "law_id": "trade-marks-act-cap-t13",
   "law_title": "Trade Marks Act",
@@ -4816,6 +5593,130 @@
   "status": "candidate"
  },
  {
+  "id": "388bd43ce6ad453e",
+  "law_id": "ncc-draft-enforcement-processes-regulations-2025",
+  "law_title": "Draft Enforcement Processes Regulations 2025 (NCC)",
+  "section": "22",
+  "actor": "Commission",
+  "institution": "Draft Enforcement Processes Regulations  (NCC) (Commission)",
+  "category": "licensing",
+  "action": "in addition to suspension or revocation of licence under section 45 of the Act, revoke a licence under the following circumstances and procedures, where— (a) the licensee ceases",
+  "wording": "thereunder or any provision to the contrary contained in any licence, the Commission may, in addition to suspension or revocation of licence under section 45 of the Act, revoke a licence under the following circumstances and procedures, where— (a) the licensee ceases for a continuous period of 30 days at any time after commercial launch date, to provide, in the licensed area or any part or location thereof, the service for which the licence was granted ;",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 29,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "45ca4362149bbbfa",
+  "law_id": "ncc-licensing-national-carrier",
+  "law_title": "Licensing national carrier (NCC)",
+  "section": "39",
+  "actor": "Commission",
+  "institution": "Licensing national carrier (NCC) (Commission)",
+  "category": "licensing",
+  "action": "at any time revoke this Licence by Three months notice in writing given to the Licensed Carrier at its registered office in any of the following circumstances:",
+  "wording": "any time revoke this Licence by Twelve (12) Months notice in writing given to the Licensed Carrier at its registered office where the Licensed Carrier is in breach of any of the Conditions attached to this Licence and the breach has not been rectified within 21 days after the Commission had notified the Licensed Carrier of the breach. 39.2 Notwithstanding any contrary provision of this Licence, the Commission may at any time revoke this Licence by Three months notice in writing given to the Licensed Carrier at its registered office in any of the following circumstances:",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 29,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "7c4d97fa025587f8",
+  "law_id": "ncc-licensing-regulations-2026",
+  "law_title": "Licensing Regulations 2026 (NCC)",
+  "section": "42",
+  "actor": "Commission",
+  "institution": "Licensing Regulations  (NCC) (Commission)",
+  "category": "licensing",
+  "action": "— (a) refuse to renew the licence at the expiration of the term of the frequency licence; or (b) impose time-bound obligations or sanctions on the licensee.",
+  "wording": "(3) Where there is underutilisation or non-utilisation of an assigned spectrum, the Commission may— (a) refuse to renew the licence at the expiration of the term of the frequency licence; or (b) impose time-bound obligations or sanctions on the licensee.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 29,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "bb87c943ded13413",
+  "law_id": "ncc-regional-private-network",
+  "law_title": "Regional Private Network (NCC)",
+  "section": "18",
+  "actor": "Commission",
+  "institution": "Regional Private Network (NCC) (Commission)",
+  "category": "licensing",
+  "action": "at any time revoke this Licence by Twelve (12) Months notice in writing given to the Licensee at its registered office where the Licensee is in breach of any of the Conditions att",
+  "wording": "Condition 19 Revocation 19.1 Notwithstanding Paragraph 2 of this Licence the Commission may at any time revoke this Licence by Twelve (12) Months notice in writing given to the Licensee at its registered office where the Licensee is in breach of any of the Conditions attached to this Licence and the breach has not been rectified within twenty-one (21) days after the Commission had notified the Licensee of the breach.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 29,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "523f5a3dd45dd7f0",
   "law_id": "nigeria-customs-service-act-no-35-of-2023",
   "law_title": "Nigeria Customs Service Act, no. 35 of 2023",
@@ -4872,192 +5773,6 @@
   "act_level": {
    "delegation": true,
    "immunity": true,
-   "ouster": false
-  },
-  "method": "rule-based",
-  "status": "candidate"
- },
- {
-  "id": "054b7c62a277588a",
-  "law_id": "pension-reform-act-2004",
-  "law_title": "Pension Reform Act",
-  "section": "64",
-  "actor": "Commission",
-  "institution": "Pension Reform (Commission)",
-  "category": "licensing",
-  "action": "revoke a licence issued to a Pension Fund Administrator or Pension Fund Custodian, where it discovers that - (a) a statement was made in connection with the application which the",
-  "wording": "(1) Subject to subsection (2) of this section, the Commission may revoke a licence issued to a Pension Fund Administrator or Pension Fund Custodian, where it discovers that - (a) a statement was made in connection with the application which the applicant knew or ought to have known to be false, untrue or misleading in any material particular;",
-  "trigger": "stated conditions or none",
-  "without_warrant": false,
-  "safeguards": {
-   "warrant_or_court": false,
-   "reasons": true,
-   "notice": true,
-   "hearing": false,
-   "time_limit": false,
-   "appeal": false,
-   "oversight": false
-  },
-  "safeguard_score": 29,
-  "breadth": 60,
-  "act_level": {
-   "delegation": false,
-   "immunity": true,
-   "ouster": false
-  },
-  "method": "rule-based",
-  "status": "candidate"
- },
- {
-  "id": "ae874472f39eae17",
-  "law_id": "pension-reform-act-2004",
-  "law_title": "Pension Reform Act",
-  "section": "95",
-  "actor": "Commission",
-  "institution": "Pension Reform (Commission)",
-  "category": "licensing",
-  "action": "in addition to the fine, suspend any director; management staff or officers of the Pension Fund Administrator or Pension Fund Custodian.",
-  "wording": "(3) AnyPension Fund Administrator, Pension Fund Custodian, person or body who fails to comply with the provisions of subsection (2) of this section commits an offence and is liable on conviction to a fine of not less than N500,000 for each day during which the offence continues and where the offence continues for more than 30 calendar days, the Commission may, in addition to the fine, suspend any director; management staff or officers of the Pension Fund Administrator or Pension Fund Custodian.",
-  "trigger": "stated conditions or none",
-  "without_warrant": false,
-  "safeguards": {
-   "warrant_or_court": false,
-   "reasons": false,
-   "notice": false,
-   "hearing": false,
-   "time_limit": true,
-   "appeal": false,
-   "oversight": true
-  },
-  "safeguard_score": 29,
-  "breadth": 60,
-  "act_level": {
-   "delegation": false,
-   "immunity": true,
-   "ouster": false
-  },
-  "method": "rule-based",
-  "status": "candidate"
- },
- {
-  "id": "dd4666848597105f",
-  "law_id": "pension-reform-act-2004-2004-act-no-2",
-  "law_title": "Pension Reform Act 2004 (2004 Act No. 2)",
-  "section": "53",
-  "actor": "Commission",
-  "institution": "Pension Reform   (  No. 2) (Commission)",
-  "category": "licensing",
-  "action": "revoke a licence, etc. license issued to a pension fund administrator or custodian, if (a) it discovers after the grant of license, that a statement was made in connection with t",
-  "wording": "Revocabon of 54.- (1) Subject to subsection (2) of this section, the Commission may revoke a licence, etc. license issued to a pension fund administrator or custodian, if (a) it discovers after the grant of license, that a statement was made in connection with the application thereof which the applicant knew to be false or untrue in any material particular;",
-  "trigger": "stated conditions or none",
-  "without_warrant": false,
-  "safeguards": {
-   "warrant_or_court": false,
-   "reasons": true,
-   "notice": true,
-   "hearing": false,
-   "time_limit": false,
-   "appeal": false,
-   "oversight": false
-  },
-  "safeguard_score": 29,
-  "breadth": 60,
-  "act_level": {
-   "delegation": false,
-   "immunity": false,
-   "ouster": false
-  },
-  "method": "rule-based",
-  "status": "candidate"
- },
- {
-  "id": "1bd0e80dd269c96b",
-  "law_id": "pension-reform-act-2004-2004-act-no-2",
-  "law_title": "Pension Reform Act 2004 (2004 Act No. 2)",
-  "section": "81",
-  "actor": "Commission",
-  "institution": "Pension Reform   (  No. 2) (Commission)",
-  "category": "licensing",
-  "action": "in addition to the fine suspend the license or certificate of registration of the pension fund administrator or custodian.",
-  "wording": "(3) Any pension fund administrator or custodian or person or body who fails to comply with the provisions of subsection (2) of this section commits an offence and is liable to a tine not more than N500, 000 for each day during which the offence continues and if the offence continues for more than 30 days, the Commission may, in addition to the fine suspend the license or certificate of registration of the pension fund administrator or custodian.",
-  "trigger": "stated conditions or none",
-  "without_warrant": false,
-  "safeguards": {
-   "warrant_or_court": false,
-   "reasons": false,
-   "notice": false,
-   "hearing": false,
-   "time_limit": true,
-   "appeal": false,
-   "oversight": true
-  },
-  "safeguard_score": 29,
-  "breadth": 60,
-  "act_level": {
-   "delegation": false,
-   "immunity": false,
-   "ouster": false
-  },
-  "method": "rule-based",
-  "status": "candidate"
- },
- {
-  "id": "54d3a6dfd36dccf6",
-  "law_id": "pension-reform-act-2004-2f55b",
-  "law_title": "PENSION REFORM ACT, 2004",
-  "section": "52",
-  "actor": "Commission",
-  "institution": "PENSION REFORM ACT (Commission)",
-  "category": "licensing",
-  "action": "licence, etc. revoke a licence issued to a pension fund administrator or custodian, if (a) it discovers after the grant of licence, that a statement was made in connection with th",
-  "wording": "Revocation of 54.-(1) Subject to subsection (2) of this section, the Commission may licence, etc. revoke a licence issued to a pension fund administrator or custodian, if (a) it discovers after the grant of licence, that a statement was made in connection with the application thereof which the applicant knew to be false or untrue in any material particular;",
-  "trigger": "stated conditions or none",
-  "without_warrant": false,
-  "safeguards": {
-   "warrant_or_court": false,
-   "reasons": true,
-   "notice": true,
-   "hearing": false,
-   "time_limit": false,
-   "appeal": false,
-   "oversight": false
-  },
-  "safeguard_score": 29,
-  "breadth": 60,
-  "act_level": {
-   "delegation": false,
-   "immunity": false,
-   "ouster": false
-  },
-  "method": "rule-based",
-  "status": "candidate"
- },
- {
-  "id": "5f54d674ce6aa011",
-  "law_id": "pension-reform-act-2004-2f55b",
-  "law_title": "PENSION REFORM ACT, 2004",
-  "section": "81",
-  "actor": "Commission",
-  "institution": "PENSION REFORM ACT (Commission)",
-  "category": "licensing",
-  "action": "in addition to the fine suspend the licence or certificate of registration of the pension fund administrator or custodian.",
-  "wording": "(3) Any pension fund administrator or custodian or person or body who fails to comply with the provisions of subsection (2) of this section commits an offence and is liable to a fine not more than N 500,000 for each day during which the offence continues and if the offence continues for more than 30 days, the Commission may, in addition to the fine suspend the licence or certificate of registration of the pension fund administrator or custodian.",
-  "trigger": "stated conditions or none",
-  "without_warrant": false,
-  "safeguards": {
-   "warrant_or_court": false,
-   "reasons": false,
-   "notice": false,
-   "hearing": false,
-   "time_limit": true,
-   "appeal": false,
-   "oversight": true
-  },
-  "safeguard_score": 29,
-  "breadth": 60,
-  "act_level": {
-   "delegation": false,
-   "immunity": false,
    "ouster": false
   },
   "method": "rule-based",
@@ -5308,6 +6023,68 @@
   "status": "candidate"
  },
  {
+  "id": "e1b9d9bea00063fd",
+  "law_id": "ncc-licensing-regulations-2026",
+  "law_title": "Licensing Regulations 2026 (NCC)",
+  "section": "48",
+  "actor": "Commission",
+  "institution": "Licensing Regulations  (NCC) (Commission)",
+  "category": "licensing",
+  "action": "give the licensee additional time within which to comply or withdraw the Approval-in-Principle.",
+  "wording": "(4) Where a licensee fails to meet the conditions attached to the Approval-in-Principle, the Commission may give the licensee additional time within which to comply or withdraw the Approval-in-Principle.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": true,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 43,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "da9af86e2ba73ce3",
+  "law_id": "ncc-licensing-regulations-2026",
+  "law_title": "Licensing Regulations 2026 (NCC)",
+  "section": "48",
+  "actor": "Commission",
+  "institution": "Licensing Regulations  (NCC) (Commission)",
+  "category": "licensing",
+  "action": "revoke the licence of the licensee or impose a fine not exceeding N20,000,000.",
+  "wording": "(2) Where a licensee fails to obtain the approval of the Commission in respect of sub-regulation (1), the Commission may revoke the licence of the licensee or impose a fine not exceeding N20,000,000.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": true,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 43,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "de3fd3a97891a974",
   "law_id": "nigerian-minerals-and-mining-act-2007-2007",
   "law_title": "Nigerian Minerals and Mining Act 2007",
@@ -5326,6 +6103,254 @@
    "hearing": true,
    "time_limit": false,
    "appeal": true,
+   "oversight": false
+  },
+  "safeguard_score": 43,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "4c951312ca1ae587",
+  "law_id": "sec-download-the-full-investment-and-securities-act-2025-pdf-1-4-mb",
+  "law_title": "Download the Full Investment and Securities Act, 2025 pdf • 1.4 MB",
+  "section": "31",
+  "actor": "Commission",
+  "institution": "Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)",
+  "category": "licensing",
+  "action": "suspend or remove the executive officer from office.",
+  "wording": "(4) The Commission may, in the public interest or for the protection of investors, and after giving the executive officer an opportunity of being heard, direct the securities exchange in writing to remove the executive officer and where the securities exchange fails to comply with the directive of the Commission under subsection (3), the Commission may suspend or remove the executive officer from office.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": true,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 43,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "2be53bd2ad61bd00",
+  "law_id": "sec-download-the-full-investment-and-securities-act-2025-pdf-1-4-mb",
+  "law_title": "Download the Full Investment and Securities Act, 2025 pdf • 1.4 MB",
+  "section": "36",
+  "actor": "Commission",
+  "institution": "Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)",
+  "category": "sanctions",
+  "action": "by notice in writing, to the securities exchange, prohibit trading in the securities for such period, not exceeding 14 days:",
+  "wording": "(2) Where, after receiving the notice given under subsection (1), the securities exchange fails to take action to prevent trading in the securities to which the notice relates, and the Commission still deems it necessary to prohibit trading in the securities, the Commission may, by notice in writing, to the securities exchange, prohibit trading in the securities for such period, not exceeding 14 days:",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": true,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 43,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "94587d96b66e71c7",
+  "law_id": "sec-download-the-full-investment-and-securities-act-2025-pdf-1-4-mb",
+  "law_title": "Download the Full Investment and Securities Act, 2025 pdf • 1.4 MB",
+  "section": "36",
+  "actor": "Commission",
+  "institution": "Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)",
+  "category": "licensing",
+  "action": "— (a) revoke the registration of the securities exchange;",
+  "wording": "(4) In addition to the provisions of subsection (3), the Commission may — (a) revoke the registration of the securities exchange;",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": true,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 43,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "694989dbbb6d7719",
+  "law_id": "sec-download-the-full-investment-and-securities-act-2025-pdf-1-4-mb",
+  "law_title": "Download the Full Investment and Securities Act, 2025 pdf • 1.4 MB",
+  "section": "172",
+  "actor": "Commission",
+  "institution": "Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)",
+  "category": "licensing",
+  "action": "in lieu of such cancellation, suspend the registration of the affected manager for a period not more than 12 months at a time subject to such conditions as the Commission may det",
+  "wording": "(2) Whenever there is cause to cancel the registration of a manager on any of the grounds referred to in subsection (1), the Commission may, in lieu of such cancellation, suspend the registration of the affected manager for a period not more than 12 months at a time subject to such conditions as the Commission may determine.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": true,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 43,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "4d5e0c51b120fbea",
+  "law_id": "sec-investment-and-securities-act-nigeria-2025-1-pdf-2-4-mb-september-11-2025",
+  "law_title": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA-2025 (1) pdf • 2.4 MB September 11, 2025",
+  "section": "31",
+  "actor": "Commission",
+  "institution": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)",
+  "category": "licensing",
+  "action": "suspend or remove the executive officer from office.",
+  "wording": "(4) The Commission may, in the public interest or for the protection of investors, and after giving the executive officer an opportunity of being heard, direct the securities exchange in writing to remove the executive officer and where the securities exchange fails to comply with the directive of the Commission under subsection (3), the Commission may suspend or remove the executive officer from office.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": true,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 43,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "3833f48ccf4fd262",
+  "law_id": "sec-investment-and-securities-act-nigeria-2025-1-pdf-2-4-mb-september-11-2025",
+  "law_title": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA-2025 (1) pdf • 2.4 MB September 11, 2025",
+  "section": "36",
+  "actor": "Commission",
+  "institution": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)",
+  "category": "sanctions",
+  "action": "by notice in writing, to the securities exchange, prohibit trading in the securities for such period, not exceeding 14 days:",
+  "wording": "(2) Where, after receiving the notice given under subsection (1), the securities exchange fails to take action to prevent trading in the securities to which the notice relates, and the Commission still deems it necessary to prohibit trading in the securities, the Commission may, by notice in writing, to the securities exchange, prohibit trading in the securities for such period, not exceeding 14 days:",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": true,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 43,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "246f14c3de96534b",
+  "law_id": "sec-investment-and-securities-act-nigeria-2025-1-pdf-2-4-mb-september-11-2025",
+  "law_title": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA-2025 (1) pdf • 2.4 MB September 11, 2025",
+  "section": "36",
+  "actor": "Commission",
+  "institution": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)",
+  "category": "licensing",
+  "action": "— (a) revoke the registration of the securities exchange;",
+  "wording": "(4) In addition to the provisions of subsection (3), the Commission may — (a) revoke the registration of the securities exchange;",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": true,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 43,
+  "breadth": 60,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "020600419aababcc",
+  "law_id": "sec-investment-and-securities-act-nigeria-2025-1-pdf-2-4-mb-september-11-2025",
+  "law_title": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA-2025 (1) pdf • 2.4 MB September 11, 2025",
+  "section": "172",
+  "actor": "Commission",
+  "institution": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)",
+  "category": "licensing",
+  "action": "in lieu of such cancellation, suspend the registration of the affected manager for a period not more than 12 months at a time subject to such conditions as the Commission may det",
+  "wording": "(2) Whenever there is cause to cancel the registration of a manager on any of the grounds referred to in subsection (1), the Commission may, in lieu of such cancellation, suspend the registration of the affected manager for a period not more than 12 months at a time subject to such conditions as the Commission may determine.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": true,
+   "time_limit": true,
+   "appeal": false,
    "oversight": false
   },
   "safeguard_score": 43,
@@ -5521,6 +6546,60 @@
   "status": "candidate"
  },
  {
+  "id": "23c737eb0c8002b8",
+  "law_id": "ncc-licensing-national-carrier",
+  "law_title": "Licensing national carrier (NCC)",
+  "section": "30",
+  "actor": "Commission",
+  "institution": "Licensing national carrier (NCC) (Commission)",
+  "category": "rule_making",
+  "action": "by order prescribe; and (c) sending a copy thereof at reasonable cost to any person who may request such a copy. 30.7 The Licensed Carrier's Reference Interconnection offer shal",
+  "wording": "(b) placing as soon as practicable thereafter a copy thereof in a publicly accessible part of every Major Office of the Licensed Carrier in such a manner and in such a place that it is readily available for inspection free of charge by members of the public during such hours as the Commission may by order prescribe; and (c) sending a copy thereof at reasonable cost to any person who may request such a copy. 30.7 The Licensed Carrier's Reference Interconnection offer shall include a description of interconnection services to be supplied in segmented components according to market needs and the associated terms and conditions, including charges.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 0,
+  "breadth": 55,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "5a8b3140b435a4f0",
+  "law_id": "ncc-licensing-submarine-cable-landing",
+  "law_title": "Licensing Submarine Cable Landing (NCC)",
+  "section": "18",
+  "actor": "Commission",
+  "institution": "Licensing Submarine Cable Landing (NCC) (Commission)",
+  "category": "rule_making",
+  "action": "by order prescribe; and (c) sending a copy thereof at reasonable cost to any person who may request such a copy. 18.7 The Licensee's Reference Interconnection offer shall includ",
+  "wording": "(b) placing as soon as practicable thereafter a copy thereof in a publicly accessible part of every Major Office of the Licensee in such a manner and in such a place that it is readily available for inspection free of charge by members of the public during such hours as the Commission may by order prescribe; and (c) sending a copy thereof at reasonable cost to any person who may request such a copy. 18.7 The Licensee's Reference Interconnection offer shall include description of interconnection services to be supplied in segmented components according to market needs and the associated terms and conditions.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 0,
+  "breadth": 55,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "c0680ced0db19793",
   "law_id": "nigerian-national-petroleum-corporation-act-cap-n123",
   "law_title": "Nigerian National Petroleum Corporation Act",
@@ -5542,6 +6621,37 @@
   "act_level": {
    "delegation": true,
    "immunity": true,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "c0976dc7fff3a841",
+  "law_id": "sec-sec-consolidated-june-13-signedwebsite-1",
+  "law_title": "SEC Consolidated JUNE 13 SIGNEDWEBSITE 1",
+  "section": "277",
+  "actor": "Commission",
+  "institution": "SEC Consolidated JUNE 13 SIGNEDWEBSITE 1 (Commission)",
+  "category": "information",
+  "action": "demand from time to time.",
+  "wording": "With respect to a fair representation of persons in the retention of members of the board of the trade Association and the administration of its affairs, amongst other provisions as the Commission may demand from time to time.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": false,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 0,
+  "breadth": 55,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
    "ouster": false
   },
   "method": "rule-based",
@@ -7558,6 +8668,87 @@
   "status": "candidate"
  },
  {
+  "id": "2538d91b2133c470",
+  "law_id": "ncc-legal-guidelines-dispute-resolution-arbitration-scheme-document-outlining-the-arbitration-scheme-mediation",
+  "law_title": "Legal Guidelines Dispute Resolution Arbitration Scheme Document outlining the Arbitration Scheme, Mediation Rules, and Interconnection Dispute Resolution by the Nigerian Communications Commission in S (NCC)",
+  "section": "12",
+  "actor": "Commission",
+  "institution": "Legal Guidelines Dispute Resolution Arbitration Scheme Document outlining the Arbitration Scheme, Mediation Rules, and Interconnection Dispute Resolution by the Nigerian Communications Commission in S (NCC)",
+  "category": "designation",
+  "action": "designate another mediator to assist the parties to settle the dispute. 13.",
+  "wording": "The Mediator decides he should retire for any of the reasons in the Code of Conduct .In that event the Commission may designate another mediator to assist the parties to settle the dispute. 13.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 0,
+  "breadth": 45,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "aafae20f049ca01e",
+  "law_id": "ncc-legal-guidelines-dispute-resolution-guidelines-for-dispute-resolution-issued-by-the-nigerian-communication",
+  "law_title": "Legal Guidelines Dispute Resolution Guidelines for dispute resolution issued by the Nigerian Communications Commission for small claims consumer disputes Nigerian Communications Commission Dispute Res (NCC)",
+  "section": "12",
+  "actor": "Commission",
+  "institution": "Legal Guidelines Dispute Resolution Guidelines for dispute resolution issued by the Nigerian Communications Commission for small claims consumer disputes Nigerian Communications Commission Dispute Res (NCC)",
+  "category": "designation",
+  "action": "designate another mediator to assist the parties to settle the dispute. 13.",
+  "wording": "The Mediator decides he should retire for any of the reasons in the Code of Conduct .In that event the Commission may designate another mediator to assist the parties to settle the dispute. 13.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 0,
+  "breadth": 45,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "53b1880d43350993",
+  "law_id": "ncc-ncc-draft-dispute-resolution-guidelines-2024-draft-dispute-resolution-guidelines-for-small-claims-consumer",
+  "law_title": "NCC Draft Dispute Resolution Guidelines 2024 Draft Dispute Resolution Guidelines for small claims consumer disputes issued by the Nigerian Communications Commission (NCC) in 2024. NCC Dispute Resoluti",
+  "section": "12",
+  "actor": "Commission",
+  "institution": "NCC Draft Dispute Resolution Guidelines  Draft Dispute Resolution Guidelines for small claims consumer disputes issued by the Nigerian Communications Commission (NCC) in . NCC Dispute Resoluti",
+  "category": "designation",
+  "action": "designate another Mmediator to assist the parties to settle the dispute. 13.",
+  "wording": "The Mediator decides he should retire for any of the reasons in the Code of Conduct .In that event the Commission may designate another Mmediator to assist the parties to settle the dispute. 13.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 0,
+  "breadth": 45,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "87529e97c6c90c88",
   "law_id": "nigeria-child-rights-act-no-26-of-2003",
   "law_title": "Nigeria - Child Rights Act No. 26 of 2003",
@@ -7648,6 +8839,33 @@
   "category": "designation",
   "action": "- (a) exempt from the provisions of sections 15 and 16 of this Act cases where the health hazards of ionizing radiation or radioactive substance or from any activity involving expo",
   "wording": "(1) Without limiting the powers of the Authority under this Act, the Authority may- (a) exempt from the provisions of sections 15 and 16 of this Act cases where the health hazards of ionizing radiation or radioactive substance or from any activity involving exposure to radiation is deemed minimal;",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 0,
+  "breadth": 45,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "59eda5f6303409eb",
+  "law_id": "sec-sec-consolidated-june-13-signedwebsite-1",
+  "law_title": "SEC Consolidated JUNE 13 SIGNEDWEBSITE 1",
+  "section": "396",
+  "actor": "Commission",
+  "institution": "SEC Consolidated JUNE 13 SIGNEDWEBSITE 1 (Commission)",
+  "category": "designation",
+  "action": "exempt any security from being registered and any company from reporting, if such exemption is in the interest of the public and does not endanger investors’ interest.",
+  "wording": "Subject to rule 8, the Commission may exempt any security from being registered and any company from reporting, if such exemption is in the interest of the public and does not endanger investors’ interest.",
   "trigger": "stated conditions or none",
   "without_warrant": false,
   "safeguards": {
@@ -7855,6 +9073,33 @@
   "status": "candidate"
  },
  {
+  "id": "468156ea4d6f4f49",
+  "law_id": "ncc-report-on-general-authorization-framework-stakeholder-engagement-forum",
+  "law_title": "Report on General Authorization Framework Stakeholder Engagement Forum (NCC)",
+  "section": "5",
+  "actor": "Commission",
+  "institution": "Report on General Authorization Framework Stakeholder Engagement Forum (NCC) (Commission)",
+  "category": "designation",
+  "action": "designate part of the USPF funds for the General Authorization services.",
+  "wording": "Comment MTN suggested that the Commission may designate part of the USPF funds for the General Authorization services.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": false,
+   "oversight": false,
+   "time_limit": true
+  },
+  "safeguard_score": 33,
+  "breadth": 45,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "59fa516d94763d8f",
   "law_id": "nigeria-customs-service-act-no-35-of-2023",
   "law_title": "Nigeria Customs Service Act, no. 35 of 2023",
@@ -7983,6 +9228,60 @@
   "breadth": 45,
   "act_level": {
    "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "0cae3821e94ae369",
+  "law_id": "sec-download-the-full-investment-and-securities-act-2025-pdf-1-4-mb",
+  "law_title": "Download the Full Investment and Securities Act, 2025 pdf • 1.4 MB",
+  "section": "148",
+  "actor": "Commission",
+  "institution": "Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)",
+  "category": "designation",
+  "action": "by notice, designate a scheme as constituting a collective investment scheme.",
+  "wording": "(2) Notwithstanding the provisions of subsection (1), the Commission may by notice, designate a scheme as constituting a collective investment scheme.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 33,
+  "breadth": 45,
+  "act_level": {
+   "delegation": true,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "aa0c4e2339f522d9",
+  "law_id": "sec-investment-and-securities-act-nigeria-2025-1-pdf-2-4-mb-september-11-2025",
+  "law_title": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA-2025 (1) pdf • 2.4 MB September 11, 2025",
+  "section": "148",
+  "actor": "Commission",
+  "institution": "INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)",
+  "category": "designation",
+  "action": "by notice, designate a scheme as constituting a collective investment scheme.",
+  "wording": "(2) Notwithstanding the provisions of subsection (1), the Commission may by notice, designate a scheme as constituting a collective investment scheme.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "notice": true,
+   "oversight": false,
+   "time_limit": false
+  },
+  "safeguard_score": 33,
+  "breadth": 45,
+  "act_level": {
+   "delegation": true,
    "immunity": false,
    "ouster": false
   },

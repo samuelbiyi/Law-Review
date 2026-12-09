@@ -1,0 +1,40 @@
+{
+ "items": {
+  "ncc-ncc-cybersecurity-awareness|1": {
+   "repeal": {
+    "positive": [
+     "Nothing of legal consequence is lost: the text is an NCC public-awareness message, not an enactment, so removing it creates no legal gap and no one loses a right or protection.",
+     "Withdrawing it would let the NCC stop circulating tips that may become outdated, such as the advice to use ungrammatical, non-dictionary passwords, which is at odds with current guidance favouring long passphrases."
+    ],
+    "negative": [
+     "Repeal would be legally meaningless and potentially confusing: the NCC issues such material under its general functions in the Nigerian Communications Act 2003, so no legislative repeal is needed or apt.",
+     "Public cybersecurity education would lose a visible, low-cost channel, and the NCC might be seen as stepping back from its consumer-awareness role without any substitute from the Cybercrimes (Prohibition, Prevention, etc.) Act 2015 (as amended 2024) or the Nigeria Data Protection Act 2023."
+    ]
+   },
+   "amend": {
+    "what": "Assume the NCC (not the legislature) revises the awareness material to modernise it, for example by recommending long passphrases and password managers, and by adding references to the Cybercrimes Act 2015 and the NDPA 2023 reporting channels, with a statement that the tips are advisory and not legal advice.",
+    "positive": [
+     "Updated, accurate guidance would improve consumer security practice and align the material with the NDPA 2023 and the Cybercrimes Act, including where to report offences such as cyberstalking.",
+     "An express disclaimer that the tips are non-binding would reduce any suggestion that following them is a legal standard of care or that the NCC guarantees safety.",
+     "Adding the cyberbullying evidence-preservation advice alongside the relevant reporting routes would help victims use the existing legal remedies."
+    ],
+    "negative": [
+     "Amendments could be read as setting an informal benchmark for 'reasonable security', which might be cited in disputes over negligence or data-controller compliance even though the material is not binding.",
+     "Poorly coordinated wording might conflict with guidance from the Nigeria Data Protection Commission or NITDA, creating mixed messages for the public."
+    ]
+   },
+   "affected": [
+    "Nigerian Communications Commission",
+    "Telecoms and internet consumers, including children and gamers",
+    "Licensed telecom operators and service providers that may redistribute the messages",
+    "Nigeria Data Protection Commission and NITDA",
+    "Victims of cyberbullying and online fraud"
+   ],
+   "transition": "None needed, since the text is non-binding and creates no rights, licences or liabilities; the NCC need only withdraw or replace the old material on its channels and may set a short date after which the updated version is the one in circulation.",
+   "constitutional": "No real constitutional issue arises: the text imposes no obligation or penalty, so the 1999 Constitution's rights provisions (for example s.37 privacy, s.39 expression) are not engaged. Any revision should not stray into prescribing mandatory conduct without a statutory basis in the Nigerian Communications Act 2003.",
+   "confidence": 7,
+   "h": "9829ba63c6"
+  }
+ },
+ "pending": {}
+}
