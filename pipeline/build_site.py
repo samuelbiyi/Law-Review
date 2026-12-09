@@ -1112,10 +1112,26 @@ if(p.get('q'))q.value=p.get('q');q.oninput=f;f();if(d||p.get('q'))document.getEl
     def prov_html(f):
         sec = next((x for x in laws[f["law_id"]]["sections"] if x["num"] == f["section"]), None)
         if not sec or not _find(sec["text"], f["quote"]):
-            body = marked(f["quote"], [(f["quote"], f.get("match"), "#", "")]) if f.get("match") else e(f["quote"])
+            body = marked(f["quote"], [(f["quote"], f.get("match"), "#", "")])
             return body.replace('<a class="hl" href="#" title="">', '<span class="hl">').replace("</mark></a>", "</mark></span>")
         html = marked(sec["text"], [(f["quote"], f.get("match"), "#", "")]).replace('<a class="hl" href="#" title="">', '<span class="hl" id="hl">').replace("</mark></a>", "</mark></span>")
         return html
+
+    def detected(f):
+        """Plain account of a machine finding before any reading: what triggered it and why that matters."""
+        out = []
+        if f.get("match"):
+            out.append(f'Flagged for the words “{e(f["match"].strip())}”, highlighted in the provision below.')
+        if f.get("detail") and f["detail"] != f.get("label"):
+            out.append(e(f["detail"].rstrip(".") + "."))
+        why = ISSUE_DESC.get(f["category"])
+        if why:
+            out.append(e(why))
+        if f.get("offence"):
+            out.append("Breaching it is a criminal offence, so the wording matters more.")
+        if not f.get("review"):
+            out.append("A full reading of this finding is queued.")
+        return " ".join(out)
 
     def fpage(f):
         law = laws[f["law_id"]]
@@ -1132,7 +1148,7 @@ if(p.get('q'))q.value=p.get('q');q.oninput=f;f();if(d||p.get('q'))document.getEl
 <p class="kick">{e(f['label'])}{' · Heightened review' if f.get('escalated') else ''}</p><h1>{e(headline(f))}</h1>
 <p><span class="pill {cls}">{lab}</span>{'<span class="pill st-off">Creates an offence</span>' if f['offence'] else ''}<span class="cite">{e(law['title'])}{', ' if sec_link else ''}</span>{sec_link}</p>
 <div class="grid2"><div>
-{f'<h2>What is wrong</h2><p>{e(rv["what_is_wrong"])}</p>' if rv.get('what_is_wrong') else (f'<h2>What was detected</h2><p>{e(f["detail"])}</p>' if f.get('detail') else '')}
+{f'<h2>What is wrong</h2><p>{e(rv["what_is_wrong"])}</p>' if rv.get('what_is_wrong') else f'<h2>What was detected</h2><p>{detected(f)}</p>'}
 {f'<h2>Why it matters</h2><p>{e(rv["why_it_matters"])}</p>' if rv.get('why_it_matters') else ''}
 {f'<p><b>Constitutional tension:</b> {e(rv["constitutional_tension"])}</p>' if rv.get('constitutional_tension') else ''}
 <h2>What the law says</h2>{f'<p class="meta">{e(law["title"])}, {sec_link}</p>' if f.get("other_law") else ''}<div class="statute focus" id="prov">{prov_html(f)}</div><p class="meta"><a href="../laws/{law['id']}/{slug_sec(f['section'] or '')}.html">Open the provision</a></p>
@@ -1480,11 +1496,11 @@ render()}})();
                 "amended": {k: len(v) for k, v in V.get(lid, {}).get("provisions", {}).items()},
                 "impact": {k.split("|", 1)[1]: {kk: vv for kk, vv in v.items() if kk != "h"} for k, v in IMP.items() if k.startswith(lid + "|")}}
         (SITE / "sim" / f"{lid}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
-    opts = "".join(f'<option value="{lid}">{e(v["title"])}</option>' for lid, v in sorted(reg.items(), key=lambda kv: kv[1]["title"]))
+    simlaws = json.dumps([[lid, v["title"], v.get("year") or ""] for lid, v in sorted(reg.items(), key=lambda kv: kv[1]["title"]) if lid in laws], ensure_ascii=False).replace("</", "<\\/")
     simb = f"""<div class="crumbs"><a href="../reform.html">Bills &amp; Reform</a> › Legislative Impact Simulator</div><p class="kick">Legislative Impact Simulator</p>
 <h1>Change a provision. See what follows.</h1><p class="lede">Repeal, renumber or rewrite any section and see the legal repercussions, good and bad, and what else breaks.</p>
-<div class="grid2"><div><label class="kick" for="act">Act</label><select id="act" style="width:100%;padding:10px;font-size:15px"><option value="">Choose an Act…</option>{opts}</select>
-<label class="kick" for="sec" style="display:block;margin-top:14px">Section</label><select id="sec" style="width:100%;padding:10px;font-size:15px"></select>
+<div class="grid2"><div><label class="kick" for="act">Act</label><input type="hidden" id="act"><div class="simsearch"><input id="actq" type="search" autocomplete="off" placeholder="Search for a law, e.g. Cybercrimes" style="width:100%;padding:11px 12px;font-size:15px"><div id="actres" class="simres"></div></div>
+<label class="kick" for="sec" style="display:block;margin-top:14px">Section</label><input id="secq" type="search" autocomplete="off" placeholder="Filter by number or words" style="width:100%;padding:10px 12px;font-size:14.5px;margin-bottom:6px"><select id="sec" style="width:100%;padding:10px;font-size:15px"></select>
 <label class="kick" style="display:block;margin-top:14px">Change</label><div style="font-size:15px"><label><input type="radio" name="op" value="edit" checked> Rewrite</label> &nbsp; <label><input type="radio" name="op" value="repeal"> Repeal</label> &nbsp; <label><input type="radio" name="op" value="renumber"> Renumber</label></div>
 <textarea id="txt" rows="12" style="width:100%;margin-top:10px;font:15.5px/1.65 var(--serif);padding:14px 16px"></textarea>
 <p class="actions"><button id="run" class="btn">{ICON['play']}Run analysis</button> <button id="exp" class="btn ghost">{ICON['file']}Download report</button></p></div>
@@ -1497,7 +1513,11 @@ const P=[["Offence turns on an undefined, subjective word",/\\b(annoyance|annoy|
 ["Open-ended discretion",/absolute discretion|as (he|it) (may )?(thinks?|deems?) fit/i],["Immunity from suit",/no (suit|action|proceedings?)[^.]{{0,40}}shall (lie|be (instituted|commenced|brought))/i],["Military or colonial-era reference",/Military Govern|Supreme Military Council|Governor-General|Her Majesty|Region\\b/i],["Sum in pounds or shillings",/£|shillings?|pence/i]];
 function scan(t){{return P.filter(([n,r])=>r.test(t)).map(x=>x[0])}}
 const esc=s=>s.replace(/[&<>]/g,c=>({{'&':'&amp;','<':'&lt;','>':'&gt;'}})[c]);
-A.onchange=async()=>{{if(!A.value)return;D=await (await fetch('../sim/'+A.value+'.json')).json();S.innerHTML=D.secs.map((x,i)=>`<option value="${{i}}">${{x[1]}} ${{esc(x[2].slice(0,70))}}</option>`).join('');S.onchange();}};
+const LAWS={simlaws},AQ=document.getElementById('actq'),AR=document.getElementById('actres'),SQ=document.getElementById('secq');
+const fill=()=>{{const w=SQ.value.toLowerCase().split(/\\s+/).filter(Boolean);const keep=D.secs.map((x,i)=>[x,i]).filter(([x])=>w.every(t=>(x[1]+' '+x[2]+' '+x[3].slice(0,400)).toLowerCase().includes(t)));S.innerHTML=keep.map(([x,i])=>`<option value="${{i}}">${{x[1]}} ${{esc(x[2].slice(0,70))}}</option>`).join('')||'<option value="">No section matches</option>';if(keep.length)S.onchange();}};
+SQ.oninput=()=>{{if(D)fill()}};
+AQ.oninput=()=>{{const w=AQ.value.toLowerCase().split(/\\s+/).filter(Boolean);if(!w.length){{AR.innerHTML='';return}}const m=LAWS.filter(l=>w.every(t=>(l[1]+' '+l[2]).toLowerCase().includes(t))).slice(0,12);AR.innerHTML=m.map(l=>`<button type="button" data-lid="${{l[0]}}">${{esc(l[1])}}</button>`).join('')||'<p class="empty">No law matches.</p>';AR.querySelectorAll('button').forEach(b=>b.onclick=()=>{{A.value=b.dataset.lid;AQ.value=b.textContent;AR.innerHTML='';A.onchange()}})}};
+A.onchange=async()=>{{if(!A.value)return;D=await (await fetch('../sim/'+A.value+'.json')).json();SQ.value='';fill();}};
 S.onchange=()=>{{T.value=D.secs[+S.value][3]}};
 document.getElementById('run').onclick=()=>{{if(!D)return;const s=D.secs[+S.value],num=s[0],op=document.querySelector('input[name=op]:checked').value;const L=[];
 const inb=D.inbound[num]||[],uses=Object.entries(D.defs).filter(([t,n])=>n===num),pw=D.powers[num],fd=D.findings[num],am=D.amended[num.replace(/^Sch\\./,'')];
@@ -1521,11 +1541,16 @@ if(R){{rep=`<div class="repercussions"><div class="rh"><h3>Legal repercussions</
 <div class="g g2"><div class="pos"><h4>Likely benefits</h4>${{(R.positive||[]).map(x=>`<p>${{esc(x)}}</p>`).join('')||'<p class="empty">None identified.</p>'}}</div><div class="neg"><h4>Risks and costs</h4>${{(R.negative||[]).map(x=>`<p>${{esc(x)}}</p>`).join('')||'<p class="empty">None identified.</p>'}}</div></div>
 ${{im.affected&&im.affected.length?`<p class="meta"><b>Who is affected:</b> ${{im.affected.map(esc).join('; ')}}</p>`:''}}${{im.transition?`<p class="meta"><b>Transition:</b> ${{esc(im.transition)}}</p>`:''}}${{im.constitutional?`<p class="meta"><b>Constitution:</b> ${{esc(im.constitutional)}}</p>`:''}}
 <p class="meta">AI reading. Not legal advice.</p></div>`}}
-else if(op!=='renumber')rep='<div class="repercussions"><div class="rh"><h3>Legal repercussions</h3></div><p class="empty">Not yet analysed for this section.</p></div>';
+else rep='<div class="repercussions" id="live"><div class="rh"><h3>Legal repercussions</h3></div><p class="meta">Analysing the change…</p></div>';
 O.innerHTML=rep+'<div class="g g2">'+blk('Direct consequences',direct)+blk('Indirect dependencies',indirect)+blk('Potential conflicts',conf)+blk('Matters needing interpretation',interp)+'</div>';O.classList.remove('fadein');void O.offsetWidth;O.classList.add('fadein');
-report=`# Impact assessment\\n\\n${{D.title}}, ${{s[1]}}: ${{op}}\\n\\n${{R?'## Legal repercussions\\n### Benefits\\n'+(R.positive||[]).map(x=>'- '+x).join('\\n')+'\\n### Risks\\n'+(R.negative||[]).map(x=>'- '+x).join('\\n')+'\\n\\n':''}}## Direct consequences\\n${{direct.map(x=>'- '+x).join('\\n')||'- None found'}}\\n\\n## Indirect dependencies\\n${{indirect.map(x=>'- '+x).join('\\n')||'- None found'}}\\n\\n## Potential conflicts\\n${{conf.map(x=>'- '+x).join('\\n')||'- None found'}}\\n\\n## Matters needing interpretation\\n${{interp.map(x=>'- '+x).join('\\n')||'- None'}}\\n\\n## Proposed wording\\n${{op==='edit'?T.value:'('+op+')'}}\\n\\nGenerated by Nigeria Law Check. Not legal advice.\\n`}};
+report=`# Impact assessment\\n\\n${{D.title}}, ${{s[1]}}: ${{op}}\\n\\n${{R?'## Legal repercussions\\n### Benefits\\n'+(R.positive||[]).map(x=>'- '+x).join('\\n')+'\\n### Risks\\n'+(R.negative||[]).map(x=>'- '+x).join('\\n')+'\\n\\n':''}}## Direct consequences\\n${{direct.map(x=>'- '+x).join('\\n')||'- None found'}}\\n\\n## Indirect dependencies\\n${{indirect.map(x=>'- '+x).join('\\n')||'- None found'}}\\n\\n## Potential conflicts\\n${{conf.map(x=>'- '+x).join('\\n')||'- None found'}}\\n\\n## Matters needing interpretation\\n${{interp.map(x=>'- '+x).join('\\n')||'- None'}}\\n\\n## Proposed wording\\n${{op==='edit'?T.value:'('+op+')'}}\\n\\nGenerated by Nigeria Law Check. Not legal advice.\\n`;
+if(!R){{const ctx=[...direct,...indirect,...conf,...interp].join('\\n');fetch('/api/simulate',{{method:'POST',headers:{{'content-type':'application/json'}},body:JSON.stringify({{law:D.title,section:s[1],op,original:s[3],proposed:T.value,context:ctx}})}}).then(r=>r.json()).then(j=>{{const el=document.getElementById('live');if(!el)return;if(j.error){{el.innerHTML='<div class="rh"><h3>Legal repercussions</h3></div><p class="empty">'+esc(j.error)+'</p>';return}}
+const li=a=>(a||[]).map(x=>`<p>${{esc(x)}}</p>`).join('')||'<p class="empty">None identified.</p>';
+el.innerHTML=`<div class="rh"><h3>Legal repercussions</h3><span class="meta">${{esc(j.summary||'')}}</span></div><div class="g g2"><div class="pos"><h4>Likely benefits</h4>${{li(j.positive)}}</div><div class="neg"><h4>Risks and costs</h4>${{li(j.negative)}}</div></div>`+
+(j.affected&&j.affected.length?`<p class="meta"><b>Who is affected:</b> ${{j.affected.map(esc).join('; ')}}</p>`:'')+(j.breaks&&j.breaks.length?`<p class="meta"><b>Needs consequential changes:</b> ${{j.breaks.map(esc).join('; ')}}</p>`:'')+(j.transition&&j.transition.length?`<p class="meta"><b>Transition:</b> ${{j.transition.map(esc).join('; ')}}</p>`:'')+(j.constitutional?`<p class="meta"><b>Constitution:</b> ${{esc(j.constitutional)}}</p>`:'')+'<p class="meta">AI reading. Not legal advice.</p>';
+report+='\\n\\n## Legal repercussions\\n'+(j.summary||'')+'\\n### Benefits\\n'+(j.positive||[]).map(x=>'- '+x).join('\\n')+'\\n### Risks\\n'+(j.negative||[]).map(x=>'- '+x).join('\\n')}}).catch(()=>{{const el=document.getElementById('live');if(el)el.innerHTML='<p class="empty">Could not reach the analysis service.</p>'}})}}}};
 document.getElementById('exp').onclick=()=>{{if(!report)return;const b=new Blob([report],{{type:'text/markdown'}});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='impact-assessment.md';a.click()}};
-const q=new URLSearchParams(location.search);if(q.get('act')){{A.value=q.get('act');A.onchange().then(()=>{{const i=D.secs.findIndex(x=>x[0]===q.get('sec'));if(i>=0){{S.value=i;S.onchange()}}}})}}}})();
+const q=new URLSearchParams(location.search);if(q.get('act')){{A.value=q.get('act');const L0=LAWS.find(l=>l[0]===q.get('act'));if(L0)AQ.value=L0[1];A.onchange().then(()=>{{const i=D.secs.findIndex(x=>x[0]===q.get('sec'));if(i>=0){{S.value=String(i);S.onchange()}}}})}}}})();
 </script>"""
     (SITE / "reform" / "simulator.html").write_text(page("Legislative Impact Simulator", simb, 1, "Bills & Reform"))
     # ---------- compliance burden ----------
