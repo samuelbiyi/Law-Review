@@ -5299,12 +5299,6 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
-    },
-    {
-     "year": null,
-     "type": "replaced",
-     "label": "Superseded by immigration act",
-     "source": "registry"
     }
    ],
    "provisions": {}
@@ -6897,6 +6891,28 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "naicom-nigeria-industry-insurance-5-6": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "naicom-service-level-agreement": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -9379,6 +9395,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by 2.6ghz assignments (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -9621,6 +9643,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by address by dr aminu maida evc ncc in commemoration of the 2026 customer service week",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -9648,17 +9676,6 @@
    "provisions": {}
   },
   "ncc-analyze-network-access-and-performance-in-underserved-areas": {
-   "events": [
-    {
-     "year": 2026,
-     "type": "commencement",
-     "label": "Commencement",
-     "source": "Act's commencement line"
-    }
-   ],
-   "provisions": {}
-  },
-  "ncc-analyze-network-access-and-performance-in-underserved-areas-abf7e": {
    "events": [
     {
      "year": 2026,
@@ -9709,6 +9726,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by battery consumption and thermal status analysis (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -9764,6 +9787,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by capacity limitation detection and its impact on qos (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -9780,17 +9809,6 @@
    "provisions": {}
   },
   "ncc-capacity-limitation-detection-and-its-impact-on-qos-performance-report": {
-   "events": [
-    {
-     "year": 2026,
-     "type": "commencement",
-     "label": "Commencement",
-     "source": "Act's commencement line"
-    }
-   ],
-   "provisions": {}
-  },
-  "ncc-capacity-limitation-detection-and-its-impact-on-qos-performance-report-77885": {
    "events": [
     {
      "year": 2026,
@@ -9852,6 +9870,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by communique issued at the end of the 110th board meeting of the nigerian communications commission held on september 9, 2026 (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -9907,6 +9931,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by comparative assessment of qos qoe (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -9984,6 +10014,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by connectivity report geospatial urban rural performance (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -10446,22 +10482,17 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by device model adoption & performance benchmarking (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
   },
   "ncc-device-model-adoption-performance-benchmarking-performance-report": {
-   "events": [
-    {
-     "year": 2026,
-     "type": "commencement",
-     "label": "Commencement",
-     "source": "Act's commencement line"
-    }
-   ],
-   "provisions": {}
-  },
-  "ncc-device-model-adoption-performance-benchmarking-performance-report-3ff62": {
    "events": [
     {
      "year": 2026,
@@ -10534,6 +10565,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by draft guidelines for the use of 60 ghz license exempt band for multi gigabit wireless systems (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -10721,6 +10758,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by evc's-welcome-address-at-the-2018-annual-worshop-for-judges-on-legal-issues-in-telecommunications.pdf (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -10990,17 +11033,6 @@
    "provisions": {}
   },
   "ncc-infrastructure-investment-planning-tools-to-optimize-regulatory-intervention": {
-   "events": [
-    {
-     "year": 2026,
-     "type": "commencement",
-     "label": "Commencement",
-     "source": "Act's commencement line"
-    }
-   ],
-   "provisions": {}
-  },
-  "ncc-infrastructure-investment-planning-tools-to-optimize-regulatory-intervention-328b0": {
    "events": [
     {
      "year": 2026,
@@ -11821,6 +11853,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by mobile virtual network operator tier 5 (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -11832,6 +11870,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by mobile virtual network operator tier 5 (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -11843,6 +11887,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by mobile virtual network operator tier 5 (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -11854,6 +11904,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by mobile virtual network operator tier 5 (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -11931,6 +11987,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by ncc fpbw pg1",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -11986,17 +12048,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
-    }
-   ],
-   "provisions": {}
-  },
-  "ncc-network-impact-on-battery-life-device-temperature-in-nigeria-94db2": {
-   "events": [
+    },
     {
-     "year": 2026,
-     "type": "commencement",
-     "label": "Commencement",
-     "source": "Act's commencement line"
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by network impact on battery life & device temperature in nigeria (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -12019,6 +12076,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by network performance (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -12536,6 +12599,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by spectrum 3.5ghz assignments (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -12558,6 +12627,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by spectrum 3.5ghz assignments (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -12569,6 +12644,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by spectrum 3.5ghz assignments (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -12580,6 +12661,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by spectrum 3.5ghz assignments (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -12591,6 +12678,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by spectrum 3.5ghz assignments (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -12602,6 +12695,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by spectrum 3.5ghz assignments (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -12613,6 +12712,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by spectrum 3.5ghz assignments (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -12646,6 +12751,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by spectrum 3.5ghz assignments (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -12668,6 +12779,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by spectrum-70-80ghz link deployment register register containing details of 70/80 ghz link deployment including operator names, commissioning dates, site information, and antenna parameters. spectrum 70 (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -12690,6 +12807,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by spectrum 900mhz assignments (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -12701,6 +12824,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by spectrum 900mhz assignments (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -13090,17 +13219,6 @@
    ],
    "provisions": {}
   },
-  "ncc-technology-segmentation-across-2g-3g-4g-and-5g-spectrum-bands-performance-report-8acf5": {
-   "events": [
-    {
-     "year": 2026,
-     "type": "commencement",
-     "label": "Commencement",
-     "source": "Act's commencement line"
-    }
-   ],
-   "provisions": {}
-  },
   "ncc-the-5g-reality-check-closing-the-gap-between-coverage-and-usage": {
    "events": [
     {
@@ -13229,6 +13347,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by urban vs rural analysis (ncc)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -13355,17 +13479,6 @@
    "provisions": {}
   },
   "ncc-yearend-questionnaire-2020-others-form-for-collecting-information-from-operators-and-service-providers-at-": {
-   "events": [
-    {
-     "year": 2020,
-     "type": "commencement",
-     "label": "Commencement",
-     "source": "Act's commencement line"
-    }
-   ],
-   "provisions": {}
-  },
-  "ncc-yearend-questionnaire-2020-others-form-for-collecting-information-from-operators-and-service-providers-at--8cda1": {
    "events": [
     {
      "year": 2020,
@@ -14734,6 +14847,105 @@
    ],
    "provisions": {}
   },
+  "nitda-device-type-approval": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nitda-nitda-4-cop-report-jnt-compressed": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nitda-oem-licensing": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nitda-public-internet-access": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nitda-quality-policy-document": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nitda-quality-policy-document-f88e0": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nitda-srap-o": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nitda-srap-o-3b44e": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "nitda-strategic-roadmap-and-action-plan-2024-2027": {
+   "events": [
+    {
+     "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "nnamdi-azikiwe-university-act-cap-n139": {
    "events": [
     {
@@ -15207,6 +15419,182 @@
      "type": "consolidation",
      "label": "Consolidated in Laws of the Federation 2004 (law as at 31 Dec 2002)",
      "source": "LFN 2004"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-circular-categorisaation-of-contributions-under-the-ppp": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-circular-for-fund-v-vii-and-apa-fees": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-circular-granting-forbearance-to-pfas-to-invest-in-shares-and-other-securities-of-pfcs": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-circular-on-appointment-of-external-auditors-and-actuaries-for-approved-existing-schemes-and-additional": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-circular-on-appointmt-of-ext-auditor-and-actuarial-valuers-for-aes-final-feb-updated": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-circular-on-asset-crossing-between-pension-funds": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-circular-on-dangote-refinery": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-circular-on-digitazation": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-circular-on-i-am-alive-verification-exercise": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-circular-on-obtaining-retirees-consent-for-enrolment-into-the-pencare-initiative-during-programmed-with": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-circular-on-pension-increases-for-federal-government-self-funded-agencies": {
+   "events": [
+    {
+     "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-circular-on-revised-documentation-for-data-recapture-1": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-circular-on-rla-custodial-fees-structure-and-processes": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-circular-rla-custodian-fee-pencom-6-7-3-6-7-4-11461": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-guidelines-on-stewardship-responsibilities-by-pfa": {
+   "events": [
+    {
+     "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "pencom-read-our-privacy-policy": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
     }
    ],
    "provisions": {}
@@ -16512,6 +16900,17 @@
    ],
    "provisions": {}
   },
+  "sec-3rd-quarter-cmc-meeting-111115-published-december-15-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-activities-of-finafrica-investment-limited-chinmark-group-published-december-25-2021": {
    "events": [
     {
@@ -16571,6 +16970,17 @@
    "events": [],
    "provisions": {}
   },
+  "sec-bgl-group-apc-decision-published-october-5-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-blacklisting-of-four-4-italian-e-commerce-companies-published-december-22-2022": {
    "events": [
     {
@@ -16582,10 +16992,32 @@
    ],
    "provisions": {}
   },
+  "sec-budget-seminar-communique": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-call-for-membership-into-cmmp-working-groups-published-september-11-2025": {
    "events": [
     {
      "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-cancellation-of-certificates-of-registration-prenotice201115-published-december-15-2015": {
+   "events": [
+    {
+     "year": 2015,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -16769,10 +17201,36 @@
    ],
    "provisions": {}
   },
+  "sec-circular-on-unclaimed-dividends-of-defunct-skye-bank-plc-published-may-31-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-circular-on-warehousing-and-collateral-management-published-march-29-2021": {
    "events": [
     {
      "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-referenced-bps-dir-gen-cir-03-005": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-circular-registrars-implementation-of-e-dividend-mandate-management-system-e-dmms-portal-published-october": {
+   "events": [
+    {
+     "year": 2015,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -16791,10 +17249,54 @@
    ],
    "provisions": {}
   },
+  "sec-circular-to-all-capital-market-experts-or-professionals-who-did-not-respond-to-the-commission-s-request-fo": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-all-capital-market-operators-on-mandatory-registration-with-relevant-trade-groups-associations": {
+   "events": [
+    {
+     "year": 2016,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-circular-to-all-capital-market-operators-published-october-22-2020": {
    "events": [
     {
      "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-all-capital-market-operators-stakeholders-on-post-approval-amendments-to-transaction-documents": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-circular-to-all-capital-market-operators-without-the-required-number-of-sponsored-individuals-published-ju": {
+   "events": [
+    {
+     "year": 2017,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -16934,6 +17436,17 @@
    ],
    "provisions": {}
   },
+  "sec-circular-to-the-general-public-on-the-seal-up-of-the-business-premises-of-yuan-dong-ydec-an-illegal-capita": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-clarification-on-prohibition-of-gifts-at-general-meetings-agms-egms-published-march-26-2020": {
    "events": [
     {
@@ -16971,6 +17484,28 @@
    ],
    "provisions": {}
   },
+  "sec-cmos-without-managing-directors-and-compliance-officers-published-june-27-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-collection-of-cmo-certificates-of-registration-published-october-24-2018": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-commencement-of-full-electronic-registration-e-registration-on-the-commission-s-eportal-published-july-29-": {
    "events": [
     {
@@ -16993,10 +17528,32 @@
    ],
    "provisions": {}
   },
+  "sec-complaints-against-tine-god-networks-limited-illegal-operator-published-february-20-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-conduct-of-illegal-fund-management-by-famzhi-interbiz-limited-published-december-18-2020": {
    "events": [
     {
      "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-conviction-of-an-illegal-operator-marian-moses-ventures-ltd-by-the-federal-high-court-kaduna-division-publ": {
+   "events": [
+    {
+     "year": 2017,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -17026,10 +17583,32 @@
    ],
    "provisions": {}
   },
+  "sec-current-position-on-cmo-recapitalization-exercise-published-may-9-2016": {
+   "events": [
+    {
+     "year": 2016,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-dangote-petroleum-refinery-and-petrochemicals-initial-public-offering-published-september-14-2026": {
    "events": [
     {
      "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-database-of-un-mandated-accounts-in-the-nigeria-capital-market-e-dividend-registration-published-april-13-": {
+   "events": [
+    {
+     "year": 2017,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -17064,7 +17643,14 @@
    "provisions": {}
   },
   "sec-download-full-document-pdf-208-2-kb": {
-   "events": [],
+   "events": [
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by download full document pdf • 253.8 kb (sec)",
+     "source": "registry"
+    }
+   ],
    "provisions": {}
   },
   "sec-download-full-document-pdf-253-8-kb": {
@@ -17094,6 +17680,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by download the full investment and securities act, 2025 pdf • 1.4 mb",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -17195,6 +17787,17 @@
    ],
    "provisions": {}
   },
+  "sec-extension-of-deadline-on-issuance-of-dividend-warrants-and-free-e-dividend-registration-exercise-published": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-federal-republic-of-nigeria-official-gazette-vol-11-no-6-3april-3": {
    "events": [],
    "provisions": {}
@@ -17210,10 +17813,32 @@
    ],
    "provisions": {}
   },
+  "sec-fidelity-bond-for-the-year-2019-published-january-18-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-final-report-of-e-dividend-committee-to-the-cmc-may-2025-pdf-501-8-kb-september-11-2025": {
    "events": [
     {
      "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-final-report-of-the-fintech-roadmap-committee-of-the-nigerian-capital-market-august-22-2019": {
+   "events": [
+    {
+     "year": 2019,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -17258,6 +17883,28 @@
    "events": [],
    "provisions": {}
   },
+  "sec-forensic-exercise-on-oando-plc-published-december-5-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-frequently-asked-questions-on-regularization-of-multiple-subscriptions-published-november-6-2018": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-guidance-note-to-capital-market-operators-and-public-companies-on-the-circular-regarding-board-appointment": {
    "events": [
     {
@@ -17284,6 +17931,32 @@
    "events": [
     {
      "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-guidelines-on-net-capital-sec-rule-57-and-58-published-january-29-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-guidelines-on-securities-settlements-in-nigeria-approved": {
+   "events": [],
+   "provisions": {}
+  },
+  "sec-illegal-fund-manager-dantata-success-and-profitable-company-published-february-25-2019": {
+   "events": [
+    {
+     "year": 2019,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -17445,6 +18118,28 @@
    ],
    "provisions": {}
   },
+  "sec-introduction-of-the-interpretive-guidance-note-ign-published-november-14-2018": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-investigation-of-oando-plc-published-june-9-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-investment-and-securities-act-nigeria-2025-1-pdf-2-4-mb-september-11-2025": {
    "events": [
     {
@@ -17471,10 +18166,47 @@
    "events": [],
    "provisions": {}
   },
+  "sec-investors-alert-suspension-of-heritage-capital-markets-ltd-published-december-24-2016": {
+   "events": [
+    {
+     "year": 2016,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-investors-alert-the-securities-and-exchange-commission-sec-lifts-the-suspension-of-heritage-capital-market": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-investors-bank-account-update-form-real": {
+   "events": [],
+   "provisions": {}
+  },
   "sec-invitation-for-expression-of-interest-eoi-from-qualified-event-management-organisation-firms-for-the-plann": {
    "events": [
     {
      "year": 2027,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-iosco-puts-the-spotlights-on-virtual-currencies-published-february-26-2018": {
+   "events": [
+    {
+     "year": 2018,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -17537,10 +18269,32 @@
    ],
    "provisions": {}
   },
+  "sec-lifting-of-technical-suspension-on-oando-shares-published-april-12-2018": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-list-of-approvred-commercial-papers-as-at-23-october-2025-published-october-30-2025": {
    "events": [
     {
      "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-maintaining-and-updating-comprehensive-investors-shareholders-account-information-published-march-13-2020": {
+   "events": [
+    {
+     "year": 2020,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -17563,6 +18317,17 @@
    "events": [
     {
      "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-mandatory-registration-of-all-capital-market-operators-with-their-respective-trade-groups-associations-pub": {
+   "events": [
+    {
+     "year": 2018,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -17611,6 +18376,17 @@
    "events": [
     {
      "year": 2024,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-new-rule-and-sundry-amendments-to-the-rules-and-regulations-of-the-commission-published-october-19-2018": {
+   "events": [
+    {
+     "year": 2018,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -17732,6 +18508,17 @@
    ],
    "provisions": {}
   },
+  "sec-notice-of-capital-market-stakeholders-forum-published-july-18-2018": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-notice-of-cmc-postponement-published-november-1-2024": {
    "events": [
     {
@@ -17747,6 +18534,39 @@
    "events": [
     {
      "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notice-of-meeting-with-the-directors-and-sponsored-individuals-of-transglobe-investment-and-finance-compan": {
+   "events": [
+    {
+     "year": 2016,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notice-of-registration-committee-meeting-november-9-10-2015-published-december-15-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notice-on-the-passage-of-the-federal-competition-and-consumer-protection-act-published-february-8-2019": {
+   "events": [
+    {
+     "year": 2019,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -17772,6 +18592,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by notice to all capital market operators (cmos) on 2026 renewal of registration published: december 12, 2025 (sec)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -17783,6 +18609,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by notice to all capital market operators (cmos) on 2026 renewal of registration published: december 12, 2025 (sec)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -17791,6 +18623,17 @@
    "events": [
     {
      "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notice-to-all-issuers-and-issuing-houses-published-february-20-2019": {
+   "events": [
+    {
+     "year": 2019,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -17853,6 +18696,28 @@
    ],
    "provisions": {}
   },
+  "sec-notification-for-first-capital-market-committee-meeting-in-2019-published-february-8-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notification-for-second-cmc-meeting-in-2019-published-august-15-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-notification-for-the-2023-capital-market-committee-2nd-webinar-meeting-published-june-7-2023": {
    "events": [
     {
@@ -17901,6 +18766,17 @@
    "events": [
     {
      "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-notification-for-third-cmc-meeting-in-2018-published-october-19-2018": {
+   "events": [
+    {
+     "year": 2018,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -17985,6 +18861,17 @@
    ],
    "provisions": {}
   },
+  "sec-operations-of-nominee-accounts-by-capital-market-operators-published-october-28-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-postponement-of-first-capital-market-committee-cmc-meeting-of-2025-published-may-3-2025": {
    "events": [
     {
@@ -18040,10 +18927,109 @@
    ],
    "provisions": {}
   },
+  "sec-public-alert-on-the-activities-of-mmm-federal-republic-of-nigeria-nigeria-mmm-net-published-august-30-2016": {
+   "events": [
+    {
+     "year": 2016,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-public-notice-afriquantumx-published-october-7-2025": {
    "events": [
     {
      "year": 2025,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-public-notice-fidelity-bond-121115-published-december-15-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-public-notice-in-the-matter-of-claims-against-mega-asset-managers-limited-published-december-21-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-public-notice-on-dantata-success-and-profitable-company-published-may-8-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-public-notice-on-the-implementation-of-e-dividend-mandate-management-system-e-dmms-portal-published-octobe": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-public-notice-on-visionscape-published-march-8-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-public-notice-online-retail-foreign-exchange-forex-trading-published-october-19-2018": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-public-notice-penalties-and-ban-expiration-adekunle-alli-published-january-29-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-public-notice-postponement-of-the-launch-of-the-corporate-governance-scorecard-231015-public-notice-postpo": {
+   "events": [
+    {
+     "year": 2015,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -18095,6 +19081,17 @@
    ],
    "provisions": {}
   },
+  "sec-publication-of-the-bgl-50-index-in-thisday-newspapers-published-december-15-2015": {
+   "events": [
+    {
+     "year": 2015,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-published-december-3-2025": {
    "events": [
     {
@@ -18124,6 +19121,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by published: january 6, 2026 (sec)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -18135,6 +19138,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by published: january 6, 2026 (sec)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -18157,6 +19166,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by published: march 5, 2026 (sec)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -18179,6 +19194,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by published: november 20, 2026 (sec)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -18190,6 +19211,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by published: november 20, 2026 (sec)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -18201,6 +19228,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by published: november 20, 2026 (sec)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -18212,6 +19245,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by published: november 20, 2026 (sec)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -18234,6 +19273,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by published: october 27, 2026 (sec)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -18245,6 +19290,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by published: october 27, 2026 (sec)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -18282,6 +19333,17 @@
    ],
    "provisions": {}
   },
+  "sec-quantum-security-limited-notice-of-all-creditors-meeting-18-september-18": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-r-hub-published-december-5-2025": {
    "events": [
     {
@@ -18304,6 +19366,39 @@
    ],
    "provisions": {}
   },
+  "sec-re-cross-reference-checklist-review-published-june-10-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-re-extension-of-deadline-on-issuance-of-dividend-warrants-and-free-e-dividend-registration-exercise-publis": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-re-mrs-oge-c-ottiwu-illegal-activities-in-the-capital-market-published-august-30-2016": {
+   "events": [
+    {
+     "year": 2016,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-re-notice-to-all-capital-market-operators-cmos-on-2022-renewal-of-registration-published-january-21-2022": {
    "events": [
     {
@@ -18315,10 +19410,43 @@
    ],
    "provisions": {}
   },
+  "sec-re-publication-on-proposed-initial-public-offering-ipo-of-mtn-nigeria-limited-published-july-8-2018": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-re-warning-against-investing-with-unregistered-investments-crowdfunding-platforms-published-august-4-2022": {
    "events": [
     {
      "year": 2022,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-reduction-of-exemption-fees-for-some-capital-market-experts-published-september-13-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-refresher-course-for-capital-market-operators-published-january-14-2019": {
+   "events": [
+    {
+     "year": 2019,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -18355,6 +19483,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by request for expressions of interest (consulting services-firms) published: december 22, 2022 (sec)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -18392,6 +19526,17 @@
    ],
    "provisions": {}
   },
+  "sec-rescheduled-special-training-for-interested-sponsored-individuals-and-other-capital-market-practitioners-p": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-revamped-e-dividend-mandate-management-system-portal-published-july-2-2024": {
    "events": [
     {
@@ -18407,6 +19552,17 @@
    "events": [
     {
      "year": 2023,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-revocation-of-registration-of-capital-market-operators-published-december-21-2015": {
+   "events": [
+    {
+     "year": 2015,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -18533,6 +19689,28 @@
    "events": [],
    "provisions": {}
   },
+  "sec-sec-circular-to-all-capital-market-operators-and-public-limited-companies-to-comply-with-executive-order-n": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-sec-circular-to-all-capital-market-operators-on-rendition-of-various-returns-for-aml-cft-and-nfiu-publishe": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-sec-clears-further-2-additional-vasp-s-for-admission-into-the-accelerated-regulatory-incubation-programme-": {
    "events": [
     {
@@ -18557,6 +19735,17 @@
   },
   "sec-sec-consolidated-june-13-signedwebsite-1": {
    "events": [],
+   "provisions": {}
+  },
+  "sec-sec-continues-verification-of-dantata-investors-published-july-29-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
    "provisions": {}
   },
   "sec-sec-new-rules-and-ammendments-3-december-19": {
@@ -18596,7 +19785,29 @@
    ],
    "provisions": {}
   },
+  "sec-sec-reorganizes-for-efficiency-published-january-16-2017": {
+   "events": [
+    {
+     "year": 2017,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-sec-statement-on-digital-assets-and-their-classification-and-treatment-of-september-11-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-securities-and-exchange-commission-s-4th-budget-seminar-published-february-7-2020": {
    "events": [
     {
      "year": 2020,
@@ -18622,6 +19833,17 @@
    "events": [
     {
      "year": 2021,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-special-training-for-interested-sponsored-individuals-and-other-capital-market-practitioners-published-may": {
+   "events": [
+    {
+     "year": 2019,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -18762,10 +19984,76 @@
    "events": [],
    "provisions": {}
   },
+  "sec-training-programme-for-capital-market-operators-and-compliance-officers-published-february-7-2020": {
+   "events": [
+    {
+     "year": 2020,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-training-programme-for-capital-market-operators-published-september-4-2018": {
+   "events": [
+    {
+     "year": 2018,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-transfer-of-registration-of-previously-registered-sponsored-individuals-who-left-their-sponsoring-companie": {
+   "events": [
+    {
+     "year": 2014,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
   "sec-transition-to-t-1-settlement-cycle-in-the-nigerian-capital-market-published-may-15-2026": {
    "events": [
     {
      "year": 2026,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-unclaimed-dividends-of-defunct-afribank-plc-published-september-11-2019": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-unethical-practice-of-commission-sharing-by-brokers-issuing-houses-bookrunners-and-other-receiving-agents-": {
+   "events": [
+    {
+     "year": 2019,
+     "type": "commencement",
+     "label": "Commencement",
+     "source": "Act's commencement line"
+    }
+   ],
+   "provisions": {}
+  },
+  "sec-update-of-registration-information-with-the-commission-published-december-9-2016": {
+   "events": [
+    {
+     "year": 2016,
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
@@ -18826,6 +20114,10 @@
      "source": "Act's commencement line"
     }
    ],
+   "provisions": {}
+  },
+  "sec-view-circular": {
+   "events": [],
    "provisions": {}
   },
   "sec-warning-against-investing-with-binance-published-july-28-2023": {
@@ -20761,8 +22053,10 @@
   "Proposed Economic And Financial Crimes Amendment Act 2017",
   "Quality Surveyors Registration Amendment Act 2016",
   "Amendment to the Investment and Securities (Exemption of State Government etc.) Order, 2019 Published: September 27, 2022",
+  "Circular to all Capital Market Operators/Stakeholders on Post-Approval Amendments to Transaction Documents Published: March 23, 2020 (SEC)",
   "Executed Rules and Amendments March 1 (SEC)",
   "Major Amendments to the SEC NIGERIA rules 6 April 1",
+  "New Rule And Sundry Amendments To The Rules And Regulations Of The Commission Published: October 19, 2018 (SEC)",
   "New Rules and Amendments Executed 3 August 1 (SEC)",
   "New Rules and sundry amendments April 5 (SEC)",
   "New Rules and Sundry Amendments as at 1 September (SEC)",

@@ -5593,6 +5593,99 @@
   "status": "candidate"
  },
  {
+  "id": "d47c110b1c0801a3",
+  "law_id": "naicom-nigeria-industry-insurance-5-6",
+  "law_title": "NIGERIA INDUSTRY INSURANCE 5 6 (NAICOM)",
+  "section": "44",
+  "actor": "Commission",
+  "institution": "NIGERIA INDUSTRY INSURANCE 5 6 (NAICOM) (Commission)",
+  "category": "licensing",
+  "action": "without prejudice to any further sanction, suspend his licence for a period not exceeding six months.",
+  "wording": "Suspension 45.—(1) Where an insurance broker fails to comply with the provisions of licence of this Act, the Commission may, without prejudice to any further sanction, suspend his licence for a period not exceeding six months.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 29,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "b4a496f3f43a05a7",
+  "law_id": "naicom-nigeria-industry-insurance-5-6",
+  "law_title": "NIGERIA INDUSTRY INSURANCE 5 6 (NAICOM)",
+  "section": "44",
+  "actor": "Commission",
+  "institution": "NIGERIA INDUSTRY INSURANCE 5 6 (NAICOM) (Commission)",
+  "category": "licensing",
+  "action": "give notice of its intention to cancel the licence of the insurer under section 8 of this Act Audit of 46.—(1) An external auditor who audits the accounts of an insurance insuranc",
+  "wording": "(3) Where an insurer continues to violate the provisions of subsection (2), the Commission may give notice of its intention to cancel the licence of the insurer under section 8 of this Act Audit of 46.—(1) An external auditor who audits the accounts of an insurance insurance broker shall, at the conclusion of each audit issue a — broker (a) certificate that all premiums collected by the insurance broker have been paid to the insurer with whom he transacted business during the year ; and (b) report signed by him in accordance with relevant auditing standards and other requirements as may be prescribed by the Commission.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": true,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": false,
+   "oversight": false
+  },
+  "safeguard_score": 29,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
+  "id": "5ab9dae739518349",
+  "law_id": "naicom-nigeria-industry-insurance-5-6",
+  "law_title": "NIGERIA INDUSTRY INSURANCE 5 6 (NAICOM)",
+  "section": "216",
+  "actor": "Commission",
+  "institution": "NIGERIA INDUSTRY INSURANCE 5 6 (NAICOM) (Commission)",
+  "category": "licensing",
+  "action": "cancel the certificate of registration of the insurance operator.",
+  "wording": "(3) Where the insurance operator fails to pay a part of the penalty or penalty referred to under subsection (1), the Commission may cancel the certificate of registration of the insurance operator.",
+  "trigger": "stated conditions or none",
+  "without_warrant": false,
+  "safeguards": {
+   "warrant_or_court": false,
+   "reasons": false,
+   "notice": false,
+   "hearing": false,
+   "time_limit": true,
+   "appeal": true,
+   "oversight": false
+  },
+  "safeguard_score": 29,
+  "breadth": 60,
+  "act_level": {
+   "delegation": false,
+   "immunity": false,
+   "ouster": false
+  },
+  "method": "rule-based",
+  "status": "candidate"
+ },
+ {
   "id": "388bd43ce6ad453e",
   "law_id": "ncc-draft-enforcement-processes-regulations-2025",
   "law_title": "Draft Enforcement Processes Regulations 2025 (NCC)",

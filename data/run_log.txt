@@ -347,3 +347,38 @@ news: +385, total 1934, 40.1 min
 dedupe: 25 duplicate records merged
 repeal notes applied: 3
 reparse: 74 laws re-split with more sections
+=== analysis Wed Dec  9 16:40:36 UTC 2026 ===
+3841 candidate findings
+[('broken_xref', 954), ('unresolved_law', 461), ('text_slip', 421), ('eroded_penalty', 337), ('unused_definition', 284), ('colonial_era', 249), ('old_instrument', 170), ('obsolete_currency', 133), ('unfettered_discretion', 114), ('spent_deadline', 85), ('other', 72), ('gender_bias', 64), ('death_penalty', 60), ('military_era', 58), ('pre_action_notice', 56), ('vague_offence', 49), ('immunity', 37), ('warrantless_power', 33), ('fine_excessive', 31), ('reverse_burden', 27), ('suspicion_arrest', 22), ('corporal_punishment', 19), ('flagrante_arrest', 19), ('drafting_error', 19), ('reasonable_suspicion', 13), ('hard_labour', 9), ('arrestable_offence', 9), ('obsolete_body', 7), ('ouster', 5), ('clashing_authorities', 5), ('short_limitation', 3), ('goodfaith_immunity', 3), ('contradiction', 3), ('inter_law_conflict', 3), ('disproportionate_penalty', 2), ('rights_conflict', 2), ('ultra_vires', 1), ('privacy_intrusion', 1), ('excessive_delegation', 1)]
+15334 edges Counter({'ref_internal': 5941, 'uses_term': 5250, 'ref_external': 4143})
+321 powers [('licensing', 105), ('rule_making', 61), ('designation', 46), ('search_entry', 40), ('sanctions', 22), ('property', 21), ('information', 15), ('liberty', 11)]
+[('Minister (as designated in the Act)', 46), ('President', 20), ('State Governors', 15), ('Investments and Securities (Commission)', 13), ('Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)', 13), ('INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)', 13), ('Companies Income Tax (Board)', 6), ('Nigeria Police', 5), ('Commissioner', 5), ('Hydrocarbon Oil Refineries (Board)', 4), ('Nigeria Customs Service , no. 35 of', 4), ('Pharmacy Council of Nigeria', 4), ('Nigerian Communications (Commission)', 4), ('Excise Control of Distillation (Board)', 3), ('NATIONAL IDENTITY MANAGEMENT COMMISSION ACT,  LICENCING OF THE FRONTEND SERVICES OF THE NATIONAL IDENTITY MANAGEMENT COMMISSION, REGULATIONS', 3)]
+amendment links to 109 provisions; unmatched amending Acts: 35
+Traceback (most recent call last):
+  File "/home/runner/work/Law-Review/Law-Review/pipeline/plain.py", line 84, in <module>
+    batchjob.run("plain", build, apply, int(os.environ.get("PLAIN_LIMIT", "6000")))
+  File "/home/runner/work/Law-Review/Law-Review/pipeline/batchjob.py", line 30, in run
+    bid = submit(reqs)
+          ^^^^^^^^^^^^
+  File "/home/runner/work/Law-Review/Law-Review/pipeline/review.py", line 154, in submit
+    r = http("POST", API, json={"requests": reqs})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Law-Review/Law-Review/pipeline/review.py", line 70, in http
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages/batches
+deep read: submitted 500 requests (30 laws)
+deep read: 6166 passages still to read across all laws; deep read: 88 findings added; 1500 passages read so far
+conflicts: submitted 400 pairs of provisions
+conflicts: 8 conflicts between laws added; 800 pairs read so far
+submitted batch msgbatch_013yv1BvRjve74X4diyC81G2 (299 requests)
+submitted batch msgbatch_01VZaVm1sURp8q96j5FZ4TQL (1000 requests)
+Counter({'candidate': 2527, 'rejected': 789, 'r1_confirmed': 318, 'cross_checked': 206, 'disputed': 97})
+news review: submitted 300 reports
+news review: +233; 449 reports assessed
+fixes: submitted 500 issues
+fixes: +9; 22 issues have a suggested change
+impacts: submitted 400 provisions
+impacts: +0; 1 provisions analysed so far
+backfill: cases_more=False inventory_remaining=0 deep_remaining=6166 repositories_more=True chain=3 continue=True
