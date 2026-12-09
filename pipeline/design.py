@@ -1,6 +1,6 @@
 """Design system v2: clean, quiet, search-first. See DESIGN_SYSTEM.md."""
 
-LOGO = """<svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="6" fill="#1f3a5f"/><path d="M8 14.5l4 4 8-9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>"""
+LOGO = """<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="3" fill="#1f3a5f"/><rect x="4" y="4" width="24" height="24" rx="1" fill="none" stroke="#c9d3df" stroke-width=".8"/><text x="16" y="23.2" text-anchor="middle" font-family="'NLC Logo',Georgia,serif" font-weight="600" font-size="21" fill="#ffffff">N</text></svg>"""
 
 ICON = {
     "search": '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
@@ -101,14 +101,15 @@ CSS3 = """
 @font-face{font-family:Geist;src:url(/fonts/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Instrument Serif";src:url(/fonts/display.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Instrument Serif";src:url(/fonts/display-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"NLC Logo";src:url(/fonts/logo.woff2) format("woff2");font-weight:600;font-display:block}
 @font-face{font-family:Newsreader;src:url(/fonts/reading.woff2) format("woff2");font-weight:200 800;font-display:swap}
 @font-face{font-family:Inter;src:url(/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Source Serif";src:url(/fonts/serif.woff2) format("woff2");font-weight:200 900;font-display:swap}
 :root{--bg:#f7f6f3;--panel:#ffffff;--panel2:#fbfaf8;--soft:#f1efeb;--ink:#15181b;--ink2:#41464c;--mut:#737980;--line:#e6e3dd;--line2:#d5d1c9;
---acc:#1f3a5f;--acc-ink:#ffffff;--acc2:#e9edf3;--amb:#8a5a12;--amb2:#f5eee2;--red:#8f2a2a;--red2:#f6e9e7;--blue:#55708f;--vio:#6b5b73;--sage:#4d6b5d;
+--c1:#1f3a5f;--c2:#5b7493;--c3:#a7b6c8;--c4:#d9e0e8;--acc:#1f3a5f;--acc-ink:#ffffff;--acc2:#e9edf3;--amb:#8a5a12;--amb2:#f5eee2;--red:#8f2a2a;--red2:#f6e9e7;--blue:#55708f;--vio:#6b5b73;--sage:#4d6b5d;
 --sans:Geist,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--display:"Instrument Serif",Georgia,serif;--serif:Newsreader,Georgia,serif;--mono:ui-monospace,SFMono-Regular,Menlo,monospace;--r:10px}
 :root.dark{--bg:#111315;--panel:#171a1d;--panel2:#1b1e22;--soft:#1f2327;--ink:#ebe8e2;--ink2:#bdbab3;--mut:#8b8e92;--line:#262a2f;--line2:#33383e;
---acc:#9fb4cf;--acc-ink:#111315;--acc2:#1f2833;--amb:#cfa560;--amb2:#2a2419;--red:#d28a82;--red2:#2c1f1e;--blue:#8a9fb8;--vio:#a596ab;--sage:#93ab9e}
+--c1:#c9d6e6;--c2:#8ea4bf;--c3:#5b7290;--c4:#36475c;--acc:#9fb4cf;--acc-ink:#111315;--acc2:#1f2833;--amb:#cfa560;--amb2:#2a2419;--red:#d28a82;--red2:#2c1f1e;--blue:#8a9fb8;--vio:#a596ab;--sage:#93ab9e}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.55 var(--sans);font-feature-settings:"tnum";letter-spacing:-.003em;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
@@ -118,7 +119,8 @@ main a:not(.card):not(.btn):not(.chip):not(.nl){color:var(--acc)}main a:not(.car
 /* shell */
 .app{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:100vh}.app>div{min-width:0}
 .side{position:sticky;top:0;height:100vh;background:var(--panel);border-right:1px solid var(--line);padding:18px 14px;display:flex;flex-direction:column;gap:4px;overflow-y:auto}
-.wm{display:flex;align-items:center;gap:10px;font:400 22px/1 var(--display);letter-spacing:-.005em;padding:6px 8px 20px}.mark{width:28px;height:28px;flex:none;border-radius:8px}
+.wm{display:flex;align-items:center;gap:12px;font:600 14px/1.05 "NLC Logo",Georgia,serif;letter-spacing:.17em;text-transform:uppercase;padding:6px 8px 22px;color:var(--ink)}
+.wm .wt{display:flex;flex-direction:column;gap:3px}.wm .wt small{font:500 9.5px var(--sans);letter-spacing:.14em;color:var(--mut)}.mark{width:34px;height:34px;flex:none}
 .grp{font-size:11.5px;color:var(--mut);padding:16px 10px 6px;letter-spacing:.02em}
 .nl{display:flex;align-items:center;gap:11px;padding:8px 10px;border-radius:9px;color:var(--ink2);font-size:14px}
 .nl svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;opacity:.85}

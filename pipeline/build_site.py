@@ -144,9 +144,9 @@ def page(title, body, depth=0, on=None, desc=""):
     return f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} · {NAME}</title><meta name="description" content="{e(desc or 'Nigerian law, checked section by section.')}"><meta name="theme-color" content="#f7f6f3">
 <script>try{{if(localStorage.getItem('nlc_theme')==='dark')document.documentElement.classList.add('dark')}}catch(e){{}}</script>
-<link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/display.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{r}style.css"><link rel="icon" href="data:image/svg+xml,{fav}"></head>
+<link rel="preload" href="/fonts/logo.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/display.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{r}style.css"><link rel="icon" href="data:image/svg+xml,{fav}"></head>
 <body data-root="{r}"><a class="skip" href="#main">Skip to content</a><div class="app">
-<aside class="side"><a class="wm" href="{r}index.html">{LOGO}{NAME}</a>{sidebar(r, on2)}<div class="foot">Independent analysis of Nigerian law. Not legal advice.</div></aside>
+<aside class="side"><a class="wm" href="{r}index.html" aria-label="{NAME}">{LOGO}<span class="wt">Nigeria<br>Law Check</span></a>{sidebar(r, on2)}<div class="foot">Independent analysis of Nigerian law. Not legal advice.</div></aside>
 <div><div class="top"><button class="iconbtn mtop" id="menu" aria-label="Menu">{ICON['grid']}</button>
 <label class="tsearch">{ICON['search']}<input id="tq" type="search" placeholder="Search laws, sections, findings, institutions" aria-label="Search"><span class="kbd">⌘K</span></label>
 <div id="tres" class="tres"></div><div class="tright"><button class="iconbtn" id="theme" aria-label="Switch theme">{ICON['sun']}</button><a class="btn" href="{r}ask.html">{ICON['search']}<span class="lbl">Ask the Law</span></a></div></div>
@@ -342,7 +342,7 @@ def donut(parts, total_label):
     off, segs = 0, ""
     for lab, v, col in parts:
         L = c * v / tot
-        segs += f'<circle r="{r}" cx="70" cy="70" fill="none" stroke="{col}" stroke-width="16" stroke-dasharray="{L:.1f} {c - L:.1f}" stroke-dashoffset="{-off:.1f}" transform="rotate(-90 70 70)"><title>{lab}: {v}</title></circle>'
+        segs += f'<circle r="{r}" cx="70" cy="70" fill="none" stroke="{col}" stroke-width="14" stroke-dasharray="{L:.1f} {c - L:.1f}" stroke-dashoffset="{-off:.1f}" transform="rotate(-90 70 70)"><title>{lab}: {v}</title></circle>'
         off += L
     leg = "".join(f'<span><i style="background:{col}"></i>{lab} · {v:,}</span>' for lab, v, col in parts)
     return f'<div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap"><svg class="chart" viewBox="0 0 140 140" width="150" role="img" aria-label="Donut chart"><circle r="{r}" cx="70" cy="70" fill="none" stroke="var(--soft)" stroke-width="16"/>{segs}<text x="70" y="70" text-anchor="middle" style="font:400 26px var(--display);fill:var(--ink)">{tot:,}</text><text x="70" y="86" text-anchor="middle">{total_label}</text></svg><div class="legend" style="flex-direction:column;gap:8px">{leg}</div></div>'
@@ -608,17 +608,17 @@ def main():
 <div class="kpis">
 <div class="kpi"><div class="l"><i></i>Laws</div><div class="v">{len(reg):,}</div><div class="d">{'of ' + format(known, ',') + ' known' if INVh else ', '.join(f'{n} {j}' for j, n in jur.most_common(2))}</div></div>
 <div class="kpi"><div class="l"><i></i>Provisions</div><div class="v">{nsec:,}</div><div class="d">each on its own page</div></div>
-<div class="kpi"><div class="l"><i style="background:var(--amb)"></i>Issues detected</div><div class="v">{len(F):,}</div><div class="d">{pri.get('High', 0):,} high priority</div></div>
+<div class="kpi"><div class="l"><i></i>Issues detected</div><div class="v">{len(F):,}</div><div class="d">{pri.get('High', 0):,} high priority</div></div>
 <div class="kpi"><div class="l"><i></i>Cross-checked</div><div class="v">{len(checked):,}</div><div class="d">two AI readings agree</div></div>
-<div class="kpi"><div class="l"><i style="background:var(--blue)"></i>Judgments linked</div><div class="v">{len(CASES):,}</div><div class="d">Supreme Court, Appeal and more</div></div>
-<div class="kpi"><div class="l"><i style="background:var(--vio)"></i>Powers mapped</div><div class="v">{len(P):,}</div><div class="d">across {len(set(p['institution'] for p in P))} institutions</div></div></div>
+<div class="kpi"><div class="l"><i></i>Judgments linked</div><div class="v">{len(CASES):,}</div><div class="d">Supreme Court, Appeal and more</div></div>
+<div class="kpi"><div class="l"><i></i>Powers mapped</div><div class="v">{len(P):,}</div><div class="d">across {len(set(p['institution'] for p in P))} institutions</div></div></div>
 <div class="g g21" style="margin-top:12px"><div class="panel"><h2>Issues by decade the law was made</h2><div class="sub">Issues found, grouped by when each law was made</div>{col_chart(dec_pairs)}</div>
-<div class="panel"><h2>Issues by priority</h2><div class="sub">Provisional, out of 10</div>{donut([("High (7+)", pri.get('High', 0), "var(--red)"), ("Medium (5–7)", pri.get('Medium', 0), "var(--amb)"), ("Low", pri.get('Low', 0), "var(--sage)")], "issues")}</div></div>
+<div class="panel"><h2>Issues by priority</h2><div class="sub">Provisional, out of 10</div>{donut([("High (7+)", pri.get('High', 0), "var(--c1)"), ("Medium (5–7)", pri.get('Medium', 0), "var(--c2)"), ("Low", pri.get('Low', 0), "var(--c3)")], "issues")}</div></div>
 <div class="g g21" style="margin-top:12px"><div class="panel"><h2>What needs fixing</h2><div class="sub">The most serious issue of each kind</div>{''.join(cluster_card(k, v, '') for k, v in home_cl)}<p style="margin:12px 0 0"><a href="findings/index.html">All findings →</a></p></div>
 <div class="panel"><h2>Issues by type</h2><div class="sub">Found automatically, not yet reviewed</div><div class="bars">{''.join(f'<div><a href="findings/index.html#{c}" title="{e(CATS[c][0])}">{e(SHORT.get(c, CATS[c][0]))}</a><span class="b" style="width:{100 * len(v) / mxc:.0f}%"></span><span>{len(v):,}</span></div>' for c, v in cat_top)}</div></div></div>
 <div class="g g2" style="margin-top:12px"><div class="panel" style="padding:0"><div style="padding:18px 18px 4px"><h2>Laws with the most serious issues</h2></div>
 <table><tr><th>Law</th><th class="n">Issues</th><th class="n">Top priority</th></tr>{''.join(f'<tr><td><a href="laws/{l}.html">{e(reg[l]["title"])}</a></td><td class="n">{len(fs)}</td><td class="n"><span class="sc {urg_cls(max(x["scores"]["urgency"] for x in fs))}">{max(x["scores"]["urgency"] for x in fs):g}</span></td></tr>' for l, fs in top_laws)}</table></div>
-<div class="panel"><h2>Coverage</h2><div class="sub">Laws held, by jurisdiction</div>{donut([(j, n, c) for (j, n), c in zip(jur.most_common(4), ["var(--acc)", "var(--blue)", "var(--vio)", "var(--sage)"])], "laws")}
+<div class="panel"><h2>Coverage</h2><div class="sub">Laws held, by jurisdiction</div>{donut([(j, n, c) for (j, n), c in zip(jur.most_common(4), ["var(--c1)", "var(--c2)", "var(--c3)", "var(--c4)"])], "laws")}
 <p class="meta" style="margin-top:14px">Federal law is furthest along. State laws, regulations and case law are being added with every run. <a href="coverage.html">Full coverage</a></p></div></div>
 <h2>Tools</h2><div class="grid3">{''.join(f'<a class="card" href="{u}"><div class="ic">{ICON[i]}</div><h3>{n}</h3><p>{d}</p></a>' for i, n, d, u in tools)}</div>
 {f'<h2>The law in the news</h2><div class="panel">{news_list(NEWS, "", 6, True, reg)}</div>' if NEWS else ''}

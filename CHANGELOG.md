@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2026-12-09 · Fines, logo, charts
+- Fines judged in today's money against the minimum wage: too low to deter, or possibly disproportionate for individuals, each with a written explanation.
+- New logo: navy monogram seal with a serif N, and an uppercase letter-spaced wordmark in Cormorant Garamond.
+- Charts use one navy colour ramp; headline-figure dots unified.
+
 ## 2026-12-09 · Judgement and type
 - Checks now judge context: characteristics (death penalty, good-faith immunity, reasonable-suspicion arrest, arrestable-offence classes, lawful-excuse burdens, pre-action notice) are recorded but not counted as issues; short limitation periods and immunity without good faith are issues; administrative discretion ignored; settled legal terms dropped from the vague-word list; inflation thresholds set by era. Issues fell from 2,132 to 600.
 - Reviewer prompt asks for comparison with the Constitution and comparable common-law systems.

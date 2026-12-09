@@ -16,7 +16,8 @@ CATS = {
     "colonial_era": ("Refers to colonial-era institutions or territory", 5, 2, 1, 9),
     "old_instrument": ("Cites Decrees or Ordinances by their old form", 3, 1, 1, 6),
     "obsolete_currency": ("Penalty or sum stated in pounds, shillings or pence", 6, 2, 2, 10),
-    "eroded_penalty": ("Penalty eroded by inflation", 6, 3, 1, 8),
+    "eroded_penalty": ("Fine too low to deter today", 6, 3, 1, 8),
+    "fine_excessive": ("Fine that may be disproportionate", 6, 6, 2, 1),
     "broken_xref": ("Cross-reference to a section that does not exist", 6, 2, 3, 4),
     "unresolved_law": ("Refers to laws we do not yet hold", 4, 1, 2, 5),
     "vague_offence": ("Offence built on an undefined, subjective standard", 8, 9, 9, 5),
@@ -69,6 +70,22 @@ PAT = {
 }
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 DEADLINE = re.compile(rf"(not later than|on or before|before|by|within the period ending)\s+(the\s+)?(\d{{1,2}})(st|nd|rd|th)?\s+(day of\s+)?({MONTHS}),?\s+((19|20)\d\d)", re.I)
+MIN_WAGE = 70000          # National Minimum Wage (Amendment) Act 2024
+LOW_FINE = 50000          # below this, a maximum fine is treated as too low to deter today
+HIGH_FINE = 50_000_000    # at or above this for an individual, flagged as possibly disproportionate
+NAIRA_ANY = re.compile(r"(?:₦|\bN)\s?(\d{1,3}(?:,\s?\d{3})+|\d+(?:\.\d+)?)\s*(million|billion|m\b|bn\b)?|(\d{1,3}(?:,\s?\d{3})+|\d+(?:\.\d+)?)\s*(million|billion)?\s*naira", re.I)
+
+
+def naira_value(m):
+    num = m.group(1) or m.group(3)
+    mult = (m.group(2) or m.group(4) or "").lower()
+    try:
+        v = float(re.sub(r"[,\s]", "", num))
+    except ValueError:
+        return 0
+    return v * (1e9 if mult in ("billion", "bn") else 1e6 if mult in ("million", "m") else 1)
+
+
 NAIRA = re.compile(r"(?:₦|\bN)\s?(\d{1,3}(?:,\s?\d{3})+|\d+)|(\d{1,3}(?:,\s?\d{3})+|\d+)\s*naira", re.I)
 FINE_CTX = re.compile(r"fine|penalty|forfeit", re.I)
 XREF = re.compile(r"\bsections?\s+(\d{1,4})([A-Z]?)(?![\d(]*\s*(of|in) the (Constitution|\w[\w ,()']{0,80}(Act|Law|Decree|Code|Ordinance)))", re.I)
@@ -212,22 +229,29 @@ def run():
                 if y < TODAY.year and re.search(r"\bshall\b", t):
                     add(law, s, "spent_deadline", t, m, detail=f"Date {m.group(3)} {m.group(6)} {y} has passed.")
                     break
-            if FINE_CTX.search(t) and year and year < 2010:
+            if FINE_CTX.search(t) and off:
                 amts = []
-                for m in NAIRA.finditer(t):
-                    v = float(re.sub(r"[,\s]", "", m.group(1) or m.group(2)) or 0)
-                    limit = 1000 if year >= 2000 else 5000 if year >= 1990 else 20000
-                    if 0 < v <= limit:
-                        amts.append((v, m))
+                for m in NAIRA_ANY.finditer(t):
+                    v = naira_value(m)
+                    ctx = t[max(0, m.start() - 70):m.start()]
+                    if v and re.search(r"fine|penalty|forfeit|sum of", ctx, re.I):
+                        amts.append((v, m, ctx))
                 if amts:
-                    v, m = min(amts, key=lambda x: x[0])
-                    det = f"Smallest sum stated: ₦{v:,.0f}, set around {year}."
-                    if CPI and str(year) in CPI:
-                        now_y, now_v = CPI_NOW
-                        eq = v * now_v / CPI[str(year)]
-                        det += f" To carry the same weight in {now_y} it would be about ₦{eq:,.0f}."
-                    add(law, s, "eroded_penalty", t, m, detail=det, offence=off,
-                        extra=1 if v <= 1000 else 0)
+                    v, m, ctx = max(amts, key=lambda x: x[0])  # the highest fine the court can impose
+                    if v < LOW_FINE:
+                        pct = 100 * v / MIN_WAGE
+                        det = (f"The highest fine here is ₦{v:,.0f}, about {pct:.1f}% of one month's national minimum wage "
+                               f"(₦{MIN_WAGE:,} since 2024). At that level it no longer deters or reflects the seriousness of the offence.")
+                        if year and CPI and str(year) in CPI:
+                            now_y, now_v = CPI_NOW
+                            det += f" Set around {year}; adjusted for inflation it would be about ₦{v * now_v / CPI[str(year)]:,.0f} in {now_y}."
+                        elif year:
+                            det += f" The sum dates from around {year}."
+                        add(law, s, "eroded_penalty", t, m, detail=det, offence=off, extra=1 if v <= 1000 else 0)
+                    elif v >= HIGH_FINE and not re.search(r"body corporate|company|corporation|firm", ctx + t[m.end():m.end() + 80], re.I):
+                        det = (f"A fine of up to ₦{v:,.0f} on an individual is about {v / (MIN_WAGE * 12):,.0f} years of minimum-wage income. "
+                               "Compare it with fines for similar conduct elsewhere in Nigerian law before treating it as proportionate.")
+                        add(law, s, "fine_excessive", t, m, detail=det, offence=off)
             for m in XREF.finditer(t) if not (s["num"].startswith("Sch") or "Amendment" in law["title"]) else []:
                 n = m.group(1)
                 if re.search(r"\b(Act|Law|Decree|Code|Constitution|Ordinance|Regulations?|Rules|Article|Agreement|Convention|Treaty|Protocol)\b", t[m.end():m.end() + 160]):
