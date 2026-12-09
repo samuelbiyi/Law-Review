@@ -127,7 +127,7 @@ if(q){q.addEventListener('input',run);q.form&&q.form.addEventListener('submit',e
 </script>"""
 
 
-ON_MAP = {"Explore Laws": "Explore laws", "Findings": "Findings", "Issues": "Issues", "Cases & Enforcement": "Cases & enforcement", "Coverage": "Coverage", "Bills & Reform": "Bills & reform"}
+ON_MAP = {"Compliance": "Compliance burden", "Glossary": "Glossary", "Explore Laws": "Explore laws", "Findings": "Findings", "Issues": "Issues", "Cases & Enforcement": "Cases & enforcement", "Coverage": "Coverage", "Bills & Reform": "Bills & reform"}
 
 
 def page(title, body, depth=0, on=None, desc=""):
@@ -144,7 +144,7 @@ def page(title, body, depth=0, on=None, desc=""):
     fav = ICON_APP.replace("#", "%23").replace('"', "'")
     return f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} · {NAME}</title><meta name="description" content="{e(desc or 'Nigerian law, checked section by section.')}"><meta name="theme-color" content="#0a0d0c">
-<script>(function(){{let t=null;try{{t=localStorage.getItem('nlc_theme')}}catch(e){{}}if(t!=='light')document.documentElement.classList.add('dark')}})()</script>
+<script>(function(){{let t=null,l=null;try{{t=localStorage.getItem('nlc_theme');l=localStorage.getItem('nlc_lang')}}catch(e){{}}if(t!=='light')document.documentElement.classList.add('dark');document.documentElement.dataset.lang=l||'en'}})()</script>
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{r}style.css"><link rel="icon" href="data:image/svg+xml,{fav}"></head>
 <body data-root="{r}"><a class="skip" href="#main">Skip to content</a>
 <header class="mbar"><a href="{r}index.html" style="display:flex;align-items:center;gap:10px">{LOGO}<span class="mt">nigeria<b>law</b>check</span></a><button id="msearch" aria-label="Search">{ICON['search']}</button></header>
@@ -152,7 +152,7 @@ def page(title, body, depth=0, on=None, desc=""):
 <aside class="side"><a class="wm" href="{r}index.html" aria-label="{NAME}">{LOGO}<span class="wt">nigeria<b>law</b>check</span></a>{sidebar(r, on2)}<div class="foot">Independent analysis of Nigerian law. Not legal advice.</div></aside>
 <div><div class="top"><button class="iconbtn mtop" id="menu" aria-label="Menu">{ICON['grid']}</button>
 <label class="tsearch">{ICON['search']}<input id="tq" type="search" placeholder="Search laws, sections, findings, institutions" aria-label="Search"><span class="kbd">⌘K</span></label>
-<button class="mclose" id="mclose">Cancel</button><div id="tres" class="tres"></div><div class="tright"><button class="iconbtn" id="theme" aria-label="Switch theme">{ICON['sun']}</button><a class="btn" href="{r}ask.html">{ICON['search']}<span class="lbl">Ask the Law</span></a></div></div>
+<button class="mclose" id="mclose">Cancel</button><div id="tres" class="tres"></div><div class="tright"><select id="lang" class="langsel" aria-label="Language for plain summaries"><option value="en">English</option><option value="pcm">Pidgin</option><option value="ha">Hausa</option><option value="yo">Yorùbá</option><option value="ig">Igbo</option></select><button class="iconbtn" id="theme" aria-label="Switch theme">{ICON['sun']}</button><a class="btn" href="{r}ask.html">{ICON['search']}<span class="lbl">Ask the Law</span></a></div></div>
 <main id="main">{body}</main></div></div>
 <nav class="tabbar" aria-label="Main">{tabbar(r, on2)}</nav>
 <div class="msheet" id="msheet"><div><div class="grab"></div>{sidebar(r, on2)}<a class="nl" id="mtheme" href="javascript:void 0">{ICON['sun']}Light or dark</a></div></div>{SEARCH_JS}{TM_JS}{SHELL_JS}{SHELL_JS4}{MOBILE_JS}</body></html>"""
@@ -267,6 +267,138 @@ def slug_sec(n):
 
 def urg_cls(u):
     return "h" if u >= 7 else "m" if u >= 5 else ""
+
+
+LANG_NAMES = {"en": "English", "pcm": "Pidgin", "ha": "Hausa", "yo": "Yorùbá", "ig": "Igbo"}
+
+
+def ml(d, tag="span"):
+    """Multilingual text: one element per language; CSS shows the reader's choice (English if missing)."""
+    if not d:
+        return ""
+    return "".join(f'<{tag} data-l="{k}"{" data-fb" if k == "en" else ""}>{e(d.get(k) or d.get("en", ""))}</{tag}>' for k in LANG_NAMES if d.get(k) or k == "en")
+
+
+def plain_law_block(pl):
+    if not pl:
+        return ""
+    def one(k):
+        x = pl.get(k) or pl.get("en") or {}
+        pts = "".join(f"<li>{e(p)}</li>" for p in x.get("points", [])[:5])
+        return f'<div data-l="{k}"><p class="pw">{e(x.get("what", ""))}</p><p class="meta">{e(x.get("who", ""))}</p><ul>{pts}</ul></div>'
+    return f'<div class="plain glass"><div class="ph"><span class="kick">In plain words</span><span class="meta">AI summary; other languages are machine translations. Choose a language at the top.</span></div>{"".join(one(k) for k in LANG_NAMES)}</div>'
+
+
+def gloss_html(html, terms):
+    """Underline the first use of each known term in text (not inside links or tags) with its meaning on hover."""
+    if not terms:
+        return html
+    parts = re.split(r"(<[^>]+>)", html)
+    depth, used = 0, set()
+    rx = re.compile(r"\b(" + "|".join(re.escape(t) for t in sorted(terms, key=len, reverse=True)[:400]) + r")\b", re.I)
+    for i, p in enumerate(parts):
+        if p.startswith("<"):
+            if re.match(r"<a\b", p):
+                depth += 1
+            elif p.startswith("</a"):
+                depth = max(0, depth - 1)
+            continue
+        if depth or not p.strip():
+            continue
+        def rep(m):
+            k = m.group(1).lower()
+            if k in used:
+                return m.group(0)
+            used.add(k)
+            return f'<abbr class="gt" tabindex="0" data-d="{e(terms.get(k, ""))}">{m.group(0)}</abbr>'
+        parts[i] = rx.sub(rep, p)
+    return "".join(parts)
+
+
+DEF_RX = '[\"“]{t}[\"”]\\s*(?:means|includes|has the meaning)\\s+(.{{8,320}}?)(?:;|\\.\\s|$)'
+
+
+def law_definitions(law, defs):
+    """Pull each defined term's meaning out of the Act's interpretation section."""
+    out = {}
+    secs = {s["num"]: s["text"] for s in law.get("sections", [])}
+    for t, num in (defs or {}).items():
+        m = re.search(DEF_RX.format(t=re.escape(t)), secs.get(num, ""), re.I | re.S)
+        if m:
+            out[t.lower()] = re.sub(r"\s+", " ", m.group(1)).strip()[:300]
+    return out
+
+
+# ---- citation checks ----
+ALIAS = {"constitution": "constitution-of-the-federal-republic-of-nigeria", "acja": "administration-of-criminal-justice-act-2015", "cama": "companies-and-allied-matters-act",
+         "bofia": "banks-and-other-financial-institutions-act", "ndpa": "nigeria-data-protection-act", "isa": "investments-and-securities-act", "cybercrimes act": "cyber-crime",
+         "evidence act": "evidence-act-2011", "police act": "nigeria-police-act-2020", "efcc act": "economic-and-financial-crimes-commission", "foi act": "freedom-of-information-act"}
+CITE_SEC = re.compile(r"(?:\bss?\.|\bsections?|\barticle|\bart\.)\s*(\d{1,4}[A-Z]?)", re.I)
+
+
+class Citer:
+    def __init__(self, reg, laws, cases):
+        self.reg, self.laws, self.cases = reg, laws, cases
+        def base(t):
+            return re.sub(r"\s+", " ", re.sub(r"\([^)]*\)|,|\bcap\.?\s*\w+|\blfn\b.*|\b(19|20)\d\d\b|→", " ", t.lower())).strip()
+        self.titles = sorted(((base(v["title"]), k) for k, v in reg.items() if len(base(v["title"])) > 8 and not re.search(r"repeal|supersed", str(v.get("status", "")), re.I)), key=lambda x: -len(x[0]))
+        self.case_index = [(re.sub(r"[^a-z ]", " ", c["title"].lower()), c) for c in cases.values()]
+
+    def law_for(self, text):
+        low = text.lower()
+        for a, pref in ALIAS.items():
+            if re.search(rf"\b{re.escape(a)}\b", low):
+                hit = [k for k in self.reg if k.startswith(pref) and not re.search(r"repeal|supersed", str(self.reg[k].get("status", "")), re.I)]
+                if hit:
+                    return sorted(hit, key=lambda k: -(self.reg[k].get("year") or 0))[0]
+        for t, k in self.titles:
+            if t in low:
+                return k
+        return None
+
+    def law_item(self, text, r):
+        lid = self.law_for(text)
+        if not lid:
+            return f'<li>{e(text)} <span class="vchk q" title="Not matched to a law we hold">check</span></li>'
+        m = CITE_SEC.search(text)
+        nums = {s["num"] for s in self.laws[lid]["sections"]}
+        if m and (m.group(1) in nums or f"Sch.{m.group(1)}" in nums):
+            n = m.group(1) if m.group(1) in nums else f"Sch.{m.group(1)}"
+            return f'<li><a href="{r}laws/{lid}/{slug_sec(n)}.html">{e(text)}</a> <span class="vchk y" title="Section found in the law we hold">✓ verified</span></li>'
+        if m:
+            return f'<li><a href="{r}laws/{lid}.html">{e(text)}</a> <span class="vchk q" title="Law found; section not found in the text we hold">section not found</span></li>'
+        return f'<li><a href="{r}laws/{lid}.html">{e(text)}</a> <span class="vchk y" title="Law found">✓ law found</span></li>'
+
+    def case_item(self, text, r):
+        words = [w for w in re.findall(r"[a-z]{4,}", text.lower()) if w not in ("state", "federal", "republic", "nigeria", "limited", "appeal", "court", "others", "versus")]
+        for t, c in self.case_index:
+            if len(words) >= 2 and sum(w in t for w in words[:4]) >= 2:
+                return f'<li><a href="{r}cases/{c["id"]}.html">{e(text)}</a> <span class="vchk y">✓ judgment found</span></li>'
+        return f'<li>{e(text)} <span class="vchk q" title="Not found in the judgments we hold; check before relying on it">not yet verified</span></li>'
+
+
+COMP_LABEL = {"any_person": "Everyone", "companies": "Companies", "banks_financial": "Banks and financial institutions", "fintech_payments": "Fintech and payments",
+              "capital_market": "Capital market operators", "insurers": "Insurers", "employers": "Employers", "data_controllers": "Anyone handling personal data",
+              "telecoms": "Telecoms operators", "broadcasters_media": "Broadcasters and media", "oil_gas_mining": "Oil, gas and mining", "power_utilities": "Power and utilities",
+              "importers_exporters": "Importers and exporters", "manufacturers": "Manufacturers", "transport_aviation": "Transport and aviation", "health_providers": "Health providers",
+              "schools_universities": "Schools and universities", "professionals": "Professionals", "ngos_charities": "NGOs and charities",
+              "landlords_property": "Landlords and property owners", "public_bodies": "Public bodies", "foreign_entities": "Foreign companies and investors"}
+COMP_TYPE = {"licence": "Licence", "registration": "Registration", "reporting": "Reports and returns", "record_keeping": "Record keeping", "payment": "Payments",
+             "disclosure": "Disclosure", "notification": "Notification", "appointment": "Appoint an officer", "conduct": "Standards of conduct",
+             "prohibition": "Prohibited conduct", "audit_inspection": "Audit and inspection", "other": "Other"}
+FREQ = {"annual": 1, "semi_annual": 2, "quarterly": 4, "monthly": 12}
+
+
+def burden(items):
+    """A simple burden score: recurring duties count by how often they recur, plus penalty severity."""
+    sc = 0.0
+    for o in items:
+        sc += 1 + 0.5 * FREQ.get(o.get("frequency"), 0)
+        if o.get("max_prison_years"):
+            sc += 1.5
+        f = o.get("max_fine_naira") or 0
+        sc += 0.5 if f >= 1e6 else 0
+    return round(sc, 1)
 
 
 def headline(f):
@@ -567,6 +699,17 @@ def redline(text, changes, repeal=False):
     return out
 
 
+CITER = None
+
+
+def obl_block(items, lid, r):
+    by_b = Counter(o["duty_bearer"] for o in items)
+    rows = "".join(f'<tr data-b="{o["duty_bearer"]}"><td><a href="{r}laws/{lid}/{slug_sec(o["section"])}.html">s. {e(o["section"])}</a></td><td>{e(o.get("what") or "")}<div class="meta">{e(COMP_LABEL.get(o["duty_bearer"], ""))}{" · " + e(o["regulator"]) if o.get("regulator") else ""}</div></td><td>{e(COMP_TYPE.get(o.get("type"), ""))}</td><td>{e((o.get("frequency") or "").replace("_", " "))}</td><td>{e(o.get("penalty") or "–")}</td></tr>' for o in items)
+    return f"""<h2 id="requires">What this law requires</h2><div class="kpis k3"><div class="kpi"><div class="l"><i></i>Obligations</div><div class="v">{len(items)}</div></div><div class="kpi"><div class="l"><i></i>Recurring</div><div class="v">{sum(1 for o in items if o.get("frequency") in FREQ)}</div></div><div class="kpi"><div class="l"><i></i>Burden score</div><div class="v">{burden(items)}</div></div></div>
+<div class="chips" style="margin:12px 0">{''.join(f'<a class="chip" href="{r}compliance/{b}.html">{e(COMP_LABEL.get(b, b))} · {n}</a>' for b, n in by_b.most_common())}</div>
+<div class="panel" style="padding:0"><table class="sortable"><thead><tr><th>Where</th><th>What must be done</th><th>Type</th><th>How often</th><th>Penalty</th></tr></thead><tbody>{rows}</tbody></table></div>"""
+
+
 def fix_block(f, sec_text):
     x = f.get("fix")
     if not x:
@@ -575,7 +718,13 @@ def fix_block(f, sec_text):
     b = x.get("basis") or {}
     groups = [("Constitution and Nigerian law", b.get("nigerian_law"), "scale"), ("Court decisions", b.get("case_law"), "court"),
               ("Other jurisdictions", b.get("comparative"), "map"), ("International standards", b.get("standards"), "shield")]
-    basis = "".join(f'<div class="bgrp"><h4>{ICON[ic]}{t}</h4><ul>{"".join(f"<li>{e(i)}</li>" for i in items)}</ul></div>' for t, items, ic in groups if items)
+    def li(i, kind):
+        if CITER and kind == "law":
+            return CITER.law_item(i, "../")
+        if CITER and kind == "case":
+            return CITER.case_item(i, "../")
+        return f"<li>{e(i)}</li>"
+    basis = "".join(f'<div class="bgrp"><h4>{ICON[ic]}{t}</h4><ul>{"".join(li(i, k) for i in items)}</ul></div>' for t, items, ic, k in [g + (k,) for g, k in zip(groups, ("law", "case", "", ""))] if items)
     cons = "".join(f'<li><b>{e(c.get("law", ""))}{(", s. " + e(c["section"])) if c.get("section") else ""}</b>: {e(c.get("change", ""))}</li>' for c in x.get("consequential") or [])
     rl = redline(sec_text or f["quote"], x.get("changes") or [], x.get("action") == "repeal") if (x.get("changes") or x.get("action") == "repeal") else ""
     draft = x.get("new_text") or ""
@@ -681,6 +830,12 @@ def main():
             by_subj[s].append(lid)
     nsec = sum(len(l["sections"]) for l in laws.values())
     search = []
+    global CITER
+    CITER = Citer(reg, laws, CASES)
+    PLAIN = {lid: load_json(DATA / "plain" / f"{lid}.json", None) for lid in reg}
+    OBL = {lid: (load_json(DATA / "obligations" / f"{lid}.json", {"items": []}) or {"items": []})["items"] for lid in reg}
+    GLOSS = load_json(DATA / "glossary.json", {"terms": {}})["terms"]
+    gen_terms = {t.lower(): v.get("en", "") for t, v in GLOSS.items()}
 
     # ---------- law + provision pages ----------
     for lid, law in laws.items():
@@ -691,18 +846,21 @@ def main():
         cite = f"{law['title']}" + (f", Cap. {law['cap']} LFN 2004" if law.get("cap") else "")
         src = "".join(f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a></li>' for x in law["sources"])
         fs = by_law.get(lid, [])
+        ldefs = law_definitions(law, G["defs"].get(lid, {}))
         search.append({"t": law["title"], "u": f"laws/{lid}.html", "k": "Law", "s": f"{meta.get('year') or ''} {law.get('cap') or ''}"})
         for i, s in enumerate(secs):
             prev = secs[i - 1] if i else None
             nxt = secs[i + 1] if i + 1 < len(secs) else None
             sf = by_sec.get((lid, s["num"]), [])
             mk = [(x["quote"] if x["law_id"] == lid else x.get("other_quote"), x.get("match"), f"../../findings/{x['id']}.html", headline(x)) for x in sf]
-            txt = link_xrefs(marked(s["text"], mk), lid, nums, "../../")
+            txt = gloss_html(link_xrefs(marked(s["text"], mk), lid, nums, "../../"), {**gen_terms, **ldefs})
+            psec = ((PLAIN.get(lid) or {}).get("sections") or {}).get(s["num"])
             body = f"""<div class="crumbs"><a href="../../laws/index.html">Laws</a> › <a href="../{lid}.html">{e(law['title'])}</a> › {e(secl(s['num'], lid))}</div>
 <p class="kick">{e(law.get('collection') or '')} · {e(meta['status'])}</p><h1>{e(law['title'])}, {e(secl(s['num'], lid))}{(': ' + e(real_heading(s))) if real_heading(s) else ''}</h1>
 <p><span class="cite" id="c">{e(cite)}, {e(secl(s['num'], lid))}</span> <button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c').textContent);this.textContent='Copied'">Copy citation</button></p>
 <div id="tm" data-start="{meta.get('year') or ''}" data-base="{2004 if law.get('collection') == 'LFN 2004' else (meta.get('year') or '')}" data-amend="{','.join(str(a['year']) for a in V.get(lid, {}).get('provisions', {}).get(re.sub(r'^Sch\.', '', s['num']), []) if a.get('year'))}"></div>
-<h2>What the law says</h2><div class="statute">{txt or '<span class="mut">No text captured for this provision.</span>'}</div>
+{f'<div class="plain glass"><div class="ph"><span class="kick">In plain words</span></div><p class="pw">{ml(psec)}</p></div>' if psec and psec.get("en") else ''}
+<h2>What the law says</h2><div class="statute">{txt or '<span class="mut">No text captured for this provision.</span>'}</div><p class="meta">Dotted words have a meaning on hover or tap.</p>
 <p class="meta">Text from: {", ".join(f'<a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a>' for x in law["sources"][:1])}</p>
 <h2>Findings on this provision</h2>{''.join(item(f, '../../') for f in sf if f.get("kind", "issue") == "issue") or '<p class="empty">No issues found.</p>'}
 {('<h3 class="rule">Characteristics</h3><p class="meta" style="margin-bottom:8px">Notable features of this provision. These are policy choices or common legal standards, not defects.</p><div class="chips">' + ''.join(f'<span class="chip" title="{e(x.get("detail") or "")}">{e(x["label"])}</span>' for x in feat_by_sec.get((lid, s["num"]), [])) + '</div>') if feat_by_sec.get((lid, s["num"])) else ''}
@@ -720,7 +878,7 @@ def main():
         pdf = next((x["url"] for x in law["sources"] if re.search(r"\.pdf($|\?)|/bitstreams/|/download/", x["url"], re.I)), None)
         ftoc = "".join(f'<a href="#s-{slug_sec(x["num"])}"><b>{e(secl(x["num"], lid))}</b> {e(real_heading(x)[:60] or x["text"][:50])}</a>' for x in secs)
         fbody = "".join(f"""<section class="fsec" id="s-{slug_sec(x['num'])}"><div class="fsh"><a class="fnum" href="{slug_sec(x['num'])}.html">{e(secl(x['num'], lid))}</a>{f'<h3>{e(real_heading(x))}</h3>' if real_heading(x) else ''}{f'<a class="fbadge" href="{slug_sec(x["num"])}.html">{len(by_sec[(lid, x["num"])])} issue{"s" if len(by_sec[(lid, x["num"])]) != 1 else ""}</a>' if by_sec.get((lid, x["num"])) else ''}</div>
-<div class="ftext">{link_xrefs(marked(x['text'], [(f["quote"] if f["law_id"] == lid else f.get("other_quote"), f.get("match"), f"../../findings/{f['id']}.html", headline(f)) for f in by_sec.get((lid, x["num"]), [])]), lid, nums, '../../')}</div></section>""" for x in secs)
+{('<p class="fplain">' + ml(((PLAIN.get(lid) or {}).get("sections") or {}).get(x["num"])) + '</p>') if (((PLAIN.get(lid) or {}).get("sections") or {}).get(x["num"]) or {}).get("en") else ''}<div class="ftext">{link_xrefs(marked(x['text'], [(f["quote"] if f["law_id"] == lid else f.get("other_quote"), f.get("match"), f"../../findings/{f['id']}.html", headline(f)) for f in by_sec.get((lid, x["num"]), [])]), lid, nums, '../../')}</div></section>""" for x in secs)
         doc_tab = (f'<div class="pdfwrap"><iframe src="{e(pdf)}#view=FitH" title="Original document" loading="lazy"></iframe></div><p class="meta">If the document does not display, <a href="{e(pdf)}" rel="noopener">open the original PDF</a>.</p>'
                    if pdf else f'<p class="empty">The text here comes from {e(law["sources"][0]["name"]) if law["sources"] else "the source listed"}, which is not a PDF. <a href="{e(law["sources"][0]["url"]) if law["sources"] else "#"}" rel="noopener">Open the source</a>.</p>')
         tbody = f"""<div class="crumbs"><a href="../index.html">Laws</a> › <a href="../{lid}.html">{e(law['title'])}</a> › Full text</div>
@@ -737,9 +895,11 @@ if(location.hash==='#document')document.querySelector('[data-tab=doc]').click();
 <p class="kick">{e(law.get('jurisdiction') or 'Federal')} · {e(law.get('collection') or '')}{f' · c. {law["year"]}' if law.get('year') else ''}</p><h1>{e(law['title'])}</h1>
 <p><span class="pill st-det">{e(meta['status'])}</span> <span class="cite">{e(cite)}</span></p>
 <p class="meta">Subjects: {", ".join(f'<a href="../subjects/{s}.html">{e(SUBJ_LABEL[s])}</a>' for s in subj[lid])} · {len(secs)} provisions · Last checked {TODAY}</p>
+{plain_law_block((PLAIN.get(lid) or {}).get("law"))}
 <div class="actions"><a class="btn" href="{lid}/text.html">{ICON['book']}Read the full text</a>{f'<a class="btn ghost" href="{lid}/text.html#document">{ICON["file"]}Original document</a>' if pdf else ''}<a class="btn ghost" href="../reform/simulator.html?act={lid}">{ICON['edit']}Simulate a change</a></div>
-<nav class="tabs"><a href="#findings">Findings ({len(fs)})</a><a href="#text">Contents</a><a href="#cases">Cases &amp; Enforcement</a><a href="#news">News</a><a href="#history">History</a><a href="#related">Related laws</a><a href="#sources">Sources</a></nav>
+<nav class="tabs"><a href="#findings">Findings ({len(fs)})</a>{f'<a href="#requires">What it requires ({len(OBL[lid])})</a>' if OBL.get(lid) else ''}<a href="#text">Contents</a><a href="#cases">Cases &amp; Enforcement</a><a href="#news">News</a><a href="#history">History</a><a href="#related">Related laws</a><a href="#sources">Sources</a></nav>
 <h2 id="findings">Findings</h2>{f'<p class="meta">{e(overview)}</p>' if overview else ''}{''.join(item(f, '../') for f in fs[:40]) or '<p class="empty">None detected.</p>'}
+{obl_block(OBL.get(lid), lid, "../") if OBL.get(lid) else ''}
 <h2 id="text">Contents</h2><div class="toc">{toc}</div>
 <h2 id="cases">Cases &amp; Enforcement</h2>{law_cases(cases_by_law.get(lid, []), "../")}
 <h2 id="news">Law in the news</h2>{news_list(news_by_law.get(lid, []), "../", 20, False, reg)}
@@ -1149,6 +1309,79 @@ document.getElementById('exp').onclick=()=>{{if(!report)return;const b=new Blob(
 const q=new URLSearchParams(location.search);if(q.get('act')){{A.value=q.get('act');A.onchange().then(()=>{{const i=D.secs.findIndex(x=>x[0]===q.get('sec'));if(i>=0){{S.value=i;S.onchange()}}}})}}}})();
 </script>"""
     (SITE / "reform" / "simulator.html").write_text(page("Legislative Impact Simulator", simb, 1, "Bills & Reform"))
+    # ---------- compliance burden ----------
+    (SITE / "compliance").mkdir()
+    ALLO = [dict(o, law_id=l) for l, items in OBL.items() for o in items]
+    by_bearer = defaultdict(list)
+    for o in ALLO:
+        by_bearer[o["duty_bearer"]].append(o)
+    law_burden = sorted(((l, burden(items), len(items)) for l, items in OBL.items() if items), key=lambda x: -x[1])
+
+    def comp_row(o, r):
+        l = o["law_id"]
+        fine = o.get("max_fine_naira")
+        dl = f'<div class="meta">Deadline: {e(o["deadline"])}</div>' if o.get("deadline") else ""
+        return (f'<tr data-t="{o.get("type", "")}" data-f="{o.get("frequency", "")}"><td><a href="{r}laws/{l}.html">{e(reg[l]["title"])}</a><div class="meta"><a href="{r}laws/{l}/{slug_sec(o["section"])}.html">s. {e(o["section"])}</a></div></td>'
+                f'<td>{e(o.get("what") or "")}{dl}</td><td>{e(COMP_TYPE.get(o.get("type"), ""))}</td>'
+                f'<td>{e((o.get("frequency") or "").replace("_", " "))}</td><td>{e(o.get("penalty") or "–")}</td><td class="n">{("₦" + format(int(fine), ",")) if fine else "–"}</td><td>{e(o.get("regulator") or "")}</td></tr>')
+
+    for b, items in by_bearer.items():
+        tc = Counter(o.get("type") for o in items)
+        fc = Counter(o.get("frequency") for o in items)
+        rc = Counter((o.get("regulator") or "Not stated").strip() for o in items).most_common(10)
+        nl = len({o["law_id"] for o in items})
+        yearly = sum(FREQ.get(o.get("frequency"), 0) for o in items)
+        mxt = max(tc.values())
+        body = f"""<div class="crumbs"><a href="index.html">Compliance burden</a> › {e(COMP_LABEL.get(b, b))}</div><div class="phead"><div><p class="kick">Compliance burden</p><h1>{e(COMP_LABEL.get(b, b))}</h1>
+<p class="lede">What federal law requires of {e(COMP_LABEL.get(b, b).lower())}: every licence, return, record, payment and prohibition we found, with how often it recurs, the penalty and who enforces it.</p></div>
+<div class="chips"><button class="chip" id="csv">{ICON['file']} Download CSV</button></div></div>
+<div class="kpis k4"><div class="kpi"><div class="l"><i></i>Obligations</div><div class="v">{len(items):,}</div></div><div class="kpi"><div class="l"><i></i>Laws</div><div class="v">{nl}</div></div>
+<div class="kpi"><div class="l"><i></i>Recurring filings a year</div><div class="v">{yearly:,}</div><div class="d">annual, quarterly and monthly duties</div></div><div class="kpi"><div class="l"><i></i>Burden score</div><div class="v">{burden(items):,.0f}</div></div></div>
+<div class="g g3" style="margin-top:12px"><div class="panel"><h2>By type</h2><div class="sub">Click to filter the table</div><div class="bars">{''.join(f'<a class="brow" href="#" data-ft="{t}"><span>{e(COMP_TYPE.get(t, t or "Other"))}</span><span class="b" style="--w:{100 * n / mxt:.0f}%"></span><span>{n}</span></a>' for t, n in tc.most_common())}</div></div>
+<div class="panel"><h2>How often</h2><div class="sub">Recurring duties in a year</div><div class="cal">{''.join(f'<a href="#" data-ff="{k}" class="calc"><b>{fc.get(k, 0)}</b><span>{lab}</span></a>' for k, lab in (("monthly", "Monthly"), ("quarterly", "Quarterly"), ("semi_annual", "Twice a year"), ("annual", "Annual"), ("per_event", "When it happens"), ("one_off", "Once"), ("ongoing", "Ongoing")))}</div></div>
+<div class="panel"><h2>Who enforces</h2><div class="sub">Regulators named</div><div class="bars">{''.join(f'<div><span>{e(rg[:40])}</span><span class="b" style="--w:{100 * n / rc[0][1]:.0f}%"></span><span>{n}</span></div>' for rg, n in rc)}</div></div></div>
+<h2>Every obligation <span class="meta" id="cnt"></span></h2><div class="panel" style="padding:0"><div class="tfilter">{ICON['search']}<input id="cq" type="search" placeholder="Filter by law, duty or regulator"></div>
+<table class="sortable" id="ct"><thead><tr><th>Law</th><th>What must be done</th><th>Type</th><th>How often</th><th>Penalty</th><th class="n">Max fine</th><th>Regulator</th></tr></thead><tbody>{''.join(comp_row(o, "../") for o in sorted(items, key=lambda o: (-FREQ.get(o.get("frequency"), 0), reg[o["law_id"]]["title"])))}</tbody></table></div>
+<p class="meta">Extracted by AI from the text of each law and checked against its wording. Regulations, circulars and state laws add further duties not shown here. Not legal advice.</p>
+<script>(function(){{const rows=[...document.querySelectorAll('#ct tbody tr')],q=document.getElementById('cq'),c=document.getElementById('cnt');let ft='',ff='';
+function f(){{const t=q.value.toLowerCase();let n=0;rows.forEach(r=>{{const ok=(!ft||r.dataset.t===ft)&&(!ff||r.dataset.f===ff)&&r.innerText.toLowerCase().includes(t);r.style.display=ok?'':'none';n+=ok}});c.textContent='('+n+')'}}
+q.oninput=f;document.querySelectorAll('[data-ft]').forEach(a=>a.onclick=ev=>{{ev.preventDefault();ft=ft===a.dataset.ft?'':a.dataset.ft;document.querySelectorAll('[data-ft]').forEach(x=>x.classList.toggle('on',x.dataset.ft===ft));f()}});
+document.querySelectorAll('[data-ff]').forEach(a=>a.onclick=ev=>{{ev.preventDefault();ff=ff===a.dataset.ff?'':a.dataset.ff;document.querySelectorAll('[data-ff]').forEach(x=>x.classList.toggle('on',x.dataset.ff===ff));f()}});
+document.getElementById('csv').onclick=()=>{{const out=[[...document.querySelectorAll('#ct th')].map(x=>x.innerText)].concat(rows.filter(r=>r.style.display!=='none').map(r=>[...r.cells].map(x=>x.innerText.replace(/\n/g,' '))));const b=new Blob([out.map(r=>r.map(x=>'"'+x.replace(/"/g,'""')+'"').join(',')).join('\n')],{{type:'text/csv'}});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='{b}-obligations.csv';a.click()}};f()}})();</script>"""
+        (SITE / "compliance" / f"{b}.html").write_text(page(f"Compliance: {COMP_LABEL.get(b, b)}", body, 1, "Compliance"))
+    cards = "".join(f"""<a class="card icard" href="{b}.html"><div class="ihead"><span class="ic">{ICON['layers']}</span><span class="meta">{len({o['law_id'] for o in v})} laws</span></div><h3>{e(COMP_LABEL.get(b, b))}</h3>
+<div class="inum"><b>{len(v):,}</b> obligations<span>{sum(FREQ.get(o.get('frequency'), 0) for o in v):,} filings a year</span></div><div class="meter"><i style="--w:{100 * burden(v) / max(burden(x) for x in by_bearer.values()):.0f}%"></i></div></a>"""
+                    for b, v in sorted(by_bearer.items(), key=lambda kv: -burden(kv[1])) if b != "any_person")
+    tcount = Counter(o.get("type") for o in ALLO)
+    comp = f"""<div class="phead"><div><p class="kick">Compliance burden</p><h1>What the law asks of you</h1>
+<p class="lede">Every obligation federal law places on businesses, employers, professionals and organisations: licences, returns, records, payments, disclosures and prohibitions, how often they recur and what failing them costs. Pick who you are.</p></div></div>
+<div class="kpis k4"><div class="kpi"><div class="l"><i></i>Obligations mapped</div><div class="v">{len(ALLO):,}</div></div><div class="kpi"><div class="l"><i></i>Laws that impose them</div><div class="v">{len(law_burden):,}</div></div>
+<div class="kpi"><div class="l"><i></i>Recurring filings a year</div><div class="v">{sum(FREQ.get(o.get('frequency'), 0) for o in ALLO):,}</div></div><div class="kpi"><div class="l"><i></i>Regulators</div><div class="v">{len({(o.get('regulator') or '').strip().lower() for o in ALLO if o.get('regulator')}):,}</div></div></div>
+<h2>Who it applies to</h2><div class="grid3">{cards or '<p class="empty">Obligations are mapped on each run.</p>'}</div>
+<div class="g g2" style="margin-top:14px"><div class="panel" style="padding:0"><div style="padding:18px 18px 4px"><h2>Heaviest laws</h2><div class="sub">By burden score: recurring duties count by how often they recur, plus penalty severity</div></div>
+<table><tr><th>Law</th><th class="n">Obligations</th><th class="n">Burden</th></tr>{''.join(f'<tr class="rowlink" onclick="location.href=this.querySelector(\'a\').href"><td><a href="../laws/{l}.html#requires">{e(reg[l]["title"])}</a></td><td class="n">{n}</td><td class="n">{sc:g}</td></tr>' for l, sc, n in law_burden[:15])}</table></div>
+<div class="panel"><h2>Kinds of obligation</h2><div class="sub">Across all laws</div><div class="bars">{''.join(f'<div><span>{e(COMP_TYPE.get(t, t or "Other"))}</span><span class="b" style="--w:{100 * n / max(tcount.values()):.0f}%"></span><span>{n:,}</span></div>' for t, n in tcount.most_common()) if tcount else ''}</div></div></div>
+{f'<p style="margin-top:14px"><a href="any_person.html">Duties and prohibitions that apply to everyone ({len(by_bearer["any_person"]):,}) →</a></p>' if by_bearer.get("any_person") else ''}"""
+    (SITE / "compliance" / "index.html").write_text(page("Compliance burden", comp, 1, "Compliance"))
+
+    # ---------- glossary ----------
+    alldefs = defaultdict(list)
+    for lid, law in laws.items():
+        for t, d in law_definitions(law, G["defs"].get(lid, {})).items():
+            alldefs[t].append((lid, d))
+    gl_rows = "".join(f'<div class="gterm" id="g-{slug_sec(t)}" data-t="{e(t.lower())}"><h3>{e(t)}</h3><p>{ml(v)}</p></div>' for t, v in sorted(GLOSS.items(), key=lambda kv: kv[0].lower()))
+    def def_row(t, v):
+        uses = "".join(f'<div><a href="laws/{l}.html">{e(reg[l]["title"])}</a>: {e(d[:220])}</div>' for l, d in v[:3])
+        more = f'<div class="meta">and {len(v) - 3} more laws</div>' if len(v) > 3 else ""
+        return f'<tr data-t="{e(t)}"><td><b>{e(t)}</b></td><td>{uses}{more}</td></tr>'
+    def_rows = "".join(def_row(t, v) for t, v in sorted(alldefs.items(), key=lambda kv: (-len(kv[1]), kv[0]))[:2500])
+    (SITE / "glossary.html").write_text(page("Glossary", f"""<div class="phead"><div><p class="kick">Glossary</p><h1>What the words mean</h1>
+<p class="lede">Legal terms explained plainly, in English, Pidgin, Hausa, Yorùbá and Igbo, and every term the Acts define for themselves. Dotted words in any law link here.</p></div></div>
+<div class="panel" style="padding:0;margin-bottom:14px"><div class="tfilter">{ICON['search']}<input id="gq" type="search" placeholder="Find a term"></div></div>
+<h2>Legal terms</h2><div class="glist">{gl_rows or '<p class="empty">Explanations are added on the next run.</p>'}</div>
+<h2>Terms defined in the Acts <span class="meta">({len(alldefs):,})</span></h2><div class="panel" style="padding:0"><table id="dt"><thead><tr><th>Term</th><th>How the law defines it</th></tr></thead><tbody>{def_rows}</tbody></table></div>
+<script>document.getElementById('gq').oninput=function(){{const q=this.value.toLowerCase();document.querySelectorAll('.gterm,#dt tr[data-t]').forEach(x=>x.style.display=x.dataset.t.includes(q)?'':'none')}}</script>""", 0, "Glossary"))
+
     # ---------- Law in the news ----------
     kinds = Counter(k for a in NEWS for k in a.get("kinds", []))
     ALERTS = [a for a in NEWS if a["law_id"] in reg and (a.get("review") or {}).get("assessment") and (a["review"].get("relevant", True))]

@@ -220,8 +220,9 @@ def sidebar(r, on):
               ("Law", [("Explore laws", "laws/index.html", "book"), ("Issues", "issues/index.html", "issues"), ("Findings", "findings/index.html", "alert"), ("Ask the Law", "ask.html", "search")]),
               ("Intelligence", [("Time Machine", "intelligence/time-machine.html", "clock"), ("Powers & safeguards", "intelligence/powers.html", "shield"),
                                 ("Cases & enforcement", "cases.html", "court"), ("News & alerts", "news.html", "news"), ("States", "intelligence.html#states", "map")]),
+              ("Business", [("Compliance burden", "compliance/index.html", "layers")]),
               ("Reform", [("Impact simulator", "reform/simulator.html", "edit"), ("Bills & reform", "reform.html", "layers")]),
-              ("About", [("Coverage", "coverage.html", "info"), ("Methodology", "method.html", "info")])]
+              ("About", [("Glossary", "glossary.html", "book"), ("Coverage", "coverage.html", "info"), ("Methodology", "method.html", "info")])]
     out = ""
     for g, items in groups:
         if g:
@@ -435,6 +436,18 @@ tr.rowlink{cursor:pointer}tr:hover td{background:var(--acc2)}
 .statute a.hl,.ftext a.hl{border:0!important;color:inherit!important;text-decoration:none!important}.statute a.hl:hover mark{background:color-mix(in srgb,var(--amb) 38%,transparent)}
 .statute.focus{max-height:440px;overflow:auto;position:relative}
 .chip{display:inline-flex;align-items:center;gap:6px}.chip svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.7}
+/* language, plain words, glossary, citations, compliance */
+.langsel{height:38px;border-radius:10px;padding:0 10px;font:13px var(--sans);color:var(--ink2);cursor:pointer}
+[data-l]{display:none}html[data-lang="en"] [data-l="en"],html[data-lang="pcm"] [data-l="pcm"],html[data-lang="ha"] [data-l="ha"],html[data-lang="yo"] [data-l="yo"],html[data-lang="ig"] [data-l="ig"]{display:revert}
+.plain{padding:16px 18px;margin:14px 0}.plain .ph{display:flex;justify-content:space-between;gap:10px;margin-bottom:6px}.plain .pw{font-size:15.5px;color:var(--ink);margin:0}.plain ul{margin:8px 0 0;padding-left:18px;color:var(--ink2);font-size:13.5px}
+.fplain{font-size:13.5px;color:var(--ink2);background:var(--acc2);border-radius:8px;padding:7px 10px;margin:0 0 10px}
+abbr.gt{text-decoration:none;border-bottom:1px dotted color-mix(in srgb,var(--acc) 70%,transparent);cursor:help;position:relative}
+.gtip{position:absolute;z-index:50;max-width:340px;background:var(--glass2);border:1px solid var(--edge2);box-shadow:var(--sh2);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-radius:12px;padding:10px 12px;font:13px/1.5 var(--sans);color:var(--ink)}
+.glist{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.gterm{background:var(--glass);border:1px solid var(--edge);border-radius:12px;padding:12px 14px}.gterm h3{font-size:14.5px;margin-bottom:4px}.gterm p{font-size:13.5px;color:var(--ink2);margin:0}
+@media(max-width:980px){.glist{grid-template-columns:1fr}}
+.vchk{font:600 10.5px var(--sans);border-radius:6px;padding:1px 6px;margin-left:4px;white-space:nowrap}.vchk.y{color:var(--acc);background:var(--acc2)}.vchk.q{color:var(--amb);background:var(--amb2)}
+.cal{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.calc{display:flex;flex-direction:column;gap:2px;padding:10px;border-radius:10px;background:var(--panel2);border:1px solid var(--edge);color:var(--ink2)!important;text-decoration:none!important}
+.calc b{font:500 24px var(--display);color:var(--ink);letter-spacing:-.03em}.calc span{font-size:11.5px}.calc.on,.calc:hover,.bars a.brow.on{background:var(--acc2)}
 /* suggested changes */
 .fixbox{background:var(--glass);border:1px solid var(--edge);border-radius:14px;box-shadow:var(--sh1);padding:18px 20px}
 .fixhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.fixsum{font-size:15px;color:var(--ink);margin:4px 0 12px}
@@ -464,6 +477,12 @@ const io=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forE
 function count(el){if(el.dataset.done)return;el.dataset.done=1;const t=el.textContent.trim(),m=t.match(/^([\\d,]+)(.*)$/);if(!m)return;const to=+m[1].replace(/,/g,''),suf=m[2];if(!to||to>10000000)return;const t0=performance.now(),d=900;
 (function step(now){const p=Math.min(1,(now-t0)/d),v=Math.round(to*(1-Math.pow(1-p,3)));el.textContent=v.toLocaleString('en-GB')+suf;if(p<1)requestAnimationFrame(step)})(t0)}
 document.querySelectorAll('main .panel,main .kpis,main .grid3,main h2,main .lifeline,main .vtl').forEach((el,i)=>{if(i>3&&io){el.classList.add('reveal');io.observe(el)}else if(io){io.observe(el)}});
+// language
+const ls=document.getElementById('lang');if(ls){ls.value=document.documentElement.dataset.lang||'en';ls.onchange=()=>{document.documentElement.dataset.lang=ls.value;try{localStorage.setItem('nlc_lang',ls.value)}catch(e){}}}
+// glossary tooltips
+let tip=null;function hide(){if(tip){tip.remove();tip=null}}
+document.addEventListener('click',ev=>{const a=ev.target.closest('abbr.gt');hide();if(!a)return;ev.preventDefault();tip=document.createElement('div');tip.className='gtip';tip.textContent=a.dataset.d||'';document.body.appendChild(tip);const r=a.getBoundingClientRect();tip.style.left=Math.max(8,Math.min(r.left+scrollX,innerWidth-360))+'px';tip.style.top=(r.bottom+scrollY+6)+'px'});
+document.addEventListener('mouseover',ev=>{const a=ev.target.closest('abbr.gt');if(a&&!tip){a.title=a.dataset.d||''}});
 // sortable tables
 document.querySelectorAll('table.sortable').forEach(tb=>{tb.querySelectorAll('th').forEach((th,ci)=>th.onclick=()=>{const body=tb.tBodies[0],rows=[...body.rows],asc=!th.classList.contains('asc');tb.querySelectorAll('th').forEach(x=>x.classList.remove('asc','desc'));th.classList.add(asc?'asc':'desc');
 const key=r=>{const t=r.cells[ci]?.innerText.trim()||'';const n=parseFloat(t.replace(/[,–]/g,''));return isNaN(n)?t.toLowerCase():n};rows.sort((a,b)=>{const x=key(a),y=key(b);return (x>y?1:x<y?-1:0)*(asc?1:-1)});rows.forEach(r=>body.appendChild(r))})});
