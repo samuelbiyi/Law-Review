@@ -9,7 +9,8 @@ from common import DATA, http_get, load_json, save_json, registry, sha
 from graph import norm
 
 BASE = "https://nigerialii.org"
-COURTS = {"NGSC": "Supreme Court of Nigeria", "NGCA": "Court of Appeal of Nigeria"}
+COURTS = {"NGSC": "Supreme Court of Nigeria", "NGCA": "Court of Appeal of Nigeria", "NGFHC": "Federal High Court of Nigeria",
+          "NGHCFCT": "High Court of the FCT", "NGNIC": "National Industrial Court of Nigeria", "NGTAT": "Tax Appeal Tribunal"}
 PER_RUN = int(os.environ.get("CASES_PER_RUN", "300"))
 STORE = DATA / "cases.json"
 ACTREF = re.compile(r"((?:[A-Z][\w'()-]*,?\s+(?:of\s+|and\s+|the\s+)?){1,10}?(?:Act|Decree|Code|Law))(?:,?\s*(?:Cap\.?\s*[\w.]+\s*(?:LFN|Laws of the Federation of Nigeria)?\s*,?\s*)?((?:19|20)\d\d))?")
@@ -19,7 +20,7 @@ CHALLENGE = re.compile(r"unconstitutional|null and void|inconsistent with the (?
 
 def list_links(court, known):
     links = []
-    for page in range(1, 400):
+    for page in range(1, 2000):
         try:
             html = http_get(f"{BASE}/judgments/{court}/?page={page}&sort=-date", tries=3).text
         except Exception as e:
@@ -28,7 +29,7 @@ def list_links(court, known):
         found = list(dict.fromkeys(h.split("#")[0] for h in found))
         if not found:
             break
-        new = [h for h in found if sha(h) not in known]
+        new = [h for h in found if sha(h) not in known and h not in links]
         links += new
         if len(links) >= PER_RUN:
             break
