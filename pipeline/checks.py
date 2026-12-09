@@ -71,7 +71,7 @@ LAWFUL_EXCUSE = re.compile(r"lawful (?:excuse|authority)[^.]{0,60}(?:proof|burde
 
 PAT = {
     "military_era": re.compile(r"Federal Military Government|Military Governor|Military Administrator|Supreme Military Council|Armed Forces Ruling Council|Provisional Ruling Council|Head of the Federal Military Government|Chief of General Staff", re.I),
-    "colonial_era": re.compile(r"Governor[- ]General|Her Majesty|His Majesty|\bthe Crown\b|Colony of Lagos|Protectorate|(Northern|Eastern|Western|Mid-Western) Region\b|Regional Government|Privy Council|Secretary of State for the Colonies", re.I),
+    "colonial_era": re.compile(r"(?-i:Governor[- ]General)|Her Majesty|His Majesty|\bthe Crown\b|Colony of Lagos|Protectorate|(Northern|Eastern|Western|Mid-Western) Region\b|Regional Government|Privy Council|Secretary of State for the Colonies", re.I),
     "old_instrument": re.compile(r"\bDecree(?: No\.?)?\s*\d+\s*of\s*\d{4}|\bOrdinance\b", re.I),
     "obsolete_currency": re.compile(r"£\s?\d|\b\d+\s*(pounds?|shillings?|pence)\b|\bshillings?\b", re.I),
     "vague": re.compile(r"\b(annoyance|annoy|insult|immoral|offensive(?! (weapon|or dangerous|instrument))|public morality|good morals|disaffection|ill[- ]will|hatred or contempt|prejudicial to (the )?(public|security|interest|safety)|idle and disorderly|rogue and vagabond|disrepute|ridicule|false news|rumour or report|disturb the public peace|economic sabotage|inconvenience)\b", re.I),
@@ -145,7 +145,7 @@ def run():
             "id": fid, "law_id": law["id"], "law_title": law["title"],
             "section": sec["num"] if sec else None,
             "section_heading": sec["heading"] if sec else None,
-            "category": cat, "label": label, "detail": detail, "quote": q,
+            "category": cat, "label": label, "detail": detail, "quote": q, "match": m.group(0) if m else None,
             "offence": offence, "scores": score(cat, offence, extra),
             "method": "mechanical", "checks": {"detected": True}, "status": "candidate",
             "kind": "feature" if cat in FEATURES else "issue",

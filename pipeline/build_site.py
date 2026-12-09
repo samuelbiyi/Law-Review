@@ -473,6 +473,50 @@ def donut(parts, total_label):
     return f'<div class="donutwrap"><svg class="chart donut" viewBox="0 0 140 140" width="150" role="img" aria-label="Donut chart"><circle r="{r}" cx="70" cy="70" fill="none" stroke="var(--soft)" stroke-width="16"/>{segs}<text x="70" y="70" text-anchor="middle" class="dt">{tot:,}</text><text x="70" y="86" text-anchor="middle">{total_label}</text></svg><div class="legend">{leg}</div></div>'
 
 
+def _find(text, phrase):
+    """Locate a quoted phrase in the provision text, tolerant of line breaks, spacing and ellipses."""
+    phrase = (phrase or "").strip()
+    words = re.findall(r"\w+", phrase)
+    if phrase.startswith("…") and len(words) > 4:
+        words = words[1:]  # snippets begin and end mid-word
+    if phrase.endswith("…") and len(words) > 4:
+        words = words[:-1]
+    if len(words) < 2 and not (words and len(words[0]) > 3):
+        return None
+    for n in (len(words), max(2, len(words) - 2)):
+        rx = r"\W+".join(re.escape(w) for w in words[:n] if w)
+        m = re.search(rx, text, re.I)
+        if m:
+            return m.span()
+    return None
+
+
+def marked(text, marks):
+    """Escape provision text, highlighting each finding's problem passage (<mark>, linked to the finding)
+    and underlining the exact trigger words. marks: [(passage, trigger, href, title)]."""
+    spans, terms = [], []
+    for passage, trig, href, title in marks:
+        sp = _find(text, passage)
+        if not sp:
+            continue
+        if any(not (sp[1] <= a or sp[0] >= b) for a, b, _, _ in spans):
+            continue
+        spans.append((sp[0], sp[1], href, title))
+        if trig:
+            t = _find(text[sp[0]:sp[1]], trig)
+            if t:
+                terms.append((sp[0] + t[0], sp[0] + t[1]))
+    if not spans:
+        return e(text)
+    ev = sorted([(a, 0, f'<a class="hl" href="{h}" title="{e(t)}"><mark>') for a, b, h, t in spans] + [(b, 3, "</mark></a>") for a, b, h, t in spans]
+                + [(a, 1, "<u>") for a, b in terms] + [(b, 2, "</u>") for a, b in terms], key=lambda x: (x[0], -x[1] if x[1] >= 2 else x[1]))
+    out, pos = [], 0
+    for at, _, tag in ev:
+        out.append(e(text[pos:at])); out.append(tag); pos = at
+    out.append(e(text[pos:]))
+    return "".join(out)
+
+
 def link_xrefs(text, law_id, nums, r):
     """Turn 'section 12' mentions into links to provision pages in the same Act."""
     def rep(m):
@@ -579,7 +623,8 @@ def main():
             prev = secs[i - 1] if i else None
             nxt = secs[i + 1] if i + 1 < len(secs) else None
             sf = by_sec.get((lid, s["num"]), [])
-            txt = link_xrefs(e(s["text"]), lid, nums, "../../")
+            mk = [(x["quote"] if x["law_id"] == lid else x.get("other_quote"), x.get("match"), f"../../findings/{x['id']}.html", headline(x)) for x in sf]
+            txt = link_xrefs(marked(s["text"], mk), lid, nums, "../../")
             body = f"""<div class="crumbs"><a href="../../laws/index.html">Laws</a> › <a href="../{lid}.html">{e(law['title'])}</a> › {e(secl(s['num'], lid))}</div>
 <p class="kick">{e(law.get('collection') or '')} · {e(meta['status'])}</p><h1>{e(law['title'])}, {e(secl(s['num'], lid))}{(': ' + e(real_heading(s))) if real_heading(s) else ''}</h1>
 <p><span class="cite" id="c">{e(cite)}, {e(secl(s['num'], lid))}</span> <button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c').textContent);this.textContent='Copied'">Copy citation</button></p>
@@ -601,7 +646,7 @@ def main():
         pdf = next((x["url"] for x in law["sources"] if re.search(r"\.pdf($|\?)|/bitstreams/|/download/", x["url"], re.I)), None)
         ftoc = "".join(f'<a href="#s-{slug_sec(x["num"])}"><b>{e(secl(x["num"], lid))}</b> {e(real_heading(x)[:60] or x["text"][:50])}</a>' for x in secs)
         fbody = "".join(f"""<section class="fsec" id="s-{slug_sec(x['num'])}"><div class="fsh"><a class="fnum" href="{slug_sec(x['num'])}.html">{e(secl(x['num'], lid))}</a>{f'<h3>{e(real_heading(x))}</h3>' if real_heading(x) else ''}{f'<a class="fbadge" href="{slug_sec(x["num"])}.html">{len(by_sec[(lid, x["num"])])} issue{"s" if len(by_sec[(lid, x["num"])]) != 1 else ""}</a>' if by_sec.get((lid, x["num"])) else ''}</div>
-<div class="ftext">{link_xrefs(e(x['text']), lid, nums, '../../')}</div></section>""" for x in secs)
+<div class="ftext">{link_xrefs(marked(x['text'], [(f["quote"] if f["law_id"] == lid else f.get("other_quote"), f.get("match"), f"../../findings/{f['id']}.html", headline(f)) for f in by_sec.get((lid, x["num"]), [])]), lid, nums, '../../')}</div></section>""" for x in secs)
         doc_tab = (f'<div class="pdfwrap"><iframe src="{e(pdf)}#view=FitH" title="Original document" loading="lazy"></iframe></div><p class="meta">If the document does not display, <a href="{e(pdf)}" rel="noopener">open the original PDF</a>.</p>'
                    if pdf else f'<p class="empty">The text here comes from {e(law["sources"][0]["name"]) if law["sources"] else "the source listed"}, which is not a PDF. <a href="{e(law["sources"][0]["url"]) if law["sources"] else "#"}" rel="noopener">Open the source</a>.</p>')
         tbody = f"""<div class="crumbs"><a href="../index.html">Laws</a> › <a href="../{lid}.html">{e(law['title'])}</a> › Full text</div>
@@ -655,6 +700,14 @@ q.oninput=f;f();if(d)document.getElementById('all').scrollIntoView()}})();</scri
         (SITE / "subjects" / f"{s}.html").write_text(page(SUBJ_LABEL[s], f'<div class="crumbs"><a href="../laws/index.html">Laws</a> › Subject</div><h1>{e(SUBJ_LABEL[s])}</h1><p class="meta">{len(ids)} federal laws · number shows findings detected</p>{lst}', 1, "Explore Laws"))
 
     # ---------- findings ----------
+    def prov_html(f):
+        sec = next((x for x in laws[f["law_id"]]["sections"] if x["num"] == f["section"]), None)
+        if not sec or not _find(sec["text"], f["quote"]):
+            body = marked(f["quote"], [(f["quote"], f.get("match"), "#", "")]) if f.get("match") else e(f["quote"])
+            return body.replace('<a class="hl" href="#" title="">', '<span class="hl">').replace("</mark></a>", "</mark></span>")
+        html = marked(sec["text"], [(f["quote"], f.get("match"), "#", "")]).replace('<a class="hl" href="#" title="">', '<span class="hl" id="hl">').replace("</mark></a>", "</mark></span>")
+        return html
+
     def fpage(f):
         law = laws[f["law_id"]]
         rv, r2 = f.get("review") or {}, f.get("second_reader") or {}
@@ -673,7 +726,8 @@ q.oninput=f;f();if(d)document.getElementById('all').scrollIntoView()}})();</scri
 {f'<h2>What is wrong</h2><p>{e(rv["what_is_wrong"])}</p>' if rv.get('what_is_wrong') else (f'<h2>What was detected</h2><p>{e(f["detail"])}</p>' if f.get('detail') else '')}
 {f'<h2>Why it matters</h2><p>{e(rv["why_it_matters"])}</p>' if rv.get('why_it_matters') else ''}
 {f'<p><b>Constitutional tension:</b> {e(rv["constitutional_tension"])}</p>' if rv.get('constitutional_tension') else ''}
-<h2>What the law says</h2>{f'<p class="meta">{e(law["title"])}, {sec_link}</p>' if f.get("other_law") else ''}<div class="statute">{e(f['quote'])}</div>
+<h2>What the law says</h2>{f'<p class="meta">{e(law["title"])}, {sec_link}</p>' if f.get("other_law") else ''}<div class="statute focus" id="prov">{prov_html(f)}</div><p class="meta">The highlighted words are what the finding is about; the trigger is underlined. <a href="../laws/{law['id']}/{slug_sec(f['section'] or '')}.html">Open the provision</a></p>
+<script>(function(){{const b=document.getElementById('prov'),h=document.getElementById('hl');if(b&&h&&b.scrollHeight>b.clientHeight)b.scrollTop=h.offsetTop-90}})()</script>
 {f'<p class="meta" style="margin-top:14px"><a href="../laws/{f["other_law"]}.html">{e(f.get("other_law_title") or "")}</a>, <a href="../laws/{f["other_law"]}/{slug_sec(f["other_section"])}.html">{e(secl(f["other_section"]))}</a></p><div class="statute">{e(f.get("other_quote", ""))}</div>' if f.get("other_law") else ''}
 {f'<h2>Which is likely to prevail</h2><p>{e(rv["which_prevails"])}</p>' if rv.get('which_prevails') else ''}
 {f'<h2>Suggested intervention</h2><p>{e(rv["suggested_fix"])}</p><p class="meta">A proposal, not settled drafting.</p>' if rv.get('suggested_fix') else ''}
