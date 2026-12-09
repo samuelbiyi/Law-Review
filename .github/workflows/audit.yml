@@ -31,6 +31,8 @@ jobs:
       CASES_PER_RUN: "2500"
       INV_PER_RUN: "1000"
       NEWS_PER_RUN: "80"
+      NEWS_MINUTES: "40"
+      DEEP_LIMIT: "500"
       NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
       NETLIFY_SITE_ID: f64b6063-2baa-4cf7-bb1a-6177daae9296
     steps:
@@ -74,21 +76,36 @@ jobs:
         timeout-minutes: 120
         run: set -o pipefail; python pipeline/fetch_inventory_texts.py 2>&1 | tee -a data/run_log.txt
 
+      - name: Public repositories and priority Acts
+        continue-on-error: true
+        timeout-minutes: 80
+        run: set -o pipefail; python pipeline/fetch_repos.py 2>&1 | tee -a data/run_log.txt
+
       - name: Judgments (NigeriaLII)
         continue-on-error: true
         timeout-minutes: 150
         run: set -o pipefail; python pipeline/fetch_cases.py 2>&1 | tee -a data/run_log.txt
 
-      - name: News (Google News RSS, GDELT)
+      - name: News (Google News, Bing News, GDELT, publisher feeds)
         continue-on-error: true
-        timeout-minutes: 30
+        timeout-minutes: 50
         run: set -o pipefail; python pipeline/fetch_news.py 2>&1 | tee -a data/run_log.txt
+
+      - name: Re-split laws and tidy records
+        continue-on-error: true
+        run: set -o pipefail; python pipeline/reparse.py 2>&1 | tee -a data/run_log.txt
 
       - name: Mechanical checks
         run: set -o pipefail; python pipeline/checks.py 2>&1 | tee -a data/run_log.txt
 
       - name: Knowledge graph and statutory powers
         run: set -o pipefail; (python pipeline/graph.py && python pipeline/powers.py && python pipeline/versions.py) 2>&1 | tee -a data/run_log.txt
+
+      - name: Deep read of the laws that matter most
+        if: env.ANTHROPIC_API_KEY != ''
+        continue-on-error: true
+        timeout-minutes: 90
+        run: set -o pipefail; python pipeline/deep.py 2>&1 | tee -a data/run_log.txt
 
       - name: Two-reader model review
         if: env.ANTHROPIC_API_KEY != ''

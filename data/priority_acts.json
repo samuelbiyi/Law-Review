@@ -1,0 +1,13 @@
+{
+  "note": "Major federal Acts we did not yet hold, with public copies of the official text. Tried in order until one parses.",
+  "acts": [
+    {"title": "Companies and Allied Matters Act, 2020", "year": 2020, "urls": ["https://pre.cac.gov.ng/assets/images/CAMA-NOTE%20FINAL-FULL-VERSION.pdf", "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/112593/NGA112593.pdf"]},
+    {"title": "Nigeria Tax Act, 2025", "year": 2025, "urls": ["https://africacheck.org/sites/default/files/media/documents/2025-07/NIGERIA-TAX-ACT-2025.pdf", "https://thenigerialawyer.com/wp-content/uploads/2025/06/FINAL-COPY-NIGERIA-TAX-ACT-2025-TheNigeriaLawyer.pdf"]},
+    {"title": "Nigeria Tax Administration Act, 2025", "year": 2025, "urls": ["https://gazettengr.com/wp-content/uploads/NIGERIA-TAX-ADMINISTRATION-ACT-2025.pdf", "https://thenigerialawyer.com/wp-content/uploads/2025/09/Nigeria-Tax-Admin-Act-2025.pdf"]},
+    {"title": "Nigeria Revenue Service (Establishment) Act, 2025", "year": 2025, "urls": ["https://sabilaw.org/wp-content/uploads/2026/01/Approved-Copy-to-Print.-Nigeria-Revenue-Service-Establishment-Act-2025-1.pdf", "https://www.lawyard.org/wp-content/uploads/2025/06/FINAL-COPY-NIGERIA-REVENUE-SERVICE-ESTABLISHMENT-ACT-2025.pdf", "https://nigeriareposit.nln.gov.ng/bitstreams/ff514cfd-5d77-43a8-affb-f83e44335cbe/download"]},
+    {"title": "Investments and Securities Act, 2025", "year": 2025, "urls": ["https://home.sec.gov.ng/documents/1319/Investments_and_Securities_Act_2025_x9rSXtI.pdf"]},
+    {"title": "Central Bank of Nigeria Act, 2007", "year": 2007, "urls": ["https://www.cbn.gov.ng/OUT/PUBLICATIONS/BSD/2007/CBNACT.PDF"]},
+    {"title": "National Health Insurance Authority Act, 2022", "year": 2022, "urls": ["https://p4h.world/app/uploads/2024/06/Nigeria-National-Health-Insurance-Act.x80726.pdf"]},
+    {"title": "Violence Against Persons (Prohibition) Act, 2015", "year": 2015, "urls": ["https://www.refworld.org/pdfid/556d5eb14.pdf"]}
+  ]
+}

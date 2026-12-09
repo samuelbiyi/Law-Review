@@ -16,3 +16,11 @@
 | LawNigeria lawnigeria.com | Federal + state laws, rules | Secondary | Copying restricted | Link-out only | Reference |
 | State gazettes / Houses of Assembly | State laws | Official | Mostly offline | Per-state research | Planned (T019) |
 | LawPavilion, Judy, NWLR, Legalpedia | Reported cases | Commercial | Paid | – | B004 |
+
+## Added 2026-12-09
+| Source | Use | Access |
+|---|---|---|
+| National Repository of Nigeria (nigeriareposit.nln.gov.ng) | Gazetted Acts (DSpace 7 REST) | Open |
+| Nigeria Governors' Forum repository (ngfrepository.org.ng) | Acts and state laws (OAI-PMH) | Open |
+| Regulators and public copies (cbn.gov.ng, home.sec.gov.ng, pre.cac.gov.ng, gazettengr.com and others) | Priority Acts, `data/priority_acts.json` | Open |
+| Google News RSS, Bing News RSS, GDELT, publishers' WordPress search feeds | News headlines and links only | Open |

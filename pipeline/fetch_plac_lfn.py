@@ -3,7 +3,7 @@ view2.php?sn=N (HTML text) or laws/X.pdf. Fills empty or thin seed texts, adds A
 seed, and adds PLAC as a source on every matched law. Runs in GitHub Actions; resumable."""
 import re, time
 from bs4 import BeautifulSoup
-from common import DATA, LAWS, http_get, load_json, save_json, registry, save_registry, slugify, sha
+from common import RAW, DATA, LAWS, http_get, load_json, save_json, registry, save_registry, slugify, sha
 from parse import parse_sections, commencement_year
 from fetch_plac import pdf_text
 from graph import norm
@@ -73,6 +73,7 @@ def run():
                 law["sections"] = secs; law["text_hash"] = sha(text); filled += 1
                 reg[lid]["sections"] = len(secs)
             save_json(LAWS / f"{lid}.json", law)
+            (RAW / f"{lid}.txt").write_text(text)
         elif len(secs) >= 2:
             t = re.sub(r"\s+", " ", title).strip().title().replace(" Of ", " of ").replace(" And ", " and ").replace(" The ", " the ")
             lid = slugify(t)
@@ -80,6 +81,7 @@ def run():
                    "year": commencement_year(text), "status": "In force (LFN 2004 text)", "sources": [src],
                    "text_hash": sha(text), "sections": secs}
             save_json(LAWS / f"{lid}.json", law)
+            (RAW / f"{lid}.txt").write_text(text)
             reg[lid] = {"title": t, "cap": None, "collection": "LFN 2004", "year": law["year"], "status": law["status"],
                         "text_hash": law["text_hash"], "sections": len(secs), "origin": "plac_lfn"}
             by_norm[norm(t)] = lid; added += 1

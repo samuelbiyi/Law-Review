@@ -26,6 +26,15 @@ CATS = {
     "warrantless_power": ("Non-police officials may arrest, search or seize without a warrant", 8, 8, 4, 3),
     "reverse_burden": ("Shifts the burden of proof to the accused", 7, 6, 3, 2),
     "immunity": ("Shields officials from suit without a good-faith condition", 7, 7, 3, 3),
+    # categories raised by the deep read (pipeline/deep.py)
+    "overbroad_offence": ("Offence drawn too widely", 8, 8, 7, 2),
+    "privacy_intrusion": ("Intrusion on privacy without safeguards", 8, 8, 5, 2),
+    "disproportionate_penalty": ("Penalty out of proportion to the conduct", 7, 6, 3, 3),
+    "rights_conflict": ("In tension with constitutional rights", 8, 7, 4, 3),
+    "contradiction": ("Contradicts another provision", 6, 4, 6, 3),
+    "obsolete_body": ("Refers to a body that no longer exists", 4, 2, 3, 8),
+    "drafting_error": ("Drafting error", 4, 2, 5, 3),
+    "other": ("Other defect found on a full reading", 5, 4, 4, 3),
     "corporal_punishment": ("Provides for whipping, flogging or caning", 8, 7, 1, 9),
     "hard_labour": ("Provides for imprisonment with hard labour", 4, 3, 1, 8),
     "death_penalty": ("Carries the death penalty", 0, 0, 0, 0),
@@ -273,6 +282,8 @@ def run():
     uniq = {f["id"]: f for f in findings}
     out = sorted(uniq.values(), key=lambda f: -f["scores"]["urgency"])
     prev = {f["id"]: f for f in load_json(DATA / "findings.json", [])}
+    live = {l for l in reg}
+    out += [f for f in prev.values() if f.get("method") == "deep_read" and f["law_id"] in live and f["id"] not in uniq]
     for f in out:  # keep review results from earlier runs
         if f["id"] in prev and prev[f["id"]].get("status") != "candidate":
             f.update({k: prev[f["id"]][k] for k in ("status", "checks", "review", "scores", "label", "detail", "escalated", "second_reader") if k in prev[f["id"]]})

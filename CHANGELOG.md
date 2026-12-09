@@ -71,3 +71,9 @@
 
 ## 2026-12-08 · Slice 0
 - Pipeline, seed corpus of 500 federal Acts, rule checks, two-reader batch review, daily GitHub Action, Netlify site.
+
+## 2026-12-09 — Parser, full reading, more sources, open-web news
+- Parser rebuilt: picks the true run of section headings (not the arrangement of sections), copes with one-word-per-line PDFs, marginal notes and lost section numbers. On the PLAC texts, sections with real text rose from 1,738 to 2,613 (Cybercrimes Act now 59 sections; ACJA 180; PIA 172). `pipeline/reparse.py` re-splits every law each run and keeps the better result; it also merges duplicate records and applies known repeals (`data/known_repeals.json`).
+- Full reading (`pipeline/deep.py`): priority laws are read whole by Reader 1 with a constitutional-lawyer brief; every issue must quote the text or it is dropped; results go to Reader 2. About 1,000 passages, roughly $17 in total, within the monthly cap.
+- New sources (`pipeline/fetch_repos.py`): priority Acts list (CAMA 2020, the four 2025 tax Acts, ISA 2025, CBN Act 2007, NHIA 2022, VAPP 2015), National Repository of Nigeria (National Library) and the Nigeria Governors' Forum repository.
+- News rewritten: Google News, Bing News, GDELT and the search feeds of 17 Nigerian publishers, searched under common names (e.g. "Cybercrimes Act", "ACJA"); year-by-year history back to 2008; saves as it goes and stops before its time limit (the old step timed out and saved nothing).

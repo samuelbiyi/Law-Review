@@ -1,7 +1,7 @@
 """Acquire texts for inventory items that are known but not yet in the corpus, where a PDF link exists
 (FAOLEX via LEAP, PLAC). Up to INV_PER_RUN per run, state laws first. Runs in GitHub Actions."""
 import os, re, time
-from common import DATA, LAWS, http_get, load_json, save_json, registry, save_registry, slugify, sha
+from common import RAW, DATA, LAWS, http_get, load_json, save_json, registry, save_registry, slugify, sha
 from parse import parse_sections, commencement_year
 from fetch_plac import pdf_text
 from jurisdiction import jurisdiction
@@ -34,6 +34,7 @@ def run():
                "jurisdiction": jur, "year": int(yr.group()) if yr else commencement_year(text), "status": "Status not verified",
                "sources": [{"name": name, "url": url}], "text_hash": sha(text), "sections": secs}
         save_json(LAWS / f"{lid}.json", law)
+        (RAW / f"{lid}.txt").write_text(text)
         reg[lid] = {"title": title, "cap": None, "collection": law["collection"], "jurisdiction": jur, "year": law["year"],
                     "status": law["status"], "text_hash": law["text_hash"], "sections": len(secs), "origin": src, "source_url": url}
         it["acquired"] = lid; got += 1

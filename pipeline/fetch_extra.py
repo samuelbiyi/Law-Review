@@ -5,7 +5,7 @@ Each becomes a law record with jurisdiction and source. Runs in GitHub Actions."
 import re
 from urllib.parse import urljoin
 from bs4 import BeautifulSoup
-from common import LAWS, http_get, registry, save_registry, save_json, slugify, sha
+from common import RAW, LAWS, http_get, registry, save_registry, save_json, slugify, sha
 from parse import parse_sections, commencement_year
 from fetch_plac import pdf_text
 
@@ -35,6 +35,7 @@ def add(reg, lid, title, jur, year, coll, url, name, text):
     law = {"id": lid, "title": title, "cap": None, "collection": coll, "jurisdiction": jur, "year": year or commencement_year(text),
            "status": "In force", "sources": [{"name": name, "url": url}], "text_hash": sha(text), "sections": secs}
     save_json(LAWS / f"{lid}.json", law)
+    (RAW / f"{lid}.txt").write_text(text)
     reg[lid] = {"title": title, "cap": None, "collection": coll, "jurisdiction": jur, "year": law["year"], "status": "In force",
                 "text_hash": law["text_hash"], "sections": len(secs), "origin": "extra", "source_url": url}
     print("added", title, len(secs), "sections")
