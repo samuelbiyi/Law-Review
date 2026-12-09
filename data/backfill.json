@@ -1,6 +1,6 @@
 {
- "chain": 4,
- "complete": false,
+ "chain": 0,
+ "complete": true,
  "history": [
   {
    "cases_more": false,
@@ -29,6 +29,12 @@
    "inventory_remaining": 0,
    "deep_remaining": 0,
    "repositories_more": true
+  },
+  {
+   "cases_more": false,
+   "inventory_remaining": 0,
+   "deep_remaining": 0,
+   "repositories_more": false
   }
  ]
 }

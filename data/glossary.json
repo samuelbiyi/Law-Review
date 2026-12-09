@@ -1,0 +1,32 @@
+{
+ "terms": {
+  "stamp duty": {
+   "en": "A tax paid on certain legal documents, such as agreements and property transfers, to make them valid and enforceable in Nigeria.",
+   "pcm": "Na tax wey people dey pay for some legal papers, like agreement and property transfer, so dem fit valid for Nigeria.",
+   "ha": "Harajin tambari harajin da ake biya akan wasu takardun doka, kamar yarjejeniya da canjin mallaka, domin su zama masu inganci a Najeriya.",
+   "yo": "Owó-orí tí a máa ń san fún àwọn ìwé òfin kan, bí àdéhùn àti ìgbé-ohun-ìní, kí wọn lè ní ìwúlò ní Nàìjíríà.",
+   "ig": "Ụtụ isi a na-akwụ maka ụfọdụ akwụkwọ iwu, dịka nkwekọrịta na mbufe ihe onwunwe, iji mee ka ha bụrụ ihe ziri ezi n'Naịjirịa."
+  },
+  "withholding tax": {
+   "en": "A tax that the payer deducts from a payment, such as rent, dividends or fees, before paying the person and then sends to the tax authority.",
+   "pcm": "Na tax wey person wey dey pay money dey cut am from the money before e pay the other person, then e go send am to tax office.",
+   "ha": "Harajin da mai biya ke cirewa daga kuɗin da zai biya kafin ya biya mutum, sannan ya mika shi ga hukumar haraji.",
+   "yo": "Owó-orí tí ẹni tó ń san owó máa ń gé kúrò nínú owó náà kí ó tó san án fún ẹnìkan, tí ó sì máa fi ránṣẹ́ sí àjọ owó-orí.",
+   "ig": "Ụtụ onye na-akwụ ego na-ewepụ n'ego ọ na-akwụ onye ọzọ, dịka ụgwọ ụlọ, mkpesa ego ma ọ bụ ụgwọ ọrụ, tupu ya akwụọ onye ahụ, wee zipu ya n'ụlọ ọrụ ụtụ isi."
+  },
+  "customs duty": {
+   "en": "A tax charged on goods imported into or exported out of Nigeria, collected by the Nigeria Customs Service at the border or port.",
+   "pcm": "Na tax wey dem dey collect for goods wey dem bring enter Nigeria or carry comot, Customs people dey collect am for border or port.",
+   "ha": "Harajin da ake karɓa akan kayayyakin da ake shigo da su ko fitar da su daga Najeriya, hukumar Kwastam ce ke karɓa a iyaka ko tashar jiragen ruwa.",
+   "yo": "Owó-orí tí a máa ń gbà lórí ọjà tí a gbé wọlé tàbí tí a kó jáde látí Nàìjíríà, àjọ Kọ́sítọ́mù ni ó máa ń gbà á ní ààlà tàbí ibùdó ọkọ̀ òkun.",
+   "ig": "Ụtụ a na-akwụ maka ngwaahịa e buru n'Naịjirịa ma ọ bụ si n'Naịjirịa pụọ, ndị Customs na-anakọta ya n'ụzọ ókè ma ọ bụ n'ọdụ ụgbọ mmiri."
+  },
+  "excise": {
+   "en": "A tax on specific goods produced or sold within Nigeria, such as alcohol, tobacco and sugary drinks, usually added to the price.",
+   "pcm": "Na tax wey dem dey put for some goods wey dem make or sell inside Nigeria, like alcohol, cigarette and sweet drinks, wey dem dey add to di price.",
+   "ha": "Haraji akan wasu kayayyaki da ake samarwa ko sayarwa a cikin Najeriya, kamar barasa, taba da abubuwan sha masu zaki, wanda ake ƙarawa a farashi.",
+   "yo": "Owó-orí lórí àwọn ọjà kan tí a ń ṣe tàbí tà ní Nàìjíríà, bí ọtí, tábà àti ohun mímu aladun, tí a sábà máa ń fi kún iye owó.",
+   "ig": "Ụtụ isi maka ụfọdụ ngwaahịa e ji aka mee ma ọ bụ reje ere n'Naịjirịa, dịka mmanya, sịga na ihe ọṅụṅụ ndị nwere shuga, nke a na-agbakwunye n'ọnụ ahịa."
+  }
+ }
+}
