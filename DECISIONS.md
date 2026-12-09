@@ -10,3 +10,4 @@
 | 2026-12-08 | Two AI readers agreeing = "Machine cross-checked", never "verified" | Mandate §25: AI review is not legal review |
 | 2026-12-09 | Weekly runs; initial backfill chains runs until every free source is exhausted | Owner: complete base first, then weekly updates |
 | 2026-12-08 | Split budget: $70 pipeline, $30 reserved for Ask the Law | Keeps total within $100 cap |
+| 2026-12-09 | Netlify Database (Postgres) + Netlify Functions instead of Supabase; sign-in by emailed one-time link via Resend | Owner: one platform; fewer accounts and keys |

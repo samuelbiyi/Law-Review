@@ -25,7 +25,7 @@ Status: todo · doing · done · blocked. Owner = workstream (see mandate §3).
 | T013 | Statutory power extraction v1 (rules) | Discretion | T012 | powers.json, institution profiles, index page | done (178 powers, low recall) | pipeline/powers.py |
 | T013b | AI-assisted power extraction to raise recall (offence/enforcement sections first, within budget) | Discretion | T013 | Recall measured on 30 hand-checked Acts | todo | |
 | T013c | Act-level and cross-law safeguards (appeal sections, ACJA, Constitution) | Discretion | T011 | Safeguards beyond the same provision counted | todo | |
-| T014 | Supabase schema (DATA_MODEL.md entities) | Backend | G2 | Migrations applied | blocked (B002) | |
+| T014 | Netlify Database schema (DATA_MODEL.md entities) | Backend | G2 | Migrations applied | ready | |
 | T015 | Ask the Law function | Search | T014 | Grounded answers with section citations | blocked (B002) | |
 | T016 | Case law ingestion v1 (NigeriaLII SC + CA) | Case law | Action | Judgments linked to Acts and sections; observed minimum counts | done (code; data arrives with first run) | pipeline/fetch_cases.py |
 | T016b | Classify reference type (interpreted, applied, invalidated) by AI reading within budget | Case law | T016 | Sample-checked precision | todo | |

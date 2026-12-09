@@ -3,7 +3,7 @@
 | ID | Blocker | Needs | Workaround in place |
 |---|---|---|---|
 | B001 | First GitHub Actions run not yet done | Owner: Actions → Audit → Run workflow (review limit 100) | Site deployed from seed data |
-| B002 | No Supabase project | Owner: create project at supabase.com, then add repo secrets `SUPABASE_URL`, `SUPABASE_SERVICE_KEY` and give the anon key to Claude | Static build; Ask the Law and accounts wait |
+| B002 | Resolved 9 Dec 2026: use Netlify Database (serverless Postgres) on the existing Netlify Pro team instead of Supabase | Claude provisions it with the Netlify token; no owner action unless the plan lacks it | — |
 | B003 | Claude's workspace cannot reach Nigerian sites | – | All fetching runs in Actions; logs committed to data/run_log.txt |
 | B004 | Paid case-law databases (LawPavilion, Judy, NWLR) | Owner decision on licensing | Free sources first: NigeriaLII, Supreme Court portal |
 | B005 | Many state laws are not online | Physical or institutional acquisition | Coverage shows "Not yet verified" per state |
