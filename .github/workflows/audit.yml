@@ -166,7 +166,8 @@ jobs:
           echo "push failed after retries"; exit 1
 
       - name: Build site
-        run: python pipeline/build_site.py
+        # the save step pulls the latest code, which may need new packages
+        run: pip install -q -r requirements.txt && python pipeline/build_site.py
 
       - name: Quality checks
         run: python pipeline/qa.py | tee -a data/run_log.txt
