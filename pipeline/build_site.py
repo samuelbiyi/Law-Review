@@ -154,7 +154,7 @@ def page(title, body, depth=0, on=None, desc="", ld=None):
 <aside class="side"><a class="wm" href="{r}index.html" aria-label="{NAME}">{LOGO}<span class="wt">nigeria<b>law</b>check</span></a>{sidebar(r, on2)}<div class="foot">Not legal advice.</div></aside>
 <div><div class="top"><button class="iconbtn mtop" id="menu" aria-label="Menu">{ICON['grid']}</button>
 <label class="tsearch">{ICON['search']}<input id="tq" type="search" placeholder="Search laws, sections, findings, institutions" aria-label="Search"><span class="kbd">⌘K</span></label>
-<button class="mclose" id="mclose">Cancel</button><div id="tres" class="tres"></div><div class="tright"><select id="lang" class="langsel" aria-label="Language for plain summaries"><option value="en">English</option><option value="pcm">Pidgin</option><option value="ha">Hausa</option><option value="yo">Yorùbá</option><option value="ig">Igbo</option></select><button class="iconbtn" id="theme" aria-label="Switch theme">{ICON['sun']}</button><a class="btn" href="{r}ask.html">{ICON['search']}<span class="lbl">Ask the Law</span></a></div></div>
+<button class="mclose" id="mclose">Cancel</button><div id="tres" class="tres"></div><div class="tright"><label class="langpick" title="Language for plain summaries">{ICON['globe']}<select id="lang" class="langsel" aria-label="Language"><option value="en">English</option><option value="pcm">Pidgin</option><option value="ha">Hausa</option><option value="yo">Yorùbá</option><option value="ig">Igbo</option></select></label><button class="iconbtn" id="theme" aria-label="Switch theme">{ICON['sun']}</button><a class="btn" href="{r}ask.html">{ICON['search']}<span class="lbl">Ask the Law</span></a></div></div>
 <main id="main">{body}</main></div></div>
 <nav class="tabbar" aria-label="Main">{tabbar(r, on2)}</nav>
 <div class="msheet" id="msheet"><div><div class="grab"></div>{sidebar(r, on2)}<a class="nl" id="mtheme" href="javascript:void 0">{ICON['sun']}Light or dark</a></div></div><script src="/app.js" defer></script></body></html>"""
@@ -288,7 +288,7 @@ def plain_law_block(pl):
         x = pl.get(k) or pl.get("en") or {}
         pts = "".join(f"<li>{e(p)}</li>" for p in x.get("points", [])[:5])
         return f'<div data-l="{k}"><p class="pw">{e(x.get("what", ""))}</p><p class="meta">{e(x.get("who", ""))}</p><ul>{pts}</ul></div>'
-    return f'<div class="plain glass"><div class="ph"><span class="kick">In plain words</span></div>{"".join(one(k) for k in LANG_NAMES)}</div>'
+    return f'<div class="plain glass"><div class="ph"><span class="kick">In plain words</span><div class="lseg" role="tablist">{"".join(f'<button data-setlang="{k}">{n}</button>' for k, n in LANG_NAMES.items())}</div></div>{"".join(one(k) for k in LANG_NAMES)}</div>'
 
 
 def gloss_html(html, terms):
@@ -863,7 +863,8 @@ def main():
         by_sec[(f["law_id"], f["section"])].append(f)
     checked = [f for f in F if f["status"] in ("cross_checked", "verified")]
     G = load_json(DATA / "graph.json", {"edges": [], "defs": {}})
-    P = [p for p in load_json(DATA / "powers.json", []) if p["law_id"] in reg]
+    P = [p for p in load_json(DATA / "powers.json", []) if p["law_id"] in reg and not reg[p["law_id"]].get("regulator")
+         and not re.search(r"\bpdf\b|download|\bMB\b", p.get("institution", ""), re.I)]
     inbound, outbound_ext, uses = defaultdict(list), defaultdict(list), defaultdict(list)
     law_in, law_out = defaultdict(Counter), defaultdict(Counter)
     for fl, fp, tl, tp, typ, conf in G["edges"]:
@@ -1234,10 +1235,12 @@ if(p.get('q'))q.value=p.get('q');q.oninput=f;f();if(d||p.get('q'))document.getEl
         by_inst[p["institution"]].append(p)
     bands = [("Very broad (80–100)", 80, 101), ("Broad (60–79)", 60, 80), ("Narrower (below 60)", 0, 60)]
     cols = [("None found", 0, 1), ("Weak (1–33)", 1, 34), ("Some (34–66)", 34, 67), ("Strong (67–100)", 67, 101)]
-    grid = "<table><tr><th>Breadth of power ↓ / Safeguards in the provision →</th>" + "".join(f"<th>{c}</th>" for c, _, _ in cols) + "</tr>"
-    for bl, blo, bhi in bands:
-        grid += f"<tr><td>{bl}</td>" + "".join(f"<td style='font:600 18px var(--serif)'>{sum(1 for p in P if blo <= p['breadth'] < bhi and clo <= p['safeguard_score'] < chi)}</td>" for _, clo, chi in cols) + "</tr>"
-    grid += "</table>"
+    cells = [[sum(1 for p in P if blo <= p["breadth"] < bhi and clo <= p["safeguard_score"] < chi) for _, clo, chi in cols] for _, blo, bhi in bands]
+    mx = max((n for r_ in cells for n in r_), default=1) or 1
+    grid = '<div class="heat"><div class="hx">Breadth ↓ · Safeguards →</div>' + "".join(f'<div class="hc">{c.split(" (")[0]}</div>' for c, _, _ in cols)
+    for (bl, _, _), r_ in zip(bands, cells):
+        grid += f'<div class="hr">{bl.split(" (")[0]}</div>' + "".join(f'<div class="hv" style="--a:{0.06 + 0.5 * n / mx:.2f}">{n:,}</div>' for n in r_)
+    grid += "</div>"
     no_court = [p for p in P if p["category"] in ("liberty", "search_entry", "property") and not p["safeguards"].get("warrant_or_court")]
     cat_secs = ""
     for c, lab in CAT_LABEL.items():
@@ -1269,8 +1272,16 @@ if(p.get('q'))q.value=p.get('q');q.oninput=f;f();if(d||p.get('q'))document.getEl
     tmdata = []
     for lid, v in reg.items():
         vv = V.get(lid, {})
-        am = sorted({a.get("year") for lst in vv.get("provisions", {}).values() for a in lst if a.get("year")})
-        tmdata.append({"t": v["title"], "u": f"laws/{lid}.html", "s": v.get("year"), "b": 2004 if v.get("collection") == "LFN 2004" else v.get("year"), "a": am, "r": str(v.get("status", "")).startswith("superseded")})
+        if v.get("regulator"):
+            continue  # circulars are not Acts; they would swamp the Acts view
+        am = sorted({a.get("year") for lst in vv.get("provisions", {}).values() for a in lst if a.get("year")}
+                    | {ev["year"] for ev in vv.get("events", []) if ev.get("type") == "amendment" and ev.get("year")})
+        stt = str(v.get("status", ""))
+        gone = stt.lower().startswith(("superseded", "repealed"))
+        yrs = re.findall(r"(?:19|20)\d\d", stt)
+        fm = re.search(r"from[^0-9]*(?:\d{1,2} \w+ )?((?:19|20)\d\d)", stt)
+        x = int(fm.group(1)) if fm else (int(yrs[-1]) if yrs else None)
+        tmdata.append({"t": v["title"], "u": f"laws/{lid}.html", "s": v.get("year"), "b": 2004 if v.get("collection") == "LFN 2004" else v.get("year"), "a": am, "r": gone and not x, "x": x if gone else None})
     (SITE / "time.json").write_text(json.dumps(tmdata, ensure_ascii=False, separators=(",", ":")))
     made = Counter(x["s"] for x in tmdata if x["s"])
     amyrs = Counter(y for x in tmdata for y in x["a"])
@@ -1284,15 +1295,15 @@ if(p.get('q'))q.value=p.get('q');q.oninput=f;f();if(d||p.get('q'))document.getEl
 <div class="tm-scale"><div class="tm-hist" id="hist">{hist}</div><input type="range" id="yr" min="{y0}" max="{y1}" value="{y1}" aria-label="Year"><div class="tl-ticks">{''.join(f'<span style="left:{100 * (y - y0) / (y1 - y0):.1f}%">{y}</span>' for y in range(y0, y1 + 1, 20))}</div></div>
 <p class="meta" id="cur"></p></div>
 <div class="kpis k4" id="tmk" style="margin-top:14px"></div>
-<nav class="tabs seg" style="margin-top:18px"><a href="#" class="on" data-l="made">Made that year</a><a href="#" data-l="changed">Amended that year</a><a href="#" data-l="inforce">In force</a><a href="#" data-l="later">Wording from later only</a></nav>
+<nav class="tabs seg" style="margin-top:18px"><a href="#" class="on" data-l="made">Made that year</a><a href="#" data-l="changed">Amended or repealed that year</a><a href="#" data-l="inforce">In force</a><a href="#" data-l="later">Wording from later only</a></nav>
 <div class="panel" style="padding:0"><div class="tfilter">{ICON['search']}<input id="tq2" type="search" placeholder="Filter"></div><div id="tmres" class="tmlist"></div></div>
 <h2>What this can and cannot tell you yet</h2><p class="meta">Dates come from each Act's commencement line, the 2004 consolidation and amending Acts we hold. Wording before 2004, and consolidated wording after an amendment, are not yet held; where that matters, pages say so instead of guessing.</p>
 <script>
 (async function(){{const d=await (await fetch('../time.json')).json();const R=document.getElementById('yr'),Y=document.getElementById('ybig'),K=document.getElementById('tmk'),L=document.getElementById('tmres'),Q=document.getElementById('tq2'),cur=document.getElementById('cur');let list='made',timer=null,saved=null;try{{saved=localStorage.getItem('nlc_year')}}catch(e){{}}
 if(saved)R.value=saved;
-function sets(y){{const inforce=d.filter(x=>x.s&&x.s<=y&&!x.r),made=d.filter(x=>x.s===y),changed=d.filter(x=>x.a.includes(y)),later=inforce.filter(x=>x.b>y),unknown=d.filter(x=>!x.s);return{{inforce,made,changed,later,unknown}}}}
+function sets(y){{const inforce=d.filter(x=>x.s&&x.s<=y&&!x.r&&!(x.x&&x.x<=y)),made=d.filter(x=>x.s===y),changed=d.filter(x=>x.a.includes(y)||x.x===y),later=inforce.filter(x=>x.b>y),unknown=d.filter(x=>!x.s);return{{inforce,made,changed,later,unknown}}}}
 function kpi(l,v,sub){{return `<div class="kpi"><div class="l"><i></i>${{l}}</div><div class="v">${{v.toLocaleString()}}</div><div class="d">${{sub}}</div></div>`}}
-function render(){{const y=+R.value;Y.textContent=y;const S=sets(y);K.innerHTML=kpi('In force',S.inforce.length,'Acts we hold')+kpi('Made',S.made.length,'came into force in '+y)+kpi('Amended',S.changed.length,'changed in '+y)+kpi('Later wording only',S.later.length,'earlier text not held');
+function render(){{const y=+R.value;Y.textContent=y;const S=sets(y);K.innerHTML=kpi('In force',S.inforce.length,'Acts we hold')+kpi('Made',S.made.length,'came into force in '+y)+kpi('Amended or repealed',S.changed.length,'in '+y)+kpi('Later wording only',S.later.length,'earlier text not held');
 document.querySelectorAll('#hist i').forEach(i=>i.classList.toggle('on',+i.dataset.y===y));R.style.setProperty('--p',(100*(y-R.min)/(R.max-R.min))+'%');
 const q=(Q.value||'').toLowerCase();const items=S[list].filter(x=>x.t.toLowerCase().includes(q));L.innerHTML=items.slice(0,300).map(x=>`<a class="tmrow" href="../${{x.u}}#history"><span>${{x.t}}</span><span class="meta">${{x.s||'date unknown'}}${{x.a.length?' · amended '+x.a.join(', '):''}}</span></a>`).join('')||'<p class="empty" style="margin:14px">Nothing recorded for '+y+'.</p>';
 cur.innerHTML=saved?`Every law and provision page is set to <b>${{saved}}</b>. <a href="#" id="clr">Clear</a>`:'Set a year and apply it to see each page as it stood then.';const c=document.getElementById('clr');if(c)c.onclick=e=>{{e.preventDefault();try{{localStorage.removeItem('nlc_year')}}catch(_){{}};saved=null;render()}}}}

@@ -20,6 +20,7 @@ R2 = os.environ.get("READER2_MODEL", "claude-sonnet-5-5")
 R2_ESCALATED = os.environ.get("READER2_ESCALATED_MODEL", "claude-opus-5-5")
 # Budget: pipeline share of the $100/month cap (rest reserved for Ask the Law). USD per million tokens, batch = 50%.
 MONTHLY_CAP = float(os.environ.get("PIPELINE_MONTHLY_USD", "70"))
+CAP_OVERRIDE = {"2026-12": 100.0}  # owner raised December to $100 (9 Dec 2026)
 PRICE = {"claude-sonnet-5-5": (2.0, 10.0), "claude-opus-5-5": (4.0, 20.0), "claude-haiku-5-5": (0.10, 0.50)}  # list prices per M tokens (Dec 2026)
 FAST = os.environ.get("FAST_MODEL", "claude-haiku-5-5")  # summaries, translation, extraction
 BATCH_DISCOUNT = 0.5
@@ -140,7 +141,7 @@ def est_cost(req):
 
 
 def fit_budget(reqs):
-    left = MONTHLY_CAP - spent()
+    left = CAP_OVERRIDE.get(month(), MONTHLY_CAP) - spent()
     out, total = [], 0.0
     for r in reqs:
         c = est_cost(r)

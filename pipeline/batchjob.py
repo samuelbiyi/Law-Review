@@ -23,7 +23,14 @@ def run(name, build, apply, limit):
         del st["pending"][bid]
         save_json(path, st)
     if not st["pending"]:
-        work = build(st, limit)
+        work, seen = [], set()
+        for c, p, m in build(st, limit):  # batch ids must be unique; output capped at the model limit
+            base, k = c[:56], 1
+            while c in seen:
+                c = f"{base}-{k}"; k += 1
+            seen.add(c)
+            p["max_tokens"] = min(p.get("max_tokens", 4000), 16000)
+            work.append((c, p, m))
         reqs = fit_budget([{"custom_id": c, "params": p} for c, p, _ in work])
         metas = {c: m for c, _, m in work}
         if reqs:

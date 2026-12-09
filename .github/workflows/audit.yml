@@ -32,7 +32,7 @@ jobs:
       INV_PER_RUN: "1000"
       NEWS_PER_RUN: "80"
       NEWS_MINUTES: "40"
-      DEEP_LIMIT: "500"
+      DEEP_LIMIT: "6000"
       NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
       NETLIFY_SITE_ID: f64b6063-2baa-4cf7-bb1a-6177daae9296
     steps:
@@ -131,7 +131,7 @@ jobs:
       INV_PER_RUN: "1000"
       NEWS_PER_RUN: "80"
       NEWS_MINUTES: "40"
-      DEEP_LIMIT: "500"
+      DEEP_LIMIT: "6000"
       NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
       NETLIFY_SITE_ID: f64b6063-2baa-4cf7-bb1a-6177daae9296
     steps:
@@ -151,17 +151,17 @@ jobs:
       - name: Knowledge graph and statutory powers
         run: set -o pipefail; (python pipeline/graph.py && python pipeline/powers.py && python pipeline/versions.py) 2>&1 | tee -a data/run_log.txt
 
+      - name: Deep read of every provision
+        if: env.ANTHROPIC_API_KEY != ''
+        continue-on-error: true
+        timeout-minutes: 150
+        run: set -o pipefail; python pipeline/deep.py 2>&1 | tee -a data/run_log.txt
+
       - name: Plain-language summaries (5 languages), obligations and glossary
         if: env.ANTHROPIC_API_KEY != ''
         continue-on-error: true
         timeout-minutes: 120
         run: set -o pipefail; (python pipeline/plain.py; python pipeline/obligations.py; python pipeline/glossary.py) 2>&1 | tee -a data/run_log.txt
-
-      - name: Deep read of the laws that matter most
-        if: env.ANTHROPIC_API_KEY != ''
-        continue-on-error: true
-        timeout-minutes: 90
-        run: set -o pipefail; python pipeline/deep.py 2>&1 | tee -a data/run_log.txt
 
       - name: Conflicts between laws
         if: env.ANTHROPIC_API_KEY != ''
@@ -224,7 +224,7 @@ jobs:
       INV_PER_RUN: "1000"
       NEWS_PER_RUN: "80"
       NEWS_MINUTES: "40"
-      DEEP_LIMIT: "500"
+      DEEP_LIMIT: "6000"
       NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
       NETLIFY_SITE_ID: f64b6063-2baa-4cf7-bb1a-6177daae9296
     steps:
