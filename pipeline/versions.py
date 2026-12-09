@@ -69,7 +69,7 @@ def run():
                                                              "instruction": re.sub(r"\s+", " ", s["text"][:600]).strip()})
                     touched.append(m.group(1))
         out[p]["events"].append({"year": yr, "type": "amendment", "label": f"Amended by {v['title']}", "by_law": lid,
-                                 "sections": sorted(set(touched), key=lambda x: (len(x), x)), "source": "amending Act in corpus"})
+                                 "sections": sorted(set(touched), key=lambda x: (len(x), x)), "source": "amending Act"})
         out[lid]["events"].append({"year": yr, "type": "amends", "label": f"Amends {reg[p]['title']}", "by_law": p, "source": "this Act"})
     for lid in out:
         for num, lst in out[lid]["provisions"].items():

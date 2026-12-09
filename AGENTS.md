@@ -10,6 +10,8 @@ Read in this order: `MASTER_PLAN.md` → `TASK_BOARD.md` → `BLOCKERS.md` → `
 - AI review is never described as human or legal review. Status labels are fixed (see SCORING_METHODOLOGY.md).
 - Primary wording of laws is never replaced with generated text. Summaries sit beside it.
 - British English. Plain wording. No marketing phrases.
+- Copy: never use "corpus" or stock AI wording (insights, unlock, leverage, seamless, robust, empower, harness, cutting-edge); say "the laws we hold" and similar plain words.
+- Design: serious and restrained; no gradients, glows or bright "crypto dashboard" colours (see DESIGN_SYSTEM.md).
 - Copy: no pedantic process notes or "to confirm" labels in public copy.
 
 ## Layout

@@ -18,7 +18,7 @@ CATS = {
     "obsolete_currency": ("Penalty or sum stated in pounds, shillings or pence", 6, 2, 2, 10),
     "eroded_penalty": ("Penalty eroded by inflation", 6, 3, 1, 8),
     "broken_xref": ("Cross-reference to a section that does not exist", 6, 2, 3, 4),
-    "unresolved_law": ("Refers to laws not found in the current corpus", 4, 1, 2, 5),
+    "unresolved_law": ("Refers to laws we do not yet hold", 4, 1, 2, 5),
     "vague_offence": ("Offence built on an undefined, subjective standard", 8, 9, 9, 5),
     "unfettered_discretion": ("Open-ended discretion with no stated limits", 6, 7, 7, 3),
     "ouster": ("Ousts the jurisdiction of the courts", 8, 8, 3, 4),
@@ -180,7 +180,7 @@ def run():
         if unresolved:
             q = "; ".join(sorted(unresolved)[:12])
             add(law, None, "unresolved_law", "", quote=q,
-                detail=f"{len(unresolved)} referenced law(s) not found in the corpus. Some will be repealed, renamed, or not yet ingested.")
+                detail=f"{len(unresolved)} referenced law(s) not yet held. Some will be repealed or renamed.")
     # de-duplicate by id
     uniq = {f["id"]: f for f in findings}
     out = sorted(uniq.values(), key=lambda f: -f["scores"]["urgency"])
