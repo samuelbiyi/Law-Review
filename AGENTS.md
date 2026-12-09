@@ -12,7 +12,7 @@ Read in this order: `MASTER_PLAN.md` → `TASK_BOARD.md` → `BLOCKERS.md` → `
 - British English. Plain wording. No marketing phrases.
 - Copy: never use "corpus" or stock AI wording (insights, unlock, leverage, seamless, robust, empower, harness, cutting-edge); say "the laws we hold" and similar plain words.
 - Design: serious and premium. Default dark; glass surfaces, soft shadows and quiet motion are wanted (owner, 9 Dec 2026). Keep colour to the #007345 green family; no bright "crypto dashboard" colours or loud glows (see DESIGN_SYSTEM.md).
-- Copy: no pedantic process notes or "to confirm" labels in public copy.
+- Copy: no pedantic process notes or "to confirm" labels in public copy. Don't state what users expect anyway ("checked section by section", "each on its own page", "click to filter", "added on each run"); say what's useful and stop.
 
 ## Layout
 - `pipeline/` Python: fetch → parse → checks → review → build_site.

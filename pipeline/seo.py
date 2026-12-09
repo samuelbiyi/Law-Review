@@ -11,7 +11,7 @@ BASE = os.environ.get("SITE_URL", "https://nigerialawcheck.com").rstrip("/")
 NAME = "Nigeria Law Check"
 FONT = Path(__file__).resolve().parent.parent / "assets" / "fonts" / "geist-og.ttf"
 GREEN, BG, INK, MUT = (0, 115, 69), (10, 13, 12), (236, 239, 233), (140, 150, 144)
-TAGLINE = "Every Nigerian law, checked section by section for what is broken, outdated or open to abuse."
+TAGLINE = "What is broken, outdated or open to abuse in Nigerian law, and how to fix it."
 
 
 def font(size, weight=600):
@@ -168,7 +168,7 @@ def finish(site, og_targets):
 
 def llms_txt(site, reg, laws_count, prov_count, issues, top_laws, issue_types):
     """A plain map of the site for AI assistants (llmstxt.org format)."""
-    lines = [f"# {NAME}", "", f"> {TAGLINE} Independent analysis of Nigerian legislation: the text of {laws_count:,} laws and {prov_count:,} provisions, "
+    lines = [f"# {NAME}", "", f"> {TAGLINE} The text of {laws_count:,} laws and {prov_count:,} provisions, "
              f"{issues:,} issues found (vague offences, powers without warrants, outdated penalties, conflicts between laws and more), suggested amendments, "
              "how laws are used in the news and courts, and what each law requires of businesses. AI-assisted; not legal advice. The linked official source is authoritative.", "",
              "Each law has a page at /laws/<id>.html with a plain-English summary, findings, obligations and history; the full text is at /laws/<id>/text.html; "
