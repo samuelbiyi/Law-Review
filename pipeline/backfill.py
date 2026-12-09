@@ -9,12 +9,13 @@ cases = load_json(DATA / "cases.json", {}).get("more", False)
 inv = load_json(DATA / "inventory.json", {}).get("remaining", 0)
 plac_failed = "PLAC LFN" not in open(DATA / "run_log.txt").read() if (DATA / "run_log.txt").exists() else True
 deep = load_json(DATA / "deep_state.json", {}).get("priority_remaining", 0)
-more = bool(cases or inv or deep)
+repos = load_json(DATA / "repos_state.json", {}).get("more", False)
+more = bool(cases or inv or deep or repos)
 st["chain"] = st["chain"] + 1 if more else 0
 st["complete"] = not more
-st["history"] = (st["history"] + [{"cases_more": cases, "inventory_remaining": inv, "deep_remaining": deep}])[-30:]
+st["history"] = (st["history"] + [{"cases_more": cases, "inventory_remaining": inv, "deep_remaining": deep, "repositories_more": repos}])[-30:]
 go = more and st["chain"] < MAX_CHAIN
 save_json(DATA / "backfill.json", st)
-print(f"backfill: cases_more={cases} inventory_remaining={inv} deep_remaining={deep} chain={st['chain']} continue={go}")
+print(f"backfill: cases_more={cases} inventory_remaining={inv} deep_remaining={deep} repositories_more={repos} chain={st['chain']} continue={go}")
 with open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a") as f:
     f.write(f"continue={'true' if go else 'false'}\n")

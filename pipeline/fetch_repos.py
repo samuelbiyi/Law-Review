@@ -151,9 +151,11 @@ def run():
         title_clean = re.sub(r"\s+", " ", re.sub(r"\.pdf$", "", title, flags=re.I)).strip()
         if add_law(reg, title_clean, show_url, text, src):
             got += 1; have.add(base(title_clean))
+    capped = False
     try:
         for uuid, title in nln_items():
             if time.time() - T0 > MINUTES * 60 / 2 or n >= PER_RUN:
+                capped = True
                 break
             if not uuid or sha(uuid) in seen or not LAWLIKE.search(title):
                 continue
@@ -166,9 +168,11 @@ def run():
             seen.add(sha(uuid))
         for title, pdf in ngf_items():
             if time.time() - T0 > MINUTES * 60 or n >= 2 * PER_RUN:
+                capped = True
                 break
             consider(title, pdf, pdf, "Nigeria Governors' Forum repository")
     finally:
+        st["more"] = capped
         st["seen"] = sorted(seen)
         save_json(STATE, st)
         save_registry(reg)
