@@ -12,3 +12,4 @@
 | B009 | NigeriaLII refuses automated requests from GitHub Actions (HTTP 403) | Owner: a Laws.Africa API token (NigeriaLII's official data service) or permission from NigeriaLII; we do not disguise the fetcher | 0 judgments until resolved |
 | B010 | Lagos MoJ documents page returned HTTP 500 | Site-side error | Retried each run |
 | B007 | LFN 2025 not yet published (sent to House 24 Nov 2026) | Publication | Track; re-baseline corpus when published |
+| B011 | Alert and confirmation emails need a verified sending domain | Once nigerialawcheck.com is bought: verify it in Resend (DNS records), add repo secret `RESEND_API_KEY` and repo variable `MAIL_FROM` (e.g. `Nigeria Law Check <alerts@nigerialawcheck.com>`) | Follows are stored; emails wait |

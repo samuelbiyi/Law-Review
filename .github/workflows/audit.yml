@@ -171,9 +171,33 @@ jobs:
       - name: Quality checks
         run: python pipeline/qa.py | tee -a data/run_log.txt
 
+      - name: Site settings for functions (Ask the Law, alerts, reports)
+        if: env.NETLIFY_AUTH_TOKEN != ''
+        continue-on-error: true
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          MAIL_FROM: ${{ vars.MAIL_FROM }}
+        run: |
+          npm install --no-audit --no-fund --silent
+          N="npx -y netlify-cli@latest"
+          $N env:set ANTHROPIC_API_KEY "$ANTHROPIC_API_KEY" --force >/dev/null
+          $N env:set SITE_URL "https://nigerialawcheck.com" --force >/dev/null
+          $N env:set HASH_SALT "$(echo -n "$ANTHROPIC_API_KEY" | sha256sum | cut -c1-32)" --force >/dev/null
+          if [ -n "$RESEND_API_KEY" ]; then $N env:set RESEND_API_KEY "$RESEND_API_KEY" --force >/dev/null; fi
+          if [ -n "$MAIL_FROM" ]; then $N env:set MAIL_FROM "$MAIL_FROM" --force >/dev/null; fi
+          echo "function settings updated"
+
       - name: Deploy to Netlify
         if: env.NETLIFY_AUTH_TOKEN != ''
-        run: npx -y netlify-cli@17 deploy --prod --dir site --message "Audit $(date -u +%F)"
+        run: npx -y netlify-cli@latest deploy --prod --dir site --functions netlify/functions --message "Audit $(date -u +%F)"
+
+      - name: Database sync and alerts
+        if: env.NETLIFY_AUTH_TOKEN != ''
+        continue-on-error: true
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          MAIL_FROM: ${{ vars.MAIL_FROM }}
+        run: set -o pipefail; (python pipeline/sync_db.py && python pipeline/notify.py) 2>&1 | tee -a data/run_log.txt
 
       - name: Keep site as artifact
         uses: actions/upload-artifact@v4

@@ -102,8 +102,8 @@ button.copy{font:13px var(--sans);border:1px solid var(--line2);background:var(-
 footer{border-top:1px solid var(--line);font-size:13px;color:var(--mut)}footer div{max-width:1160px;margin:auto;padding:26px 20px;display:flex;gap:30px;flex-wrap:wrap;justify-content:space-between}
 """
 
-from design import CSS3, CSS4, CSS_MOBILE, LOGO, ICON_APP, ICON, SHELL_JS, SHELL_JS4, MOBILE_JS, sidebar, tabbar  # v3 shell + v4 elevation + mobile app
-CSS = CSS3 + CSS4 + CSS_MOBILE
+from design import CSS3, CSS4, CSS5, INTERACT_JS, CSS_MOBILE, LOGO, ICON_APP, ICON, SHELL_JS, SHELL_JS4, MOBILE_JS, sidebar, tabbar  # v3 shell + v4 elevation + mobile app
+CSS = CSS3 + CSS4 + CSS5 + CSS_MOBILE
 
 NAV = [("Explore Laws", "laws/index.html"), ("Findings", "findings/index.html"), ("Cases & Enforcement", "cases.html"),
        ("Intelligence", "intelligence.html"), ("Bills & Reform", "reform.html"), ("Coverage", "coverage.html")]
@@ -575,7 +575,7 @@ def alert_card(a, r, reg, full=True):
         rights = ", ".join(e(x) for x in (rv.get("rights_at_stake") or [])[:4])
         body = f"""<p class="aw">{e(rv.get('what_happened', ''))}</p><p>{e(rv.get('why', ''))}</p>
 {f'<div class="chips" style="margin:8px 0">{flaws}</div>' if flaws else ''}{f'<h4>Useful to know</h4><ul>{pts}</ul>' if pts else ''}{f'<p class="meta">Rights at stake: {rights}</p>' if rights else ''}
-<p class="meta">AI assessment{', from the headline only' if rv.get('headline_only') else ''}.</p>"""
+<p class="meta">AI assessment{', from the headline only' if rv.get('headline_only') else ''}. <button class="linkbtn" data-report="alert" data-target="{a['id']}">Report a mistake</button></p>"""
     return f"""<article class="alert a-{rv.get('assessment', 'none')}"><div class="ah"><span class="pill {cls}">{lab}</span>{f'<span class="pill st-det">{e(USE_LABEL.get(rv.get("use"), ""))}</span>' if rv.get("use") else ''}<span class="meta">{e(a.get('date') or '')} · {e(a.get('publisher') or '')}</span></div>
 <h3><a href="{e(a['url'])}" rel="noopener">{e(a['headline'])}</a></h3><div class="meta">{law}</div>{body}</article>"""
 
@@ -702,6 +702,22 @@ def redline(text, changes, repeal=False):
 
 
 CITER = None
+ASK_JS = r"""<script>(function(){const f=document.getElementById('askf'),q=document.getElementById('aq'),out=document.getElementById('ans');
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'})[c]);
+function md(t,src){let h=esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[(\d+)\]/g,(m,n)=>src[n-1]?`<sup><a href="${src[n-1].url}" title="${esc(src[n-1].title)}, s. ${esc(src[n-1].num)}">${n}</a></sup>`:m);
+return h.split(/\n{2,}/).map(p=>/^\s*[-•]/m.test(p)?'<ul>'+p.split(/\n/).filter(x=>x.trim()).map(x=>'<li>'+x.replace(/^\s*[-•]\s*/,'')+'</li>').join('')+'</ul>':'<p>'+p.replace(/\n/g,'<br>')+'</p>').join('')}
+async function ask(text){out.innerHTML='<div class="panel"><div class="answer typing">Reading the law…</div></div>';
+let r;try{r=await fetch('/api/ask',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({q:text})})}catch(e){out.innerHTML='<p class="empty">Could not reach Ask the Law.</p>';return}
+if(!r.ok){const j=await r.json().catch(()=>({}));out.innerHTML='<p class="empty">'+esc(j.error||'Something went wrong.')+'</p>';return}
+const rd=r.body.getReader(),dec=new TextDecoder();let buf='',src=null,txt='';const box=out.querySelector('.answer');
+while(true){const {done,value}=await rd.read();if(done)break;buf+=dec.decode(value,{stream:true});
+if(!src){const i=buf.indexOf('\n');if(i<0)continue;src=JSON.parse(buf.slice(0,i)).sources||[];buf=buf.slice(i+1)}
+txt+=buf;buf='';box.innerHTML=md(txt,src)}
+box.classList.remove('typing');
+out.querySelector('.panel').insertAdjacentHTML('beforeend','<div class="srcs"><h3 class="rule">Sources</h3>'+(src||[]).map(s=>`<div class="src"><b>${s.n}</b><div><a href="${s.url}">${esc(s.title)}, s. ${esc(s.num)}</a>${/repeal|supersed/i.test(s.status||'')?' <span class="pill st-warn">'+esc(s.status)+'</span>':''}${s.issues.length?'<div class="meta">Known issues: '+s.issues.map(x=>`<a href="${x.url}">${esc(x.label)}</a>`).join('; ')+'</div>':''}</div></div>`).join('')+'</div><p><button class="linkbtn" data-report="answer" data-target="'+esc(text).slice(0,150)+'">Report a mistake in this answer</button></p>')}
+f.onsubmit=e=>{e.preventDefault();const t=q.value.trim();if(t.length>7){history.replaceState(null,'','?q='+encodeURIComponent(t));ask(t)}};
+document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{q.value=b.dataset.q;f.requestSubmit()});
+const p=new URLSearchParams(location.search).get('q');if(p){q.value=p;ask(p)}})();</script>"""
 OGT = {}
 import seo
 
@@ -785,7 +801,7 @@ def main():
     for d in ("findings", "laws", "subjects"):
         (SITE / d).mkdir(parents=True)
     (SITE / "style.css").write_text(CSS)
-    (SITE / "app.js").write_text("\n".join(re.sub(r"^\s*<script>|</script>\s*$", "", x.strip()) for x in (SEARCH_JS, TM_JS, SHELL_JS, SHELL_JS4, MOBILE_JS)))
+    (SITE / "app.js").write_text("\n".join(re.sub(r"^\s*<script>|</script>\s*$", "", x.strip()) for x in (SEARCH_JS, TM_JS, SHELL_JS, SHELL_JS4, MOBILE_JS, INTERACT_JS)))
     shutil.copytree(SITE.parent / "assets" / "fonts", SITE / "fonts")
     reg = registry()
     for lid in reg:
@@ -888,7 +904,7 @@ def main():
             psec = ((PLAIN.get(lid) or {}).get("sections") or {}).get(s["num"])
             body = f"""<div class="crumbs"><a href="../../laws/index.html">Laws</a> › <a href="../{lid}.html">{e(law['title'])}</a> › {e(secl(s['num'], lid))}</div>
 <p class="kick">{e(law.get('collection') or '')} · {e(meta['status'])}</p><h1>{e(law['title'])}, {e(secl(s['num'], lid))}{(': ' + e(real_heading(s))) if real_heading(s) else ''}</h1>
-<p><span class="cite" id="c">{e(cite)}, {e(secl(s['num'], lid))}</span> <button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c').textContent);this.textContent='Copied'">Copy citation</button></p>
+<p><span class="cite" id="c">{e(cite)}, {e(secl(s['num'], lid))}</span> <button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c').textContent);this.textContent='Copied'">Copy citation</button> <button class="copy" data-follow="{lid}" data-section="{e(s['num'])}" data-title="{e(law['title'])}, {e(secl(s['num'], lid))}">Follow this section</button></p>
 <div id="tm" data-start="{meta.get('year') or ''}" data-base="{2004 if law.get('collection') == 'LFN 2004' else (meta.get('year') or '')}" data-amend="{','.join(str(a['year']) for a in V.get(lid, {}).get('provisions', {}).get(re.sub(r'^Sch\.', '', s['num']), []) if a.get('year'))}"></div>
 {f'<div class="plain glass"><div class="ph"><span class="kick">In plain words</span></div><p class="pw">{ml(psec)}</p></div>' if psec and psec.get("en") else ''}
 <h2>What the law says</h2><div class="statute">{txt or '<span class="mut">No text captured for this provision.</span>'}</div>
@@ -901,6 +917,7 @@ def main():
 {rel_block(lid, s, inbound, outbound_ext, uses, terms_at, G["defs"].get(lid, {}), reg)}
 {('<h2>In the news</h2>' + news_list([a for a in news_by_law.get(lid, []) if a.get("section") == s["num"] or s["num"] in ((a.get("review") or {}).get("sections") or [])], "../../", 8, False, reg)) if any(a.get("section") == s["num"] or s["num"] in ((a.get("review") or {}).get("sections") or []) for a in news_by_law.get(lid, [])) else ''}
 <h2>What the courts said</h2>{courts_block(cases_by_sec.get((lid, re.sub(r"^Sch\.", "", s["num"]) if (lid in CODE_LAWS or not s["num"].startswith("Sch.")) else "_"), []), "../../")}
+<p style="margin-top:20px"><button class="linkbtn" data-report="provision" data-target="{lid}|{e(s['num'])}">Report a mistake on this page</button></p>
 <div class="pn"><span>{f'<a href="{slug_sec(prev["num"])}.html">← {e(secl(prev["num"], lid))}</a>' if prev else ''}</span><span>{f'<a href="{slug_sec(nxt["num"])}.html">{e(secl(nxt["num"], lid))} →</a>' if nxt else ''}</span></div>"""
             (SITE / "laws" / lid / f"{slug_sec(s['num'])}.html").write_text(page(f"{law['title']} {secl(s['num'], lid)}", body, 2, "Explore Laws",
                 (psec or {}).get("en") or f"{secl(s['num'], lid)} of the {law['title']}: {s['heading'][:150]}",
@@ -929,7 +946,7 @@ if(location.hash==='#document')document.querySelector('[data-tab=doc]').click();
 <p><span class="pill st-det">{e(meta['status'])}</span> <span class="cite">{e(cite)}</span></p>
 <p class="meta">Subjects: {", ".join(f'<a href="../subjects/{s}.html">{e(SUBJ_LABEL[s])}</a>' for s in subj[lid])} · {len(secs)} provisions · Last checked {TODAY}</p>
 {plain_law_block((PLAIN.get(lid) or {}).get("law"))}
-<div class="actions"><a class="btn" href="{lid}/text.html">{ICON['book']}Read the full text</a>{f'<a class="btn ghost" href="{lid}/text.html#document">{ICON["file"]}Original document</a>' if pdf else ''}<a class="btn ghost" href="../reform/simulator.html?act={lid}">{ICON['edit']}Simulate a change</a></div>
+<div class="actions"><a class="btn" href="{lid}/text.html">{ICON['book']}Read the full text</a>{f'<a class="btn ghost" href="{lid}/text.html#document">{ICON["file"]}Original document</a>' if pdf else ''}<a class="btn ghost" href="../reform/simulator.html?act={lid}">{ICON['edit']}Simulate a change</a><button class="btn ghost" data-follow="{lid}" data-title="{e(law['title'])}">{ICON['news']}Follow</button></div>
 <nav class="tabs"><a href="#findings">Findings ({len(fs)})</a>{f'<a href="#requires">What it requires ({len(OBL[lid])})</a>' if OBL.get(lid) else ''}<a href="#text">Contents</a><a href="#cases">Cases &amp; Enforcement</a><a href="#news">News</a><a href="#history">History</a><a href="#related">Related laws</a><a href="#sources">Sources</a></nav>
 <h2 id="findings">Findings</h2>{f'<p class="meta">{e(overview)}</p>' if overview else ''}{''.join(item(f, '../') for f in fs[:40]) or '<p class="empty">None detected.</p>'}
 {obl_block(OBL.get(lid), lid, "../") if OBL.get(lid) else ''}
@@ -1009,6 +1026,7 @@ if(p.get('q'))q.value=p.get('q');q.oninput=f;f();if(d||p.get('q'))document.getEl
 <p class="meta" style="margin-top:8px">Attention: {s.get("news", 0)} news report{"s" if s.get("news", 0) != 1 else ""} on this law in six years, {s.get("news_misuse", 0)} about arrests, charges, misuse or court action; {s.get("judgments", 0)} published judgment{"s" if s.get("judgments", 0) != 1 else ""} citing the provision.</p>
 <h3 class="rule">How sure we are</h3><div class="checks">{chks}</div>
 <h3 class="rule">Check the source</h3><ul>{"".join(f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a></li>' for x in law["sources"])}</ul>
+<p><button class="linkbtn" data-report="finding" data-target="{f['id']}">Report a mistake in this finding</button></p>
 <h3 class="rule">More in this law</h3>{''.join(item(x, '../') for x in same) or '<p class="empty">None.</p>'}</aside></div>"""
         return page(headline(f), body, 1, "Findings", f"{law['title']}{', ' + secl(f['section'], f['law_id']) if f['section'] else ''}: {rv.get('what_is_wrong') or f.get('detail') or f['label']}",
                     ld={"@context": "https://schema.org", "@type": "Article", "headline": headline(f)[:110], "about": {"@type": "Legislation", "name": law["title"]},
@@ -1253,9 +1271,14 @@ render()}})();
     (SITE / "reform.html").write_text(feature("Bills &amp; Reform", "Bills &amp; Reform", "Bills before the National Assembly, reform priorities and a simulator for testing amendments.", [
         ("bills", "Bills tracker", "Bills with sponsor, stage and what they would change in existing law.", "No bills tracked yet."),
         ("simulator", '<a href="reform/simulator.html">Legislative Impact Simulator</a>', "Edit a provision, change a penalty or repeal a section, and see which references, definitions and powers are affected.", "First version live.")], "Bills & Reform"))
-    (SITE / "ask.html").write_text(page("Ask the Law", f"""<section class="hero"><h1>Ask the Law</h1>
-<p class="lede">Search the laws, sections and findings.</p>
-<form class="search" role="search">{ICON['search']}<input id="q" type="search" placeholder="Can the police search my phone without a warrant?" aria-label="Question"><button aria-label="Search">{ICON['arrow']}</button></form><div class="res" id="res"></div>""", 0, None))
+    examples = ["Can the police search my phone without a warrant?", "How long can I be detained before I am charged?", "What does a fintech need to register with the CBN?",
+                "Can my employer sack me for being pregnant?", "Wetin law talk about landlord wey lock my shop?", "What are the penalties for cyberstalking?"]
+    (SITE / "ask.html").write_text(page("Ask the Law", f"""<div class="phead"><div><p class="kick">Ask the Law</p><h1>Ask a question about Nigerian law</h1>
+<p class="lede">Answers come only from the laws we hold, with each point linked to the section it rests on. English, Pidgin, Hausa, Yorùbá or Igbo.</p></div></div>
+<form id="askf" class="askbox"><textarea id="aq" name="q" maxlength="600" placeholder="Can the police search my phone without a warrant?" required></textarea>
+<p class="actions"><button class="btn" type="submit">{ICON['search']}Ask</button></p><div class="chips">{''.join(f'<button type="button" class="chip" data-q="{e(x)}">{e(x)}</button>' for x in examples)}</div></form>
+<div id="ans" class="askbox"></div>
+{ASK_JS}""", 0, None, "Ask a question about Nigerian law and get an answer that cites the exact sections it relies on."))
 
 
     # ---------- Cases & Enforcement ----------

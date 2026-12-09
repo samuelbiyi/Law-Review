@@ -488,3 +488,36 @@ document.querySelectorAll('table.sortable').forEach(tb=>{tb.querySelectorAll('th
 const key=r=>{const t=r.cells[ci]?.innerText.trim()||'';const n=parseFloat(t.replace(/[,–]/g,''));return isNaN(n)?t.toLowerCase():n};rows.sort((a,b)=>{const x=key(a),y=key(b);return (x>y?1:x<y?-1:0)*(asc?1:-1)});rows.forEach(r=>body.appendChild(r))})});
 })();
 </script>"""
+
+
+# ---------------- interactive: report a mistake, follow a law ----------------
+CSS5 = """
+.modal{position:fixed;inset:0;z-index:60;background:rgba(5,8,7,.55);display:grid;place-items:center;padding:16px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:fadeup .25s var(--ease)}
+.modal>form{width:min(460px,100%);background:var(--glass2);border:1px solid var(--edge2);border-radius:18px;box-shadow:var(--sh2);padding:20px 22px;-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px)}
+.modal h3{font-size:18px;margin:0 0 4px}.modal p{font-size:13.5px;color:var(--ink2);margin:0 0 12px}
+.modal textarea,.modal input[type=email]{width:100%;font:14.5px var(--sans);padding:11px 12px;border-radius:11px;border:1px solid var(--edge2);background:var(--panel);color:var(--ink);margin-bottom:10px}
+.modal .row{display:flex;gap:8px;justify-content:flex-end}.modal .hp{position:absolute;left:-5000px}.modal .msg{font-size:13.5px;margin:8px 0 0}
+.linkbtn{background:none;border:0;padding:0;color:var(--mut);font:12.5px var(--sans);cursor:pointer;text-decoration:underline;text-underline-offset:3px}.linkbtn:hover{color:var(--ink)}
+.askbox{max-width:860px}.askbox textarea{width:100%;min-height:96px;font:16px/1.5 var(--sans);padding:14px 16px;border-radius:14px;border:1px solid var(--edge2);background:var(--glass);color:var(--ink);resize:vertical}
+.answer{font-size:15.5px;line-height:1.7;color:var(--ink);margin-top:18px}.answer p{margin:0 0 12px}.answer ul{margin:0 0 12px;padding-left:20px}
+.answer sup a{font:600 11px var(--sans);color:var(--acc)!important;background:var(--acc2);border-radius:5px;padding:1px 5px;text-decoration:none!important;margin:0 1px}
+.srcs{margin-top:16px}.src{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--edge)}.src b{font:600 12px var(--sans);color:var(--acc);background:var(--acc2);border-radius:6px;padding:2px 7px}
+.src .meta a{color:var(--red)!important}
+.typing::after{content:"▍";animation:blink 1s steps(1) infinite;color:var(--acc)}@keyframes blink{50%{opacity:0}}
+"""
+
+INTERACT_JS = """<script>
+(function(){
+function modal(html,onsubmit){const m=document.createElement('div');m.className='modal';m.innerHTML='<form>'+html+'</form>';document.body.appendChild(m);
+const f=m.querySelector('form');m.onclick=e=>{if(e.target===m)m.remove()};f.querySelector('[data-close]').onclick=()=>m.remove();
+f.onsubmit=async e=>{e.preventDefault();const out=f.querySelector('.msg');const btn=f.querySelector('[type=submit]');btn.disabled=true;out.textContent='Sending…';
+try{const r=await onsubmit(Object.fromEntries(new FormData(f)));out.textContent=r;btn.style.display='none';f.querySelector('[data-close]').textContent='Close'}catch(err){out.textContent=err.message||'Something went wrong.';btn.disabled=false}};setTimeout(()=>f.querySelector('textarea,input[type=email]')?.focus(),50)}
+async function post(u,b){const r=await fetch(u,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(b)});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Something went wrong.');return j}
+document.addEventListener('click',e=>{const rb=e.target.closest('[data-report]');if(rb){e.preventDefault();
+modal('<h3>Report a mistake</h3><p>Tell us what is wrong: a misread provision, a wrong citation, an outdated text. Reports are reviewed before anything changes.</p><textarea name="message" required placeholder="What is wrong, and how do you know?"></textarea><input type="email" name="email" placeholder="Email, if you want a reply (optional)"><input class="hp" name="website" tabindex="-1" autocomplete="off"><div class="row"><button type="button" class="btn ghost" data-close>Cancel</button><button type="submit" class="btn">Send</button></div><p class="msg"></p>',
+async v=>{await post('/api/report',{...v,page:location.pathname,kind:rb.dataset.report,target:rb.dataset.target||''});return 'Thank you. We will look at it.'})}
+const fb=e.target.closest('[data-follow]');if(fb){e.preventDefault();
+modal('<h3>Follow '+(fb.dataset.section?'this section':'this law')+'</h3><p>Get an email when it is amended, challenged, flagged or in the news. No account, no spam; unsubscribe in one click.</p><input type="email" name="email" required placeholder="you@example.com"><input class="hp" name="website" tabindex="-1" autocomplete="off"><div class="row"><button type="button" class="btn ghost" data-close>Cancel</button><button type="submit" class="btn">Follow</button></div><p class="msg"></p>',
+async v=>{const j=await post('/api/follow',{...v,law:fb.dataset.follow,section:fb.dataset.section||'',title:fb.dataset.title||''});return j.confirmed?'Done. You are following it.':'Check your inbox to confirm.'})}});
+})();
+</script>"""
