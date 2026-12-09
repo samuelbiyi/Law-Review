@@ -297,7 +297,7 @@ def run():
     out += [f for f in prev.values() if f.get("method") in ("deep_read", "conflict_read") and f["law_id"] in live and f.get("other_law", f["law_id"]) in live and f["id"] not in uniq]
     for f in out:  # keep review results from earlier runs
         if f["id"] in prev and prev[f["id"]].get("status") != "candidate":
-            f.update({k: prev[f["id"]][k] for k in ("status", "checks", "review", "scores", "label", "detail", "escalated", "second_reader") if k in prev[f["id"]]})
+            f.update({k: prev[f["id"]][k] for k in ("status", "checks", "review", "scores", "label", "detail", "escalated", "second_reader", "fix") if k in prev[f["id"]]})
     save_json(DATA / "findings.json", out)
     from collections import Counter
     print(len(out), "candidate findings")

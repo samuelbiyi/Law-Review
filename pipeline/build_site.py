@@ -544,6 +544,52 @@ def marked(text, marks):
     return "".join(out)
 
 
+ACTION = {"amend": "Amend the wording", "delete": "Delete words", "insert": "Insert a safeguard", "repeal": "Repeal",
+          "rely_on_other_law": "Rely on another law", "no_change": "No change needed"}
+
+
+def redline(text, changes, repeal=False):
+    """Tracked changes against the provision: deletions struck, insertions marked."""
+    if repeal:
+        return f"<del>{e(text)}</del>"
+    out = e(text)
+    for c in changes:
+        key = c.get("anchor") if c["op"] == "insert_after" else c.get("from")
+        sp = _find(text, key)
+        if not sp:
+            continue
+        seg = e(text[sp[0]:sp[1]])
+        if seg not in out:
+            continue
+        rep = (f"{seg}<ins> {e(c.get('to', ''))}</ins>" if c["op"] == "insert_after"
+               else f"<del>{seg}</del>" + (f"<ins>{e(c.get('to', ''))}</ins>" if c.get("to") else ""))
+        out = out.replace(seg, rep, 1)
+    return out
+
+
+def fix_block(f, sec_text):
+    x = f.get("fix")
+    if not x:
+        rv = f.get("review") or {}
+        return f'<h2>Suggested intervention</h2><p>{e(rv["suggested_fix"])}</p>' if rv.get("suggested_fix") else ""
+    b = x.get("basis") or {}
+    groups = [("Constitution and Nigerian law", b.get("nigerian_law"), "scale"), ("Court decisions", b.get("case_law"), "court"),
+              ("Other jurisdictions", b.get("comparative"), "map"), ("International standards", b.get("standards"), "shield")]
+    basis = "".join(f'<div class="bgrp"><h4>{ICON[ic]}{t}</h4><ul>{"".join(f"<li>{e(i)}</li>" for i in items)}</ul></div>' for t, items, ic in groups if items)
+    cons = "".join(f'<li><b>{e(c.get("law", ""))}{(", s. " + e(c["section"])) if c.get("section") else ""}</b>: {e(c.get("change", ""))}</li>' for c in x.get("consequential") or [])
+    rl = redline(sec_text or f["quote"], x.get("changes") or [], x.get("action") == "repeal") if (x.get("changes") or x.get("action") == "repeal") else ""
+    draft = x.get("new_text") or ""
+    return f"""<h2>Suggested change</h2><div class="fixbox"><div class="fixhead"><span class="pill st-ok">{e(ACTION.get(x.get('action'), 'Change'))}</span><span class="meta">Confidence {x.get('confidence', '–')}/10</span></div>
+<p class="fixsum">{e(x.get('summary', ''))}</p>
+{f'<div class="seg2"><button class="on" data-v="rl">Tracked changes</button><button data-v="nt">Clean text</button></div><div data-vp="rl" class="statute redline focus">{rl}</div><div data-vp="nt" class="statute" hidden>{e(draft)}</div>' if rl and draft else (f'<div class="statute redline focus">{rl}</div>' if rl else (f'<div class="statute">{e(draft)}</div>' if draft else ''))}
+{f'<p class="actions"><button class="btn ghost" onclick="navigator.clipboard.writeText(this.dataset.t);this.lastChild.textContent=\'Copied\'" data-t="{e(draft)}">{ICON["file"]}<span>Copy proposed wording</span></button></p>' if draft else ''}
+{f'<h3 class="rule">Changes needed in other laws</h3><ul class="cons">{cons}</ul>' if cons else ''}
+{f'<h3 class="rule">Why this change is supported</h3><div class="basis">{basis}</div>' if basis else ''}
+{f'<p class="meta"><b>Trade-offs:</b> {e(x["tradeoffs"])}</p>' if x.get('tradeoffs') else ''}
+<p class="meta">Drafted by AI as a starting point for reform. Check citations against the sources before relying on them; not legal advice.</p></div>
+<script>document.querySelectorAll('.redline').forEach(b=>{{const h=b.querySelector('del,ins');if(h&&b.scrollHeight>b.clientHeight)b.scrollTop=h.offsetTop-90}});document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{{document.querySelectorAll('[data-v]').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('[data-vp]').forEach(p=>p.hidden=p.dataset.vp!==b.dataset.v)}})</script>"""
+
+
 def link_xrefs(text, law_id, nums, r):
     """Turn 'section 12' mentions into links to provision pages in the same Act."""
     def rep(m):
@@ -758,7 +804,7 @@ q.oninput=f;f();if(d)document.getElementById('all').scrollIntoView()}})();</scri
 <script>(function(){{const b=document.getElementById('prov'),h=document.getElementById('hl');if(b&&h&&b.scrollHeight>b.clientHeight)b.scrollTop=h.offsetTop-90}})()</script>
 {f'<p class="meta" style="margin-top:14px"><a href="../laws/{f["other_law"]}.html">{e(f.get("other_law_title") or "")}</a>, <a href="../laws/{f["other_law"]}/{slug_sec(f["other_section"])}.html">{e(secl(f["other_section"]))}</a></p><div class="statute">{e(f.get("other_quote", ""))}</div>' if f.get("other_law") else ''}
 {f'<h2>Which is likely to prevail</h2><p>{e(rv["which_prevails"])}</p>' if rv.get('which_prevails') else ''}
-{f'<h2>Suggested intervention</h2><p>{e(rv["suggested_fix"])}</p><p class="meta">A proposal, not settled drafting.</p>' if rv.get('suggested_fix') else ''}
+{fix_block(f, next((x["text"] for x in law["sections"] if x["num"] == f["section"]), ""))}
 {f'<h2>Counter-view</h2><p>{e(r2.get("reason",""))}</p>' if r2 and f["status"] == "disputed" else ''}
 <h2>How it has been used</h2>{courts_block(cases_by_sec.get((law["id"], re.sub(r"^Sch\.", "", f["section"] or "_")), []), "../")}
 </div><aside><h3 class="rule">Assessment</h3>{''.join(f'<div style="display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:7px 0;font-size:14px"><span>{n}</span><b>{v:g}/10</b></div>' for n, v in dims)}
@@ -794,7 +840,7 @@ q.oninput=f;f();if(d)document.getElementById('all').scrollIntoView()}})();</scri
             top = max(x["scores"]["urgency"] for x in fs)
             secs = ", ".join(f'<a href="../findings/{x["id"]}.html">{e(secl(x["section"] if x["law_id"] == lid else x.get("other_section"), lid)) if (x["section"] if x["law_id"] == lid else x.get("other_section")) else "whole Act"}</a>' for x in fs[:10]) + (f" +{len(fs) - 10}" if len(fs) > 10 else "")
             att = max(x["scores"].get("attention", 0) for x in fs)
-            rows += f'<tr data-t="{e(reg[lid]["title"].lower())}"><td><a href="../laws/{lid}.html">{e(reg[lid]["title"])}</a><div class="meta">{e(reg[lid].get("jurisdiction", "Federal"))}{" · " + str(reg[lid]["year"]) if reg[lid].get("year") else ""}</div></td><td>{secs}</td><td class="n">{len(fs)}</td><td class="n">{"<span class=\"att\" title=\"Public attention\">" + format(att, "g") + "</span>" if att else "–"}</td><td class="n"><span class="sc {urg_cls(top)}">{top:g}</span></td></tr>'
+            rows += f'<tr data-t="{e(reg[lid]["title"].lower())}"><td><a href="../laws/{lid}.html">{e(reg[lid]["title"])}</a><div class="meta">{e(reg[lid].get("jurisdiction", "Federal"))}{" · " + str(reg[lid]["year"]) if reg[lid].get("year") else ""}</div></td><td>{secs}</td><td class="n">{len(fs)}</td><td class="n">{sum(1 for x in fs if x.get("fix")) or "–"}</td><td class="n">{"<span class=\"att\" title=\"Public attention\">" + format(att, "g") + "</span>" if att else "–"}</td><td class="n"><span class="sc {urg_cls(top)}">{top:g}</span></td></tr>'
         others = "".join(issue_card(x, "../") for x in sorted(by_cat, key=lambda x: -law_count[x]) if x != c and theme_of(x) == theme_of(c))[:20000]
         body = f"""<div class="crumbs"><a href="index.html">Issues</a> › {e(theme_of(c))}</div><div class="phead"><div><p class="kick">{e(theme_of(c))}</p><h1>{e(CATS[c][0])}</h1>
 <p class="lede">{e(ISSUE_DESC.get(c, ""))}</p></div></div>
@@ -802,7 +848,7 @@ q.oninput=f;f();if(d)document.getElementById('all').scrollIntoView()}})();</scri
 <div class="kpi"><div class="l"><i></i>Provisions</div><div class="v" data-count="{len(v)}">{len(v):,}</div></div>
 <div class="kpi"><div class="l"><i></i>High priority</div><div class="v" data-count="{sum(1 for x in v if x['scores']['urgency'] >= 7)}">{sum(1 for x in v if x['scores']['urgency'] >= 7):,}</div></div></div>
 <div class="panel" style="margin-top:14px;padding:0"><div class="tfilter">{ICON['search']}<input type="search" placeholder="Filter these laws" oninput="const q=this.value.toLowerCase();this.closest('.panel').querySelectorAll('tr[data-t]').forEach(r=>r.style.display=r.dataset.t.includes(q)?'':'none')"></div>
-<table class="sortable"><thead><tr><th>Law</th><th>Where</th><th class="n">Provisions</th><th class="n">Attention</th><th class="n">Priority</th></tr></thead><tbody>{rows}</tbody></table></div>
+<table class="sortable"><thead><tr><th>Law</th><th>Where</th><th class="n">Provisions</th><th class="n">Fix drafted</th><th class="n">Attention</th><th class="n">Priority</th></tr></thead><tbody>{rows}</tbody></table></div>
 {f'<h2>Related issues</h2><div class="grid3">{others}</div>' if others else ''}"""
         (SITE / "issues" / f"{c}.html").write_text(page(CATS[c][0], body, 1, "Issues", ISSUE_DESC.get(c, "")))
         search.append({"t": CATS[c][0], "u": f"issues/{c}.html", "k": "Issue", "s": f"{len(laws_c)} laws"})

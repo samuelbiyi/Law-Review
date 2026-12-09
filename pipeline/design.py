@@ -435,6 +435,15 @@ tr.rowlink{cursor:pointer}tr:hover td{background:var(--acc2)}
 .statute a.hl,.ftext a.hl{border:0!important;color:inherit!important;text-decoration:none!important}.statute a.hl:hover mark{background:color-mix(in srgb,var(--amb) 38%,transparent)}
 .statute.focus{max-height:440px;overflow:auto;position:relative}
 .chip{display:inline-flex;align-items:center;gap:6px}.chip svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.7}
+/* suggested changes */
+.fixbox{background:var(--glass);border:1px solid var(--edge);border-radius:14px;box-shadow:var(--sh1);padding:18px 20px}
+.fixhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.fixsum{font-size:15px;color:var(--ink);margin:4px 0 12px}
+.redline del{color:var(--red);text-decoration:line-through 1.5px;background:var(--red2);border-radius:3px;padding:0 2px}
+.redline ins{color:var(--acc);text-decoration:none;background:var(--acc2);border-radius:3px;padding:0 2px;box-shadow:inset 0 -1.5px 0 var(--acc)}
+.basis{display:grid;grid-template-columns:1fr 1fr;gap:10px}.bgrp{background:var(--panel2);border:1px solid var(--edge);border-radius:12px;padding:12px 14px}
+.bgrp h4{display:flex;align-items:center;gap:8px;font:600 12.5px var(--sans);margin:0 0 6px;color:var(--ink)}.bgrp h4 svg{width:16px;height:16px;fill:none;stroke:var(--acc);stroke-width:1.6}
+.bgrp ul,.cons{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink2)}.bgrp li,.cons li{margin:4px 0}
+@media(max-width:980px){.basis{grid-template-columns:1fr}}
 /* news alerts */
 .alert{background:var(--glass);border:1px solid var(--edge);border-radius:14px;box-shadow:var(--sh1);padding:16px 18px;margin:10px 0;position:relative;overflow:hidden}
 .alert::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--line2)}.a-problematic::before{background:var(--red)}.a-questionable::before{background:var(--amb)}.a-appropriate::before{background:var(--acc)}
