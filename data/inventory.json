@@ -9122,9 +9122,9 @@
    "title": "Analyze network access and performance in underserved areas (NCC)",
    "jurisdiction": "Federal",
    "sources": {
-    "corpus": "ncc-analyze-network-access-and-performance-in-underserved-areas-abf7e"
+    "corpus": "ncc-analyze-network-access-and-performance-in-underserved-areas"
    },
-   "acquired": "ncc-analyze-network-access-and-performance-in-underserved-areas-abf7e"
+   "acquired": "ncc-analyze-network-access-and-performance-in-underserved-areas"
   },
   "applicationformforvirtualnetworkoperatorncc": {
    "title": "APPLICATION FORM FOR VIRTUAL NETWORK OPERATOR (NCC)",
@@ -9194,9 +9194,9 @@
    "title": "Capacity limitation detection and its impact on QoS Performance Report (NCC)",
    "jurisdiction": "Federal",
    "sources": {
-    "corpus": "ncc-capacity-limitation-detection-and-its-impact-on-qos-performance-report-77885"
+    "corpus": "ncc-capacity-limitation-detection-and-its-impact-on-qos-performance-report"
    },
-   "acquired": "ncc-capacity-limitation-detection-and-its-impact-on-qos-performance-report-77885"
+   "acquired": "ncc-capacity-limitation-detection-and-its-impact-on-qos-performance-report"
   },
   "checklistdisasterrecoveryplanachecklistoutliningprovisionsitemstobecoveredinadisasterrecoveryplandisasterrecoverychecklistbusinesscontinuityncc": {
    "title": "CHECKLIST OF DISASTER RECOVERY PLAN A checklist outlining provisions and items to be covered in a disaster recovery plan Disaster Recovery Checklist Business Continuity (NCC)",
@@ -9642,9 +9642,9 @@
    "title": "Device Model Adoption & Performance Benchmarking Performance Report (NCC)",
    "jurisdiction": "Federal",
    "sources": {
-    "corpus": "ncc-device-model-adoption-performance-benchmarking-performance-report-3ff62"
+    "corpus": "ncc-device-model-adoption-performance-benchmarking-performance-report"
    },
-   "acquired": "ncc-device-model-adoption-performance-benchmarking-performance-report-3ff62"
+   "acquired": "ncc-device-model-adoption-performance-benchmarking-performance-report"
   },
   "draftbusinessrulesformobilevirtualnetworkoperationsinnigeriancc": {
    "title": "Draft Business Rules for Mobile Virtual Network Operations in Nigeria (NCC)",
@@ -10010,9 +10010,9 @@
    "title": "Infrastructure & Investment Planning Tools to Optimize Regulatory Intervention (NCC)",
    "jurisdiction": "Federal",
    "sources": {
-    "corpus": "ncc-infrastructure-investment-planning-tools-to-optimize-regulatory-intervention-328b0"
+    "corpus": "ncc-infrastructure-investment-planning-tools-to-optimize-regulatory-intervention"
    },
-   "acquired": "ncc-infrastructure-investment-planning-tools-to-optimize-regulatory-intervention-328b0"
+   "acquired": "ncc-infrastructure-investment-planning-tools-to-optimize-regulatory-intervention"
   },
   "infrastructuresharingcollocationservicesyearendannualquestionnaireinformationrequestnoticeforyearendfromallinfrastructuresharingcollocationserviceproviderspursuanttncc": {
    "title": "Infrastructure Sharing and Collocation Services Year-end Annual Questionnaire Information request notice for 2023 year-end from all infrastructure sharing and collocation service providers, pursuant t (NCC)",
@@ -11370,9 +11370,9 @@
    "title": "Technology segmentation across 2G, 3G, 4G and 5G spectrum bands Performance Report (NCC)",
    "jurisdiction": "Federal",
    "sources": {
-    "corpus": "ncc-technology-segmentation-across-2g-3g-4g-and-5g-spectrum-bands-performance-report-8acf5"
+    "corpus": "ncc-technology-segmentation-across-2g-3g-4g-and-5g-spectrum-bands-performance-report"
    },
-   "acquired": "ncc-technology-segmentation-across-2g-3g-4g-and-5g-spectrum-bands-performance-report-8acf5"
+   "acquired": "ncc-technology-segmentation-across-2g-3g-4g-and-5g-spectrum-bands-performance-report"
   },
   "grealitycheckclosinggapbetweencoverageusagencc": {
    "title": "The 5G Reality Check Closing the Gap Between Coverage and Usage (NCC)",
@@ -11554,9 +11554,9 @@
    "title": "Yearend questionnaire 2020- Others Form for collecting information from operators and service providers at the end of 2020 as per Nigerian Communications Commission Act. Questionnaire Year End Operato (NCC)",
    "jurisdiction": "Federal",
    "sources": {
-    "corpus": "ncc-yearend-questionnaire-2020-others-form-for-collecting-information-from-operators-and-service-providers-at--8cda1"
+    "corpus": "ncc-yearend-questionnaire-2020-others-form-for-collecting-information-from-operators-and-service-providers-at-"
    },
-   "acquired": "ncc-yearend-questionnaire-2020-others-form-for-collecting-information-from-operators-and-service-providers-at--8cda1"
+   "acquired": "ncc-yearend-questionnaire-2020-others-form-for-collecting-information-from-operators-and-service-providers-at-"
   },
   "octobersecngapprovedrules": {
    "title": "1 October 18 SEC NG Approved Rules",
@@ -12650,9 +12650,9 @@
    "title": "Notification for the Third CMC Meeting in 2023 Published: October 19, 2023 (SEC)",
    "jurisdiction": "Federal",
    "sources": {
-    "corpus": "sec-notification-for-the-third-cmc-meeting-in-2023-published-october-19-2023"
+    "corpus": "sec-notification-for-third-cmc-meeting-in-2018-published-october-19-2018"
    },
-   "acquired": "sec-notification-for-the-third-cmc-meeting-in-2023-published-october-19-2023"
+   "acquired": "sec-notification-for-third-cmc-meeting-in-2018-published-october-19-2018"
   },
   "notificationforthirdcmcmeetinginlaunchnigerianmarketmasterplanpublishednovembersec": {
    "title": "Notification for Third CMC meeting in 2022 and the launch of the Nigerian Capital Market Masterplan (2021 -2025) Published: November 1, 2022 (SEC)",
@@ -13301,6 +13301,814 @@
     "corpus": "sec-warning-against-investing-with-binance-published-july-28-2023"
    },
    "acquired": "sec-warning-against-investing-with-binance-published-july-28-2023"
+  },
+  "nigeriaindustryinsurancenaicom": {
+   "title": "NIGERIA INDUSTRY INSURANCE 5 6 (NAICOM)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "naicom-nigeria-industry-insurance-5-6"
+   },
+   "acquired": "naicom-nigeria-industry-insurance-5-6"
+  },
+  "servicelevelagreementnaicom": {
+   "title": "Service Level Agreement (NAICOM)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "naicom-service-level-agreement"
+   },
+   "acquired": "naicom-service-level-agreement"
+  },
+  "devicetypeapprovalnitda": {
+   "title": "Device Type Approval (NITDA)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "nitda-device-type-approval"
+   },
+   "acquired": "nitda-device-type-approval"
+  },
+  "nitdacopreportjntcompressed": {
+   "title": "NITDA 4 COP REPORT JNT compressed",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "nitda-nitda-4-cop-report-jnt-compressed"
+   },
+   "acquired": "nitda-nitda-4-cop-report-jnt-compressed"
+  },
+  "oemlicensingnitda": {
+   "title": "OEM Licensing (NITDA)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "nitda-oem-licensing"
+   },
+   "acquired": "nitda-oem-licensing"
+  },
+  "publicinternetaccessnitda": {
+   "title": "Public Internet Access (NITDA)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "nitda-public-internet-access"
+   },
+   "acquired": "nitda-public-internet-access"
+  },
+  "qualitypolicydocumentnitda": {
+   "title": "Quality Policy Document (NITDA)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "nitda-quality-policy-document-f88e0"
+   },
+   "acquired": "nitda-quality-policy-document-f88e0"
+  },
+  "sraponitda": {
+   "title": "SRAP .O (NITDA)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "nitda-srap-o-3b44e"
+   },
+   "acquired": "nitda-srap-o-3b44e"
+  },
+  "strategicroadmapactionplannitda": {
+   "title": "Strategic Roadmap and Action Plan (2024-2027) (NITDA)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "nitda-strategic-roadmap-and-action-plan-2024-2027"
+   },
+   "acquired": "nitda-strategic-roadmap-and-action-plan-2024-2027"
+  },
+  "circularcategorisaationcontributionsunderppppencom": {
+   "title": "CIRCULAR Categorisaation of Contributions under the PPP (PenCom)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-circular-categorisaation-of-contributions-under-the-ppp"
+   },
+   "acquired": "pencom-circular-categorisaation-of-contributions-under-the-ppp"
+  },
+  "circularforfundvviiapafeespencom": {
+   "title": "Circular for Fund V, VII and APA fees (PenCom)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-circular-for-fund-v-vii-and-apa-fees"
+   },
+   "acquired": "pencom-circular-for-fund-v-vii-and-apa-fees"
+  },
+  "circulargrantingforbearancetopfastoinvestinsharesothersecuritiespfcspencom": {
+   "title": "Circular Granting Forbearance to PFAs to Invest in Shares and other Securities of PFCs (PenCom)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-circular-granting-forbearance-to-pfas-to-invest-in-shares-and-other-securities-of-pfcs"
+   },
+   "acquired": "pencom-circular-granting-forbearance-to-pfas-to-invest-in-shares-and-other-securities-of-pfcs"
+  },
+  "circularonappointmentexternalauditorsactuariesforapprovedexistingschemesadditionalbenefitsschemespencom": {
+   "title": "Circular on Appointment of External Auditors and Actuaries for Approved Existing Schemes and Additional Benefits Schemes (PenCom)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-circular-on-appointment-of-external-auditors-and-actuaries-for-approved-existing-schemes-and-additional"
+   },
+   "acquired": "pencom-circular-on-appointment-of-external-auditors-and-actuaries-for-approved-existing-schemes-and-additional"
+  },
+  "circularonappointmtextauditoractuarialvaluersforaesfinalfebupdatedpencom": {
+   "title": "Circular on appointmt of Ext Auditor and Actuarial Valuers for AES FINAL FEB UPDATED (PenCom)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-circular-on-appointmt-of-ext-auditor-and-actuarial-valuers-for-aes-final-feb-updated"
+   },
+   "acquired": "pencom-circular-on-appointmt-of-ext-auditor-and-actuarial-valuers-for-aes-final-feb-updated"
+  },
+  "circularonassetcrossingbetweenpensionfundspencom": {
+   "title": "Circular on Asset Crossing between Pension Funds (PenCom)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-circular-on-asset-crossing-between-pension-funds"
+   },
+   "acquired": "pencom-circular-on-asset-crossing-between-pension-funds"
+  },
+  "circularondangoterefinerypencom": {
+   "title": "Circular on Dangote Refinery (PenCom)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-circular-on-dangote-refinery"
+   },
+   "acquired": "pencom-circular-on-dangote-refinery"
+  },
+  "circularondigitazationpencom": {
+   "title": "Circular on Digitazation (PenCom)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-circular-on-digitazation"
+   },
+   "acquired": "pencom-circular-on-digitazation"
+  },
+  "circularoniamaliveverificationexercisepencom": {
+   "title": "Circular on I am Alive Verification Exercise (PenCom)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-circular-on-i-am-alive-verification-exercise"
+   },
+   "acquired": "pencom-circular-on-i-am-alive-verification-exercise"
+  },
+  "circularonobtainingretireesconsentforenrolmentintopencareinitiativeduringprogrammedwithdrawalretirementbenefitprocessingpencom": {
+   "title": "Circular on Obtaining Retirees’ Consent for Enrolment into The Pencare Initiative During Programmed Withdrawal Retirement Benefit Processing (PenCom)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-circular-on-obtaining-retirees-consent-for-enrolment-into-the-pencare-initiative-during-programmed-with"
+   },
+   "acquired": "pencom-circular-on-obtaining-retirees-consent-for-enrolment-into-the-pencare-initiative-during-programmed-with"
+  },
+  "circularonpensionincreasesforfederalgovernmentselffundedagenciespencom": {
+   "title": "Circular on Pension Increases for Federal Government Self-funded Agencies (PenCom)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-circular-on-pension-increases-for-federal-government-self-funded-agencies"
+   },
+   "acquired": "pencom-circular-on-pension-increases-for-federal-government-self-funded-agencies"
+  },
+  "circularonreviseddocumentationfordatarecapturepencom": {
+   "title": "Circular on Revised Documentation for Data Recapture 1 (PenCom)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-circular-on-revised-documentation-for-data-recapture-1"
+   },
+   "acquired": "pencom-circular-on-revised-documentation-for-data-recapture-1"
+  },
+  "circularonrlacustodialfeesstructureprocessespencom": {
+   "title": "Circular on RLA Custodial Fees Structure and Processes (PenCom)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-circular-on-rla-custodial-fees-structure-and-processes"
+   },
+   "acquired": "pencom-circular-on-rla-custodial-fees-structure-and-processes"
+  },
+  "circularrlacustodianfeepencom": {
+   "title": "Circular RLA Custodian Fee PenCom 6 7 3 6 7 4 11461",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-circular-rla-custodian-fee-pencom-6-7-3-6-7-4-11461"
+   },
+   "acquired": "pencom-circular-rla-custodian-fee-pencom-6-7-3-6-7-4-11461"
+  },
+  "guidelinesonstewardshipresponsibilitiesbypfapencom": {
+   "title": "Guidelines on Stewardship Responsibilities by PFA (PenCom)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-guidelines-on-stewardship-responsibilities-by-pfa"
+   },
+   "acquired": "pencom-guidelines-on-stewardship-responsibilities-by-pfa"
+  },
+  "readourprivacypolicypencom": {
+   "title": "Read our Privacy Policy (PenCom)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "pencom-read-our-privacy-policy"
+   },
+   "acquired": "pencom-read-our-privacy-policy"
+  },
+  "rdquartercmcmeetingpublisheddecembersec": {
+   "title": "3rd Quarter CMC Meeting_111115 Published: December 15, 2015 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-3rd-quarter-cmc-meeting-111115-published-december-15-2015"
+   },
+   "acquired": "sec-3rd-quarter-cmc-meeting-111115-published-december-15-2015"
+  },
+  "bglgroupapcdecisionpublishedoctobersec": {
+   "title": "BGL Group APC Decision Published: October 5, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-bgl-group-apc-decision-published-october-5-2019"
+   },
+   "acquired": "sec-bgl-group-apc-decision-published-october-5-2019"
+  },
+  "budgetseminarcommuniquesec": {
+   "title": "Budget Seminar Communique (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-budget-seminar-communique"
+   },
+   "acquired": "sec-budget-seminar-communique"
+  },
+  "cancellationcertificatesregistrationprenoticepublisheddecembersec": {
+   "title": "Cancellation of Certificates of Registration_Prenotice201115 Published: December 15, 2015 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-cancellation-of-certificates-of-registration-prenotice201115-published-december-15-2015"
+   },
+   "acquired": "sec-cancellation-of-certificates-of-registration-prenotice201115-published-december-15-2015"
+  },
+  "circularonunclaimeddividendsdefunctskyebankplcpublishedmaysec": {
+   "title": "Circular On Unclaimed Dividends Of Defunct Skye Bank Plc Published: May 31, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-circular-on-unclaimed-dividends-of-defunct-skye-bank-plc-published-may-31-2019"
+   },
+   "acquired": "sec-circular-on-unclaimed-dividends-of-defunct-skye-bank-plc-published-may-31-2019"
+  },
+  "circularreferencedbpsdirgencirsec": {
+   "title": "Circular referenced BPS/DIR/GEN/CIR/03/005 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-circular-referenced-bps-dir-gen-cir-03-005"
+   },
+   "acquired": "sec-circular-referenced-bps-dir-gen-cir-03-005"
+  },
+  "circularregistrarsimplementationedividendmandatemanagementsystemedmmsportalpublishedoctobersec": {
+   "title": "Circular: Registrars – Implementation of E-Dividend Mandate Management System (E-Dmms) Portal Published: October 19, 2015 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-circular-registrars-implementation-of-e-dividend-mandate-management-system-e-dmms-portal-published-october"
+   },
+   "acquired": "sec-circular-registrars-implementation-of-e-dividend-mandate-management-system-e-dmms-portal-published-october"
+  },
+  "circulartoallmarketexpertsorprofessionalswhodidnotrespondtocommissionsrequestfordataupdatepublishedmaysec": {
+   "title": "Circular to All Capital Market Experts or Professionals Who did not Respond to the Commission’s Request for Data Update Published: May 12, 2017 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-circular-to-all-capital-market-experts-or-professionals-who-did-not-respond-to-the-commission-s-request-fo"
+   },
+   "acquired": "sec-circular-to-all-capital-market-experts-or-professionals-who-did-not-respond-to-the-commission-s-request-fo"
+  },
+  "circulartoallmarketoperatorsonmandatoryregistrationwithrelevanttradegroupsassociationspublishedaugustsec": {
+   "title": "Circular to All Capital Market Operators on Mandatory Registration with Relevant Trade Groups/Associations Published: August 17, 2016 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-circular-to-all-capital-market-operators-on-mandatory-registration-with-relevant-trade-groups-associations"
+   },
+   "acquired": "sec-circular-to-all-capital-market-operators-on-mandatory-registration-with-relevant-trade-groups-associations"
+  },
+  "circulartoallmarketoperatorsstakeholdersonpostapprovalamendmentstotransactiondocumentspublishedmarchsec": {
+   "title": "Circular to all Capital Market Operators/Stakeholders on Post-Approval Amendments to Transaction Documents Published: March 23, 2020 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-circular-to-all-capital-market-operators-stakeholders-on-post-approval-amendments-to-transaction-documents"
+   },
+   "acquired": "sec-circular-to-all-capital-market-operators-stakeholders-on-post-approval-amendments-to-transaction-documents"
+  },
+  "circulartoallmarketoperatorswithoutrequirednumbersponsoredindividualspublishedjulysec": {
+   "title": "Circular to All Capital Market Operators without the Required Number of Sponsored Individuals Published: July 15, 2017 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-circular-to-all-capital-market-operators-without-the-required-number-of-sponsored-individuals-published-ju"
+   },
+   "acquired": "sec-circular-to-all-capital-market-operators-without-the-required-number-of-sponsored-individuals-published-ju"
+  },
+  "circulartogeneralpubliconsealupbusinesspremisesyuandongydecanillegalmarketoperatorpublishedfebruarysec": {
+   "title": "Circular to the General Public on the “Seal up” of the Business Premises of YUAN DONG (YDEC), an illegal Capital Market Operator Published: February 25, 2017 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-circular-to-the-general-public-on-the-seal-up-of-the-business-premises-of-yuan-dong-ydec-an-illegal-capita"
+   },
+   "acquired": "sec-circular-to-the-general-public-on-the-seal-up-of-the-business-premises-of-yuan-dong-ydec-an-illegal-capita"
+  },
+  "cmoswithoutmanagingdirectorscomplianceofficerspublishedjunesec": {
+   "title": "CMOS Without Managing Directors And Compliance Officers Published: June 27, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-cmos-without-managing-directors-and-compliance-officers-published-june-27-2019"
+   },
+   "acquired": "sec-cmos-without-managing-directors-and-compliance-officers-published-june-27-2019"
+  },
+  "collectioncmocertificatesregistrationpublishedoctobersec": {
+   "title": "Collection of CMO Certificates of Registration Published: October 24, 2018 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-collection-of-cmo-certificates-of-registration-published-october-24-2018"
+   },
+   "acquired": "sec-collection-of-cmo-certificates-of-registration-published-october-24-2018"
+  },
+  "complaintsagainsttinegodnetworkslimitedillegaloperatorpublishedfebruarysec": {
+   "title": "Complaints Against Tine God Networks Limited (Illegal Operator) Published: February 20, 2017 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-complaints-against-tine-god-networks-limited-illegal-operator-published-february-20-2017"
+   },
+   "acquired": "sec-complaints-against-tine-god-networks-limited-illegal-operator-published-february-20-2017"
+  },
+  "convictionanillegaloperatormarianmosesventuresltdbyfederalhighcourtkadunadivisionpublishedfebruarysec": {
+   "title": "Conviction of an Illegal Operator “Marian Moses Ventures Ltd” by the Federal High Court Kaduna Division Published: February 16, 2017 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-conviction-of-an-illegal-operator-marian-moses-ventures-ltd-by-the-federal-high-court-kaduna-division-publ"
+   },
+   "acquired": "sec-conviction-of-an-illegal-operator-marian-moses-ventures-ltd-by-the-federal-high-court-kaduna-division-publ"
+  },
+  "currentpositiononcmorecapitalizationexercisepublishedmaysec": {
+   "title": "Current Position on CMO Recapitalization Exercise Published: May 9, 2016 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-current-position-on-cmo-recapitalization-exercise-published-may-9-2016"
+   },
+   "acquired": "sec-current-position-on-cmo-recapitalization-exercise-published-may-9-2016"
+  },
+  "databaseunmandatedaccountsinnigeriamarketedividendregistrationpublishedaprilsec": {
+   "title": "Database of Un-Mandated Accounts in the Nigeria Capital Market (e-Dividend Registration) Published: April 13, 2017 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-database-of-un-mandated-accounts-in-the-nigeria-capital-market-e-dividend-registration-published-april-13-"
+   },
+   "acquired": "sec-database-of-un-mandated-accounts-in-the-nigeria-capital-market-e-dividend-registration-published-april-13-"
+  },
+  "extensiondeadlineonissuancedividendwarrantsfreeedividendregistrationexercisepublishedjunesec": {
+   "title": "Extension of Deadline on Issuance of Dividend Warrants and Free e-Dividend Registration Exercise Published: June 29, 2017 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-extension-of-deadline-on-issuance-of-dividend-warrants-and-free-e-dividend-registration-exercise-published"
+   },
+   "acquired": "sec-extension-of-deadline-on-issuance-of-dividend-warrants-and-free-e-dividend-registration-exercise-published"
+  },
+  "fidelitybondforyearpublishedjanuarysec": {
+   "title": "Fidelity Bond for the year 2019 Published: January 18, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-fidelity-bond-for-the-year-2019-published-january-18-2019"
+   },
+   "acquired": "sec-fidelity-bond-for-the-year-2019-published-january-18-2019"
+  },
+  "finalreportfintechroadmapcommitteenigerianmarketaugustsec": {
+   "title": "Final Report of the FinTech Roadmap Committee of the Nigerian Capital Market – August 22, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-final-report-of-the-fintech-roadmap-committee-of-the-nigerian-capital-market-august-22-2019"
+   },
+   "acquired": "sec-final-report-of-the-fintech-roadmap-committee-of-the-nigerian-capital-market-august-22-2019"
+  },
+  "forensicexerciseonoandoplcpublisheddecembersec": {
+   "title": "Forensic Exercise On Oando Plc Published: December 5, 2017 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-forensic-exercise-on-oando-plc-published-december-5-2017"
+   },
+   "acquired": "sec-forensic-exercise-on-oando-plc-published-december-5-2017"
+  },
+  "frequentlyaskedquestionsonregularizationmultiplesubscriptionspublishednovembersec": {
+   "title": "Frequently Asked Questions On Regularization Of Multiple Subscriptions Published: November 6, 2018 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-frequently-asked-questions-on-regularization-of-multiple-subscriptions-published-november-6-2018"
+   },
+   "acquired": "sec-frequently-asked-questions-on-regularization-of-multiple-subscriptions-published-november-6-2018"
+  },
+  "guidelinesonnetsecrulepublishedjanuary": {
+   "title": "Guidelines On Net Capital: SEC Rule 57 And 58 Published: January 29, 2020",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-guidelines-on-net-capital-sec-rule-57-and-58-published-january-29-2020"
+   },
+   "acquired": "sec-guidelines-on-net-capital-sec-rule-57-and-58-published-january-29-2020"
+  },
+  "guidelinesonsecuritiessettlementsinnigeriaapproved": {
+   "title": "GUIDELINES ON SECURITIES SETTLEMENTS IN NIGERIA (APPROVED)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-guidelines-on-securities-settlements-in-nigeria-approved"
+   },
+   "acquired": "sec-guidelines-on-securities-settlements-in-nigeria-approved"
+  },
+  "illegalfundmanagerdantatasuccessprofitablecompanypublishedfebruarysec": {
+   "title": "Illegal fund manager – Dantata Success and Profitable Company Published: February 25, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-illegal-fund-manager-dantata-success-and-profitable-company-published-february-25-2019"
+   },
+   "acquired": "sec-illegal-fund-manager-dantata-success-and-profitable-company-published-february-25-2019"
+  },
+  "introductioninterpretiveguidancenoteignpublishednovembersec": {
+   "title": "Introduction of the Interpretive Guidance Note (IGN) Published: November 14, 2018 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-introduction-of-the-interpretive-guidance-note-ign-published-november-14-2018"
+   },
+   "acquired": "sec-introduction-of-the-interpretive-guidance-note-ign-published-november-14-2018"
+  },
+  "investigationoandoplcpublishedjunesec": {
+   "title": "Investigation Of Oando Plc Published: June 9, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-investigation-of-oando-plc-published-june-9-2019"
+   },
+   "acquired": "sec-investigation-of-oando-plc-published-june-9-2019"
+  },
+  "investorsalertsuspensionheritagemarketsltdpublisheddecembersec": {
+   "title": "Investors Alert! Suspension of Heritage Capital Markets Ltd Published: December 24, 2016 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-investors-alert-suspension-of-heritage-capital-markets-ltd-published-december-24-2016"
+   },
+   "acquired": "sec-investors-alert-suspension-of-heritage-capital-markets-ltd-published-december-24-2016"
+  },
+  "investorsalertsecuritiesexchangecommissionsecliftssuspensionheritagemarketsltdpublishedfebruary": {
+   "title": "Investors Alert: The Securities and Exchange Commission (“SEC”) lifts the suspension of Heritage Capital Markets Ltd Published: February 16, 2017",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-investors-alert-the-securities-and-exchange-commission-sec-lifts-the-suspension-of-heritage-capital-market"
+   },
+   "acquired": "sec-investors-alert-the-securities-and-exchange-commission-sec-lifts-the-suspension-of-heritage-capital-market"
+  },
+  "investorsbankaccountupdateformrealsec": {
+   "title": "INVESTORS BANK ACCOUNT UPDATE FORM REAL (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-investors-bank-account-update-form-real"
+   },
+   "acquired": "sec-investors-bank-account-update-form-real"
+  },
+  "ioscoputsspotlightsonvirtualcurrenciespublishedfebruarysec": {
+   "title": "IOSCO Puts the Spotlights On Virtual Currencies Published: February 26, 2018 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-iosco-puts-the-spotlights-on-virtual-currencies-published-february-26-2018"
+   },
+   "acquired": "sec-iosco-puts-the-spotlights-on-virtual-currencies-published-february-26-2018"
+  },
+  "liftingtechnicalsuspensiononoandosharespublishedaprilsec": {
+   "title": "Lifting of Technical Suspension on OANDO Shares Published: April 12, 2018 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-lifting-of-technical-suspension-on-oando-shares-published-april-12-2018"
+   },
+   "acquired": "sec-lifting-of-technical-suspension-on-oando-shares-published-april-12-2018"
+  },
+  "maintainingupdatingcomprehensiveinvestorsshareholdersaccountinformationpublishedmarchsec": {
+   "title": "Maintaining And Updating Comprehensive Investors/Shareholders Account Information Published: March 13, 2020 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-maintaining-and-updating-comprehensive-investors-shareholders-account-information-published-march-13-2020"
+   },
+   "acquired": "sec-maintaining-and-updating-comprehensive-investors-shareholders-account-information-published-march-13-2020"
+  },
+  "mandatoryregistrationallmarketoperatorswiththeirrespectivetradegroupsassociationspublishedoctobersec": {
+   "title": "Mandatory Registration Of All Capital Market Operators With Their Respective Trade Groups/Associations Published: October 10, 2018 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-mandatory-registration-of-all-capital-market-operators-with-their-respective-trade-groups-associations-pub"
+   },
+   "acquired": "sec-mandatory-registration-of-all-capital-market-operators-with-their-respective-trade-groups-associations-pub"
+  },
+  "newrulesundryamendmentstorulesregulationscommissionpublishedoctobersec": {
+   "title": "New Rule And Sundry Amendments To The Rules And Regulations Of The Commission Published: October 19, 2018 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-new-rule-and-sundry-amendments-to-the-rules-and-regulations-of-the-commission-published-october-19-2018"
+   },
+   "acquired": "sec-new-rule-and-sundry-amendments-to-the-rules-and-regulations-of-the-commission-published-october-19-2018"
+  },
+  "noticemarketstakeholdersforumpublishedjulysec": {
+   "title": "Notice of Capital Market Stakeholders’ Forum Published: July 18, 2018 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-notice-of-capital-market-stakeholders-forum-published-july-18-2018"
+   },
+   "acquired": "sec-notice-of-capital-market-stakeholders-forum-published-july-18-2018"
+  },
+  "noticemeetingwithdirectorssponsoredindividualstransglobeinvestmentfinancecompanylimitedpublisheddecembersec": {
+   "title": "Notice Of Meeting With the Directors and Sponsored Individuals of TransGlobe Investment and Finance Company Limited Published: December 30, 2016 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-notice-of-meeting-with-the-directors-and-sponsored-individuals-of-transglobe-investment-and-finance-compan"
+   },
+   "acquired": "sec-notice-of-meeting-with-the-directors-and-sponsored-individuals-of-transglobe-investment-and-finance-compan"
+  },
+  "noticeregistrationcommitteemeetingnovemberpublisheddecembersec": {
+   "title": "NOTICE OF REGISTRATION COMMITTEE MEETING – NOVEMBER 9 & 10, 2015 Published: December 15, 2015 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-notice-of-registration-committee-meeting-november-9-10-2015-published-december-15-2015"
+   },
+   "acquired": "sec-notice-of-registration-committee-meeting-november-9-10-2015-published-december-15-2015"
+  },
+  "noticeonpassagefederalcompetitionconsumerprotectionpublishedfebruarysec": {
+   "title": "Notice on the Passage of the Federal Competition and Consumer Protection Act Published: February 8, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-notice-on-the-passage-of-the-federal-competition-and-consumer-protection-act-published-february-8-2019"
+   },
+   "acquired": "sec-notice-on-the-passage-of-the-federal-competition-and-consumer-protection-act-published-february-8-2019"
+  },
+  "noticetoallissuersissuinghousespublishedfebruarysec": {
+   "title": "Notice To All Issuers And Issuing Houses Published: February 20, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-notice-to-all-issuers-and-issuing-houses-published-february-20-2019"
+   },
+   "acquired": "sec-notice-to-all-issuers-and-issuing-houses-published-february-20-2019"
+  },
+  "notificationforfirstmarketcommitteemeetinginpublishedfebruarysec": {
+   "title": "Notification for First Capital Market Committee Meeting In 2019 Published: February 8, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-notification-for-first-capital-market-committee-meeting-in-2019-published-february-8-2019"
+   },
+   "acquired": "sec-notification-for-first-capital-market-committee-meeting-in-2019-published-february-8-2019"
+  },
+  "notificationforsecondcmcmeetinginpublishedaugust": {
+   "title": "Notification For Second CMC Meeting In 2019 Published: August 15, 2019",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-notification-for-second-cmc-meeting-in-2019-published-august-15-2019"
+   },
+   "acquired": "sec-notification-for-second-cmc-meeting-in-2019-published-august-15-2019"
+  },
+  "operationsnomineeaccountsbymarketoperatorspublishedoctobersec": {
+   "title": "Operations Of Nominee Accounts By Capital Market Operators Published: October 28, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-operations-of-nominee-accounts-by-capital-market-operators-published-october-28-2019"
+   },
+   "acquired": "sec-operations-of-nominee-accounts-by-capital-market-operators-published-october-28-2019"
+  },
+  "publicalertonactivitiesmmmfederalrepublicnigerianigeriammmnetpublishedaugustsec": {
+   "title": "Public Alert on the Activities of “MMM Federal Republic of Nigeria” (Nigeria.mmm.net) Published: August 30, 2016 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-public-alert-on-the-activities-of-mmm-federal-republic-of-nigeria-nigeria-mmm-net-published-august-30-2016"
+   },
+   "acquired": "sec-public-alert-on-the-activities-of-mmm-federal-republic-of-nigeria-nigeria-mmm-net-published-august-30-2016"
+  },
+  "publicnoticefidelitybondpublisheddecembersec": {
+   "title": "Public Notice – Fidelity Bond_121115 Published: December 15, 2015 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-public-notice-fidelity-bond-121115-published-december-15-2015"
+   },
+   "acquired": "sec-public-notice-fidelity-bond-121115-published-december-15-2015"
+  },
+  "publicnoticeinmatterclaimsagainstmegaassetmanagerslimitedpublisheddecembersec": {
+   "title": "Public Notice_In the Matter of Claims against Mega Asset Managers Limited Published: December 21, 2015 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-public-notice-in-the-matter-of-claims-against-mega-asset-managers-limited-published-december-21-2015"
+   },
+   "acquired": "sec-public-notice-in-the-matter-of-claims-against-mega-asset-managers-limited-published-december-21-2015"
+  },
+  "publicnoticeondantatasuccessprofitablecompanypublishedmaysec": {
+   "title": "Public Notice On Dantata Success And Profitable Company Published: May 8, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-public-notice-on-dantata-success-and-profitable-company-published-may-8-2019"
+   },
+   "acquired": "sec-public-notice-on-dantata-success-and-profitable-company-published-may-8-2019"
+  },
+  "publicnoticeonimplementationedividendmandatemanagementsystemedmmsportalpublishedoctobersec": {
+   "title": "PUBLIC NOTICE ON THE IMPLEMENTATION OF e-DIVIDEND MANDATE MANAGEMENT SYSTEM (e-DMMS) PORTAL Published: October 19, 2015 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-public-notice-on-the-implementation-of-e-dividend-mandate-management-system-e-dmms-portal-published-octobe"
+   },
+   "acquired": "sec-public-notice-on-the-implementation-of-e-dividend-mandate-management-system-e-dmms-portal-published-octobe"
+  },
+  "publicnoticeonvisionscapepublishedmarchsec": {
+   "title": "Public Notice On Visionscape Published: March 8, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-public-notice-on-visionscape-published-march-8-2019"
+   },
+   "acquired": "sec-public-notice-on-visionscape-published-march-8-2019"
+  },
+  "publicnoticeonlineretailforeignexchangeforextradingpublishedoctobersec": {
+   "title": "Public Notice: Online Retail Foreign Exchange (Forex) Trading Published: October 19, 2018 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-public-notice-online-retail-foreign-exchange-forex-trading-published-october-19-2018"
+   },
+   "acquired": "sec-public-notice-online-retail-foreign-exchange-forex-trading-published-october-19-2018"
+  },
+  "publicnoticepenaltiesbanexpirationadekunleallipublishedjanuarysec": {
+   "title": "Public Notice – Penalties and Ban Expiration – Adekunle Alli Published: January 29, 2020 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-public-notice-penalties-and-ban-expiration-adekunle-alli-published-january-29-2020"
+   },
+   "acquired": "sec-public-notice-penalties-and-ban-expiration-adekunle-alli-published-january-29-2020"
+  },
+  "publicnoticepostponementlaunchcorporategovernancescorecardpublicnoticepostponementlaunchcorporategovernancescorecardpublisheddecembersec": {
+   "title": "Public Notice: Postponement of the Launch of the Corporate Governance Scorecard_231015 Public Notice: Postponement of the Launch of the Corporate Governance Scorecard_231015 Published: December 15, 20 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-public-notice-postponement-of-the-launch-of-the-corporate-governance-scorecard-231015-public-notice-postpo"
+   },
+   "acquired": "sec-public-notice-postponement-of-the-launch-of-the-corporate-governance-scorecard-231015-public-notice-postpo"
+  },
+  "publicationbglindexinthisdaynewspaperspublisheddecembersec": {
+   "title": "Publication of the BGL 50 Index in Thisday Newspapers Published: December 15, 2015 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-publication-of-the-bgl-50-index-in-thisday-newspapers-published-december-15-2015"
+   },
+   "acquired": "sec-publication-of-the-bgl-50-index-in-thisday-newspapers-published-december-15-2015"
+  },
+  "quantumsecuritylimitednoticeallcreditorsmeetingseptember": {
+   "title": "Quantum Security Limited Notice of All Creditors Meeting 18 September 18",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-quantum-security-limited-notice-of-all-creditors-meeting-18-september-18"
+   },
+   "acquired": "sec-quantum-security-limited-notice-of-all-creditors-meeting-18-september-18"
+  },
+  "recrossreferencechecklistreviewpublishedjunesec": {
+   "title": "RE: Cross-Reference Checklist Review Published: June 10, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-re-cross-reference-checklist-review-published-june-10-2019"
+   },
+   "acquired": "sec-re-cross-reference-checklist-review-published-june-10-2019"
+  },
+  "reextensiondeadlineonissuancedividendwarrantsfreeedividendregistrationexercisepublishedmarchsec": {
+   "title": "Re: Extension Of Deadline On Issuance Of Dividend Warrants And Free E-Dividend Registration Exercise Published: March 28, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-re-extension-of-deadline-on-issuance-of-dividend-warrants-and-free-e-dividend-registration-exercise-publis"
+   },
+   "acquired": "sec-re-extension-of-deadline-on-issuance-of-dividend-warrants-and-free-e-dividend-registration-exercise-publis"
+  },
+  "remrsogecottiwuillegalactivitiesinmarketpublishedaugustsec": {
+   "title": "Re: Mrs. Oge C. Ottiwu – Illegal Activities in the Capital Market Published: August 30, 2016 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-re-mrs-oge-c-ottiwu-illegal-activities-in-the-capital-market-published-august-30-2016"
+   },
+   "acquired": "sec-re-mrs-oge-c-ottiwu-illegal-activities-in-the-capital-market-published-august-30-2016"
+  },
+  "republicationonproposedinitialpublicofferingipomtnnigerialimitedpublishedjulysec": {
+   "title": "Re: publication on proposed initial public offering (IPO) of MTN Nigeria limited Published: July 8, 2018 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-re-publication-on-proposed-initial-public-offering-ipo-of-mtn-nigeria-limited-published-july-8-2018"
+   },
+   "acquired": "sec-re-publication-on-proposed-initial-public-offering-ipo-of-mtn-nigeria-limited-published-july-8-2018"
+  },
+  "reductionexemptionfeesforsomemarketexpertspublishedseptembersec": {
+   "title": "Reduction Of Exemption Fees For Some Capital Market Experts Published: September 13, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-reduction-of-exemption-fees-for-some-capital-market-experts-published-september-13-2019"
+   },
+   "acquired": "sec-reduction-of-exemption-fees-for-some-capital-market-experts-published-september-13-2019"
+  },
+  "refreshercourseformarketoperatorspublishedjanuarysec": {
+   "title": "Refresher Course For Capital Market Operators Published: January 14, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-refresher-course-for-capital-market-operators-published-january-14-2019"
+   },
+   "acquired": "sec-refresher-course-for-capital-market-operators-published-january-14-2019"
+  },
+  "rescheduledspecialtrainingforinterestedsponsoredindividualsothermarketpractitionerspublishedmaysec": {
+   "title": "Rescheduled – Special Training For Interested Sponsored Individuals And Other Capital Market Practitioners Published: May 31, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-rescheduled-special-training-for-interested-sponsored-individuals-and-other-capital-market-practitioners-p"
+   },
+   "acquired": "sec-rescheduled-special-training-for-interested-sponsored-individuals-and-other-capital-market-practitioners-p"
+  },
+  "revocationregistrationmarketoperatorspublisheddecembersec": {
+   "title": "Revocation of Registration of Capital Market Operators Published: December 21, 2015 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-revocation-of-registration-of-capital-market-operators-published-december-21-2015"
+   },
+   "acquired": "sec-revocation-of-registration-of-capital-market-operators-published-december-21-2015"
+  },
+  "seccirculartoallmarketoperatorspubliclimitedcompaniestocomplywithexecutiveorderonvaidspublishedjuly": {
+   "title": "SEC Circular to all Capital Market Operators and Public Limited Companies to comply with Executive Order No.004 of 2017 on VAIDS Published: July 25, 2017",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-sec-circular-to-all-capital-market-operators-and-public-limited-companies-to-comply-with-executive-order-n"
+   },
+   "acquired": "sec-sec-circular-to-all-capital-market-operators-and-public-limited-companies-to-comply-with-executive-order-n"
+  },
+  "seccirculartoallmarketoperatorsonrenditionvariousreturnsforamlcftnfiupublishedjuly": {
+   "title": "SEC Circular to all Capital Market Operators on Rendition of Various Returns for AML/CFT and NFIU Published: July 27, 2017",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-sec-circular-to-all-capital-market-operators-on-rendition-of-various-returns-for-aml-cft-and-nfiu-publishe"
+   },
+   "acquired": "sec-sec-circular-to-all-capital-market-operators-on-rendition-of-various-returns-for-aml-cft-and-nfiu-publishe"
+  },
+  "seccontinuesverificationdantatainvestorspublishedjuly": {
+   "title": "SEC Continues Verification of Dantata Investors Published: July 29, 2019",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-sec-continues-verification-of-dantata-investors-published-july-29-2019"
+   },
+   "acquired": "sec-sec-continues-verification-of-dantata-investors-published-july-29-2019"
+  },
+  "secreorganizesforefficiencypublishedjanuary": {
+   "title": "SEC Reorganizes for Efficiency Published: January 16, 2017",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-sec-reorganizes-for-efficiency-published-january-16-2017"
+   },
+   "acquired": "sec-sec-reorganizes-for-efficiency-published-january-16-2017"
+  },
+  "securitiesexchangecommissionsthbudgetseminarpublishedfebruary": {
+   "title": "Securities And Exchange Commission’s 4th Budget Seminar Published: February 7, 2020",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-securities-and-exchange-commission-s-4th-budget-seminar-published-february-7-2020"
+   },
+   "acquired": "sec-securities-and-exchange-commission-s-4th-budget-seminar-published-february-7-2020"
+  },
+  "specialtrainingforinterestedsponsoredindividualsothermarketpractitionerspublishedmaysec": {
+   "title": "Special Training For Interested Sponsored Individuals And Other Capital Market Practitioners Published: May 13, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-special-training-for-interested-sponsored-individuals-and-other-capital-market-practitioners-published-may"
+   },
+   "acquired": "sec-special-training-for-interested-sponsored-individuals-and-other-capital-market-practitioners-published-may"
+  },
+  "trainingprogrammeformarketoperatorscomplianceofficerspublishedfebruarysec": {
+   "title": "Training Programme For Capital Market Operators and Compliance Officers Published: February 7, 2020 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-training-programme-for-capital-market-operators-and-compliance-officers-published-february-7-2020"
+   },
+   "acquired": "sec-training-programme-for-capital-market-operators-and-compliance-officers-published-february-7-2020"
+  },
+  "trainingprogrammeformarketoperatorspublishedseptembersec": {
+   "title": "Training Programme For Capital Market Operators Published: September 4, 2018 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-training-programme-for-capital-market-operators-published-september-4-2018"
+   },
+   "acquired": "sec-training-programme-for-capital-market-operators-published-september-4-2018"
+  },
+  "transferregistrationpreviouslyregisteredsponsoredindividualswholefttheirsponsoringcompaniesbeforemayhavenotsuccessfullytransferredtheirregistrationpublishedmarcsec": {
+   "title": "Transfer Of Registration Of Previously Registered Sponsored Individuals Who Left Their Sponsoring Companies Before May 12, 2014 And Have Not Successfully Transferred Their Registration Published: Marc (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-transfer-of-registration-of-previously-registered-sponsored-individuals-who-left-their-sponsoring-companie"
+   },
+   "acquired": "sec-transfer-of-registration-of-previously-registered-sponsored-individuals-who-left-their-sponsoring-companie"
+  },
+  "unclaimeddividendsdefunctafribankplcpublishedseptembersec": {
+   "title": "Unclaimed Dividends Of Defunct Afribank Plc Published: September 11, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-unclaimed-dividends-of-defunct-afribank-plc-published-september-11-2019"
+   },
+   "acquired": "sec-unclaimed-dividends-of-defunct-afribank-plc-published-september-11-2019"
+  },
+  "unethicalpracticecommissionsharingbybrokersissuinghousesbookrunnersotherreceivingagentspublishedmaysec": {
+   "title": "Unethical Practice Of Commission Sharing By Brokers, Issuing Houses/Bookrunners And Other Receiving Agents Published: May 27, 2019 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-unethical-practice-of-commission-sharing-by-brokers-issuing-houses-bookrunners-and-other-receiving-agents-"
+   },
+   "acquired": "sec-unethical-practice-of-commission-sharing-by-brokers-issuing-houses-bookrunners-and-other-receiving-agents-"
+  },
+  "updateregistrationinformationwithcommissionpublisheddecembersec": {
+   "title": "Update of Registration Information with the Commission Published: December 9, 2016 (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-update-of-registration-information-with-the-commission-published-december-9-2016"
+   },
+   "acquired": "sec-update-of-registration-information-with-the-commission-published-december-9-2016"
+  },
+  "viewcircularsec": {
+   "title": "View Circular>> (SEC)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "sec-view-circular"
+   },
+   "acquired": "sec-view-circular"
   }
  },
  "remaining": 0
