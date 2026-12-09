@@ -1,0 +1,51 @@
+{
+ "id": "ncc-network-performance-5g-reality",
+ "title": "Network Performance & 5G Reality (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-01/Network-Performance-%26-5G-Reality.pdf"
+  }
+ ],
+ "text_hash": "9208cbc152d512b0",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Executive Overview",
+   "text": "“Technology Defines the Experience”\n\nDevice readiness is outpacing infrastructure. In Lagos,\neffective 5G coverage is only ~27%, and in Abuja, it sits\nat 31%, leaving the majority of capable devices on 4G.\n\nPerformance varies wildly by provider. While the market\nleader keeps the 5G gap around 50%, other major\noperators show gaps as high as 83% to 99% in key cities.\n\nYour location dictates your speed. Urban centers like\nLagos and FCT consistently outperform rural regions by\n30-40% across key performance metrics\n\n3 Proprietary & Confidential\nServices Offerings"
+  },
+  {
+   "num": "2",
+   "heading": "National Performance Landscape",
+   "text": "Market Benchmark: MTN leads nationally in throughput and latency stability, setting the standard for 5G\nrollout.\n\nCompetitive Challenger: Airtel maintains a balanced profile, trailing in real-time readiness (latency/jitter).\n\nLocalized Player: T2 demonstrates specific strengths in throughput but lacks the national consistency of the\nlarger players.\n\nBaseline Connectivity: Glo provides widespread access, trailing in stability.\n\nOperator Urban Speed Rural Speed Operator Urban Speed Rural Speed Operator\nMTN 24.9 15.8 MTN 12.9 7.9 MTN\nT2 18.5 24.9 Airtel 7.5 4.6 Airtel\nAirtel 15.9 10.6 Glo 4.2 4.3 Glo\nGlo 9.5 9.5 T2 1 6.2 T2\nDownload Speed (Mbps) – Higher is Better Upload Speed (Mbps) – Higher is Better Latency (ms) – Lower is Better (Responsiveness)\n\n4 Proprietary & Confidential\nServices Offerings"
+  },
+  {
+   "num": "3",
+   "heading": "The 5G Reality Check: Lagos",
+   "text": "Lagos: Device Readiness vs. Network Reality.\n\nThe \"Phantom\" Signal: The average 5G\ncoverage gap in Lagos is 55.4%. This means\nmore than half the time, a 5G phone in Lagos\ncannot connect to 5G.\n\nCritical Zones: 499 areas in the city are flagged\nas \"Critical\" (Gap > 70%), mostly in high-density\ncommercial zones.\n\nOperator Breakdown:\n\nMTN: ~50% gap.\n\nAirtel: ~77% gap.\n\n5 Proprietary & Confidential\nServices Offerings"
+  },
+  {
+   "num": "4",
+   "heading": "The 5G Reality Check: Abuja (FCT)",
+   "text": "The Capital's Connectivity Status\n\nAbuja records an average 5G gap of 47.4%.\nSlightly better than Lagos, but nearly half of\npotential connections still fail.\n\nEffective Coverage: Only 31% of 5G-capable\ndevices in the capital are successfully\nconnecting to 5G networks.\n\nDeployment Imbalance:\n\nMTN: ~49% gap.\n\nAirtel: ~83% gap.\n\n6 Proprietary & Confidential"
+  },
+  {
+   "num": "5",
+   "heading": "The Urban-Rural Divide",
+   "text": "Performance Gap: Urban states (Lagos, FCT, Rivers)\noutperform rural Northern states by approximately 30-\n40% in download speeds and latency.\n\nLegacy Anchor: Rural performance averages are\nmaterially depressed by the continued reliance on 2G\nand 3G, which drag down national statistics.\n\nInvestment Focus: Recent network upgrades have\nconcentrated on high-density areas, with limited\nspillover to underserved regions.\n\n7 Proprietary & Confidential"
+  },
+  {
+   "num": "6",
+   "heading": "The Road Ahead",
+   "text": "For the Industry:\n\n• Optimize Urban 5G: Focus on existing sites in Lagos/Abuja to lower the 55% gap. “Turning on\"\n5G isn't enough; it must be usable for the 50%+ of users currently blocked.\n\n• Prioritize for Improvements: Targeted investment is critical in rural areas and states with vast\nrural communities to close the 40% regional performance divide.\n\nFor Regulators:\n\n• Retire Legacy Tech: Accelerate the phase-out of 2G/3G to free up spectrum for 4G/5G, which\ndictates modern user experience.\n\n• Monitor Stability: Shift regulatory focus to latency and jitter, as stability is now a stronger\npredictor of user satisfaction than peak speed.\n\n8 Proprietary & Confidential\nThank You\n\n9 Proprietary & Confidential"
+  }
+ ],
+ "parser": 2
+}

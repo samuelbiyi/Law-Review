@@ -1,0 +1,46 @@
+{
+ "id": "ncc-network-impact-on-battery-life-device-temperature-in-nigeria-d4b00",
+ "title": "Network Impact on Battery Life & Device Temperature in Nigeria (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-01/Network-Impact-on-Battery-Life-%26-Device-Temperature-in-Nigeria.pdf"
+  }
+ ],
+ "text_hash": "d9f307f0b7ff86c6",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "The Real Mobile Experience",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "Battery Drain: Where is Your Phone Losing Power?",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "Thermal Status: When Phones \"Run Hot\"",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "Summary of Experience",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "Detailed Performance",
+   "text": "2 Proprietary & Confidential\nServices\nThe RealOfferings\nMobile Experience\n\nNigeria is rapidly expanding its mobile connectivity and transitioning\ntoward 5G. However, coverage maps don't always tell the full story.\nThis report looks at how the network affects your phone's physical\nperformance: specifically, battery life and temperature.\n\nWe analysed millions of measurements across the country to find\n\"high stress\" zones—areas where phones are working harder to\nstay connected.\n\n3 Proprietary & Confidential\nServices\nBatteryOfferings\nDrain: Where is Your Phone Losing Power?\nWe measured how much battery phones use during the active day (12:00–16:00)\ncompared to the quiet night hours (00:00–04:00). A high difference means your phone is\ndraining power rapidly, often due to searching for a signal or network congestion.\n\nWhat We Found:\nPerformance Drop: In these high-drain areas, the network\nis significantly slower.\n\n• Download Speed: 21% slower than in low-drain\nareas.\n• Upload Speed: 30% slower.\n• Responsiveness (Latency): 7ms more delay (lag).\n\nImpact on You: If you live or work in these orange zones,\nyour phone battery dies faster, and your internet is roughly\none-third slower than in other areas.\n\n4 Proprietary & Confidential\nServices\nBatteryOfferings\nDrain: Where is Your Phone Losing Power? (II)\nHigh Drain Zones: The map highlights the top 10% of areas in Nigeria where battery consumption is most\nintense (shown in orange).\n\n5 Proprietary & Confidential\nThermal Status: When Phones \"Run Hot\"\nWe also tracked \"Thermal Status\"—how hot devices get during use. Overheating usually\nhappens when a device is struggling with heavy data processing or poor signal\nconditions.\n\nWhat We Found:\n\nPerformance Drop: When devices get hot, performance\nsuffers.\n\n• Download Speed: 23% lower in hot zones.\n• Upload Speed: 26% lower.\n• Responsiveness: 6ms more delay.\n\nImpact on You: Heat slows down your phone. In these\nzones, you are more likely to experience buffering during\nvideo streaming because your device limits its own speed\nto cool down.\n\n6 Proprietary & Confidential\nThermal Status: When Phones \"Run Hot” (II)\nHot Zones: The red areas on the map represent the top 10% of regions where devices frequently\noverheat.\n\n7 Proprietary & Confidential\nSummary of Experience\n\nPoor network conditions do more than just buffer a video; they impact your daily life.\n\n• Shortened Battery Life: Users in affected areas need to charge more frequently,\nimpacting their mobility.\n\n• Device Health: Constant overheating and battery drain can reduce the lifespan of\nyour smartphone.\n\n• Digital Divide: The gap between \"low drain\" and \"high drain\" areas shows a clear\ndivide in quality of experience.\n\n8 Proprietary & Confidential\nThank You\n\n9 Proprietary & Confidential"
+  }
+ ],
+ "parser": 2
+}

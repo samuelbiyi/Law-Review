@@ -1,0 +1,206 @@
+                    Nigerian Communications Commission
+                    Network Improvement Programme
+
+
+
+
+Connectivity Report:
+Geospatial Urban–Rural
+Performance
+Q3 2026 Public Report | Data: January 2025 – August 2026
+
+
+
+
+Public report · Powered by Ookla Advanced Analytics
+                              What this report covers
+02
+CONTENTS
+
+                              03             Key findings at a glance
+This report compares mobile
+performance in Nigeria's      04             Urban vs. rural speed by operator
+cities and rural areas.
+                              05             Rural progress since Q1
+
+                              06             Operator profiles
+
+                              07             The role of each technology
+
+                              08             How we classify urban and rural
+
+
+
+
+                              Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                              Rural speeds keep improving. Operator
+03                            choice matters as much as location.
+AT A GLANCE
+
+
+
+
+                              984,172                                                                    17.8 Mbps
+Urban areas still lead, but
+rural download speeds keep
+improving and now sit
+within about 11% of urban     speed tests analysed, split almost evenly                                  rural median download speed, up from 16.4
+speeds.                       between urban and rural areas                                              Mbps in March 2026
+
+
+
+
+                              19.7 Mbps                                                                  634 vs 1.4
+                              urban median download speed, about 11%                                     tests per km² in urban vs. rural areas
+                              ahead of rural
+
+
+
+
+                              Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                             For every operator, rural speeds are close to
+04                           urban speeds
+URBAN VS. RURAL
+                             Median download speed (Mbps)
+
+                                                                                                Rural   Urban
+Differences between
+operators are often larger           23.8           24.2
+than the urban–rural gap
+                                                                                         19.4                               19.3
+within one operator.                                                                                         17.8
+                                                                         15.2
+
+                                                                                                                                          10.3         11.1
+
+
+
+
+                                            MTN                                 Airtel                               T2                          Glo
+
+                             ■    MTN's rural speed (23.8 Mbps) is faster than the urban speed of every other operator.
+
+
+
+
+                             Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                                Rural download speeds improved for every
+05                              operator
+RURAL PROGRESS
+                                Rural median download speed (Mbps)
+
+                                                                                            Mar 2026        Aug 2026
+Glo and Airtel recorded the
+biggest rural gains since the
+                                                       23.8
+last report (+1.5 Mbps                  23.3
+
+each).
+                                                                                                                               17.8
+                                                                                                                16.4
+                                                                                            15.2
+                                                                            13.7
+
+                                                                                                                                                         10.3
+                                                                                                                                             8.8
+
+
+
+
+                                               MTN                                 Airtel                               T2                         Glo
+
+
+                                Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                               Each operator has a distinct performance
+06                             profile
+OPERATOR PROFILES
+
+                                                            Download (Mbps) urban /
+                                Operator                                                          Upload (Mbps) urban / rural               Latency (ms) urban / rural
+                                                                               rural
+MTN offers the best balance.
+T2 pairs competitive            MTN                                           24.2 / 23.8                               13.1 / 12.1                           29 / 32
+downloads with very low
+upload speeds and higher        Airtel                                        19.4 / 15.2                                  8.1 / 7.0                          30 / 34
+latency.
+                                T2                                            19.3 / 17.8                                  1.1 / 1.0                          59 / 69
+
+
+                                Glo                                           11.1 / 10.3                                    4.3–4.4                          32 / 34
+
+
+
+                               Medians, January 2025 – August 2026.
+
+
+
+
+                               Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                              Technology still sets the ceiling
+07
+TECHNOLOGY
+
+                              ■    5G. Peaked above 200 Mbps in several months of 2025 in both urban and rural areas.
+                                   Speeds eased from around March 2026 but stay far above LTE.
+LTE carries most
+connectivity nationwide; 5G   ■    LTE (4G). The national workhorse: roughly 14–18 Mbps in urban areas and 10–17 Mbps in
+is much faster where it is         rural areas, with latency close to 30 ms.
+available.
+                              ■    3G. Single-digit download speeds and higher latency, which limits modern apps such as
+                                   video calls.
+
+                              ■    What it means. Faster rural speeds help small businesses, mobile payments and online
+                                   learning; wider 4G/5G access will help most.
+
+
+
+
+                              Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                               How we classify urban and rural areas
+08
+METHODOLOGY
+
+
+
+Classification follows where   1              Map the tests
+                                              Nigeria is split into map tiles; a tile divides into four when it holds more than 200 tests.
+people actually use their
+phones, not administrative
+
+                               2
+boundaries.                                   Classify
+                                              Tiles that reach a fine level (about 1–2 km² or smaller) are urban; larger tiles are rural.
+
+
+
+
+                               3              Compare
+                                              Median download, upload and latency are compared by area, operator, technology and
+                                              month.
+
+
+                               Tiles with fewer than 10 tests are excluded. White areas on maps mean no tests were recorded, not necessarily no coverage.
+
+
+
+
+                               Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+About this report
+
+This summary is based on the NCC Advanced Analytics report “Geospatial precision to
+distinguish urban and rural network performance” (Q3 2026), prepared by Ookla
+Advanced Analytics Services under the Network Improvement Programme.
+
+Results come from crowdsourced, user-initiated Speedtest® measurements (January 2025
+– August 2026). They indicate typical user experience and are not a measure of total
+network capacity or coverage.
+
+Areas, operators or devices with too few valid tests are excluded or flagged. Comparisons
+refer to the previous public report (Q1 2026).
+                                                                                            Thank you
+
+
+
+
+Nigerian Communications Commission · Q3 2026 · Powered by Ookla Advanced Analytics
+

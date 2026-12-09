@@ -1,0 +1,26 @@
+{
+ "id": "ncc-2-1ghz-spectrum-assignments-2023-06",
+ "title": "2.1GHz Spectrum Assignments 2023 06 (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2023,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/2.1GHz%20Spectrum%20Assignments_2023_06.pdf"
+  }
+ ],
+ "text_hash": "274dbfef7724046d",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "OPERATOR GB GB MTN GLOBACOM 9mobile AIRTEL",
+   "text": "OPERATOR GB GB MTN GLOBACOM 9mobile AIRTEL\nBLOCK BLOCK 1 BLOCK A BLOCK B BLOCK C BLOCK D BLOCK E BLOCK F\nRx FREQUENCY TDD 1910 - 1920 1920-1930 1930-1940 1940-1950 1950-1960 1960-1980\nTx FREQUENCY TDD 2110-2120 2120-2130 2130-2140 2140-2150 2150-2170\n\nSTATES 1880- 1890 1890 - 1910\nABIA ABIA\nABUJA ABUJA\nADAMAWA ADAMAWA\nAKWA IBOM AKWA IBOM\nANAMBRA ANAMBRA\nBAUCHI BAUCHI\nBAYELSA BAYELSA\nBENUE BENUE\nBORNO BORNO\nCROSS RIVER CROSS RIVER\nDELTA DELTA\nEBONYI EBONYI\nEDO EDO\nEKITI EKITI\nENUGU ENUGU\nGOMBE GOMBE\n\nIMO IMO\n\nGuard Guard\n\nJIGAWA JIGAWA\n\n20MHz TDD\n\nKADUNA KADUNA\n\nBand Band\nKANO KANO\nKATSINA KATSINA\nKEBBI KEBBI\nKOGI KOGI\nKWARA KWARA\nLAGOS LAGOS\nNASSARAWA NASSARAWA\nNIGER NIGER\nOGUN OGUN\nONDO ONDO\nOSUN OSUN\nOYO OYO\nPLATEAU PLATEAU\nRIVERS RIVERS\nSOKOTO SOKOTO\nTARABA TARABA\nYOBE YOBE\nZAMFARA ZAMFARA"
+  }
+ ],
+ "parser": 2
+}

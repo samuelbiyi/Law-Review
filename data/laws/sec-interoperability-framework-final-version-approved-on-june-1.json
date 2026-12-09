@@ -1,0 +1,81 @@
+{
+ "id": "sec-interoperability-framework-final-version-approved-on-june-1",
+ "title": "Interoperability Framework Final Version Approved on June 1 (SEC)",
+ "cap": null,
+ "collection": "Framework (SEC)",
+ "jurisdiction": "Federal",
+ "year": 2021,
+ "status": "Issued by the Securities and Exchange Commission",
+ "regulator": "SEC",
+ "instrument": "Framework",
+ "sources": [
+  {
+   "name": "Securities and Exchange Commission website",
+   "url": "https://sec.gov.ng/documents/35/Interoperability-Framework-Final-Version-Approved-on-June-22-2021.pdf"
+  }
+ ],
+ "text_hash": "e6a489c11d15b2bf",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "CSDs shall:",
+   "text": "a) establish a peer-to-peer link to facilitate Interoperability with each other\nand put in place the required infrastructure, systems, processes and risk\nmanagement for the effective operation of the interoperable arrangement\nand not subject each other to normal Participants (membership) rules;\n\nb) allow for fair and open access to their services based on reasonable risk-\nrelated access requirements;\n\nc) have adequate reconciliation procedures to ensure that their respective\nrecords are accurate and current;"
+  },
+  {
+   "num": "2",
+   "heading": "The interoperable arrangement shall allow investors and Participants settle",
+   "text": "fixed income securities on a beneficial ownership basis through any CSD in\nwhich they maintain CSD account(s) irrespective of the Issuer CSD in which\nthe securities are domiciled and/or the investor CSD account of the\ncounterparty;"
+  },
+  {
+   "num": "3",
+   "heading": "Investors shall have the option to maintain any CSD account(s) in a single",
+   "text": "CSD of their choice or maintain any CSD account(s) in multiple CSDs of their\nchoice or consolidate any existing CSD account(s) into a single CSD of their\nchoice and execute a trade across multiple Exchanges under the interoperable\narrangement provided that the fixed income securities are listed on the\nrespective multiple Exchanges. Consolidation of any CSD account(s) shall be\nsubject to relevant KYC due diligence requirements and on the basis of\nbeneficial owner authorization;"
+  },
+  {
+   "num": "4",
+   "heading": "Participants shall have the choice to maintain any CSD",
+   "text": "account(s)/membership in a single CSD of their choice or maintain any CSD\naccount(s)/membership in multiple CSDs of their choice or consolidate any\nexisting CSD account(s)/membership on the basis of beneficial ownership into\na single CSD of their choice and execute a trade across multiple Exchanges\nunder the interoperable arrangement provided that the fixed income\nsecurities are listed on the respective multiple Exchanges;"
+  },
+  {
+   "num": "5",
+   "heading": "Investors and Participants shall under the interoperable arrangement settle",
+   "text": "their trades successfully irrespective of the Securities Exchange where the\ntrade is executed provided that the fixed income securities are listed on the\nrespective multiple Exchanges;"
+  },
+  {
+   "num": "6",
+   "heading": "Risk management requirements between CSDs shall be based on a mutually",
+   "text": "agreed arrangement and shall take into consideration the relevant risks\nissues;"
+  },
+  {
+   "num": "7",
+   "heading": "A CSD shall:",
+   "text": "a) Identify, measure, monitor, and manage all the risks associated with its\nInteroperability with another CSD;\n\nb) ensure deployment of the needed resources to monitor operations\nassociated with Interoperability arrangement;"
+  },
+  {
+   "num": "8",
+   "heading": "The Interoperability arrangement shall ensure the establishment of a",
+   "text": "communication link among CSDs;"
+  },
+  {
+   "num": "9",
+   "heading": "Custodians are allowed to specify the designated CSD separately for each of",
+   "text": "their clients provided that such specifications are based on written mandates\nreceived from their clients;"
+  },
+  {
+   "num": "10",
+   "heading": "All trades executed arising from the interoperable arrangement shall be",
+   "text": "settled in line with the interoperable arrangement agreed among CSDs;\n\nInteroperable Agreements\n\nInteroperable agreements entered into between Securities Exchanges/CSDs shall\nprovide for the following among others:\n\n1. Rights and obligations;\n2. Confidentiality\n3. System requirements and capability;\n4. Inter-CSD links and CSD-trading venue link;\n5. Risk management framework;\n6. Clearing and settlement process and obligations;\n7. Surveillance systems;\n8. Sharing of client data and product information subject to applicable client\ndata protection and investor mandate requirements;\n9. Retention period for data/information;\n10. Intellectual property"
+  },
+  {
+   "num": "11",
+   "heading": "Default management process;",
+   "text": ""
+  },
+  {
+   "num": "12",
+   "heading": "Dispute resolution process.",
+   "text": "Dispute Resolution\n\nAll complaints and disputes shall be handled in line with the rules and regulations of\nthe Commission on complaint management.\n\nCharges\n\nAll new charges associated with the interoperable arrangement against Participants\nshall be subject to approval of the Commission."
+  }
+ ],
+ "parser": 2
+}

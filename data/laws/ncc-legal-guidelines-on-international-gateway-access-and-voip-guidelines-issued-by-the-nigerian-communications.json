@@ -1,0 +1,61 @@
+{
+ "id": "ncc-legal-guidelines-on-international-gateway-access-and-voip-guidelines-issued-by-the-nigerian-communications",
+ "title": "Legal Guidelines on International Gateway Access and VoIP Guidelines issued by the Nigerian Communications Commission regarding International Gateway Access and Voice over Internet Protocol (VoIP) Nig (NCC)",
+ "cap": null,
+ "collection": "Guidelines (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Guidelines",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/Legal-Guidelines_International_Gateway_Access_and_VoIP.pdf"
+  }
+ ],
+ "text_hash": "4bd7b67387a7cfde",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Background",
+   "text": "(1) The Nigerian Communications\nCommission”) has been granted powers under the Nigerian\nCommunications Act 2003 (“the Act”) to issue\ncommunications licenses for the operation and provision of\ncommunication services, and to determine the eligibility\ncriteria and other general terms and conditions of licenses.\n\n(2) Having given due consideration to the principles of\ntransparency, fairness, non-discrimination and all other\nrelevant principles, the Commission has decided to issue\nguidelines on Full Gateway and International Data Access\n(IDA) Gateway Licenses.\n\n(3) It is the expectation of the Commission that the networks\nof licensees operating under Full Gateway and\nInternational Data Access Licenses may convey data, voice\nand video signals either in their natural forms or in\ndigitized formats. Operators of these gateways may also\ninter-work and exchange information by using appropriate\nprotocol and signaling conversion devices."
+  },
+  {
+   "num": "2",
+   "heading": "The IDA Gateway License",
+   "text": "(1) An IDA License issued by the Commission shall be a stand\nalone license which shall be operated independent of other\ntypes of operating licenses.\n\n(2) The issuance of an IDA License to any licensee would not\nqualify such a licensee for numbering pan allocation or\nfrequency assignment except such as is necessary for long\ndistance transmission.\n\n(3) An IDA License will not be tied to any specific transmission\nmedium for the purpose of conveying out-bound or in-\nbound traffic hence automatic authorization is herby given\n\nNigerian Communications Commission 1\nto a licensee to deploy any transmission media. Such\nmedia shall include V-SAT, fibre, microwave, coaxial cable.\n\n(4) All IDA licensees may provide bandwidth in small units to\nsmaller operators such as cybercafés, small Internet\nService Providers (ISPs) etc."
+  },
+  {
+   "num": "3",
+   "heading": "Conditions Precedent to the Issuance of IDA",
+   "text": "Licenses.\n\n(1) Any licensee of the Commission who does not have a\nnetwork shall not be eligible for an IDA License.\nSpecifically, only operational licensees will be eligible for\nIDA Licenses.\n\n(2) For purposes connected herewith, a licensee would be\ndeemed to be an operational licensee only upon fulfillment\nof the under listed conditions:\n\n(a) A customer base of at least 5000 connected\nsubscribers or justifiable traffic volume\n(b) A known and identifiable address and operational\nbase\n(c) Up to date payment of its annual operating levy\n(AOL)\n(d) Submission of up to date audited accounts\n(e) Up to date settlement of interconnection obligations."
+  },
+  {
+   "num": "4",
+   "heading": "Full Gateway License",
+   "text": "(1) Towards achieving the objective of the Commission on Full\nGateway Licenses, every Full Gateway Licensee shall be\nassigned an International signaling point code.\n\n(2) In addition to the above, Full Gateway Licensees shall also\ncontinue to enjoy the ability to\n\n(a) Transmit direct voice signals, and\n(b) Deploy Time Division Multiplexing and IP transport\nprotocols.\n\nNigerian Communications Commission 2\n(3) However, in recognition of the fact that there is a limited\nnumber of signaling point codes assignable under ITU\nrecommendations, the number of Full Gateway Licenses to\nbe issued by the Commission further to these guidelines\nshall be limited."
+  },
+  {
+   "num": "5",
+   "heading": "Cost of Licenses",
+   "text": "(1) Subject to the powers granted to the Commission to\nreview terms and conditions of licenses generally, the\nCommission hereby determines the following license fees\nfor IDA and Gateway Licenses:\n\n(a) Full Gateway License =\nValidity Period = 10 years\n(b) IDA License =\nValidity Period = 10 years\n\n6 Status of Existing Operators\n\n(1) Under the terms and conditions of existing Digital Mobile\nLicenses (DML), operators of such licenses may only carry\ntraffic generated from their own networks.\n\n(2) Any DML Operator desirous of carrying third party traffic\nthrough the upgrade of its international access\nauthorizations , must apply for, and be issued with a\ngateway license to reflect the new status.\n\n(3) The issuance of an upgraded gateway license to desiring\nDML Operators shall be precedent upon the payment of\nadditional license fee of N25 million.\n\n(4) An operator who has been issued an International V-SAT\nLicense will be upgraded to IDA License and may continue\nto render services within the scope of operation of that\nlicense until its expiration.\n\n(5) Consequent upon the above, the Commission henceforth\nshall discontinue the issuance of V-SAT License\n(domestic/international).\n\nNigerian Communications Commission 3\n(6) Organizations that have private national networks are free\nto implement VoIP over such networks."
+  },
+  {
+   "num": "7",
+   "heading": "Interconnection of Gateway to PSTN",
+   "text": "(1) Every operator of a Gateway License has the right to\ninterconnect and remain interconnected with the PSTN."
+  },
+  {
+   "num": "8",
+   "heading": "Special IDA Permits",
+   "text": "(1) International organizations whose membership include\nNigeria may be authorized to implement VoIP on their data\nnetworks PROVIDED that such organizations may not carry\nthird party traffic (voice or data) and their network\nequipment will be subject to type approval, inspection and\nmonitoring by the Commission.\n\n(2) Any International organization that has an existing private\ndata only global area network will be allowed to carry voice\ntraffic using VoIP technology.\n\n(3) Non-governmental and multinational organizations that\nhave existing leased international data circuits are\npermitted to carry voice over such circuits (VoIP) subject\nto the agreement reached with the network carriers.\n\n(4) All other international bodies or private companies should\nsubscribe to the services of licensed operators."
+  },
+  {
+   "num": "9",
+   "heading": "Definitions",
+   "text": "In these guidelines\n\nFull Gateway – is an interface switch with its associated\nequipment with capability for protocol conversion and which can\nbe used to link a telecommunication network in Nigeria with\nthose of other countries. Information exchange is based on\ncircuit-switched technology and makes use of international\nsignaling point code as a means of identification in the SS7-\nbased global signaling network.\n\nNigerian Communications Commission 4\nInternational Data Access Gateway – is a soft switch that\nperforms interface functions for the purpose of linking data\nnetworks in Nigeria to the global Internet highway or other\nmanaged IP-based international networks. Information exchange\nis based on packet-switching (IP) technology while making use\nof IP address as a means of identification.\n\nVoIP (Voice over Internet Protocol) – any reference to Voice\nover IP includes the carriage of Voice signal by means of any\npacket-oriented transport protocol or data circuits such as Voice\nover Frame Relay, Voice over WiFi, Voice over Wimax, Voice\nover ATM, etc.\n\nNigerian Communications Commission 5"
+  }
+ ],
+ "parser": 2
+}

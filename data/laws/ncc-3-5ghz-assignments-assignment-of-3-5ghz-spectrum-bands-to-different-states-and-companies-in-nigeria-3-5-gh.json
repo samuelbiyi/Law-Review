@@ -1,0 +1,26 @@
+{
+ "id": "ncc-3-5ghz-assignments-assignment-of-3-5ghz-spectrum-bands-to-different-states-and-companies-in-nigeria-3-5-gh",
+ "title": "3.5GHz Assignments Assignment of 3.5GHz spectrum bands to different states and companies in Nigeria 3.5 GHz Nigeria States Companies (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/3.5GHz%20Assignments_202306.pdf"
+  }
+ ],
+ "text_hash": "4535214ac75b7eec",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "CHANNEL BLOCK A B",
+   "text": "CHANNEL BLOCK A B\n\nCHANNEL BW 100MHz 100MHz\nFREQ. RANGE 3400 - 3500 3500 - 3600 3600 - 3700 3700 - 3800\nSTATES STATES\n\nLAGOS LAGOS\n\nOGUN OGUN\nONDO ONDO\nOSUN OSUN\n\nAIRTEL NETWORKS LIMITED\nEKITI EKITI\nOYO OYO\nKWARA KWARA\nEDO EDO\nDELTA DELTA\nRIVERS RIVERS\nBAYELSA BAYELSA\nAKWA IBOM AKWA IBOM\nCROSS RIVER CROSS RIVER\nEBONYI EBONYI\nABIA ABIA\nIMO IMO\nANAMBRA ANAMBRA\nENUGU ENUGU\nBENUE BENUE\nKOGI KOGI\n\nNIGER NIGER\nABUJA ABUJA\nNASSARAWA NASSARAWA\nTARABA TARABA\nPLATEAU PLATEAU\nBAUCHI BAUCHI\nGOMBE GOMBE\nADAMAWA ADAMAWA\nBORNO BORNO\nYOBE YOBE\nJIGAWA JIGAWA\nKANO KANO\nKADUNA KADUNA\nKATSINA KATSINA\nZAMFARA ZAMFARA\nKEBBI KEBBI\nSOKOTO SOKOTO"
+  }
+ ],
+ "parser": 2
+}

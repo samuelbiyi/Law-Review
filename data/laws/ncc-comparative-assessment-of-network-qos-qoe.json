@@ -1,0 +1,51 @@
+{
+ "id": "ncc-comparative-assessment-of-network-qos-qoe",
+ "title": "Comparative Assessment of Network QoS QoE (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2025,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2025-10/Comparative-Assessment-of-Network-QoS---QoE.pdf"
+  }
+ ],
+ "text_hash": "f614a72539e5b308",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Quality of Service (QoS) Assessment",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "National Throughput and Latency",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "Quality of Experience (QoE): Web Browsing",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "Quality of Experience (QoE): Video Streaming",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "Nigeria Geographical View",
+   "text": ""
+  },
+  {
+   "num": "6",
+   "heading": "Main States DL Throughput",
+   "text": "2 Proprietary & Confidential\nServices\nQualityOfferings\nof Service (QoS) Assessment\n\nPerformance is Location-Dependent\n\nData indicates that performance levels, while\nvarying by provider, are highly dependent on exists between urban centers and rural\ngeographic location across the country. areas, highlighting ongoing challenges in\n\nFocus is Shifting from Speed to\nResponsiveness\nImproving latency (lag) and reducing jitter compromises modern applications like\n(stutter) are the most critical technical video conferencing, cloud gaming, and\nchallenges for all operators VoIP, impacting customer satisfaction and\n\n3 Proprietary & Confidential\nNational Throughput and Latency\nHow fast you receive data: affects streaming, browsing, and How fast you send data: affects streaming, browsing, and downloading.\ndownloading. HIGHER is better HIGHER is better\n\nHow fast you receive data: affects\nstreaming, browsing, and downloading.\n\nThe delay before a website or app starts responding when the network The lag or delay in real-time apps (video calls, gaming) while you are\nis busy (snappiness), LOWER is better\n\n4 Proprietary & Confidential\nOperator Specific Assessment\n\nThe data clearly demonstrates that the adoption of newer technologies offers a significant boost to network\nperformance, reinforcing the NCC's commitment to continually push operators toward modernization and service\nenhancement.\n\n5 Proprietary & Confidential\nServices\nQualityOfferings\nof Experience (QoE): Web Browsing\n4G is the Current Backbone\n\nFor the vast majority of Nigerians, the\nquality of their online experience is\ndirectly tied to the performance and\navailability of 4G (LTE) networks.\n\n5G: Future, Not the Present\n\n5G offers a significant leap in capability,\nexpending its availability will make\nNigerian benefiting from better\nconnectivity experience.\n\n* Web Browsing Score measures how fast and smoothly you can load websites.\n\n6 Proprietary & Confidential\nServices\nQualityOfferings\nof Experience (QoE): Video Streaming\n\n* Video Streaming Score Measures the overall quality of watching online video.\nHIGHER is better\n\n7 Proprietary & Confidential\nServices\nQualityOfferings\nof Experience (QoE): Video Streaming\nCurrent Streaming Experience: Key Limitations\nThe national experience continues to be influenced by legacy technologies, leading to some\nnoticeable limitations:\n• Start-up Delay: Videos typically take 5–6 seconds to begin playing.\n• Quality Constraints: Streaming is often limited to SD (480p) or basic HD (720p).\n• Interruptions: Around 1 in 4 sessions may experience buffering or stalling.\nOngoing efforts to expand 4G & 5G availability will certainly ensure better video Streaming Experience\n\nVideo Start Time Typical Quality\n\n5-6 seconds to start SD (480p) or basic\n8 Proprietary & Confidential\nMain States DL Throughput\n\nThis chart presents a competitive benchmark of\nDownload Throughput (DL) speeds across\nNigeria’s major States. It highlights which\noperators deliver the fastest download speeds in\nthe country’s highest-demand areas.\n\nObserving these regional performance differences\nsupports informed consumer choice and\nencourages operators to boost their investment in\nnetwork modernization\n\n9 Proprietary & Confidential\nThank You\n\n10 Proprietary & Confidential"
+  }
+ ],
+ "parser": 2
+}

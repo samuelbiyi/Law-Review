@@ -1,0 +1,26 @@
+{
+ "id": "ncc-notification-to-itu-of-existing-mobile-itu-t-e-164-numbers-in-national-numbering-plan-nnp-description-of-e",
+ "title": "NOTIFICATION TO ITU OF EXISTING MOBILE ITU-T E.164 NUMBERS IN NATIONAL NUMBERING PLAN (NNP) Description of existing mobile numbering resource in Nigeria's National Numbering Plan (NNP) in line with IT (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/NOTIFICATION-TO-ITU-OF-EXISTING-MOBILE-ITU-T-E.164-NUMBERS-IN-NATIONAL-NUMBERING-PLAN-%28NNP%29.pdf"
+  }
+ ],
+ "text_hash": "61c8ffe5cdf5fc8e",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "NOTIFICATION TO ITU OF EXISTING MOBILE ITU-T E.164 NUMBERS IN NATIONAL NUMBERING PLAN (NNP…",
+   "text": "NOTIFICATION TO ITU OF EXISTING MOBILE ITU-T E.164 NUMBERS IN NATIONAL NUMBERING PLAN (NNP)\nIn line with ITU-T Recommendation E.129, please find the presentation of existing mobile numbering resource in\nNigeria’s National Numbering Plan (NNP).\n\n(A) Description of presentation of existing mobile numbering resource in Nigeria’s national numbering plan for\ncountry code_+234\nAddress link to the national database with assigned ITU-T E.164 numbers within the national numbering plan is\nhttps://www.ncc.gov.ng/technical-regulation/standards/numbering\n\n(1) (2) (3)\nNational Destination (N(S)N) number length\nCode (NDC) or leading Maximum\ndigits of national length\n(significant) number\n(N(S)N)\n700 10 10\n800 10 10\n701 10 10\n702 10 10\n703 10 10\n704 10 10\n705 10 10\n706 10 10\n708 10 10\n801 10 10 Mobile Network\nServices\n802 10 10 Mobile Network\nServices\n803 10 10 Mobile Network\nServices\n804 10 10 Mobile Network\nServices\n805 10 10 Mobile Network\nServices\n806 10 10 Mobile Network\nServices\n807 10 10 Mobile Network\nServices\n808 10 10 Mobile Network\nServices\n809 10 10 Mobile Network\nServices\n810 10 10 Mobile Network\nServices\n811 10 10 Mobile Network\nServices\n812 10 10 Mobile Network\nServices\n813 10 10 Mobile Network\nServices\n814 10 10 Mobile Network\nServices\n815 10 10 Mobile Network\nServices\n816 10 10 Mobile Network\nServices\n817 10 10 Mobile Network\nServices\n818 10 10 Mobile Network\nServices\n901 10 10 Mobile Network\nServices\n902 10 10 Mobile Network\nServices\n903 10 10 Mobile Network\nServices\n904 10 10 Mobile Network\nServices\n905 10 10 Mobile Network\nServices\n906 10 10 Mobile Network\nServices\n907 10 10 Mobile Network\nServices\n908 10 10 Mobile Network\nServices\n909 10 10 Mobile Network\nServices\n911 10 10 Mobile Network\nServices\n912 10 10 Mobile Network\nServices\n913 10 10 Mobile Network\nServices\n914 10 10 Mobile Network\nServices\n915 10 10 Mobile Network\nServices\n916 10 10 Mobile Network\nServices\n(B) Contact information about individual or department in charge of NNP.\nAddress: Plot 423, Aguiyi Ironsi Street, Maitama District, Abuja, Nigeria.\nWeb address: www.ncc.gov.ng\nContact names: Engr. Anthony Ikemefuna and Engr. Kings Adeyemi\nTelephone numbers: +234 9 461 7000\nE-mail addresses: aikemefuna@ncc.gov.ng and"
+  }
+ ],
+ "parser": 2
+}

@@ -1,0 +1,26 @@
+{
+ "id": "ncc-ncc-organisational-structure",
+ "title": "NCC Organisational Structure",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-12/NCC_Organizational_Structure-%281%29.pdf"
+  }
+ ],
+ "text_hash": "7b484468cab277cf",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "ORGANISATIONAL STRUCTURE",
+   "text": "ORGANISATIONAL STRUCTURE\n\nExecutive Executive\nCommissioner Commissioner\nTechnical Stakeholder\nServices Management\n\nSpectrum Legal & Regulatory\nAdministration Services\n\nNew Media &\ninformation Security\n\nTechnical Standards Consumer Affairs\n& Network Integrity Bureau\n\nResearch & Licensing &\nDevelopment Authorization\n\nZonal Operations Strategy & Risk\n\ninformation Policy Competition &\nTechnology Economic Analysis"
+  }
+ ],
+ "parser": 2
+}

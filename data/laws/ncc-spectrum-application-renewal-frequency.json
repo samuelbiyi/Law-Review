@@ -1,0 +1,96 @@
+{
+ "id": "ncc-spectrum-application-renewal-frequency",
+ "title": "Spectrum Application Renewal Frequency (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/Spectrum-Application_Renewal_Frequency.pdf"
+  }
+ ],
+ "text_hash": "dd066d0d2d301f7e",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Applicant Name (Company):",
+   "text": "…………….……………………………………………………………..."
+  },
+  {
+   "num": "2",
+   "heading": "Address: ……………………………………………………………………………………….",
+   "text": "………………………………………………………………………………………………………\n………………………………………………………………………………………………………"
+  },
+  {
+   "num": "4",
+   "heading": "Address for correspondence (if different from above): …………………................",
+   "text": "………………………………………………………………………………………………………\n………………………………………………………………………………………………………"
+  },
+  {
+   "num": "5",
+   "heading": "Contact Person:",
+   "text": "Name: ……………….………………………………………………………..................\n\nTelephone: ……………………………………………………………………………….\n\nFax: …………………………………………………………………………....................\n\nE-mail:- ……………………………………………………………………….................."
+  },
+  {
+   "num": "6",
+   "heading": "Type of Operational Licence(s) held:",
+   "text": "…………...……………………………………….…………………………………………...……\n………………………………………………………………………………………………………"
+  },
+  {
+   "num": "7",
+   "heading": "Type of Frequency Licence:",
+   "text": "WLL\nE-Band\nMicrowave"
+  },
+  {
+   "num": "8",
+   "heading": "Frequency Bands Applied for Renewal:",
+   "text": "………………………………………………………………………………………………………\n………………………………………………………………………………………………………"
+  },
+  {
+   "num": "9",
+   "heading": "Date(s)/Reference No. (s) Of First Assignment of License Seeking",
+   "text": "Renewal………………………………………………………………………………………….\n…………………………………………………………………………………………………….."
+  },
+  {
+   "num": "10",
+   "heading": "Locations for which Deployments have been made.....…………………………...",
+   "text": "………………………………………………………………………………………………………"
+  },
+  {
+   "num": "11",
+   "heading": "Number of Active Sites/Links of Deployment",
+   "text": "………………………………………………………………………………………………………\n………………………………………………………………………………………………………"
+  },
+  {
+   "num": "12",
+   "heading": "Method of Initial Acquisition of Frequency Licence:",
+   "text": "………………………………………...……………………………………………………………\n………………………………………………………………………………………………………\n………………………………………………………………………………………………………"
+  },
+  {
+   "num": "13",
+   "heading": "Method of Current Acquisition of Frequency to be surrendered:",
+   "text": "………………………………………...……………………………………………………………\n………………………………………………………………………………………………………"
+  },
+  {
+   "num": "14",
+   "heading": "Any outstanding Obligations from Frequency Fess: ……….…………………..",
+   "text": "………………………………………………………………………………………………………\n………………………………………………………………………………………………………"
+  },
+  {
+   "num": "15",
+   "heading": "Location of Operation(s): ……….…………………....................................................",
+   "text": "………………………………………………………………………………………………………"
+  },
+  {
+   "num": "16",
+   "heading": "Date of Last Renewal(s): ……….………………...………………………………………",
+   "text": "SECTION B: DECLARATION\n\nWe, hereby declare that the information supplied in this Application Form is true\nin all respects and we hereby undertake that upon Surrender of Frequency, we\nshall abide by all the stated terms and conditions preceding the surrender. This\nundertaking applies to all existing regulatory and financial obligations to the\nCommission. That this surrender can only be effected on completion of all\napplication processes and Indemnifies the Commission from any loss related to\nnon-disclosure of material facts or misrepresentation of its activities.\n\nPlease attach One (1) passport sized photograph each of the Two (2)\nauthorized representatives of the company and company seal.\n\nName: ………………………………….. Name: ……………………………………\n\nDesignation: …………………………… Designation: ……………………………\n\nSignature: ……………………………… Signature: ………………………………."
+  }
+ ],
+ "parser": 2
+}

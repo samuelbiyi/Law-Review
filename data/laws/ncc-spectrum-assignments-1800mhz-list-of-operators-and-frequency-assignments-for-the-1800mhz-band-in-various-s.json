@@ -1,0 +1,26 @@
+{
+ "id": "ncc-spectrum-assignments-1800mhz-list-of-operators-and-frequency-assignments-for-the-1800mhz-band-in-various-s",
+ "title": "Spectrum Assignments 1800MHz List of operators and frequency assignments for the 1800MHz band in various states Spectrum Assignments 1800MHz Operators Frequency Allocation States (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/Spectrum-Assignments_202208_1800MHz.pdf"
+  }
+ ],
+ "text_hash": "19a4a237aac79e51",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "1800 BAND OPERATOR ntel GLOBACOM Tx FREQUENCY 1805-1820 1820-1835 1835-1850 1850-1865 1865…",
+   "text": "1800 BAND OPERATOR ntel GLOBACOM Tx FREQUENCY 1805-1820 1820-1835 1835-1850 1850-1865 1865-1880 Rx FREQUENCY 1710-1725 1725-1740 1740-1755 1755-1770 1770-1785 STATES LAGOS OGUN ONDO OSUN EKITI OYO KWARA EDO DELTA RIVERS BAYELSA AKWA IBOM CROSS RIVER EBONYI ABIA IMO globacom 9mobile ANAMBRA ENUGU ntel MTN BENUE KOGI NIGER ABUJA NASSARAWA TARABA PLATEAU BAUCHI GOMBE ADAMAWA BORNO YOBE JIGAWA KANO KADUNA KATSINA ZAMFARA KEBBI SOKOTO"
+  }
+ ],
+ "parser": 2
+}

@@ -1,0 +1,116 @@
+{
+ "id": "ncc-legal-guidelines-for-isps-guidelines-for-the-provision-of-internet-service-published-by-the-nigerian-commu",
+ "title": "Legal Guidelines for ISPs Guidelines for the provision of internet service published by the Nigerian Communications Commission, applicable to all Licensees providing Internet access services or any ot (NCC)",
+ "cap": null,
+ "collection": "Guidelines (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Guidelines",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/Legal-Guidelines_ISP.pdf"
+  }
+ ],
+ "text_hash": "f55a61331c56db6e",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "All ISPs shall comply with the Consumer Code of Practice Regulations, 2006.",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "For greater certainty, in the event that any ISP, including by participation in an",
+   "text": "association of ISPs, does not submit an individual consumer code pursuant to Regulation\n10 of those Regulations, the provision of services and consumer practices applicable to\nthat ISP shall be governed by the General Code attached as Schedule 1 to the\nRegulations."
+  },
+  {
+   "num": "3",
+   "heading": "In addition to the information disclosure requirements described in Part II of the General",
+   "text": "Code, ISPs shall ensure that they disclose the following information regarding their\nprovision of Internet access services:\n\n(a) ISPs must make full and fair disclosure of information regarding bandwidth\n(including whether bandwidth is shared or dedicated to the user) and bit transfer\nrates to Consumers before the process of subscription is concluded;\n\n(b) ISPs must give their subscribers notice of any planned upgrade of ISP equipment,\nwhich could have any material effect on continuing use of the services, at least six\n(6) months before making the change;\n\n(c) ISPs must give their subscribers notice of any winding- up or other discontinuation\nof the services at least six (6) months before such discontinuation; and\n\n(d) ISPs must maintain an up-to-date list of their subscribers, particularly commercial\nsubscribers such as cybercafés or other resellers to which they provide service."
+  },
+  {
+   "num": "4",
+   "heading": "In complying with the Consumer complaints provisions of Part VII of the General Code,",
+   "text": "ISPs shall ensure:\n\n(a) that they maintain one or more customer care centers dedicated to handling\ncomplaints aris ing from the use of their services; and\n(b) that efficient procedures for lodging complaints are clearly described, including\nthe timing for the ISP’s initial response and anticipated timeline for complaint\nresolution.\n\nPART II: INVESTIGATION AND ENFORCEMENT"
+  },
+  {
+   "num": "5",
+   "heading": "Response to Inappropriate or Illegal Use",
+   "text": "ISPs must ensure that users are informed of any statements of cybercrime prevention or\nacceptable Internet use published by the Commission or any other authority, and that\nfailure to comply with these acceptable use requirements may lead to criminal\nprosecution, including with respect to:\n\n(a) unlawful access or fraudulent use of a computer;\n\n(b) identity theft, impersonation or unauthorized disclosure of access codes;\n\n(c) unlawful interception, or any form of system interference;\n\n(d) violation of intellectual property rights;\n\n(e) any other use for unlawful purposes, including terrorism, promoting racial,\nreligious or other hatred or any unlawful sexual purposes."
+  },
+  {
+   "num": "6",
+   "heading": "Cooperation with Enforcement Agencies",
+   "text": "(a) ISPs must generally cooperate with all law enforcement and regulatory agencies\ninvestigating cybercrime or other illegal activity.\n\n(b) ISPs must provide contact details for the ISP representative(s) responsible for\naddressing cybercrime issues. The contact information must include one or more\nmeans of contacting the identified individual(s) outside of normal business hours.\n\n(c) ISPs must provide any service related information requested by the Commission\nor other legal authority, including information regarding particular users and the\ncontent of their communications, subject to any other applicable laws of Nigeria.\n\n(d) ISPs must contact the Commission, and any other legal or regulatory authority\nidentified by the Commission from time to time, in the event they become aware\nof any complaint or activity indicating Internet use for the commission of an\noffence."
+  },
+  {
+   "num": "7",
+   "heading": "Termination of Service Agreements",
+   "text": "ISPs must include a provision in their service agreements that permits the immediate\ndisconnection or suspension of a user’s account, and the termination of their service\n\nagreement, when the ISP becomes aware that any of its services are being used by the\nuser contrary to the requirements of these Guidelines or other applicable laws or\nregulation."
+  },
+  {
+   "num": "8",
+   "heading": "Records and Data Retention",
+   "text": "ISPs must retain Internet service related information, including user identification, the\ncontent of user messages and traffic or routing data, for a minimum period of twelve (12)\nmonths or as otherwise directed by the Commission from time to time.\n\nPART III: CONTENT RELATED ACTIVITIES"
+  },
+  {
+   "num": "9",
+   "heading": "Protection of End Users",
+   "text": "ISPs shall prominently display instructions regarding online safety on their home pages,\nincluding:\n\n(a) describing methods of controlling access to content, particularly any filters\navailable for persons who wish to control access to content;\n\n(b) notifying users of their rights and obligations under applicable laws with respect\nto placing content on the Internet; and\n\n(c) informing end users of the procedures to follow for making a complaint regarding\ncontent."
+  },
+  {
+   "num": "10",
+   "heading": "Additional Protection of Minors",
+   "text": "ISPs must take reasonable steps to ensure that Internet service accounts are not provided\nto minors without the consent of a parent or guardian. Reasonable steps include:\n\n(a) requiring that accounts only be opened on presentation of valid identification,\nsuch as a driver’s licence, passport or national identity card;\n\n(b) ensuring that a prominent notice is displayed on marketing materials for the\nservice stating that, prior to using the service, minors must obtain the consent of a\nparent or guardian; and\n\n(c) providing filters suitable for parents or guardians who wish to control access to\ncertain types of content.\n\nIf an ISP is notified in writing by a parent or guardian that an account holder is a minor,\nand that the account holder does not have adult consent for maintaining the account, the\nISP must disable the account without delay."
+  },
+  {
+   "num": "11",
+   "heading": "Liability of ISPs as Content Intermediaries",
+   "text": "(a) Acting as Mere Conduit\n\nISPs shall not be liable for the content of any Internet service transmission by a user of\nthe service or for providing access to such content by other users if the ISP:\n\n(i) has not initiated the transmission;\n\n(ii) has not selected the recipient(s) of the transmission;\n\n(iii) has not selected or modified the content contained in the transmission; and\n\n(iv) acts without delay to remove or disable access to the information on\nreceipt of any takedown notice (see paragraph 12 following), or on\nbecoming aware that the information at the initial source of the\ntransmission has been removed or disabled.\n\n(b) Caching\n\nISPs shall not be liable for the transmission in a communicatio n system of automatic,\nintermediate and temporarily stored information provided by a user of the service if the\nISP:\n\n(i) does not modify the information;\n\n(ii) does not interfere with any conditions of access applicable to the\ninformation;\n\n(iii) complies with any rules regarding the updating of the information;\n\n(iv) does not interfere with the lawful use of technology to obtain data on the\nuse of the information; and\n\n(v) acts without delay to remove or disable access to the information on\nreceipt of any takedown notice (see paragraph 12 following), or on\nbecoming aware that the information at the initial source of the\ntransmission has been removed or disabled.\n\n(c) Hosting\n\nISPs shall not be liable for the storage of information at the request of any user of the\nservice if the ISP:\n\n(i) does not modify the information;\n\n(ii) does not interfere with any conditions of access applicable to the\ninformation;\n\n(iii) does not interfere with the lawful use of technology to obtain data on the\nuse of the information;\n\n(iv) does not have knowledge of illegal activity related to the information; and\n\n(v) acts without delay to remove or disable access to the information on\nreceipt of any takedown notice (see paragraph 12 following)."
+  },
+  {
+   "num": "12",
+   "heading": "Takedown Notices",
+   "text": "ISPs must have in place a procedure for receiving and promptly responding to content\nrelated complaints, including any notice to withdraw or disable access to identified\ncontent issued by the Commission or other legal authority (“takedown notices”).\n\nPART IV: UNSOLICITED COMMERCIAL COMMUNICATIONS (“SPAM”)"
+  },
+  {
+   "num": "13",
+   "heading": "Provision of Information",
+   "text": "ISPs must take reasonable steps to:\n\n(a) inform users regarding proper email practices, including the requirements\nidentified in these Guidelines;\n\n(b) ensure that users are updated regarding any changes to applicable laws or\nregulation;\n\n(c) inform users of the consequences of acting contrary to proper email practices; and\n\n(d) inform users of methods of reducing unsolicited email, including the availability\nof SPAM filters or similar services and the ISP’s SPAM reporting and complaints\nprocedures."
+  },
+  {
+   "num": "14",
+   "heading": "Commercial Communications",
+   "text": "ISPs must take reasonable steps to promote compliance with the following requirements\nfor commercial email or other commercial communications transmitted using the ISP’s\nservices:\n\n(a) the communication must be clearly identified as a commercial communication;\n\n(b) the person or entity on whose behalf the communication is being sent must be\nclearly identified;\n\n(c) the conditions to be fulfilled in order to qualify for any promotional offers,\nincluding discounts, rebates or gifts, must be clearly stated;\n\n(d) promotional contests or games must be identified as such, and the rules and\nconditions to participate must be clearly stated; and\n\n(e) persons transmitting unsolicited commercial communications must take account\nof any written request from recipients to be removed from mailing lists, including\nby means of public “opt-out registers” in which people who wish to avoid\nunsolicited commercial communications are identified."
+  },
+  {
+   "num": "15",
+   "heading": "Further Restrictions",
+   "text": "(a) ISPs must maintain appropriate restrictions on inbound and outbound connections\nfor any service they manage that allows email forwarding on behalf of third\nparties.\n\n(b) If an ISP receives notification that any of its services have been used for the\ntransmission of unsolicited communications contrary to these Guidelines,\nincluding the transmission of SPAM email, the ISP shall take reasonable steps to\nnotify the responsible user and describe the prohibited activity. If the prohibited\nactivity is ongoing or serious, the ISP shall suspend or terminate the user’s\naccount (as provided for in paragraph 7 above); and shall report the activity to any\nresponsible regulatory or law enforcement agency.\n\nPART V: SUPPLY OF INTERNET ACCESS SERVICES FOR RESALE"
+  },
+  {
+   "num": "16",
+   "heading": "ISPs that supply Internet access services to other ISPs for resale shall ensure that their",
+   "text": "supply agreements include the following provisions:\n\n(a) the right to suspend or terminate service supply in the event of any direction,\ndecision or order from the Commission identifying the recipient of the services as\nbeing in breach of its licence or any other legal requirement;\n\n(b) the obligation for the recipient of the services to retain Internet service related\ninformation, including user identification, the content of user messages and traffic\nor routing data, for a minimum period of twelve (12) months (or such other period\nas is directed by the Commission from time to time);\n\n(c) requirements that the recipient of the services provide any service related\ninformation that the supplier of the services requires to comply with any direction,\ndecision or order from the Commission, or any licence condition or other legal\nrequirement; and\n\n(d) the right to provide copies of any service supply agreement and any service\nrelated information to the Commission or other legal authority.\n\nPART VI: MISCELLANEOUS PROVISIONS"
+  },
+  {
+   "num": "17",
+   "heading": "ISPs may seek clarification of the application of these Guidelines, and acceptable",
+   "text": "compliance practices, from the Commission."
+  },
+  {
+   "num": "18",
+   "heading": "The Commission may from time to time issue additional directions, decisions or orders",
+   "text": "on any aspect of these Guidelines, and either of general application or specific to an ISP."
+  },
+  {
+   "num": "19",
+   "heading": "The Commission may also revise these Guidelines, or part thereof, at any time by",
+   "text": "publishing replacement Guidelines."
+  }
+ ],
+ "parser": 2
+}

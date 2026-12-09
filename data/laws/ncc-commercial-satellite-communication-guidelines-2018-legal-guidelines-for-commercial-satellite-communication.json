@@ -1,0 +1,111 @@
+{
+ "id": "ncc-commercial-satellite-communication-guidelines-2018-legal-guidelines-for-commercial-satellite-communication",
+ "title": "Commercial Satellite Communication Guidelines 2018 Legal guidelines for commercial satellite communications issued by the Nigerian Communications Commission in November 2018. Legal Guidelines Commerci (NCC)",
+ "cap": null,
+ "collection": "Guidelines (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2018,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Guidelines",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/Legal-Guidelines_Commercial_Satellite_Communication_2018.pdf"
+  }
+ ],
+ "text_hash": "d15cc24d4cef5df0",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Introduction",
+   "text": "The Nigerian Communications Commission pursuant to its powers under Section 2 and\nSection 70(2) of the Nigerian Communications Act 2003 hereby makes these Guidelines to\nregulate the provision and use of all satellite communications services and networks, in whole\nor in part within Nigeria or on a ship or aircraft registered in Nigeria."
+  },
+  {
+   "num": "2",
+   "heading": "Objectives",
+   "text": "The objectives of these Guidelines are to:\n(1) ensure a well-developed and organized satellite communications market in Nigeria\nwith appropriate legal framework that meets international best practices,\nencourages innovation and guarantees public safety in the rendering of commercial\nsatellite services.\n(2) manage scarce frequency resource, especially in bands where frequency is shared\nbetween satellite and terrestrial systems and to encourage the use of satellite\nconnectivity to unserved areas that lack terrestrial transmission infrastructure\nbackbone.\n(3) encourage the use of satellite communication infrastructure in Nigeria as a means\nof providing long-haul transmission facilities.\n(4) provide guidelines for protection from impermissible levels of interference to\nreception of signals by earth stations in the Fixed/Mobile Satellite Service from\nterrestrial stations in a co-equally shared band.\n\n(5) ensure that satellite space segment providers, Earth Station service providers,\nBandwidth Re-sellers and vendors of terminal equipment or franchise holders,\nprovide reliable, cost-effective and secured service to users in Nigeria under fair\nand favourable commercial and technical conditions.\n(6) ensure a standard means of obtaining accurate records of all providers and users of\nsatellite services in Nigeria in order to simplify and facilitate interference resolution\namong satellite service providers, or between satellite and terrestrial systems.\n(7) ensure regular update of facilities' database for use in processing satellite\ncoordination requests from neighbouring\nTelecommunications Union (ITU), regional telecommunications organizations and\nregulatory authorities in other countries.\n(8) ensure that the general public and workers in communications companies are\nprotected from possible health hazards that can arise from over exposure to high\nlevel electromagnetic fields at high frequencies."
+  },
+  {
+   "num": "3",
+   "heading": "Scope",
+   "text": "(1) The provisions of these Guidelines apply to the following:\n(a) All Commercial Satellite Services, i.e. those that provide services to third parties\nor own satellite space segments or earth station for self-provision support of\ntheir businesses.\n(b) Operators of Space Segments and Earth Stations, Satellite Gateway service\nproviders, GMPCS providers and Sales and Installation of Satellite Terminal\nEquipment.\n(c) GSO and non-GSO satellites including satellites in LEO, MEO, HEO, HAPS,\nand other similar orbits that may be developed in future.\n(2) These Guidelines do not apply to military and non-commercial government\nsatellites, radio navigation satellites, amateur satellites, earth observation and space\nresearch satellites, and receive-only earth stations.\n\n4"
+  },
+  {
+   "num": "4",
+   "heading": "General Terms and Conditions",
+   "text": "(1) Service providers wishing to provide service or obtain landing rights in Nigeria\nmust complete and submit the relevant Application Form to the Commission.\n(2) In addition to licensing of the space segment, authorization requirements for\nsatellite service providers and individual licensing for earth station facilities is\nmandatory before the installation or use of” any Satellite Ground Equipment.\n\nPART 2: EARTH STATION"
+  },
+  {
+   "num": "5",
+   "heading": "Licensing of Earth Stations",
+   "text": "(1) Licensing of earth stations, space segments, VSAT terminals and landing rights shall\nbe on the basis of availability and in accordance with any licensing method as may\nbe determined by the Commission.\n(2) Earth Stations in the country that are specifically used for Telemetry Tracking and\nCommand (TTC) are exempted from licensing fees. Authorization shall be given\nfor such earth stations after receiving and verifying all the technical information\nrequired.\n(3) A person seeking to establish an earth station shall:\n(a) be a body corporate registered to carry on business in Nigeria;\n(b) obtain a licence before providing such service;\n(c) submit simplified technical information on the earth station, indicating its\npossible uses, frequency bands, the parameters of the space station it is working\nwith and any other relevant data;\n(d) comply with the provisions of the Act and any other legal and regulatory\nconditions and standards governing satellite use."
+  },
+  {
+   "num": "6",
+   "heading": "Earth Station in Motion (ESIM)/VSAT",
+   "text": "(1) Any ESIM/VSAT operating in Nigeria on a permanent basis on-board an aircraft,\nship or land mobile vehicle must comply with conditions Paragraph 5(2) a-d of this\npart) in addition to any other provisions in these Guidelines.\n\n5\n(2) An ESIM/VSAT on board an aircraft, ship or land mobile vehicle shall require no\nlicensing where the ESIM/VSAT is within the territorial district of Nigeria for a\nperiod not exceeding six weeks. Provided that the ESIM has been duly registered\nin its country of origin.\n(3) A Visiting ESIM/VSAT exceeding six weeks temporary stay shall notify the\nCommission and obtain the necessary permit from the Commission.\n(4) A Visiting ESIM/VSAT shall not cause any interference to any system in Nigeria.\n(5) A local ESIM/VSAT service provider shall be licensed under an Individual licensee.\n(6) An ESIM/VSAT must have Control and Monitoring Function to ensure\ninterference free operation."
+  },
+  {
+   "num": "7",
+   "heading": "Licence Tenure",
+   "text": "The tenure of the individual and frequency licences for an earth station shall be ten (10) years\neach."
+  },
+  {
+   "num": "8",
+   "heading": "Licensee’s Obligations",
+   "text": "A Licensee shall without derogating from other obligations provided by the Act or other\nlegislation:\n(1) provide accurate information relating to the network systems, operations and\nsubscribers, such as location, transmit power, etc. and any other information as may\nbe required by the Commission.\n(2) ensure that no operator is provided service or connected to its network without a\nlicence or authorization from the Commission.\n(3) maintain a database of all customers to whom services are provided.\n(4) ensure that the subscriber’s information security is guaranteed and accordingly, the\nlicensee shall not at any time grant access to subscriber data to a third party except\nin accordance with the Act or any other law in force in Nigeria."
+  },
+  {
+   "num": "9",
+   "heading": "Licence Renewal",
+   "text": "(1) A successful applicant will be granted a licence where applicable stipulating full\ndetails of rights, privileges and obligations.\n(2) All licences shall be renewed after expiration subject to satisfactory compliance\nwith the licence obligations and all applicable fees will be payable on renewal.\n(3) A licensee shall apply for the renewal of its licence not later than six months\nprior to the expiration of the said licence. The licence shall be renewed in\naccordance with the laid down procedure of the Commission."
+  },
+  {
+   "num": "10",
+   "heading": "Processing Time",
+   "text": "The Commission shall process all licence applications in accordance with the Act and any\nother relevant Regulations."
+  },
+  {
+   "num": "11",
+   "heading": "Application",
+   "text": "The Licence Application Form may be obtained from any of the offices of the Commission,\nor may be downloaded from the Commission’s website at www.ncc.gov.ng"
+  },
+  {
+   "num": "12",
+   "heading": "End-user Terminal",
+   "text": "(1) No operating licence shall be required for the use of portable terminal equipment\nby end-users.\n(2) Corporate users with multiple VSAT terminals or ESIM terminals connected to a\nhub of a licensee shall not be required to obtain a separate licence for each earth\nstation installed.\n(3) The user of a visiting portable terminal exceeding six weeks in Nigeria should notify\nthe Commission of its presence with details of the connectivity of the service and\nperiod of stay conveyed.\n\nPART 3: SPACE SEGMENT"
+  },
+  {
+   "num": "13",
+   "heading": "Authorization of Space Segment Satellite Operators",
+   "text": "(1) A Space segment Satellite Operator shall:\n(a) If authorized by a foreign Administration may on its own initiative request\nthe authorization of the Commission to provide services in Nigeria.\n\n(b) Upon the authorization of the Commission in paragraph 13(1)(a) above, is\neligible to provide service in Nigeria and the name of that satellite shall be\nincluded in the list of Authorized Space Stations maintained by the\nCommission.\n(c) obtain a permit upon application for landing rights.\n(d) ensure that any person providing services using its space segment is licenced\nby the Commission to do so.\n(e) maintain a database of all such providers required by (d) above and submit\na report to the Commission upon request.\n(f) submit technical information on the space station, indicating its possible\nuses, orbiting parameters, frequency bands and geographical areas to be\ncovered (footprints) and any other relevant data;\n(g) ensure that power flux densities of its transmission signals are within the\nITU specified limits when the band in question is shared with terrestrial\nservices.\n(h) A single authorization shall be issued in respect of a hybrid satellite.\nHowever, such authorization shall be issued with different conditions for\neach band, for example C, L, Ku, Ka, since operating conditions may vary\nfrom band to band.\n(2) A licensee with an earth station shall provide the location and technical parameters\nof its equipment.\n(3) Individual users that are activated through the local representative in Nigeria are\nexempted from licensing.\n(4) Upon the grant of authorization under these Guidelines, the Commission shall:\n(a) ensure the protection of satellite service operators and prompt action in the\nevent of interference to its services by any earth station located within\nNigeria. The Satellite Service operator shall however be obligated to provide\ndetails of the source of interference and the geographical location of the\ninterfering party.\n\n8\n(b) give full support to the Satellite Service Operator in case of any request for\ncoordination pursuant to its powers under the Act.\n(c) render any other support within the scope of the Commission's statutory\npowers."
+  },
+  {
+   "num": "14",
+   "heading": "Space Segment Authorization Evaluation Criteria",
+   "text": "(1) The following technical and operational issues shall be taken into consideration in\nthe evaluation process:\n(a) Lifetime of satellite/orbit/inclination.\n(b) Multiple Access Method.\n(c) Transponder redundancy, space segment redundancy, RF redundancy.\n(d) Type of modulation.\n(e) Link budget and fade margin.\n(f) C/I ratio.\n(g) Transponder traffic loading.\n(h) Saturation flux density at satellite input.\n(i) Number of earth stations, linkages, number of gateways.\n(j) Received power level contour.\n(k) Location of Network Control Centre and Network Operating Centre.\n(2) In addition to the foregoing, applicants will be required to show evidence of ITU\ncoordination filings and licence from the operator's host country regulator."
+  },
+  {
+   "num": "15",
+   "heading": "Authorisation Tenure",
+   "text": "The tenure of a space segment authorization shall be the life span of the satellite in orbit as\nspecified by the applicant.\n\nPART 4: MISCELLANEOUS"
+  },
+  {
+   "num": "16",
+   "heading": "Fees and Charges",
+   "text": "The Commission shall administer the following fees with respect to satellite licences:\n\n(1) Space segment landing rights shall not be paid for, however, authorization shall\nbe for the life span of the satellite.\n(2) Spectrum usage fee for Earth station(s) registered in Nigeria shall be based on the\neconomic value of the spectrum. The following table shall guide the Commission\nin determining the spectrum fees:\nBand Fee/Annum (USD) or Naira Equivalent at prevailing CBN\nExchange Rate\nL $ 2,000 USD\nC $ 2,000 USD\nKu $ 2,000 USD\nKa $ 2,000 USD\nESIM/VSAT\nTERMINAL(s) $ 2,000 USD"
+  },
+  {
+   "num": "17",
+   "heading": "Type Approval",
+   "text": "(1) All satellite ground stations equipment and portable terminals for end-users, must\nbe type-approved by the Commission before being imported or placed on the\nmarket in Nigeria. Manufacturers will be allowed to obtain a general certification\nfor each model, after which users will not be required to type-approve other\npurchased units of that model.\n(2) Type Approval may however be waived where the applicant or licencee satisfies\nthe Commission that ITU certification has been given under GMPCS\nMemorandum of Understanding with respect to the said equipment.\n(3) A visiting portable terminal for end-users or ESIM with type approval certificates\nfrom their country of origin are allowed based on mutual recognition of type\napproval certificates. However, portable terminals for end-users and ESIM\npermanently operating in Nigeria must be type approved.\n(4) Self-declaration of conformity by manufacturers shall not be tenable as alternative\nto the requirement of type approval under these Guidelines."
+  },
+  {
+   "num": "18",
+   "heading": "Interference Mitigating Techniques",
+   "text": "(1) The Commission shall encourage the use of the following technical means to\nensure interference free operation in any band shared by both satellite and\nterrestrial systems:\n(a) Limitation on satellite Power Flux Density (pfd) produced at the surface of\nthe earth.\n(b) Limitation on the Effective Isotropic Radiated Power (e.i.r.p) by terrestrial\nstations.\n(c) Maintenance of high antenna performance standards.\n(d) Controlling the elevation angles of satellite earth station antennas in order\nto limit power radiated to the horizon.\n(e) Ensuring minimum separation between terrestrial stations and satellite earth\nstations.\n(2) The Commission shall always adopt radiation limits specified by ITU in Article 21\nof the Radio Regulations and shall mandate licencees to adhere accordingly.\n\nDefinitions\n\nTerms and expressions used in the Guidelines which are defined in the Act shall have the same\nmeaning as in the Act unless the context otherwise requires.\n\n\"Act\" means the Nigerian Communications Act 2003 and any amendment thereto;\n\n\"Broadcast satellite\" means any radio or TV broadcast satellite; \"C/I\" means 'Carrier to\nInterference' ratio;\n\n\"Commercial satellite\" means a satellite launched for profit making or business purpose;\n\n\"Earth observation satellite\" means any satellite that senses the earth and provides data. ;\n\n\"Earth Station Service Provider\" means a licencee that owns the earth station for service\nprovision;\n\n\"Earth station\" means the ground component of satellite for transmit and receive (Tx/Rx);\n\n“ESIM” stands for ‘Earth Station in Motion’ and means any small mobile earth station on\nboard ships, trains, vehicles or aircrafts;\n\n“GEO\" stands for 'Geo-Stationary Earth Orbit' and means any satellite that moves at the same\nspeed relative to the earth;\n\n\"GMPCS\" stands for 'Global Mobile Personal Communications Systems';\n\n\"GSO\" stands for 'Geo-Stationary Orbit' and means a satellite location at 36,000km above sea\nlevel;\n\n\"HAPS\" stands for 'High Altitude Platform Station'; \"HEO\" stands for 'Highly Elliptical\nOrbit';\n\n\"LEO\" stands for 'Low Earth Orbit’;\n\n\"MEO\" stands for 'Medium Earth Orbit';\n\n\"Military satellite\" means a satellite with payload for military;\n\n“NGSO” stands for ‘Non Geo-Stationary Orbit’ and means a satellite that does not maintain\na stationary position, instead moves in relation to the Earth's surface and occupies a range of\norbital positions (LEO satellites are located between 700km-1,500km from the Earth, MEO\nsatellites are located at 10,000km from the Earth).\n\n\"Payload\" means application software/services which a satellite is providing;\n\n“Portable Terminal” means an end user terminal capable of operating with one or more\ncommercial satellites, including terrestrial mobile systems;\n\n\"Radio navigation satellite\" means any satellite that uses radio frequency to provide location\nbased services;\n\n\"RF\" stands for 'Radio frequency';\n\n\"SAR satellite\" means 'Search and Rescue Satellite';\n\n\"Space research satellite\" means any satellite for scientific research;\n\n\"Space segment provider\" means a licenced owner of a satellite in space;\n\n\"Space segment\" means any satellite station in orbit;\n\n\"Transponder\" means the Transmit/Receive part of a satellite and microwave repeaters carried\nby a communications satellite or images;\n\n\"VSAT\" stands for \"Very Small Aperture Terminal\" and means any small fixed earth station\nused to link to satellites operating in C, Ku and Ka bands.\n\nIssued this ___________ day of _______________ 2018"
+  }
+ ],
+ "parser": 2
+}

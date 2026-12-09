@@ -1,0 +1,91 @@
+{
+ "id": "ncc-isp-quarterly-questionnaire-2022-quarterly-subscriber-data-information-request-form-for-internet-service-p",
+ "title": "ISP Quarterly Questionnaire 2022 Quarterly subscriber data information request form for Internet Service Providers (ISPs) regarding access capacity, international gateway internet capacity, and un-uti (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2022,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/ISP%20QUARTERLY%20QUESTIONNAIRE%202022.pdf"
+  }
+ ],
+ "text_hash": "41605ed53cfb7330",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Access Capacity (Gbits/s) *",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "International Gateway Internet Capacity or Submarine",
+   "text": "Capacity- (Gbits/s) **"
+  },
+  {
+   "num": "3",
+   "heading": "Un-utilized Installed Capacity",
+   "text": "Note: This should be remaining Bandwidth Capacity (Mbit/s)\nafter provision has been made for customer/subscribers."
+  },
+  {
+   "num": "4",
+   "heading": "Number of Points of Presence",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "Total Connected Internet Subscriptions",
+   "text": "6a. No. of Active Internet Service Provisions –Corporate\n(Please refer to note section below)\ni. Wired Subscriptions:\nii. Wireless Subscriptions:\n6b. No. of Active Internet Service Provisions – Retail\n(Please refer to note section below)\ni. Wired Subscriptions:\nii. Wireless Subscriptions:"
+  },
+  {
+   "num": "7",
+   "heading": "Total Active Internet Subscriptions (i.e. within 90 days)",
+   "text": "Window and this should be the sum of 6a. & 6b. below)"
+  },
+  {
+   "num": "8",
+   "heading": "No. of Pre-paid subscribers",
+   "text": ""
+  },
+  {
+   "num": "9",
+   "heading": "No. of Postpaid subscribers",
+   "text": ""
+  },
+  {
+   "num": "10",
+   "heading": "Average Internet Speed delivered to subscribers",
+   "text": "* Note: Indicator 1. Total Capacity Contained in All Existing Sites – (Edge, 3G, 4G & WIMAX) combined which includes\nthe total installed live capacity of all access sites (NodeB, eNodeB, PCU etc).\n** Note Indicator 2. Provisioned Bandwidth Capacity from Int. Gateway or Submarine i.e The total live capacity that\nan operator has connected to the internet.\nNote Indicator 6a & 6b: Type of Subscriptions referred to:\ni. Wired: Fibre-To-The-Home (FTTH) and Digital Subscriber Line (DSL)\nii. Wireless: Dongle/SIM & Satellite"
+  },
+  {
+   "num": "11",
+   "heading": "Number Of Subscribers By Internet Speed:",
+   "text": "a. 256 kbits/s – < 2 Mbits/s\nb. 2 Mbits/s - < 10 Mbits/s\nd. 10 Mbits/s & above"
+  },
+  {
+   "num": "12",
+   "heading": "Total Number of 4G Subscriptions (Internet",
+   "text": "Subscriptions on 4G)"
+  },
+  {
+   "num": "13",
+   "heading": "Data Usage in Terabyte (TB)",
+   "text": ""
+  },
+  {
+   "num": "14",
+   "heading": "Total Number of Active Internet Subscriptions Per State",
+   "text": "(Pls provide breakdown as an attachment)"
+  },
+  {
+   "num": "15",
+   "heading": "Total Number of Active Subscriptions Per Region",
+   "text": "Region:\n South South\n South West\n South East\n North West\n North East\n North Central\n\n* Note: Indicator 1. Total Capacity Contained in All Existing Sites – (Edge, 3G, 4G & WIMAX) combined which includes\nthe total installed live capacity of all access sites (NodeB, eNodeB, PCU etc).\n** Note Indicator 2. Provisioned Bandwidth Capacity from Int. Gateway or Submarine i.e The total live capacity that\nan operator has connected to the internet.\nNote Indicator 6a & 6b: Type of Subscriptions referred to:\ni. Wired: Fibre-To-The-Home (FTTH) and Digital Subscriber Line (DSL)\nii. Wireless: Dongle/SIM & Satellite"
+  }
+ ],
+ "parser": 2
+}

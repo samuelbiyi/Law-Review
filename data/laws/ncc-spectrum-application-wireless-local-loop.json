@@ -1,0 +1,81 @@
+{
+ "id": "ncc-spectrum-application-wireless-local-loop",
+ "title": "Spectrum Application Wireless Local Loop (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/Spectrum-Application_Wireless_Local_Loop.pdf"
+  }
+ ],
+ "text_hash": "e2084d14cc10e558",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "A copy of the Certificate of incorporation of the company from the",
+   "text": "Corporate Affairs Commission (CAC)."
+  },
+  {
+   "num": "2",
+   "heading": "Two (2) passport sized photographs each of Two (2) authorized",
+   "text": "representatives of the company."
+  },
+  {
+   "num": "3",
+   "heading": "The technical details of the proposed equipment(s) as well as the",
+   "text": "channel plan(s)."
+  },
+  {
+   "num": "4",
+   "heading": "The EMC Certificate for the proposed equipment(s) or Type Approval",
+   "text": "Certificate(s) from the country(ies) of origin."
+  },
+  {
+   "num": "5",
+   "heading": "A copy of the receipt for processing fee.",
+   "text": ""
+  },
+  {
+   "num": "6",
+   "heading": "A summary of the proposed network plan including diagrams.",
+   "text": ""
+  },
+  {
+   "num": "7",
+   "heading": "A Technical justification for the applied Frequency bandwidth.",
+   "text": "2\nSection A: Applicant (Company) Details\nA1. Applicant Name: ….………………………………………………………………\n\nA2. Address: …………………………………………………………………………..\n\n………………………………………………………………………………………\n\n………………………………………………………………………………………\n\nA3 Address for correspondence (if different from above): ………………………\n\n………………………………………………………………………………………\n\n………………………………………………………………………………………\n\nA4. Contact Person:\n\nName: ……………….…………………………………………………….\n\nTelephone: ..………………………………………………………………\n\nFax: ………………………………………………………………………..\n\nE-mail:- …………………………………………………………………….\n\nA5. Nature of the applicant’s business: …………...………………………………..\n\nA6. Type of Operational License(s) held: …………………………………………..\n\n………………………………………………………………………………………\n\nA7. License No(s): ……………………………………………………………………\n\n………………………………………………………………………………………\n\nA8 1 . Is this frequency assignment sought for\nTemporary Use (Less than 3 months)\nOr\nLong-Term Use (3 months and above)\nA8 2 . Please indicate the number of year(s) to be covered by the first invoice:\n1yr 5yrs 10yrs\n\n3\nA9. Do you presently hold any Frequency Assignment in respect of Wireless\n\nLocal Loop System?\n\nYes No\n\nIf yes, please indicate on the table below; the frequencies, utilization and\ncoverage area. (Use additional sheets if necessary).\n\nFrequency In use If Yes, state area(s)/location(s) where\n(Yes/No) frequency is utilized.\n\n4\nSection B: Equipment/System Information\nB1. What is the intended service coverage area? (Please be as precise as possible)\n\n…………………………………………………….………………………………..\n\n………………………………………………………………………………………\n\n………………………………………………………………………………………\n\nB2. Access Technology (e.g. CDMA, TDMA or FDMA): …………………………\n\n………………………………………………………………………………………\n\nB3. For each proposed Cell Site/BTS/BSC please furnish the following:\n\n1. Longitude of the Station:\n\nDeg Min Sec\n\n(East)\n\n2. Latitude of the Station:\n\nDeg Min\n\n(North)\n\n3. Equipment Type:\n\ni. Make/Manufacturer: ……………………………………………………\n\nii. Model: ……………..……………………………………………………\n\niii. Type: ...…………………………………………………………………\n\n4. The preferred Frequency Band: …..…………………………………………\n\n5. Duplex Mode:\n\nFDD\nOr\nTDD\n\n5\n6a. Tx/Rx Spacing (MHz): …………………………….…….…………………..\n\n6b. Tx/Tx Spacing (Emission Bandwidth): …………….………………………\n\n7. Number of Carriers/ Channels Required: .………………………...………"
+  },
+  {
+   "num": "8",
+   "heading": "Effective Isotropic Radiated Power (EIRP): ………….……………………",
+   "text": ""
+  },
+  {
+   "num": "9",
+   "heading": "Modulation Type: …………………………...………………………………..",
+   "text": ""
+  },
+  {
+   "num": "10",
+   "heading": "Transmission Rate: ….………………………………………………………",
+   "text": ""
+  },
+  {
+   "num": "11",
+   "heading": "Intended Height of the Antenna (AGL and ASL): ………….……………..",
+   "text": "- Height above ground (AGL): …..……………………………\n- Height above sea level (ASL): ...……………………………"
+  },
+  {
+   "num": "12",
+   "heading": "Height of the Tower/Mast/Structure on which the Antenna is to be",
+   "text": "mounted.\n- Height above ground (AGL): ..………………………………\n- Height above sea level (ASL): ...……………………………\n\n6\nSection C: Site Information\nC1. Please provide name (if any) and full location address of the Cell\nSite/BTS/BSC/Tower/Structure.\n1. Name: …………………………………………………………………………..\n2. Address: ..………………………………………………………………………\n………………………………………………………………………………………\n\nC2a. Is this\nAn existing Tower/Mast/Structure\nOR\nA New Tower/Mast you are constructing\n\nC2b. If new Tower/Mast, please attach evidence of approval from FAAN for the\nmast.\nC3. Contacts at this Location:\n\n1. Name: …………………………………………………………………………..\n2. Telephone: …………..………………………………………………………..\n3. Fax: ..……………………………………………………………………………\n4. E-mail: ..………………………………………………………………………..\n\nC4. Administrative Contact:\n\n1. Name: …………………………………………………………………………..\n\n2. Telephone: ..……………………………………………………………………\n\n3. Fax: ..……………………………………………………………………………\n\n4. E-Mail: .…………………………………………………………………………\n\n7\nSection D: Declaration\nWe, whose photographs and signatures appear below, hereby declare that the\ninformation supplied in this Application Form is true in all respects and we hereby\nsign undertakings that upon assignment of frequency, we shall abide by the\nterms and conditions upon which the Frequency Authorization/License is\ngranted. We accept that our Frequency Authorization/License may be revoked\nand appropriate penalty applied if it is found that we have been granted\nFrequency Authorization/License based on incorrect information furnished to the\nCommission\n\nAttach two passport sized photograph each of the two authorized representative\nof the company and company seal.\n\nName: ………………………………………. Name: ……………………………..\n\nDesignation:…………………………………. Designation: ………………………\n\nSignature: ………………………………….. Signature: …………………………\n\n8\nSection E: Checklist\nE1. Please mark X in the appropriate box\n\nHas all applicable sections of this form been completed?\n\nHas the declaration been signed?\n\nHas all the documents requested for been enclosed?\n\n9\nSection F: Where to return the application form\nF1. Please address the completed form and any attachments to:\n\nThe Executive Vice Chairman/ CEO,\nNigerian Communications Commission,\nPlot 432 Aguiyi Ironsi Street,\nMaitama, P.M.B. 326, Abuja.\nFederal Capital Territory\nNigeria.\nTelephone: 234-9-4617000\nFacsimile: 234-9-4617514\nWebsite: www.ncc.gov.ng\n\nAnd return directly to the above address or through any of the\nCommission’s Zonal Offices listed in the table below;\n\nEnugu Office Ibadan Office\nNo 7, Egerton Street, G.R.A No 19, Oshuntokun Avenue\nBehind Police Headquarter Old Bodija, Ibadan,\nAdjacent to High-court, Oyo State.\nEnugu State. Tel: 234-2-8104303\nTel: 234-42-250435, 257776 Fax: 234-2-8103997\n251538, 257629\nFax: 234-42-250435\n\nKano Office Lagos Office\nNo. 1, Sokoto Road, 9A Bankole Oki Street,\nBy Audu Bako Secretariat, Behind Ikoyi Club, Ikoyi,\nNasarawa GRA, Lagos.\nP.M.B 3212, Tel: 234-1-72093224, 2690603,\nKano State. 2690712\nTel:234-64-947822, 319999 Fax: 234-1-2690750\nFax:234-64-328855\n\nPort Harcourt Office\nNo. 23A, Igbodo Street,\nBehind First Bank Aba Road,\nOld GRA, Port Harcourt,\nRivers State.\nTel: 234-84-233055, 573006\nFax: 234-84-239942\n\n10\nFOR OFFICIAL USE ONLY\n1. Date Application submitted: ………………………………………………..\n\n2. Frequency Reservation: ……………………………………………………..\n\n3. Date of Notification of Offer: ………………………………………………...\n\n4. Status of Security Clearance: ………………………………………………\n\n5. Payment for License: ………………………………………………………..\n\n6. Receipt No: …………………………………………………………………...\n\n7. Date: …………………………………………………………………………..\n\n8. License No: …………………………………………………………………...\n\n9. Validity: ………………………………………………………………………..\n\n10. Approved Frequency & States: ……………………………………………..\n\n11. Date of Approval: …………………………………………………………….\n\n12. Payment and Date: …………………………………………………………..\n\n11"
+  }
+ ],
+ "parser": 2
+}

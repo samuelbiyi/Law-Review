@@ -1,0 +1,156 @@
+{
+ "id": "ncc-2025-yearend-annual-questionnaire-fixed-wired-wireless-and-pnl-operators",
+ "title": "2025 Yearend Annual Questionnaire Fixed Wired Wireless and PNL Operators (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2025,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2025-12/2025-Yearend-Annual-Questionnaire---Fixed-Wired-Wireless-and-PNL-Operators.pdf"
+  }
+ ],
+ "text_hash": "a8bab5c4e0eeead7",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Company Details:",
+   "text": "Legal Name:\n\nOperating Or Trade Name:\n\nAddress:\n\nCity: State:\n\nTelephone(s):\n\nEmail: Website:\n\nList corporate branches below (if any)"
+  },
+  {
+   "num": "2",
+   "heading": "Contact Person/Focal Point (for operating statistics):",
+   "text": "(a) Name: ………………………………………………………………………\n\n(b) Designation:\n\n………………………………………………………………..\n\n(c) Telephone(s): ………………………………………………………………\n(e) E-mail Address: ……………………………………………………………"
+  },
+  {
+   "num": "3",
+   "heading": "Date of Commencement of Service: ………………………………………………. …..",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "Scope License Coverage Area:",
+   "text": "National ……………………………………………\n\nRegional (Specify) …………………………………\n\nSECTION B: NETWORK DATA"
+  },
+  {
+   "num": "5",
+   "heading": "Number and location of towers owned across the State in Nigeria (Please do not",
+   "text": "report leased or collocation sites and attach a breakdown of this information per\nState) as at December 31, 2025:\n\nPlease Specify the Number and location of towers owned\nacross the States in Nigeria\nState Number State Number State\n\nAbia Delta\n\nAdamawa Ebonyi\n\nAkwa Ibom Edo Katsina\n\nAnambra Ekiti\n\nBauchi Enugu\n\nBayelsa FCT Kwara\n\nBenue Gombe\n\nBorno Imo Nassarawa\n\nCross River Jigawa\nZamfara\n\nTotal\nLocation in States should be included in your attachment i.e if Abia State has 10 towers that means the\nlocation of these towers should be stated to sum up the 10 towers referred to.\n Please use additional paper if required\n Data should be in numerical value"
+  },
+  {
+   "num": "6",
+   "heading": "Infrastructure Deployment:",
+   "text": "Size Deployed (As At 31st December)\nType Of Infrastructure/\nTransmission Facility 2024 2025\n\nCable Network (in Km)\nFibre Optics Network (in Km)\nOwned: NOT Leased\n\na) On-land\n\nb) Submarine\nMicrowave Radio (in Km)\nNumber of Trunks (E1) in use\nNumber of Owned Lines in use\n(values in numeric)\nNumber of Gateways in use\n\nSECTION C: SUBSCRIBER & SERVICES DATA\n\n8. Type and Number of Subscribers:\n\nS/N Subscriber Category\n1. Installed Capacity\n\n2. Connected Lines\n\n3. Active Voice Lines\n\n4. Government:\na) Post-paid\nb) Prepaid\n5. Private Business\na)Postpaid\nb) Prepaid\n6. Residential\na) Post-paid\nb) Prepaid\n Please note that 4, 5 & 6 should be the sum of 3 (Active Lines)\n\nTotal Number of Active Voice Subscriptions Per"
+  },
+  {
+   "num": "7",
+   "heading": "State",
+   "text": "State"
+  },
+  {
+   "num": "8",
+   "heading": "Total Number of Active Voice Subscriptions Per",
+   "text": "Region\nRegion:\n• South South\n• South West\n• South East\n• North West\n• North East\n• North Central\n9. Number of subscriptions with Access to Data\nCommunications at Broadband Speed\n\n9. Number of Subscribers by Services offered:\n\nS/N Service Category\n\n1. Active Internet Subscriptions\n2. Number of Internet Users Per State\n3. Number of Internet Users Per Region:\n\n• South South\n• South West\n• South East\n• North West\n• North East\n• North Central\n\nAverage Speed of the Internet\n4.\ndelivered\nTotal Fixed [Wired] Internet\n5.\nSubscriptions\nTotal Fixed [Wireless] Internet\n6.\nSubscriptions\n\n7. Fiber-To-The-Home/Building\n\nTotal number of Terrestrial\n8.\nSubscriptions [Fixed & Fixed Wireless]\nTotal number of Satellite Internet\nSubscriptions"
+  },
+  {
+   "num": "9",
+   "heading": "Bundled Telecommunication Services",
+   "text": "a. Subscriptions to fixed-broadband and\nfixed-telephone bundles\n\nb. Subscriptions to fixed wireless-\nbroadband and fixed-telephone bundles"
+  },
+  {
+   "num": "10",
+   "heading": "Number Of Subscribers by Internet Speed",
+   "text": "a. 256 kbps to <2 mbps\n\nb. 2 mbps to < 10mbps\n\n10mbps & above\nc.\n\nTotal Number of 3G Subscriptions\nd.\n\n4G & above\ne.\nSubscriber Matrix\n Government\n NGOs\n Multinationals\n Schools & Research Institutions\n Cybercafés\n Hospitals & Medical Research\nf.\n Public Libraries\n Military\n Public Security Services\n Residential/Individual\n Private Businesses\n Others [Please Specify]\n\n The number of total Internet subscriptions with fixed [wired] Internet access, which includes dial-up and\ntotal fixed [wired] broadband subscriptions, only active subscriptions that have used the system within the\npast 3 months should be included.\n The number of Internet Subscriptions using fiber to the home or fiber to the building with downstream speeds\nequal to or greater than 256kbits/s. This should include subscriptions where fiber goes directly to the\nsubscribers’ premises or fiber to the building subscriptions which terminate no more than 2 meters from an\nexternal wall of the building. Fiber to the cabinet and fiber to the node are excluded.\n Internet Subscriptions using other fixed [wired] broadband technologies to access the Internet [other than\nDSL, Cable modem and Fiber] with downstream speeds equal to, greater than 256kbit/s. This does not include\nHotspots subscribers.\n Subscriptions to dedicated data services over a mobile network which are purchased separately from voice\nservices either as standalone services [e.g. a modem/USB/dongle] or as an add-on data package to voice\nservice which requires additional subscription.\n\nSECTION D: TRAFFIC DATA\n10. Voice Traffic:\n(a) Local and National Telephone Traffic\nPeriod Type Of Traffic Amount Of Traffic (In Paid Minutes)\n\n2024 Outgoing\nIncoming\nTransit\n2025 Outgoing\nIncoming\nTransit\n\n(b) Fixed to Mobile Traffic\nType of Traffic 2024 2025\nOutgoing\nIncoming\nTotal\n\n(c) International Voice Traffic Classification by Country/Region\nCountry/Region Amount (In Paid Minutes)\nOutgoing Incoming Outgoing\nUnited Kingdom\nUnited States, Canada & North\nAmerica\nEurope\n\nSouth America/\nCaribbean\nAsia/Pacific\nAfrica\nMiddle East\nTotal"
+  },
+  {
+   "num": "11",
+   "heading": "Internet Traffic in Terabyte (TB):",
+   "text": "Internet Traffic in Terabyte (TB) as at 31st December 2025\n(a) Fixed (Wired) – Broadband internet traffic\n[TB]\n(b) Fixed (Wireless) – Broadband internet traffic\n[TB]\nTotal"
+  },
+  {
+   "num": "12",
+   "heading": "Text messages (SMS)",
+   "text": "Type Number (As At 31st December)\nOutgoing\nIncoming\nTotal\n\nSECTION E: CONSUMER ISSUES\n\nConsumer Issues Yes\nIs your Company aware of the Consumer Code\nof Practice Regulations, 2007 (General Code)?\nDoes your Company have channels through\nwhich consumers can lodge complaints and seek\nredress (customer care help-lines and customer\ncare Centre’s)\n\nSECTION F: FINANCIAL DATA\n\nPlease ensure all sections are duly completed. Where exact figures are not available, please\nprovide estimates and indicate accordingly rather than leave blank."
+  },
+  {
+   "num": "13",
+   "heading": "Revenue:",
+   "text": "S/N Revenue Source Amount (N million as at 31st December)\n1. Connection Charges\n2. Access Charges\n\na) Local\nb) International\n3. Monthly Subscription\n4. Voice Calls\na) Local\nb) International\n5. Data Services\n\n6. Other Services\n\nTotal"
+  },
+  {
+   "num": "14",
+   "heading": "Operating Costs:",
+   "text": "S/N Cost Centre Amount (N million as at 31st December)\n\n1. Personnel\n\n2. Interconnection\n\na) Local\n\nb) International\n\n3. Energy (electricity, etc)\n\n4. Recharge cards cost\n\n5. International Bandwidth cost a)\nSatellite\nb) Undersea Cable\nc) Others\n6. Spares\n\n7. Others\n\nTotal"
+  },
+  {
+   "num": "15",
+   "heading": "Assets (=N= million)",
+   "text": "ITEM 2024 2025\nA. Fixed Assets (less depreciation)\n\nSwitching Equipment\n\nTransmission Equipment\n\nMotor Vehicles\n\nAir-interface Equipment (BTS etc)\n\nCell site Towers and Masts\n\nLand & Building\n\nIT Equipment\n\nElectricity/ Generator\n\nOther Fixed Assets\n\nNet Fixed Assets\n\nB. Current Assets\n\na. Value of Stock\n\nb. Account Receivable from:\n\ni. Local Sources\n\nii. Abroad\n\nc. Bank and Cash Balances\n\nd. Prepaid Expenses\n\ne. Other Current Assets\n\nC. Other Assets (Prepayments)\n\nConsultancy, Insurance and Pension Funds\n\nMiscellaneous\n\nTotal"
+  },
+  {
+   "num": "16",
+   "heading": "Liabilities: (=N= million)",
+   "text": "Item 2024 2025\n\nAccount repayable to:\n\na. Nigerian Creditors\n\n-short-term within one year\n\n-medium term within 2-5 years\n\n-long term over 5 years\n\nb. Banks and other Financial institutions\n\nCommercial Papers\n\nBankers Acceptances\n\nOverseas Creditors\n\nEquity\n\n-Paid up Capital\n\n-Reserves\n\n-Others\n\nc. Other Liabilities\n\nTOTAL\n Please use additional paper if required"
+  },
+  {
+   "num": "17",
+   "heading": "Total Investments in Telecommunication Services; Network & Infrastructures:",
+   "text": "( =N= million)\n\nItem 2024 2025\n\n Annual Investments in telecommunication services refers to the investment during the financial year made\nby licensees providing telecommunications network and / or service for acquiring or upgrading\ntelecommunication assetss (CAPEX)\n\nSECTION G: STAFF PROFILE"
+  },
+  {
+   "num": "18",
+   "heading": "Category and Number of Staff:",
+   "text": "S/N Category of Staff Number of Staff (2025)\nMale Female Male\n1. Managerial\n2. Senior Technical\n3. Junior Technical\n4. Others\nTotal\n\nSECTION H: BUSINESS OUTLOOK QUESTIONS"
+  },
+  {
+   "num": "19",
+   "heading": "State the problems encountered by your company during the period.",
+   "text": "(i) Business outlook (Please state):\n\n(ii) Give reasons (use additional papers if required):\n___________________________________________________________________________\n\n__________________________________________________________________________________"
+  },
+  {
+   "num": "20",
+   "heading": "SECTION I: Challenges",
+   "text": "Please indicate the major challenges\nOrganization, Please Select Applicable.\nOptions (0 for low and 5 for high)\n1.Achieving adequate bandwidth 0 1 2 3 4 5\n\n2. Insufficient trunks (E1s/Owned lines, etc) 0 1 2 3 4 5\n\n3. Quality of service 0 1 2 3 4 5\n\n4. Logistics and network operations 0 1 2 3 4 5\n\n5. Interconnectivity 0 1 2 3 4 5\n\n6. Security (Hackers and network abuse) 0 1 2 3 4 5\n\n7. Access to capital and funding 0 1 2 3 4 5\n\n8. High cost of funds 0 1 2 3 4 5\n\n9. Staff loyalty and retention 0 1 2 3 4 5\n\n10. Inadequate skilled manpower 0 1 2 3 4 5\n\n11. Unfair competition 0 1 2 3 4 5\n\n12. Inadequate industry regulation 0 1 2 3 4 5\n\n13. Low level of patronage 0 1 2 3 4 5\n\n14. Customer churn (migration of users to other\nnetworks) 0 1 2 3 4 5\n\n15. Knowing what users want 0 1 2 3 4 5\n\n16. Appropriate pricing of services 0 1 2 3 4 5\n\n17. User or subscriber ignorance 0 1 2 3 4 5\n\n18. Poor national infrastructure (utilities) 0 1 2 3 4 5\n\n19. Physical security (staff and equipment) 0 1 2 3 4 5\n\n20. High duty and tariffs on imports 0 1 2 3 4 5"
+  },
+  {
+   "num": "21",
+   "heading": "Multiple taxation 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "22",
+   "heading": "Deregulation and privatization 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "23",
+   "heading": "Multiple regulation 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "24",
+   "heading": "Disruptive Telecom services e.g.",
+   "text": "Whatsapp, Facebook 0 1 2 3 4 5"
+  },
+  {
+   "num": "25",
+   "heading": "Downtime rectification time 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "26",
+   "heading": "Regulatory delays 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "27",
+   "heading": "Others (please use additional sheets where",
+   "text": "necessary) 0 1 2 3 4 5\n\nSECTION J: REMARKS\n\n21. Please indicate constraints and suggestions for improving Operator-Regulator\nrelationships (please use additional papers if required):\n---------------------------------------------------------------------------------------------------\n\n---------------------------------------------------------------------------------------------------\n\n---------------------------------------------------------------------------------------------------\n\n---------------------------------------------------------------------------------------------------\n\n--------------------------------------------------------------------------------------------------"
+  }
+ ],
+ "parser": 2
+}

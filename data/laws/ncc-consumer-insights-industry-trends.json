@@ -1,0 +1,46 @@
+{
+ "id": "ncc-consumer-insights-industry-trends",
+ "title": "Consumer Insights & Industry Trends (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-01/Consumer-Insights-%26-Industry-Trends.pdf"
+  }
+ ],
+ "text_hash": "39b988dbf4995766",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Executive Overview: The State of Connectivity",
+   "text": "Nigeria’s digital landscape is characterized by a transition toward high-speed infrastructure.\nWhile newer technologies like 5G are expanding, the current experience is largely defined by\nthe consistency of 4G networks and the ongoing presence of 2G and 3G in rural regions.\n\n• Technology-Driven Outcomes: Digital experiences are heavily influenced by the specific\ntechnology available (4G/5G vs. 2G/3G) in a given area. 5G offers the best experience with\npage load times of 2-3 seconds (vs. >10s for 2G/3G)\n\n• Geographic Trends: Urban centers like Lagos and Abuja outperform rural regions by\napproximately 22% in download speeds (35.52 Mbps Urban vs. 27.67 Mbps Rural).\n\n• Stability Metrics: For modern applications like video calls and gaming, network stability\n(latency and jitter) is as vital as headline download speeds\n\n3 Proprietary & Confidential\nServices Offerings at a Glance: Key Indicators"
+  },
+  {
+   "num": "2",
+   "heading": "Performance",
+   "text": "We analyzed several technical metrics to see how they support your daily digital activities.\n\nMetric Operator Focus Impact on Daily Life\n\nDownload Speed Mbps; Airtel and T2\naverage ~20 Mbps large files or apps.\nMTN shows a loaded Lower latency reduces\nResponsiveness Airtel and T2 are\n\njitter levels between \"freezing\" during live\nStability\n4 Proprietary & Confidential\nServices"
+  },
+  {
+   "num": "3",
+   "heading": "MeetOfferings",
+   "text": "Your Providers: Service Highlights\nEach operator contributes differently to the national ecosystem, offering unique regional strengths.\n\nMTN: Operates as a benchmark for infrastructure depth, maintaining high availability and\nconsistent speeds in urban economic hubs like Lagos and the FCT. Leader in 5G and\nVideo Streaming Score (63.98).\n\nAirtel: Offers a balanced profile, frequently serving as a competitive alternative for\nbrowsing and streaming in southern and metropolitan states. Strong uplink (8.6 Mbps)\n\nT2: Focuses on localized capacity, delivering high download peaks in specific markets\nsuch as Anambra and Oyo. Shows very high download peaks in specific states like\nAnambra (82.3 Mbps) and Oyo (80.0 Mbps).\n\nGlo: Continues to provide essential baseline connectivity for a wide user base, with\nspecific regional successes in video streaming in areas like Sokoto South\n5 Proprietary & Confidential"
+  },
+  {
+   "num": "4",
+   "heading": "The User Experience: Daily Digital Tasks",
+   "text": "Technical metrics translate into how you use the internet every day.\n\nWeb Browsing:\n• MTN is the fastest for browsing (Score: 65.9), making e-commerce and news\nreading smoother.\n• T2 follows (Score: 50.0), showing strong local performance.\n\nVideo Streaming: Competition is more even here; while MTN and T2 lead on start\ntimes, Airtel and Glo provide stable urban streaming experiences. The gap between\nurban and rural video streaming quality is only 2% (65.7 vs 64.39), suggesting fairly\neven basic video access\n\nThe Urban-Rural Divide: Urban users currently access speeds roughly 22% faster\n(35.52 Mbps) than those in rural Local Government Areas (27.67 Mbps).\n\n6 Proprietary & Confidential"
+  },
+  {
+   "num": "5",
+   "heading": "The Road Ahead: National Focus Areas",
+   "text": "To improve the digital experience for all Nigerians, several recommendations/goals are in place:\n\nFor Consumers (What this means for you):\n\n• Upgrade to 4G/5G: Moving away from 3G devices is the single biggest step to\nimprove your experience (2-3s load times vs 10s+).\n\nFor the Industry (Actionable Steps):\n\n• Targeted Investment: The disparity is more evident in parts of the country with\nhistorically lower network density and higher infrastructure deployment challenges,\nunderscoring the need to close the 40% performance gap for more balanced\nnational connectivity\n\n• Focus on Latency: Operators must optimize for stability (jitter/latency), not just\nspeed, to support the growing demand for video calls and gaming.\n\n• Symmetrical Capacity: Improve upload speeds (currently lagging at ~11-12 Mbps)\nto support the creator economy and remote work.\n7 Proprietary & Confidential\nThank You\n\n8 Proprietary & Confidential"
+  }
+ ],
+ "parser": 2
+}

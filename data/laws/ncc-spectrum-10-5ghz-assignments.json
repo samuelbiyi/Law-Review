@@ -1,0 +1,26 @@
+{
+ "id": "ncc-spectrum-10-5ghz-assignments",
+ "title": "Spectrum 10.5GHz Assignments (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/Spectrum-10.5GHz_Assignments.pdf"
+  }
+ ],
+ "text_hash": "11ba5bef73c31fbb",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "CHANNEL BLOCK C5 C4 C3 C2 C1",
+   "text": "CHANNEL BLOCK C5 C4 C3 C2 C1\nDN-LINK UP-LINK DN-LINK UP-LINK DN-LINK UP-LINK DN-LINK\n10630 10280 10602 10252 10574 10224 10546 10196 10518 10168\n\nSTATES OF OPERATION STATES OF OPERATION\nLAGOS LAGOS\n\nOGUN OGUN\n\nONDO IS INTERNET\nOSUN Available inq. Digital Nig. Available\nEKITI\nLtd EKITI\n\nOYO\n(VODACOM) OYO\n\nEDO EDO\nDELTA DELTA\nRIVERS RIVERS\nBAYELSA Available Available Available\nAKWA IBOM AKWA IBOM\nCROSS RIVER CROSS RIVER\nEBONYI EBONYI\nABIA ABIA\nIMO IMO\nAvailable Available\n\nMTN\nANAMBRA ANAMBRA\nENUGU ENUGU\nBENUE BENUE\nKOGI KOGI\n\nNIGER NIGER\nABUJA, FCT ABUJA, FCT\nNASSARAWA Available Available Available\nKWARA KWARA\nPLATEAU PLATEAU\nTARABA TARABA\nBAUCHI BAUCHI\nGOMBE GOMBE\nADAMAWA Available Available Available\nBORNO BORNO\nYOBE YOBE\nJIGAWA JIGAWA\nKANO KANO\nKADUNA KADUNA\nKATSINA\nAvailable Available Available\nZAMFARA ZAMFARA\nKEBBI KEBBI\nSOKOTO SOKOTO"
+  }
+ ],
+ "parser": 2
+}

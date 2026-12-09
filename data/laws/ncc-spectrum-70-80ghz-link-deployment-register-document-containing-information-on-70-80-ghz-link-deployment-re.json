@@ -1,0 +1,26 @@
+{
+ "id": "ncc-spectrum-70-80ghz-link-deployment-register-document-containing-information-on-70-80-ghz-link-deployment-re",
+ "title": "Spectrum-70-80GHz Link Deployment Register Document containing information on 70/80 GHz link deployment register including operator names, commissioning dates, site parameters, antenna details, and li (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/Spectrum-70-80GHz_Link_Deployment_Register.pdf"
+  }
+ ],
+ "text_hash": "0aaa57e19493b01a",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Location Coordinates Site Information",
+   "text": "Location Coordinates Site Information\n\nGround height above Antenna height above Antenna Elevation Antenna Azimuth Transmit power Transmit Frequency Link polarization\nS/N Name of Operator Commissioning Commissioning Decommissioning Date Path Length (km) Site Longitude(E) Latitude (N) Site ID\nsea level (ASL) m ground level (AGL) m Angle (in degrees) angle (in degrees) EIRP (dBw)\ndate time (if cancelled)\n\nSITE A PARAMETERS 9.69743 5.87642 TWL001 Kaduna Lere No. 5 Zaria Road T/Wada 45 20 -6.06 188.96 3\n\n1 Tradeco Wireless 28/09/15 09:10am 3.5\nSITE B PARAMETERS 9.83221 7.53421 TWL002 Kaduna Lere No. 67 Kaltingo Street, Lere 45 30 6.06 172.38 3\n\n2\n\n3\n\n4\n\n5\n\n6\n\n7\n\n8\n\n9\n\n10"
+  }
+ ],
+ "parser": 2
+}

@@ -1,0 +1,51 @@
+{
+ "id": "ncc-connectivity-on-the-move-major-roads-network",
+ "title": "Connectivity on the Move Major Roads Network (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-01/Connectivity-on-the-Move---Major-Roads-Network.pdf"
+  }
+ ],
+ "text_hash": "497823b984bc8685",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Executive Overview: The Highway Experience",
+   "text": "“Your Network on the Road”\nInfrastructure\nNetwork coverage mirrors road density. Southern and\nCentral corridors (Lagos-Abuja-Port Harcourt) enjoy robust\nsignal, while the Northern borders face significant sparse\ncoverage\nWhile total blackouts are rare, they are concentrated.\nPrimary Roads account for the largest \"Zero Service\" gaps\n(326 km), compared to just 51 km on Trunk roads.\n\nOperator Lead\nIn a shift from national averages, T2 leads the technical\ncompliance on roads, outperforming larger legacy\ncarriers in keeping signals strictly within technical\nstandards along highways\n3 Proprietary & Confidential\nServices Offerings"
+  },
+  {
+   "num": "2",
+   "heading": "National Connectivity Status",
+   "text": "Total Road Network Analyzed: ~292,000 km of\nPrimary, Secondary, and Trunk roads.\n\nThe \"Zero Service\" Reality:\n\n• Primary Roads: 0.27% (326 km) have no\nservice from any operator.\n\n• Secondary/Trunk: Much lower gaps\n(<0.06%), indicating that main arteries are\ngenerally covered, but feeder roads face\ndead zones.\n\nTakeaway: Major highways are safe for\nconnectivity, but deeper primary routes still carry\na risk of total disconnection. Green: Trunk\n\n4 Proprietary & Confidential\nServices Offerings"
+  },
+  {
+   "num": "3",
+   "heading": "Operator Performance on the Go",
+   "text": "1. Compliant (Covered / In-Service)\nA road segment is considered \"Compliant\" or \"Covered\" only when it meets\nboth the signal strength and signal quality thresholds simultaneously.\n\nSignal Strength: RSRP (4G/5G) or RSCP (3G) must be greater than -95 dBm.\nSignal Quality: RSRQ (4G/5G) or Ec/No (3G) must be greater than -15 dB.\n\n2. Zero Coverage (Zero-Service)\nA road segment is classified as having \"Zero Coverage\" when the signal is\neffectively unusable or marginal.\n\nSignal Strength: RSRP (4G/5G) or RSCP (3G) is less than -100 dBm.\nSignal Quality: RSRQ (4G/5G) or Ec/No (3G) is less than or equal to -20 dB.\n\n5 Proprietary & Confidential\nServices Offeringson the Road"
+  },
+  {
+   "num": "4",
+   "heading": "Technology",
+   "text": "4G is the Highway Standard.\n\nSignal Strength: 5G actually delivers the\nstrongest raw signal (-96 to -98 dBm) on roads,\nbut its reach is limited.\n\nSignal Quality: 4G (LTE) is the most balanced\nperformer, with >97% quality compliance. It is\nthe reliable workhorse for GPS and streaming\non the move.\n\nLegacy Reliance: 3G remains critical for\n\"reach,\" providing a fallback in rural areas where\n4G fades, despite lower speeds\n\n6 Proprietary & Confidential\nServices"
+  },
+  {
+   "num": "5",
+   "heading": "RoadOfferings",
+   "text": "Type Trends\nTrunk vs. Primary Routes\n\nBest Performance: Secondary Roads have the\nhighest technical compliance (85.7%), likely due\nto their proximity to populated towns.\n\nThe Challenge: Trunk Roads (major interstate\nhighways) have the lowest compliance (79.1%).\n\nWhy it Matters: High speeds on highways +\nlower compliance = higher risk of dropped calls\nduring interstate travel\n\n7 Proprietary & Confidential"
+  },
+  {
+   "num": "6",
+   "heading": "Actionable Recommendations",
+   "text": "For Consumers\n\nDownload Maps Offline: With 326 km of zero service\non primary roads, don't rely solely on live streaming for\nnavigation.\n\nHardware Matters: A 4G-enabled phone is essential.\n3G is a fallback, but 4G offers 97% better signal\nquality to keep you connected at highway speeds.\n\nFill the Primary Gaps: Targeted deployment is needed to\nclose the 326 km \"Zero Service\" gap on Primary roads.\n\nTrunk Road Densification: Operators need to densify sites\nalong Trunk roads (currently the lowest compliance at 79%)\nto support seamless handovers for vehicles moving at speed.\n\n8 Proprietary & Confidential\nThank You\n\n9 Proprietary & Confidential"
+  }
+ ],
+ "parser": 2
+}

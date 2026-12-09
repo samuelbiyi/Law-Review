@@ -1,0 +1,26 @@
+{
+ "id": "ncc-2-6ghz-assignments",
+ "title": "2.6GHz Assignments (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/2.6GHz_Assignments.pdf"
+  }
+ ],
+ "text_hash": "df7811678bec922d",
+ "sections": [
+  {
+   "num": "2",
+   "heading": "6GHz SPECTRUM BAND",
+   "text": "FDD TDD\nCHANNEL BLOCK A1 B1 A2\nAIRTEL\nMTN OPENSKY AIRTEL\n\n20 MHz 30 MHz 10MHz\n\nSTATES Tx MHz 2500 -2520 2520 - 2550 2550 -2560 2560 -2570\n\nRx MHz 2620 -2640 2640 - 2670 2670 -2680 2680 - 2690 2575 2575 - 2615 2620\nLAGOS LAGOS\nOGUN OGUN\nONDO ONDO\nOSUN OSUN\nEKITI EKITI\nOYO OYO\nKWARA KWARA\n\nEDO EDO\nDELTA DELTA\nRIVERS RIVERS\n\nBAYELSA BAYELSA\n\nAKWA IBOM AKWA IBOM\n\nAIRTEL\nM\nCROSS RIVER CROSS RIVER\n\nEBONYI EBONYI\nABIA ABIA\nIMO\nANAMBRA\nENUGU\nT IMO\nBENUE\nKOGI\nNIGER\nABUJA\nN BENUE\nNASSARAWA NASSARAWA\nTARABA TARABA\nPLATEAU PLATEAU\nBAUCHI BAUCHI\nGOMBE GOMBE\nADAMAWA ADAMAWA\nBORNO BORNO\nYOBE YOBE\nJIGAWA JIGAWA\nKANO KANO\nKADUNA KADUNA\nKATSINA KATSINA\nZAMFARA ZAMFARA\nKEBBI KEBBI\nSOKOTO SOKOTO"
+  }
+ ],
+ "parser": 2
+}

@@ -1,0 +1,56 @@
+{
+ "id": "ncc-legal-guidelines-for-the-use-of-2-4ghz-ism-band-for-commercial-telecom-services-regulatory-guidelines-for-",
+ "title": "Legal Guidelines for the use of 2.4GHz ISM band for Commercial Telecom Services Regulatory guidelines for the use of 2.4 GHz ISM band for commercial telecom services in Nigeria employing Wi-Fi technol (NCC)",
+ "cap": null,
+ "collection": "Regulations (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Regulations",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/Legal-Guidelines_Regulations_Deployment_Of_Wi-Fi.pdf"
+  }
+ ],
+ "text_hash": "d51c28850865de66",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "OPERATIONAL GUIDELINES",
+   "text": "(a) Access to the spectrum will be on shared basis. There will be no exclusive assignment\nto any individual or organizations, whether for private, public or commercial use.\n\n(b) All users, both private and commercial service providers will be guided by the same\ntechnical specifications and operational restrictions, with respect to Wi-Fi hotspots\ndeployment\n\n(c) All equipment to be deployed must be type approved by the Commission prior to\nimportation and deployment in compliance with Section 132 of NCA 2003. Existing\n\nISM band operators who wish to adapt their present equipment for Wi-Fi deployment\nmust seek approval from the Commission.\n\n(d) All sites in which commercial Wi-Fi hotspots are to be provided must be registered\nwith the Commission.\n\n(e) ISM band will be permitted for both indoor and outdoor use.\n\n(f) Wide area deployment will not be allowed on the ISM bands, coverage or\ntransmission distance from a single hotspot must be within the distance stipulated in\nthe technical specification. Transmit power, antenna height and gain must be selected\nin order to keep emission within stipulated distances.\n\n2. LICENSING CONDITIONS\n2.1 All Wi-Fi Hotspots must be registered and authorised by the Commission. Such\nauthorisation sha ll be renewable annually.\n\n2.2 All commercial Wi-Fi Hotspot operators shall possess an ISP License.\n\n2.3 Tariffs of operators must be displayed within the operator’s premises and registered\nwith the Commission.\n\n2.4 A reliable customer billing system must be installed.\n\n2.5 All equipment to be deployed must be type approved by the Commission."
+  },
+  {
+   "num": "2",
+   "heading": "6 Each Hotspot shall maintain a log book for its day to day transactions. The log book",
+   "text": "shall be produced for inspection on demand by any accredited representative of the\nCommission.\n\n2.7 All customer premises equipment supplied by the operator must conform with the\nitems listed in the section TECHNICAL SPECIFICATIONS.\n\n3. TECHNICAL SPECIFICATIONS"
+  },
+  {
+   "num": "3",
+   "heading": "1 Basic Specifications: IEEE802.11b (Industry open standard)",
+   "text": "(a) Operating Frequency: 2.4 GHz (2,400-2,483 MHz)\n(b) Maximum Data Rate: 11/54 MBps\n(c ) Multiple Access Method:\n(d) Digital Modulation Scheme:\n(e) Maximum Coverage Distance:\n(f) Media Access Protocol: Collision Avoidance Technique\n(g) Wi-Fi deployments must be IEEE 802.11a, b, and g, and newer versions must\nbe backward compatible with 802.11b and g.\n\n3.2 Operational Features:\nTransmitter parameter limits\nTransmitter Power Limits (EIRP)\nThe peak power spectral density should not exceed 17dB in any 1MHz\n(i) Equipments using FHSS modulation < -10 dBW (100 mW) per 100 KHz EIRP\n(ii) Other types of modulation < -20 dBW (10 MW) per MHz EIRP.\n\n3.3 Automatic Transmit Power Control (ATPC)\nATPC feature should be declared with the ranges and the related tolerances and\nsubject to tests.\n\n3.4 Dynamic Frequency Selection/Adaptive Frequency Hopping Technique\nThe equipment should have the capability for dynamic frequency selection from the\nrange of hopping frequencies. The number of hopping channels should not be less\nthan 75. Occupancy on any frequency should not be more than 0.4s in any 30s period\n\n3.5 Bandwidth and Carrier Separation\nCarrier frequencies must be separated by at least 25kHz or the 20dB bandwidth of the\nhopping channel, whichever is greater.\nMaximum bandwidth must not exceed 1 MHz.\n\n3.6 Modulation\nThe Modulation type shall be wideband digital modulation system, using spread\nspectrum techniques to transmit and receive.\n\n3.7 Adaptive Frequency Hopping/Adaptive Dynamic Polling\nAll systems must be capable of Adaptive Frequency Hopping/Adaptive Dynamic\nPolling to enable dynamic allocation of hopping channels.\nFHSS modulation\nNumber of channels > 75\nChannel separation = separated by channel bandwidth as measured at 20 dB\nbelow peak power\nDwell time per channel < 0.4 seconds\nDSSS and other forms of modulation\n\n3.8 Spectrum Mask\n(i) (fH) = the frequency furthest above the frequency of maximum power where the\noutput power drops below the level of -80 dBm/Hz e.i.r.p. spectral power density\n(-30 dBm if measured in a 100KHz bandwidth)\n\n(ii) (fL) = the frequency furthest below the frequency of maximum power where the\noutput power drops below the equivalent level to -80 dBm/Hz e.i.r.p. spectral\npower density (-30 dBm if measured in a 100KHz bandwidth)\n\n3.9 Spurious emissions\nThe spurious emissions of the transmitter shall not exceed the values in tables 1 and 2\nin the indicated bands.\n\nFrequency range Limit when operating\n30 MHz – 1 GHz - 36 dBm\nAbove 1 GHz – 12.57 GHz - 30 dBm\n\nTable 2: Transmitter limits for wideband s purious emissions\n\nFrequency range Limit when operating\n30 MHz – 1 GHz -80 dBm/Hz\nAbove 1 GHz – 12.75GHz - 80 dBm/Hz\n\n3.10 Unwanted emissions\nEmission outside the Band should be less than -27dB.\n\n3.11 Coverage Diameter\nThe Distance for outdoor/indoor use should not exceed 200 m.\n\n3.12 Media Access Protocol\nThis shall be based on Collision Avoidance Technique. Duty cycle should be listen\nbefore talk.\n\n3.13 Data Rate\nThe data rate should be adjustable to a maximum of 11 Mbps for the case of\nIEEE802.11b and a maximum of 54 Mbps for IEEE802.11a/g. Automatic Data Rate\nSelection: variable from 1 – 54 MBits/sec in steps of 1 – 6 MBps.\n\n3.14 Frequency stability\nThe frequency stability shall be better than 10ppm.\n\n4 QUALITY OF SERVICE\n\n4.1 Interference\nNo interference shall be caused to any systems operating in any of the primary\nallocations in the band (e.g. FSS and Radiolocation)\n\n4.2 Availability of Connection\nThe Service provider is to guarantee 95% availability of its service to its subscribers."
+  },
+  {
+   "num": "4",
+   "heading": "3 Security",
+   "text": "The provider should take adequate measure to protect the data traffic to uphold the\nsubscriber’s right to privacy, as entrenched in the constitution of the Federal Republic\nof Nigeria. Minimum Standard specified by Wired Equivalent Privacy (WEP) /WPA\nbenchmarks must be met.\n\n4.4 After-sale Support and Maintenance\nThere shall be adequate support system to the subscriber in terms of repairs of\nequipment, upgrade facilities and other service failure reports on mutually acceptable\nterms and conditions.\n\n4.5 Service Agreement\nThe Service Agreement between the provider and subscriber shall be subject to\napproval by the Commission.\n\n4.6 Bit Error Rate\nBER objective: 10-5 Max.\n\n4.7 Hotpots\nThe number of permissible hotspots in any given area will take cognizance of\nacceptable quality of service, and the interference factor.\n\n5 TYPE APPROVAL\n\n5.1 All equipment must be type-approved by the Commission before commissioning.\n\n5.2 Manufacturers can type approve equipment on behalf of the vendors."
+  },
+  {
+   "num": "5",
+   "heading": "3 Where necessary the vendor may be required to make a presentation to the",
+   "text": "Commission on the service to be provided with the equipment.\n\n5.4 The time frame for the type approval will be a maximum of 4 months after\napplication.\n\n6. BACKHAUL FREQUENCIES\nFor the purpose of connecting Wi-Fi hotspots to the nearest switch/router for onward\nconnection to the internet or other global/national networks, the under- listed point-to-\npoint backhaul methods will be permitted."
+  },
+  {
+   "num": "6",
+   "heading": "1 Exclusive (FWA) Backhaul Frequency",
+   "text": "FWA licensees or other operators with frequency licenses consisting of multiple\nchannels/slots are free to reserve one of the slots for Point-to-Point backhaul links.\nThis can be used to backhaul their Wi-Fi hotspot traffic or to service ISPs and cyber-\ncafés. The rest of the slots can then be used for Point-to-Multipoint broadcast\nchannels.\n\n6.2 Microwave Backhaul Frequencies\nOperators requiring secured high-capacity backhaul links are free to apply for\nadditional microwave link frequency license under the same conditions applicable to\ntelephone network backhaul in the 15 GHz band.\n\n6.3 Satellite Backhaul\nOperators with existing domestic satellite licenses can use satellite backhaul to\nconcentrate Wi-Fi hotspot traffic.\n6.4 Leased Backhaul Links\nOperators, private individuals or organizations can lease bandwidth from Long\nDistance Operators or from domestic satellite providers for the purpose of linking their\nhotspot to internet access points or for concentrating hotspot traffic."
+  },
+  {
+   "num": "7",
+   "heading": "APPLICABLE INDUSTRY STANDARDS",
+   "text": "The above specifications are broadly based on ITU recommendations, IEEE standards\nand Wireless Internet Compatibility Alliance (WECA) guidelines.\n\nDated 12th of May, 2004.\n\nENGR E. C. A. NDUKWE FNSE, FNIM, OFR\nExecutive Vice Chairman/CEO\nNigerian Communications Commission"
+  }
+ ],
+ "parser": 2
+}

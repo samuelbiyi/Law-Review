@@ -1,0 +1,334 @@
+Report of the Stakeholders’ Forum on the Telecommunications
+Identity Risk Management System (TIRMS)
+
+1. Introduction
+The Nigerian Communications Communication (the Commission) in exercise of its
+powers under the Nigerian Communications Act 2003 (the Act), commenced the
+process of the draft framework on Telecommunications Identity Risk Management
+System (TIRMS).
+Based on the Commission’s policy of participatory rule -making, the framework was
+published on its website for comments from the general public, particularly its licensees
+and other Stakeholders. Further to this, the Commission received submissions from a
+few stakeholders.
+As required by Section 58, of the Act, Notice of a Stakeholder Consultative forum was
+published on the Commission’s Website, and in Two (2) National Dailies (Daily Trust
+and ThisDay Newspaper on February 27, 2026, scheduling a Stakeholders’ Forum on
+the Draft Framework for Thursday, March 26, 2026.
+2. The Stakeholders’ Forum
+The Stakeholders’ Forum was held virtually as scheduled. It commenced at 2:10pm and
+was chaired by the Executive Commissioner Stakeholders Management (ECSM), Ms
+Rimini Makama, representing the Executive Vice Chairman/Chief Executive Officer,
+Dr Aminu Maida. Attendees at the Stakeholders’ Forum included Staff of the
+Commission, representatives of Mobile Network Operators (MNOs) and other
+interested Stakeholders.
+
+
+
+
+                                                                                       1
+2.1 Summary of the Opening Remarks by the Director, Cyber Security & Internet
+Governance
+The Director, Cyber Security & Internet Governance, emphasized the central role of
+Digital Trust in sustaining Nigeria’s digital economy, noting the trust must be embedded
+across the telecommunications value chain through secure, privacy-preserving, inclusive,
+and user-friendly identity systems. The remarks highlighted the purpose of the Telecoms
+Identity Risk Management System (TIRMS) as centralized, regulatory-backed platform
+designed to enhance identity assurance of mobile numbers and reduce fraud associated
+with churned, swapped, and recycled MSISDNs, through inter-agency collaboration.
+
+She further noted that, in line with the Nigerian Communications Act, 2003, the
+Commission published a Stakeholders’ Consultative Document on February 27, 2026,
+proposing amendments to the Quality of Service (QOS) Business Rules 2024, and the
+Registration of Communications Subscribers Business Rules 2022. The consultation forum
+was convened to present the TIRMS platform, discuss the proposed regulatory
+amendments, and consider stakeholder feedback. The outcome of the engagement is
+expected to support the effective implementation of the TIRMS and reinforce trust,
+consumer protection, and confidence in Nigeria’s digital ecosystem.
+2.2 Summary of the Welcome Address Delivered by the Executive
+Commissioner Stakeholder Management on Behalf of the Vice Chairman of the
+Nigerian Communications Commission at the Stakeholders’ Forum
+The Executive Commissioner, Stakeholder Management (ECSM), welcomed all attendees
+and delivered the keynote address on behalf of the Executive Vice Chairman/CEO of the
+Nigerian Communications Commission (NCC), Dr. Aminu Maida.
+The speech highlighted the growing risks associated with the fraudulent use of mobile
+numbers such as churned, recycled, swapped, and barred MSISDNs which increasingly
+enable identity theft, financial fraud, and weaken public trust in Nigeria’s digital ecosystem.
+To address these threats, the NCC introduced the TIRMS platform as a secure,
+regulatory-backed system designed to enhance mobile number integrity, strengthen user
+accountability, and reduce fraud across key sectors. The platform empowers service
+providers to verify and validate mobile numbers flagged for suspicious activity before
+granting access to services.
+She further outlined proposed amendments to the Quality of Service (QoS) and
+Registration of Communications Subscriber Regulations. These amendments will require
+operators to notify subscribers at least 14 days prior to number churn, submit churn data
+to TIRMS within seven days, and support a new framework for blocking fraudulently
+registered or utilized MSISDNs. These measures aim to promote transparency, safeguard
+subscribers, and reinforce regulatory clarity in support of TIRMS objectives.
+
+
+                                                                                             2
+On behalf of the EVC, the ECSM reaffirmed the Commission’s commitment to
+cross-sector collaboration with stakeholders, regulators, and law-enforcement agencies to
+promote a unified “One Government” approach to digital security. Stakeholders were
+encouraged to actively participate in the discussions to help strengthen Nigeria’s digital
+environment and advance the nation’s digital economy.
+2.3 Presentation on the Telecoms Identity Risk Management System (TIRMS)
+by Emaiban Echono (Senior Manager Cyber Security & Internet Governance)
+The Nigerian Communications Commission (NCC) has identified significant and growing
+risks tied to mobile number misuse in Nigeria. These risks stem from recycled, churned,
+swapped, barred, or blacklisted phone numbers (MSISDNs) being exploited for fraud,
+compounded by society’s heavy reliance on mobile-enabled services such as payments, e-
+commerce, government services, and remote work. Fragmented identity systems have
+further enabled SIM-swap attacks and identity theft, creating an urgent need for a real-
+time, privacy-preserving, and interoperable verification solution.
+TIRMS is proposed as that solution, a centralised, regulatory-backed data-sharing platform
+that enables real-time verification of mobile number status by regulators and licensed
+entities. It addresses the full lifecycle of a phone number, from active use through
+dormancy, recycling, and reassignment, closing the verification gaps that fraudsters
+currently exploit. Its core objectives are to improve access to legitimate mobile number
+services, reduce fraud by helping service providers instantly validate number status, and
+enhance cross-sector security through proactive, real-time checks.
+The platform delivers benefits across the entire ecosystem: operators gain better fraud
+detection and cleaner subscriber records; consumers are protected from identity theft
+linked to reused numbers; regulators gain transparent and measurable identity assurance;
+the financial sector benefits from stronger risk signals and faster case resolution; and law
+enforcement receives enhanced investigative support. Overall, TIRMS is positioned as a
+secure, scalable foundation for safeguarding Nigeria’s digital economy through cross-
+sector governance, real-time verification, improved identity trust, and safer digital and
+financial transactions nationwide.
+
+
+
+
+                                                                                          3
+2.4 Presentation on the Proposed Changes to Subsidiary Legislations and
+Regulatory Instruments
+by Mr Tewi Tanko (Senior Manager, Telecoms Laws And Regulation)
+The proposed amendments to subsidiary legislation and regulatory instruments are
+necessary to give effect to the Telecommunications Identity Risk Management System
+(TIRMS). The three core objectives of TIRMS are to improve access to mobile number
+services across key sectors to aid user accountability, reduce fraud risks by enabling service
+providers to verify mobile numbers that have been recycled, swapped, barred, or
+blacklisted before granting access to services, and improve service quality, inclusion, and
+infrastructure resilience.
+The proposed legislative amendments span two key regulatory instruments. The first is the
+Quality of Service Business Rules (QoS BR), where several changes are proposed. Under
+Section 2.3.1, a new sub-clause requires operators to notify affected subscribers via an
+alternative line or email at least 14 days before the final date of churning, applicable to both
+post-paid and prepaid lines. A further new provision under Section 2.3.2 mandates that
+operators submit details of all churned numbers to TIRMS within seven days of completing
+the churn process, ensuring the system maintains an up-to-date record of number lifecycle
+changes.
+The second instrument is the Registration of Communications Subscribers Business Rules
+(RCSBR). Under Part VI Governance Section 6.1(10), existing provisions requiring
+operators to flag and deactivate SIMs involved in fraudulent registration will be relocated
+to a new dedicated Part VII. This new Part VII, titled MSISDN Blocking and Access
+Limitations, will consolidate all provisions relating to the blocking and restricted access of
+MSISDNs, setting out clear procedures and rules for blocking fraudulently registered
+numbers or those identified as having been used in fraud or suspected fraudulent activities.
+Together, these amendments create the legal and operational backbone required for
+TIRMS to function effectively as Nigeria’s centralised mobile identity risk management
+infrastructure.
+
+
+
+
+                                                                                              4
+      3. Comments From Stakeholders on the Consultation Process for the Telecoms
+      Identity Risk Management Systems (Tirms) Platform
+      Presented by Anthonia Adaba (Manager Telecoms Laws And Regulation)
+
+MTN Nigeria Communications Plc
+
+Issue/Matter         Comments                     Recommendations            Commission’s Remark
+
+Development of the   MTN        notes      and    MTN         respectfully   The Commission notes
+Telecoms Identity    commends               the   recommends         that:   the comments of MTN
+Risk Management      objectives of the            The       Commission       and wishes to state that all
+System (TIRMS)       proposed          TIRMS      should establish a         existing processes will be
+                     platform              and    multi-stakeholder          streamlined into the
+                     respectfully sets out        Technical Working          TIRMS Platform. This
+                     the following context        Committee to define        streamlining will take into
+                     for the Commission’s         the           technical,   consideration the multiple
+                     kind consideration:          operational,               stakeholders and the
+                     a. MTN notes that            integration, and cost-     different functions of the
+                     although the SIM             recovery framework         TIRMS Platform and will
+                     Replacement           and    for     the     TIRMS      ensure all stakeholders are
+                                                                             onboard and aligned on
+                     Recycling Notification       platform.           The
+                                                                             the processes.
+                     Solution            API,     Committee will be
+                     introduced       through     responsible          for   MTN should note that
+                     the         CBN–NCC          defining the technical     TIRMS has functions
+                     initiative and operated      and         operational    beyond SIM Swap , it will
+                     via NIBSS, provides          framework of the           also cater for churned
+                     real-time      MSISDN        TIRMS         platform,    numbers and fraud related
+                     lifecycle notifications      establishing               number reporting both of
+                     to financial institutions    integration                which are not covered in
+                     using a push model, its      requirements       with    earlier efforts .
+                     adoption by banks and        operators’ systems,
+                     other           financial    and developing a fair      More so, the Commission
+                     institutions          has    cost and access model      will ensure there are
+                     remained very low.           that allows operators      uniform standards on data
+                     b. MTN argues that           to recover expenses        and pricing as part of the
+                     the proposed TIRMS           incurred in providing      deployment process.
+                     platform replicates the      real-time MSISDN
+                     same design and              notifications.      The
+                     functionality as the         Commission should
+                     existing             SIM     engage the CBN to
+                                                                                                 5
+                        swap/recycling               mandate banks and
+                        notification solution        financial institutions
+                        and is therefore likely      to adopt the TIRMS
+                        to face the same             platform and integrate
+                        adoption challenges.         real-time MSISDN
+                        MTN considers that           swap/recycle
+                        the      absence       of    validation into their
+                        compulsory adoption          notification systems.
+                        could      make      the
+                        TIRMS         platform
+                        ineffective and expose
+                        the sector to the same
+                        problems        already
+                        affecting the current
+                        solution.
+Amendment          of   We note that the new         Due       to     limited    The Commission has
+subscriber     churn    sub-clause            (ii)   alternative      contact    noted                  the
+process under the       proposed             the     data, the Commission        Comments/recommend
+Quality-of-Service      introduction of a 14-        should require pre-         ations and will take them
+Business Rules- Pre-    day          pre-churn       churn notifications to      into consideration in its
+Churn Notification      notification to the          the          customer’s     final review of the
+Process                 affected customer via        primary number and          Business Rules.
+                        his/her alternative line     treat notifications to
+                        or email address. MTN        alternative numbers
+                        aligns     with      the     or emails on a
+                        Commission on the            besteffort basis. This
+                        need to ensure that          best-effort         basis
+                        impacted customers           would            require
+                        are duly notified. In        operators to:
+                        light of the above           a.Send        pre-churn
+                        comment,             the     notifications          to
+                        Commission should            alternative lines or
+                        consider the following:      emails only if they are
+                                                     on the operator’s
+                        a.The proposed 14 -          network or have been
+                        day            pre-churn     provided by the
+                        notification      to   a     customer.
+                        subscriber’s alternative     b. Operators should
+                        line may not be              keep           verifiable
+                        effective, as it assumes     records of notification
+                        all customers have           attempts to enable
+                                                                                                    6
+another line on the        audits,         resolve
+same network. In           subscriber disputes,
+reality,         many      and       demonstrate
+subscribers either do      good              -faith
+not have alternative       compliance,
+lines or have them on      recognizing         that
+different    networks,     delivery    may       be
+which        operators     affected by factors
+cannot access or verify    beyond their control.
+due to the absence of a    c. Operators should
+unified, real -time        expand      awareness
+database of all NIN -      campaigns        across
+linked numbers.            multiple channels to
+                           educate subscribers
+b. Relying on email as     on inactivity rules,
+a notification channel     deactivation risks, and
+is impractical because     how to maintain or
+email addresses are not    recover their lines.
+mandatory in SIM
+registration or NIN         A      best    -effort
+verification data, and     notification     model
+where collected, they      balances practicality
+are often outdated or      with       compliance,
+unreliable. As a result,   while         allowing
+operators lack accurate    operators to gradually
+email records, leading     collect      customer
+to low delivery success    emails        through
+and              limited   consent         -based
+effectiveness of such      campaigns to improve
+notifications.             fallback notification
+c.The      Commission      channels in line with
+should note that pre-      data protection rules.
+churn notifications are
+only likely effective if
+the customer has the
+same           network
+secondary line or a
+valid email address.
+Based on international
+practices, regulators in
+India, the UK, and the
+                                                      7
+                     US       use     flexible
+                     approaches             to
+                     inactivity-based
+                     deactivation, relying
+                     mainly on primary
+                     channels rather than
+                     alternative contacts.
+                     Nigeria           should
+                     similarly adopt a
+                     robust, multi-layered
+                     prechurn notification
+                     model that prioritizes
+                     the primary MSISDN
+                     and uses alternative
+                     contacts only when
+                     verified             and
+                     consented.
+Reclaim of Monies    MTN notes that the          MTN             proposes      The Commission has
+Left in Account by   current Business Rules      revising the Business         noted                 the
+Prepaid Customer     on            reclaiming    Rules to align with the       comments/recommenda
+Upon          Line   deactivated          line   Commission’s                  tions and will take them
+Deactivation         balances are vague and      Guidance, ensuring a          into consideration in its
+                     recommends using the        consistent and clear          final review of the
+                     proposed                    process for claiming          Business Rules.
+                     modifications          to   airtime              from
+                     standardize           the   deactivated          lines.
+                     process in line with the    “Subject to the provisions
+                     Commission’s                of the Guidance on
+                     Guidance               on   Unutilized              and
+                     unutilized           and    Unclaimed Subscribers’
+                     unclaimed airtime.          Recharges in the Nigerian
+                                                 Communications Sector,
+                                                 airtime left in account on
+                                                 deactivation can be
+                                                 claimed by subscribers
+                                                 once proof of ownership
+                                                 can be established at any
+                                                 given time within 1 year
+                                                 (less any fee paid by the
+                                                 operator for the number
+
+                                                                                                 8
+                                         within the 1- year of non-
+                                         RGE)”.
+
+4. Vote of Thanks by Mr Abdulazeez Adamu (Head Online Safety, Cyber
+Security & Internet Governance
+Mr Abdulazeez Adamu expressed honour in delivering the vote of thanks at the
+Stakeholders Forum, highlighting its role in promoting transparent governance and the
+Commission’s commitment to regulatory excellence through consensus.
+He acknowledged the Chief Host, specially thanking Dr. Aminu Maida, the Executive
+Vice Chairman of the Commission, for his leadership and dedication to advancing the
+communications sector. Recognition was also extended to Ms. Rimini Makama, the
+Executive Commissioner for Stakeholder Management, the Director of Cyber Security
+and Internet Governance Department, and the Head of Legal and Regulatory Services
+Department, for their efforts in coordinating the Stakeholders Forum.
+Gratitude was further extended to Stakeholders, Licensees, Communications Experts,
+the Public, and the media for its participation.
+The Speaker thanked everyone for their time and wished all safe journey home.
+
+
+Dated May 12, 2026
+                                Dr. Aminu Maida
+                                  EVC/CEO
+                      Nigerian Communications Commission
+
+
+
+
+                                                                                   9
+

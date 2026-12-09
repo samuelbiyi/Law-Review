@@ -1,0 +1,56 @@
+{
+ "id": "sec-download-the-circular-pdf-641-6-kb",
+ "title": "Download the Circular pdf • 641.6 KB (SEC)",
+ "cap": null,
+ "collection": "Circular (SEC)",
+ "jurisdiction": "Federal",
+ "year": null,
+ "status": "Issued by the Securities and Exchange Commission",
+ "regulator": "SEC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Securities and Exchange Commission website",
+   "url": "https://sec.gov.ng/documents/1427/CIRCULAR_Number_26-1._Minimum_Capital_Requirements.pdf"
+  }
+ ],
+ "text_hash": "e7a421109c44d817",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "INTRODUCTION",
+   "text": "The Securities and Exchange Commission (“the Commission”), pursuant to its statutory mandate under the\nInvestments and Securities Act, 2025, to regulate and develop the Nigerian capital market, hereby issues\nthis Circular on the revision of Minimum Capital (MC) applicable to all categories of regulated capital market\nentities.\nThis review is informed by the need to strengthen market resilience, enhance investor protection, align capital\nadequacy with the evolving risk profile of market activities, and ensure that regulated entities possess\nsufficient financial capacity to discharge their obligations in a sustainable manner."
+  },
+  {
+   "num": "2",
+   "heading": "OBJECTIVES",
+   "text": "The revised MC framework seeks to:\n\n Enhance the financial soundness and operational resilience of market operators;\n Align capital requirements with the scope, complexity, and risk exposure of regulated activities;\n Promote market stability and systemic risk mitigation; and\n Support innovation and orderly development of new market segments, including digital assets and\ncommodities markets."
+  },
+  {
+   "num": "3",
+   "heading": "SCOPE OF APPLICATION",
+   "text": "This Circular applies to all entities regulated by the Commission, including but not limited to:\n\n Core and non-core capital market operators;\n Market infrastructure institutions;\n Capital market consultants;\n Financial technology (FinTech) operators;\n Virtual Asset Service Providers (VASPs); and\n Commodity market intermediaries."
+  },
+  {
+   "num": "4",
+   "heading": "REVISED MINIMUM CAPITAL",
+   "text": "The revised Minimum Capital for regulated entities are set out below. All capital figures are stated in\nNigerian Naira (₦).\n\nRegulated Entities 2015 MC (₦)\n\nA) CORE REGULATED FUNCTIONS:\nBrokerage Services:\nBroker (client execution only) 200.00 million\nDealer (proprietary trading only) 100.00 million\nBroker-Dealer\n· client execution, proprietary trading, 300.00 million\nmargin/securities lending and advisory services.\nSub-Broker (Digital) 10.00 million\nSub-Broker (Corporate) 10.00 million\n\nSub-Broker (Individual) 2.00 million 10.00 million\nInter-Dealer Broker 50.00 million\nFund/Portfolio Management Services:\nTier 1 –Portfolio Managers (Full Scope)\n· Management of Collective Investment Schemes\n(CIS) and Alternative Investment Funds (Private\nEquity, Venture Capital, Infrastructure Funds etc.)\nabove ₦20.00 billion Net Asset Value (NAV).\n· Discretionary and Non-Discretionary Private\nPortfolio Management Services above ₦20.00\nbillion Assets under Management (AuM).\n· Exposure to foreign instruments up to 40% of the\nNAV.\nNote - Any Fund and Portfolio Manager with\nNAV/AuM of more than ₦100.00 billion should have\na minimum of 10% of the NAV/AuM as capital.\n\nTier 2 –Fund/Portfolio Managers (Limited Scope)\n· Management of CIS with limited pooled fund\ncreation of not more than 10 times the required\ncapital (₦20.00 billion) on Net Asset Value\n(NAV).\n· Discretionary and Non-Discretionary Private\nPortfolio Management Services of not more than\n₦20.00 billion.\n· Exposure to foreign instruments of not more than\n20% of the NAV.\nTier 3 – Alternative Investment Fund Managers:\nPrivate Equity Fund Manager 150.00 million 500.00 million\nVenture Capital Fund Manager 20.00 million 200.00 million\n\nRegulated Entities 2015 MC (₦)\n\nB) NON-CORE REGULATED FUNCTIONS:\nIssuing House:\nTier 1 – Issuing House\n· Non-Interest Finance services\n· Advisory & Arrangement services\n· No underwriting\nTier 2 –Issuing House with Underwriting\n· Offers a ‘one-stop-shop’ for issuers.\n· Provide underwriting services. 200.00 million\n· Renders advisory and product development\nservices.\n\nRating Agency 150.00 million\nRegistrar 150.00 million\nTrustees 300.00 million\nUnderwriters 200.00 million\nInvestment Adviser (Corporate) 5.00 million\nInvestment Adviser (Individual) 2.00 million\n\nC) Market Infrastructure:\nCentral Counter Party (CCP) 5.00 billion\nClearing and Settlement Company (CSC) 200.00 million\nComposite Securities Exchange\n· Trading and Listing of all types securities.\nNon-Composite Securities Exchange\n· Focus on a single type of security, commodity or 500.00 million\nfinancial product.\nTrade Repository 100.00 million\n\nD) Consultants:\nCapital Market Consultant (Corporate) 5.00 million\nCapital Market Consultant (Individual)\nCapital Market Consultant (Partnership) 2.00 million\n\nE) Fintechs:\nRobo Adviser 10.00 million\nCrowd Funding Intermediary 100.00 million\n\n2015 MCR Revised MCR\nRegulated Entities\nF) Virtual Asset Service Providers:\nAncillary Virtual Assets Service Providers\n(AVASPs)\nDigital Assets Offering Platform (DAOP) 500.00 million\nDigital Assets Intermediary (DAI)\nDigital Assets Platform Operator (DAPO) (including\nToken issuers)\nReal-world Assets Tokenization and Offering\nPlatform (RATOP)\nDigital Assets Exchange (DAX) 500.00 million\nDigital Assets Custodian 500.00 million\n\nG) Commodity Market Intermediaries:\nCollateral Management Company (CMC):\nTier 1 – Local/ Regional Operations 50.00 million\nTier 2 - National/International reach 50.00 million\n\nCommodities Broker/Dealer 10.00 million\nCommodities Broker 7.00 million\nCommodities Dealer 3.00 million\nWarehousing Operators 50.00 million\n\nH) OTHER ENTITIES\nCustodian of Securities (Bank) 200.00 million\nNon-Bank Custodian - 50.00 billion + 0.1% of AUC\nDealing Member Banks 200.00 million\nNominee Company 0.001 million\nReceiving Banker (Banker to an Issue) 200.00 million"
+  },
+  {
+   "num": "5",
+   "heading": "TIMELINE FOR COMPLIANCE",
+   "text": "All affected entities are required to comply with the revised Minimum Capital Requirements on or before 30\nJune 2027. Entities that fail to meet the prescribed requirements within the stipulated timeline shall be\nsubject to appropriate regulatory sanctions, including suspension or withdrawal of registration, as may be\ndetermined by the Commission."
+  },
+  {
+   "num": "6",
+   "heading": "TRANSITIONAL ARRANGEMENTS AND GUIDANCE",
+   "text": "The Commission may, upon application and on a case-by-case basis, consider transitional arrangements\nwhere justified. Detailed guidance on compliance modalities and capital verification processes shall be\nissued separately."
+  },
+  {
+   "num": "7",
+   "heading": "EFFECTIVE DATE",
+   "text": "This Circular takes effect from the date of publication.\nBY ORDER OF THE COMMISSION\nSecurities and Exchange Commission\nAbuja, Nigeria"
+  }
+ ],
+ "parser": 2
+}

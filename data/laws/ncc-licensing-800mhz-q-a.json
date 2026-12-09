@@ -1,0 +1,31 @@
+{
+ "id": "ncc-licensing-800mhz-q-a",
+ "title": "Licensing 800MHz Q&A (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/Licensing-800MHz_Q%26A.pdf"
+  }
+ ],
+ "text_hash": "9b30c100f0b85bbc",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "The attachments concerning (see Appendix B.4) on page C is missing on the website. I",
+   "text": "am therefore asking what template to use to fill the following:\n\n• Participating entities\n\n• Independence of Applicants and cross-ownership (Bidder Relationships)\n\n• Identification of professional advisor’s supporting the applicant’s\nsubmission\n\nAnswer\n\n1. The appendix intended is Appendix A.3 on page E of the Information Memorandum\nand NOT Appendix B.4 on page C, as erroneously indicated"
+  },
+  {
+   "num": "2",
+   "heading": "There are no specific templates for (a) Participating entities, (b) Independence of",
+   "text": "Applicants … and (c) Identification of Advisors ….\n\nHowever, the Commission will accept a letter providing details on these issues. The\nletter shall be duly signed by at least a member of the Bid Team and affixed with the\nApplicant’s company seal.\n\nWe thank you for the observation and regret the error."
+  }
+ ],
+ "parser": 2
+}

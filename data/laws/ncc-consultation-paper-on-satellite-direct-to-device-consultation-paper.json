@@ -1,0 +1,151 @@
+{
+ "id": "ncc-consultation-paper-on-satellite-direct-to-device-consultation-paper",
+ "title": "Consultation Paper on Satellite Direct to Device Consultation Paper (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-01/Consultation-Paper-on-Satellite-Direct-to-Device_2.pdf"
+  }
+ ],
+ "text_hash": "0b1a5674b2b86949",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Introduction",
+   "text": "The Nigerian Communications Commission (the Commission), in furtherance of its\nstatutory mandate under Section 71 of the Nigerian Communications Act 2003, invites\nstakeholders to provide input on the potential introduction of Satellite Direct-to-Device\n(D2D) connectivity in Nigeria.\nRecent advances in satellite and non-terrestrial network technologies are enabling mobile\ndevices to connect directly to satellites and, in some cases, airborne platforms. These\ndevelopments may complement Nigeria’s terrestrial networks by:\n• Extending coverage to underserved and unserved areas.\n• Providing backup connectivity during outages or disruptions.\n• Strengthening emergency communications and resilience; and\n• Supporting national objectives on digital inclusion, security, innovation and economic\ndevelopment.\nThese D2D services are being developed in primarily two main categories:\n• Connecting bespoke/tailored devices directly to satellites using spectrum allocated\nfor traditional Mobile-satellite services (MSS).\n• Connecting unmodified cell phones directly to satellites using spectrum allocated\nfor mobile terrestrial networks (IMT).\n\nThe Commission recognizes that any future D2D framework must:\n• Support universal access goals.\n\n• Preserve incentives for continued terrestrial network investment; and\n\n• Ensure efficient spectrum management, fair competition, consumer protection, and\nnational interest outcomes."
+  },
+  {
+   "num": "2",
+   "heading": "Key Definitions",
+   "text": "For this Consultation, the Commission uses the following working definitions:\n• Direct-to-Device (D2D) services: Voice, messaging, and/or data services\ndelivered directly from satellites (and potentially airborne platforms) to user devices.\n• Non-Terrestrial Networks (NTN): Satellite or airborne platforms and associated\nnetwork elements used to deliver D2D-type services.\n• Mobile-Satellite Service (MSS) Spectrum: Spectrum internationally allocated by\nthe ITU for Mobile-Satellite Services.\n• MSS services: Services delivered in MSS spectrum, including satellite\nvoice/narrowband data, safety-of-life services, and other operational uses."
+  },
+  {
+   "num": "3",
+   "heading": "Background and Regulatory Context",
+   "text": "The Commission’s inclination towards the consideration of Satellite D2D connectivity is\nguided by its statutory responsibility to ensure accessible, reliable, and efficient\ncommunications services across Nigeria, while promoting competition, innovation, and\nthe optimal use of spectrum in a technology-neutral manner. In engaging this issue, the\nCommission is mindful of the following factors:\n• Universal access and service continuity:\nSupporting universal access for people, businesses, and public institutions across\ndifferent geographies and circumstances, including situations where resilience,\nredundancy, or continuity of service is critical.\n• Complementarity of solutions:\nRecognizing that achieving national connectivity objectives may require a combination\nof approaches, deployed in ways that are appropriate to specific use cases, locations,\nand operational conditions.\n• Evidence from national assessments:\nFindings from the Commission’s 2024 cluster gap study conducted by the Universal\nService Provision Fund (USPF), which identified 87 clusters affecting\napproximately 23.37 million people, highlight areas where connectivity challenges\npersist and where multiple solutions may be relevant.\n• Evolving technology and market developments:\nOngoing advances in communications technologies, including non-terrestrial network\ncapabilities, are expanding the range of potential service delivery models and raising\nimportant considerations for spectrum management, coexistence, competition,\nconsumer protection, and security.\n• International regulatory engagement:\nAligning with international developments, the Commission is mindful of ongoing\nstudies within the International Telecommunication Union (ITU) in preparation for the\nWorld Radiocommunication Conference 2027 (WRC-27), particularly Agenda Item\n1.13 which is examining possible new allocations to the Mobile-Satellite Service (MSS)\nin the frequency range 694/698 MHz to 2.7 GHz to enable direct connectivity between\nspace stations and International Mobile Telecommunications (IMT) user equipment, in\norder to complement terrestrial mobile network coverage, in accordance with\nResolution 253 (WRC-23).\n5\nIn parallel, regulators in several jurisdictions are engaging stakeholders to better\nunderstand emerging D2D models and their national implications. In this context, the\nCommission considers it timely to consult stakeholders, gather evidence, and assess the\npotential benefits, opportunities, and risks of D2D connectivity in Nigeria.\nAs this process unfolds, the Commission will continue to actively participate in relevant\nITU studies and international discussions. Any future policy decisions, spectrum\nauthorisations or regulatory frameworks for D2D services in Nigeria will be evidence-\nbased and aligned with national communications objectives."
+  },
+  {
+   "num": "4",
+   "heading": "Purpose of Consultation",
+   "text": "The objectives of this Consultation are to:\n• Seek evidence-based input on potential use cases, benefits, risks, and public-interest\nconsiderations associated with D2D services in the Nigerian context;\n• Gather stakeholder views on suitable technologies and network architectures,\nincluding expected performance characteristics and deployment considerations; and\n• Inform the Commission’s assessment of potential spectrum demand, coexistence,\nand authorization considerations, ahead of any regulatory framework for Satellite\nD2D connectivity."
+  },
+  {
+   "num": "5",
+   "heading": "Consultation Process",
+   "text": "This Consultation process is for six weeks from the date of its publication on the\nwebsite of the Commission. The expected responses to the consultation questions will\nguide the Commission when it commences its rule making process as outlined by\nSection 71 of the Nigerian Communications Act 2003. The Process is open to licensees\nin the Nigerian Communications Sector, consumers, agencies of government,\ninternational agencies and Civil Society Organizations (CSOs)."
+  },
+  {
+   "num": "6",
+   "heading": "Submission and Feedback Process",
+   "text": "Stakeholders are invited to submit their responses via the official online form:\nhttps://forms.cloud.microsoft/r/Mv0YehK2b1\nQuestions marked with an asterisk (*) are mandatory and must be completed for\nsuccessful submission. Other questions should be answered where relevant to the\nrespondent’s role, operations, or experience, or may be left blank if not applicable. All\nsubmissions should be completed on or before Monday, 23rd February 2026.\nThe online form is the primary channel for feedback. The email address\nstakeholders@ncc.gov.ng may be used strictly for clarification, additional enquiries,\nor to submit supporting documentation. The subject line should clearly state the title of\nthe Consultation Paper."
+  },
+  {
+   "num": "7",
+   "heading": "Conclusion",
+   "text": "The Commission has created a consultation layer in its rule making process to open it\nup for more participation and engagement. This is also intended to help the\nCommission feel the pulse of the Nigerian Communications Sector. Clearly, this\napproach will enhance the rule making process, build cross-sectoral consensus and ease\nthe bottlenecks in the legislative process. The Commission looks forward to robust\nresponses/feedback from all stakeholders, within and outside Nigeria.\n\nDated 12th January 2026\n\nDr. Aminu Maida\nEVC/CEO\nNigerian Communications Commission\n\n7\nSchedule\n\nFeedback & Comments Response Template\nPlease submit your responses to the consultation questions via the official online form\nat: https://forms.cloud.microsoft/r/Mv0YehK2b1.\nA copy of the questions is provided here for reference.\n\nConsultation Paper *\n\nName *\n\nMobile Number/Contact Number *\n\nRepresentation * (If on behalf of any\nOrganization or entity)\n\nName of Organization/Company/Licensee *\n\nRespondent Category * ☐ Satellite Operator\n\nWebsite & Email Address *\n\nDo you want all your comments/responses published? *\nDo you want all your comments/responses kept confidential? *\n\nDo you want some of your comments/responses kept confidential? * Yes/No\nPlease specify below\n\nPlease specify Questions to be kept Confidential*\n\n1. Consultation Questions\n\nQuestion Response/Comment\n\nOverall Position and Key\nConsiderations\n1. What is your organization’s overall\nposition on the introduction of\nSatellite Direct-to-Device (D2D)\nservices in Nigeria?*\n2. What key risks, concerns, or\nunintended consequences should\nthe Commission be aware of in\nconsidering a D2D framework?*\n\nMarket Opportunity and Benefits\n3. What is the market opportunity for\nD2D services in Nigeria? *\n4. Can you describe the nature of the\nbenefits that could be delivered to\npeople and business in Nigeria and\nwhat do you estimate\nthe magnitude of the benefits to\nbe? *\n\n5. Are there any wider citizen or\nsocietal benefits that D2D services\ncould deliver that the market is not\ncurrently able to deliver? *\n6. Why might the market fail\nto deliver these benefits? *\n\nInterest, Customer Segments and Use\nCases\n7. Do you have an interest in offering\nD2D services or expanding an\nexisting service? *"
+  },
+  {
+   "num": "8",
+   "heading": "Which customer segments, devices",
+   "text": "and use cases would be served? *"
+  },
+  {
+   "num": "9",
+   "heading": "What are the use cases and the",
+   "text": "benefits these services would\ndeliver? *"
+  },
+  {
+   "num": "10",
+   "heading": "Indicate whether your D2D",
+   "text": "services are:\n\n☐ MSS based\n☐ IMT based\n☐ Other\nRelationship with Existing Mobile\nNetworks"
+  },
+  {
+   "num": "11",
+   "heading": "Would your D2D service",
+   "text": "complement or compete with\nservices delivered over existing\nmobile networks? Please explain."
+  },
+  {
+   "num": "12",
+   "heading": "Are you in talks with any Satellite",
+   "text": "operator to potentially provide\nD2D in Nigeria? If YES,\nkindly provide the Commission\nwith details of your engagements?\n\nTechnology, Architecture and Service\nPerformance"
+  },
+  {
+   "num": "13",
+   "heading": "What capacity and quality of",
+   "text": "service could be delivered with the\nD2D service you are proposing?\n\n10"
+  },
+  {
+   "num": "14",
+   "heading": "What percentage of the Nigerian",
+   "text": "landmass could be covered, and\nwould coverage be provided\nindoors?"
+  },
+  {
+   "num": "15",
+   "heading": "Should D2D services be limited to",
+   "text": "particular geographic areas, to\nspecific use cases or should it be\ngenerally available without any\nlimitations?"
+  },
+  {
+   "num": "16",
+   "heading": "If your response is for limitation,",
+   "text": "what measurable indicators or\nthresholds should the Commission\nconsider in deciding where and\nhow D2D services should be\ndeployed?"
+  },
+  {
+   "num": "17",
+   "heading": "If your response is for general",
+   "text": "availability with no limitation, what\nare your reasons?\nSpectrum, Bandwidth and\nInfrastructure Requirements"
+  },
+  {
+   "num": "18",
+   "heading": "Which spectrum band do you",
+   "text": "consider would be best to deploy\nthe D2D service in (i.e. either MSS\nspectrum and/or mobile terrestrial\nbands), and why?"
+  },
+  {
+   "num": "19",
+   "heading": "Are there any mobile bands that",
+   "text": "should be prioritised for satellite-\nbased D2D?"
+  },
+  {
+   "num": "20",
+   "heading": "How much bandwidth do you",
+   "text": "think would be required to provide\nthe service at launch?"
+  },
+  {
+   "num": "21",
+   "heading": "What additional infrastructure",
+   "text": "and/or spectrum would\nbe required?\nCoexistence and Interference Risk"
+  },
+  {
+   "num": "22",
+   "heading": "Are there existing systems that you",
+   "text": "consider could be subject to an\nincreased risk of harmful\ninterference from the introduction\nof satellite-based D2D using\nmobile bands? If yes, are there\nspecific mobile bands that should\n\nbe avoided to reduce this risk?\n\nAuthorization and Spectrum Sharing\nApproach"
+  },
+  {
+   "num": "23",
+   "heading": "Do you have any opinions on how",
+   "text": "the spectrum for D2D services\nshould be authorized? Does this\nvary by band, or type of Non-\nterrestrial network (NTN)? Please\nexplain the reasoning behind your\npreference."
+  },
+  {
+   "num": "24",
+   "heading": "What options should the",
+   "text": "Commission consider for D2D\nservices that use mobile terrestrial\nspectrum in Nigeria?\na) amend the conditions of the\nexisting Unified Access Service\nLicence (UASL) and/or the Global\nMobile Personal communications\nSystem Licence (GMPCS) to\nspecifically cover D2D services or\n(b) create a new license, specifically\nfor D2D services?\nPlease explain your preferred\noption.\nAdditional Questions"
+  },
+  {
+   "num": "25",
+   "heading": "What measures or safeguards",
+   "text": "would you recommend to\nensure D2D services support\npublic interest objectives (e.g.,\nemergency access, resilience, rural\ninclusion) while preserving\nincentives for terrestrial\ninvestment?"
+  },
+  {
+   "num": "26",
+   "heading": "Are there other factors",
+   "text": "or determinants that the\nCommission should consider as it\nrelates to D2D services?\nPlease provide details and\nrecommendations.\n\n2. General Comments/Additional Responses\nGeneral Comments/Additional Responses\n\nPlease submit your responses to the consultation questions via the official\nonline form at: https://forms.cloud.microsoft/r/Mv0YehK2b1.\nWrite to stakeholders@ncc.gov.ng strictly for requests for clarification,\nadditional enquiries, or to submit any supporting documentation relevant to\ntheir responses. The subject line of such emails should clearly state the title of\nthe Consultation Paper.\n\n13"
+  }
+ ],
+ "parser": 2
+}

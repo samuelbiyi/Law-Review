@@ -1,0 +1,188 @@
+                    Nigerian Communications Commission
+                    Network Improvement Programme
+
+
+
+
+Battery Consumption &
+Thermal Status
+Analysis
+Q3 2026 Public Report | Data: January 2025 – August 2026
+
+
+
+
+Public report · Powered by Ookla Advanced Analytics
+                              What this report covers
+02
+CONTENTS
+
+                              03             Key findings at a glance
+Your phone's battery and
+temperature can shape your    04             How much worse performance is in hotspots
+mobile experience alongside
+the network itself.           05             The numbers behind the gaps
+
+                              06             Where the hotspots are
+
+                              07             How we measure device stress
+
+                              08             What it means
+
+
+
+
+                              Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                               Areas where devices drain faster or run
+03                             hotter have slower, laggier connections.
+AT A GLANCE
+
+
+
+
+                               3,048                                                                      204
+Device-level signals add a
+view of user experience that
+network measurements
+alone can miss.                geographic zones analysed across Nigeria                                   zones flagged for high day-time battery drain
+
+
+
+
+                               305                                                                        23
+                               zones flagged for high device temperature                                  zones flagged by both indicators
+
+
+
+
+                               Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                            Latency is consistently higher in both types
+04                          of hotspot
+PERFORMANCE GAPS
+                            How much worse performance is in flagged zones than in other zones (%)
+
+                                                                               Battery hotspots         Thermal hotspots
+Battery hotspots show the
+bigger download gap.                                                                                                                                  34%
+Thermal hotspots show                                                                                                                    29%
+bigger upload and latency               25%
+gaps.
+
+                                                            12%                                            11%
+
+                                                                                         5%
+
+
+
+                                      Download speed lower                              Upload speed lower                                Latency higher
+
+                            ■    Latency was higher in both types of hotspot in all 20 months analysed.
+
+
+
+
+                            Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                            The numbers behind the gaps
+05
+DETAIL
+
+
+                             Metric                                   Other zones             Battery hotspots                 Other zones       Thermal hotspots
+A battery hotspot loses
+about 4.75 Mbps of           Download (Mbps)                                  18.76                         14.01                        18.76             16.42
+download speed; a thermal
+hotspot about 2.34 Mbps.     Upload (Mbps)                                      9.40                         8.90                         9.41              8.37
+
+
+                             Latency (ms)                                       31.5                         40.6                         31.4              42.1
+
+
+
+                            Each hotspot group is compared with all remaining zones, so the baselines differ slightly.
+
+
+
+
+                            Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                               Hotspots are more common in the north
+06
+WHERE THE HOTSPOTS ARE
+
+                               ■    Northern concentration. About 13–16% of zones at latitude 10°N or higher are flagged,
+                                    versus about 9% elsewhere.
+Climate may play a part, but
+no temperature data was        ■    North-east heat. Roughly one in three zones in the north-east is a high-thermal zone.
+available to confirm the
+cause.                         ■    Limited overlap. Only 23 zones are flagged by both indicators, so the two signals mostly
+                                    point to different places.
+
+
+
+
+                               Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                               How we measure device stress
+07
+METHODOLOGY
+
+
+
+We look at device conditions   1              Battery indicator
+                                              Average battery level during the day (12:00–16:00) compared with the night (00:00–
+recorded during speed tests                   04:00).
+and compare them with
+
+                               2
+network performance in the                    Thermal indicator
+same area.
+                                              The average device heat state recorded during speed tests.
+
+
+
+
+                               3              Flag hotspots
+                                              The top 10% of zones on each indicator are compared with all other zones.
+
+
+
+                               Zones get smaller where more tests are taken. Findings show associations, not proven causes; zone size and test density may
+                               also contribute.
+
+
+
+                               Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                               Device signals can help target network
+08                             checks
+WHAT IT MEANS
+
+                               ■    For operators. Review the 23 dual-flagged zones first, then investigate thermal-only (282)
+                                    and battery-only (181) zones separately.
+These indicators are a
+starting point for             ■    For the regulator. Device-level indicators can complement traditional network
+investigation, not a verdict        measurements and help prioritise quality verification.
+on any network.
+                               ■    For consumers. Once causes are confirmed, findings can inform guidance on conditions
+                                    that affect device performance.
+
+
+
+
+                               Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+About this report
+
+This summary is based on the NCC Advanced Analytics report “Battery consumption &
+thermal status analysis” (Q3 2026), prepared by Ookla Advanced Analytics Services under
+the Network Improvement Programme.
+
+Results come from crowdsourced, user-initiated Speedtest® measurements (January 2025
+– August 2026). They indicate typical user experience and are not a measure of total
+network capacity or coverage.
+
+Areas, operators or devices with too few valid tests are excluded or flagged. Comparisons
+refer to the previous public report (Q1 2026).
+                                                                                            Thank you
+
+
+
+
+Nigerian Communications Commission · Q3 2026 · Powered by Ookla Advanced Analytics
+

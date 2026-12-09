@@ -1,0 +1,51 @@
+{
+ "id": "ncc-legal-enforcement-2013q2-activities-summary-summary-of-the-nigerian-communications-commission-s-compliance",
+ "title": "Legal Enforcement 2013Q2 Activities Summary Summary of the Nigerian Communications Commission's compliance monitoring and enforcement activities for Quarter 2, 2013, including details on Globacom's fa (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2013,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/Legal-Enforcement-2013Q2_Activities_Summary.pdf"
+  }
+ ],
+ "text_hash": "7bcb7b82d43d5f55",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Upstream Ltd",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "Next Generation Tele Solutions",
+   "text": "3. One Communications Ltd\n The Commission has commenced enforcement process on these identified illegal VAS\noperators in line with Section 31 (1) of the Nigerian Communications Act (NCA) 2003 and\nthe Enforcement Processes Regulations 2005."
+  },
+  {
+   "num": "3",
+   "heading": "LG: Non-Type Approved Handsets",
+   "text": "A total of 8 (Eight) non type approved mobile handsets belonging to LG were identified in the\nmarket:\n LG. Optimus 3D – P920\n LG. Optimus Black – P970\n LG. Optimus Net Dual SIM – P698\n LG. Optimus pro – c660\n LG. Optimus One – P500\n LG. Optimus ME – P350\n LG. Optimus L3 - E400\n LG. Optimus L7 - P700\nNecessary enforcement process has commenced and a notice of Non-Compliance has been sent in\nline with Section 133 of the NCA 2003 and Section 9 (a) of the Commission’s Type Approval\nRegulation 2008."
+  },
+  {
+   "num": "4",
+   "heading": "Pre-registered SIM Cards",
+   "text": "MTN, Airtel, Globacom and Etisalat agents were found to be selling pre-registered SIM cards and\ntherefore in breach of Section 19 of the Registration of Telephone Subscriber Regulation 2011. A\nnotice of non-compliance was sent to the operators with the following sanctions in line with NCC’s\nEnforcement Processes Regulations 2005.\n MTN Nigeria Communications Ltd: N29,200,000.00 (Twenty-Nine Million, Two Hundred\nThousand Naira) and additional N500,000.00 (Five Hundred Thousand Naira) per day if they\nfailed to settle the penalty within 7 days.\n Airtel Networks Ltd: N8,600,000.00 (Eight Million, Six Hundred Thousand Naira) and additional\nN500,000.00 (Five Hundred Thousand Naira) per day if they failed to settle the penalty within 7\ndays.\n\nSUMMARY OF COMPLIANCE MONITORING\n\n Globacom Nigeria Ltd: N11,000,000.00 (Eleven Million Naira) and additional N500,000.00 (Five\nHundred Thousand Naira) per day if they failed to settle the penalty within 7 days.\n EMTS: N5,000,000.00 (Five Million Naira) and additional N500,000.00 (Five Hundred Thousand\nNaira) per day if they failed to settle the penalty within 7 days."
+  },
+  {
+   "num": "5",
+   "heading": "Installation of Mast and Towers Violations",
+   "text": "MTN, Airtel, Etisalat and Globacom BTS sites (Itobe - Kogi state, Agor - Delta State, Kawo - Kaduna\nState, Maradun - Zamfara State, Mangu and Barakin Ladin, Plateau state) were found to be in\nbreach of the Section 5 (9) C (1) Commission’s Guidelines on Technical Specification for the\nInstallation of Mast and Towers 2009 with respect to the prescribed minimum 5 meters setback\nfrom the nearest leg of the tower to the adjourning building. The Commission has taken\nenforcement action for the remediation of these BTS sites."
+  },
+  {
+   "num": "6",
+   "heading": "SIM Card Registration Deadline",
+   "text": "Following the expiration of the deadline of 30th June, 2013 for the SIM card registration exercise,\nthe Commission has written to the major network service providers to:\n To forward to the Commission, a summary of the registered and active lines on their network as\nat 30th of June 2013;\n Consistent with Section 15(2) of the NCC’s Registration of Telephone Subscribers Regulations\n2011, to forward to the Commission details of the unregistered and deactivated lines as at 30th\nof June 2013;\n To deactivate all unregistered SIM cards on their network immediately. Deactivation in this\ncase, and consistent with Section 1 of the NCC’s Registration of Telephone Subscribers\nRegulation 2011 was explained to mean that all unregistered SIM cards are disallowed full\naccess to the networks including the ability to make and receive calls, to send and receive SMS\nand other range of services usually provided on the network;\n To provide a firm confirmation that these lines as in (2) above have been fully deactivated in\nline with the provisions of the regulation;\n Without prejudice to the above and consistent with Regulation 13(4) of the NCC’s Registration\nof Telephone Subscribers Registration 2011, all service providers are to forward to the\nCommission on a weekly basis thereafter, details of the registrations of the Biometric\ninformation and other personal information of new lines registered, for entry thereafter into\nthe Central Database;\nHowever, random checks and test calls on unregistered and deactivated MSISDN has commenced\nto reconfirm their current state in the networks while physical audit of the Home Location Register\n(HLR) log files of the mobile network operators will follow shortly to reconfirm the number of\nactive and deactivated lines on the networks using the submissions received from them."
+  }
+ ],
+ "parser": 2
+}

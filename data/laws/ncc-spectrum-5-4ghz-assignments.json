@@ -1,0 +1,26 @@
+{
+ "id": "ncc-spectrum-5-4ghz-assignments",
+ "title": "Spectrum 5.4GHz Assignments (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2025,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2025-12/Spectrum-5.4GHz-Assignments.pdf"
+  }
+ ],
+ "text_hash": "afdf88fc5947b94a",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "30MHz 30MHz 30MHz 30MHz 30MHz",
+   "text": "30MHz 30MHz 30MHz 30MHz 30MHz\nSTATES Guard REGIONS BLOCK A1 BLOCK B1 BLOCK C1 BLOCK D1 BLOCK E1 BLOCK F1 BLOCK G1 BLOCK H1 REGIONS\n5480-5510 5510-5540 5540-5570 5570-5600 5600-5630 5630-5660 5660-5685 5685-5710\n\nREGIONAL REGIONAL REGIONAL REGIONAL REGIONAL REGIONAL STATE BY STATE STATE BY STATE\n\nLAGOS SWIFT COBRANET\n\nOGUN OGUN\nONDO South\nWest MAINONE\nOSUN OSUN\nEKITI EKITI\nOYO OYO\nEDO EDO\nDELTA DELTA\nRIVERS South MAIN ONE IPNX\nBAYELSA South\nAKWA IBOM AKWA IBOM\nCROSS RIVER CROSS RIVER\n\nGUARD BAND GUARD BAND\nEBONYI EBONYI\n\nABIA ABIA\nIMO South East\nANAMBRA ANAMBRA\n\nENUGU ENUGU\nBENUE BENUE\nNIGER NIGER\nKOGI KOGI\n\nNorth\nKWARA KWARA\nCentral Central\nABUJA STEAM B&C COBRANET\nNASSARAWA NASSARAWA\nPLATEAU PLATEAU\nTARABA TARABA\nBAUCHI BAUCHI\nGOMBE GOMBE\nNorth East North East\nADAMAWA ADAMAWA\nBORNO BORNO\n\nYOBE YOBE\nJIGAWA JIGAWA\nKANO IPNX\nKADUNA KADUNA\nNorth North\nKATSINA West\nZAMFARA ZAMFARA\nKEBBI KEBBI\nSOKOTO SOKOTO\nNB BLOCKS G1 and H1 ARE 25 MHz EACH NB BLOCKS G1 and H1 ARE 25 MHz EACH"
+  }
+ ],
+ "parser": 2
+}

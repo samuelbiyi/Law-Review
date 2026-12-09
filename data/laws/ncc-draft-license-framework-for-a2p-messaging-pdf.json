@@ -1,0 +1,96 @@
+{
+ "id": "ncc-draft-license-framework-for-a2p-messaging-pdf",
+ "title": "Draft License Framework for A2P Messaging .pdf (NCC)",
+ "cap": null,
+ "collection": "Framework (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2025,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Framework",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2025-07/License-Framework-for-A2P-Messaging-Draft.pdf"
+  }
+ ],
+ "text_hash": "6558551df307dd14",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "0 Introduction",
+   "text": "Application-to-Person (A2P) messaging is a communication format in the\ntelecommunications sector used to send for Short Message Services (SMS) or sending\nnotifications from an application directly to a recipient’s mobile phone. The term\n‘application’ refers to any web or mobile application or an integrated SMS Application\nProgramming Interface (API) on any platform. The ‘person’ refers to any user with an\nactive cellular plan and an SMS-enabled mobile device.\n\nA2P is initiated through the internet, but the text messages are transmitted over mobile\nnetworks reaching recipients via their cellular connection. This form of messaging is\npredominantly used by businesses and organisations to deliver bulk promotional or\ntransactional messages, such as marketing campaigns, appointment reminders,\nannouncements, product advertisements, and order status updates. A2P messaging\nserves as a critical communication channel for citizens, businesses and governmental\nInstitutions alike.\n\nThis framework outlines the licensing process and requirements necessary for entities\nto engage in A2P messaging services, ensuring compliance and efficient service delivery\nacross mobile networks."
+  },
+  {
+   "num": "2",
+   "heading": "0 Current State of International A2P Messaging in Nigeria",
+   "text": "Below reflects the Status of the A2P Messaging in Nigeria:\n\na. The International A2P SMS service segment is not fully regulated, unlike the voice\nservice segment.\nb. Local Mobile Network Operators (MNOs) independently monetize international\nA2P SMS traffic, often using various technologies that may not be secure or\nknown to the regulator.\nc. Individual operators set their tariffs, leading to distortions and inconsistencies in\ntermination rates.\nd. Revenue from International A2P traffic is currently collected by entities outside\nNigeria. Payments are made in foreign currencies, which do not flow into the\ncountry nor are the Companies taxed.\ne. There is no specific regulation on A2P SMS, leading to a lack of visibility in the\nSMS market, potential formation of cartels, and reduced competition.\n\nPage 4 of 12\nThe International SMS Service Ecosystem in Nigeria has not been fully brought under\nregulatory control. It has been observed that the excessive use of the Short Message\nService has led to fraud, spam and illegal activities. The problem is likely to worsen as\nmobile connectivity and digital services continue to grow exponentially.\nTo address these challenges, implementing a Centralized SMS Firewall is necessary.\nThis system will regulate SMS exchanges, safeguard the integrity of short message\ncommunications and mitigate emerging threats. It will enable the Commission to\nmaintain full regulatory oversight of the SMS service ecosystem, ensuring security and\nfraud control."
+  },
+  {
+   "num": "3",
+   "heading": "0 Justification for Regulatory Oversight/Licensing",
+   "text": "Through the Creation of a Single Platform, the Commission will have better control\nover the International A2P SMS traffic, ensuring compliance with regulations and\nimproving market oversight.\na. The ability to levy international A2P SMS traffic appropriately, ensuring revenues\nare collected within the country. Revenues generated from international A2P SMS\ntraffic will stay within Nigeria, contributing to the local economy and being subject\nto local taxation.\nb. Standardized tariffs and increased transparency will promote fair competition\namong operators, preventing monopolistic practices.\nc. Removal of fraud and unwanted traffic by enhancing security measures to detect\nand remove fraudulent and unwanted SMS traffic.\nd. Securing the SMS Space by implementing security protocols to protect the SMS\necosystem.\ne. Creating a new revenue stream for the government through Taxation and Levies\non International A2P SMS traffic.\nf. Providing the Commission with complete visibility and control over the\nInternational SMS market segment to regulate it effectively.\n\n1.1 Objectives\nThe objectives are to create a robust, regulated, and secure framework for international\nApplication-to-Person (A2P) messaging services in Nigeria. They include:\n\na. To provide the Commission with a process for developing and deploying a single\ngateway for all international A2P messages into Nigeria.\nb. To develop and oversee a centralized A2P messaging gateway, making it the single\npoint for International A2P messaging Services to Nigeria.\n\nPage 5 of 12\nc. To ensure that all brands and Over-The-Top (OTT) service providers route their\nA2P SMS traffic through a single gateway, ensuring standardized processing and\nmonitoring.\n\nd. Require every local mobile operator in Nigeria to integrate their systems with the\nA2P single gateway platform within a specified timeframe, ensuring comprehensive\ncoverage and compliance.\n\ne. To introduce and enforce a structured rate regulation to govern the pricing of\nInternational A2P SMS services. All entities using the A2P platform must adhere\nto the set rates, ensuring fairness and consistency.\n\nf. Implement unified rules and protections to shield Nigerian subscribers from spam\nand fraud attacks. This includes country-level regulations to prevent unwanted\nSMS traffic and ensure compliance with SMS protection, storage, and data\nprotection laws.\n\ng. Enhance security protocols to protect user data and ensure the confidentiality and\nintegrity of A2P messaging services. This involves implementing stringent\nmeasures to safeguard against data breaches and unauthorized access."
+  },
+  {
+   "num": "4",
+   "heading": "0 The Licence",
+   "text": "In view of the reasons outlined above, and pursuant to its powers under Section 32 of\nthe Nigerian Communications Act 2003 (NCA), the Commission is introducing the\nInternational A2P Messaging Aggregator Licence as a licensable undertaking. This\ninitiative aims to enhance security, ensure tax compliance, address the disparity in\ntermination rates and prevent revenue leakages within the SMS ecosystem.\n\n4.1 Scope of the Licence\nTo carry International A2P messages into Nigeria through a single gateway; implement\nunified rules and protections to protect Nigerian subscribers from spam and fraud\nattacks by enhanced security protocols, to protect user data and ensure the\nconfidentiality and integrity of A2P messaging services.\nThe following are some of the services expected to be rendered by Service Providers:\n1. Aggregation of International A2P messaging on behlf of licensed Operators in\nNigeria,\n\nPage 6 of 12\n2. Mandatory Routing of aggregated International A2P messages through a single\ngateway\n3. Sending A2P messages (SMS, MMS, etc.)\n4. Offering transactional services (banking, payments, etc.).\n5. Sending notifications and alerts.\n6. Subscriber protection (Opt-in/out mechanisms)\n7. Security measures\n\n4.2 Limitation\na. The Licensee is prohibited from providing or operating any other\ntelecommunications services:\n\ni. which is not expressly included within the scope of this licence; or\nii. for which a separate licence has not been issued by the Commission.\n\nb. Licensee will be limited to only the services proposed within the scope of the\nLicence.\n\nc. The services must not be used for activities not in compliance with the conditions\nof licence nor in contravention of the provisions of the Act, or any successive\nlegislation thereto.\n\nd. The licence does not qualify the Licensee for the assignment of International\nSignaling Point Code (ISPC) and National Numbering Plan.\n\ne. The Licence does not authorise the provision of telecommunication services such\nas transmission networks, switches, external fibre links (inter-city and metro\nrings), and other similar services which require licences from other organs of\ngovernment.\n\n4.3 Licence Fee\nThe proposed Licence fee is proposed at N10, 000,000 (Ten Million Naira) only.\n\n4.4 Tenure\nThe tenure for the Licence is five (5) years, which may be renewed for a further period\nof five (5) years upon its expiration. The Licensee shall give notice of its intention to\nrenew the licence six (6) months prior to the expiry date. Renewal of the Licence shall\n\nPage 7 of 12\nbe subject to the payment of all regulatory fees and compliance with all regulatory\nobligations.\n\n4.5 Number of Licences to be issued\nUnder the framework, International A2P messaging services will operate within a\ncompetitive market and multiple licences will be issued. The Commission will rely on\nits prerogative to make determination on curbing further licensing after a certain\nnumber of licences have been issued.\n\n4.6 Specific Conditions\n\na. International A2P Messaging licensees will be required to comply with the\nprovisions of the NCA 2003, and the Regulations made thereunder, and any other\nrelevant laws, including data protection and consumer protection laws.\nb. Licensees must implement robust data protection measures to safeguard\nconsumer privacy and security and ensure compliance with data privacy\nregulations.\nc. Any A2P message not accompanied by an SMS sender ID must not be accepted\nby the originating operator and must not be forwarded to the subscriber by the\nterminating network operator. These include messages coming through the\ninternet, international gateways or local interconnect partners.\nd. Subscribers have a right to privacy; therefore on no circumstance should a\nprovider send an unsolicited message.\ne. Service providers must not send or have others send on their behalf, unsolicited,\nrandom or untargeted telecommunications messages (SPAM).\nf. The consumer must have the right to ‘opt-in’ or ‘opt-out’ of any promotion or\nprogram/service, whether subscription based or otherwise.\ng. Text messages sent and received by consumer must be stored by the service\nprovider for a period of six (6) months or any period determined to be reasonable\nby the service provider. There should be no hidden charges. Any associated\ncharges for services rendered should be disclosed.\nh. Service providers must build safeguard measures to the satisfaction of the\nregulator to proper rules of conduct.\ni. Service providers should not charge consumers for SMS messages that provide\nhelp or error information, convey general service information or are sent by the\nconsumer to request information or cancel a service.\nj. Service Provider shall adhere to the Quality of Service Regulations 2024 and other\nregulations issued by the Commission.\n\nPage 8 of 12"
+  },
+  {
+   "num": "5",
+   "heading": "0 Eligibility Criteria",
+   "text": "To be eligible for the licence existing licensees must meet the following criteria:\na. Licensee must be a corporate body registered under the laws in force in Nigeria\nwith proof of same submitted to the Commission during application\nb. Licensees are to file with the Commission, the contract agreement with at least a\nHost Network Operator or a National Carrier.\nc. Licensee is obliged to show proof of financial capabilities to cover its CAPEX and\nOPEX for the implementation of its strategic operations.\nd. And other requirements that may be specified by the Commission"
+  },
+  {
+   "num": "6",
+   "heading": "0 Technical Requirements",
+   "text": "a. Licensees must demonstrate the capacity to integrate with local MNOs and\noperate within a secure network environment.\nb. They must have systems in place for fraud detection, data protection, and\nsecurity monitoring, including firewalls and encryption protocols to protect\nagainst unauthorized access and spam.\nc. Applicants must be capable of routing international A2P SMS traffic through a\ncentralized SMS firewall or any other technology mandated by the NCC.\nd. The Licensee must comply with all technical requirements specified by the\nCommission."
+  },
+  {
+   "num": "7",
+   "heading": "0 Compliance with Relevant Laws and Regulations",
+   "text": "a. Licensees must comply with all relevant NCC regulations, including but not\nlimited to data privacy, cybersecurity, and customer protection standards.\nb. They must submit regular reports to the Commission, including traffic data,\nservice quality metrics, and revenue information as required by the Commission.."
+  },
+  {
+   "num": "8",
+   "heading": "0 Security Protocols",
+   "text": "All licensees are required to implement robust security protocols, including:\n\na. A centralized SMS firewall to filter out spam, fraudulent traffic, and unauthorized\naccess.\nb. Encryption of SMS traffic data to protect against data breaches.\nc. Fraud detection systems to identify and mitigate any suspicious activities.\n\nPage 9 of 12"
+  },
+  {
+   "num": "9",
+   "heading": "0 Tariff Regulation",
+   "text": "a. The Commission will establish standardized termination rates for international\nA2P SMS traffic to prevent market distortions and ensure fairness.\nb. All licensees will be required to adhere to these rates to ensure a level playing\nfield."
+  },
+  {
+   "num": "10",
+   "heading": "0 Competitive Market Environment",
+   "text": "The A2P messaging ecosystem will be open to competition as multiple licences will be\nissued. However, the Commission reserves the right to introduce additional licences or\nmarket interventions if it determines that competition is inadequate or market\nconditions require regulatory adjustments."
+  },
+  {
+   "num": "11",
+   "heading": "0 Protection from Spam and Fraud",
+   "text": "a. Licensees are required to adhere to strict data protection standards, ensuring the\nconfidentiality and integrity of subscriber data.\nb. Compliance with the Nigerian Data Protection Act (NDPA) 2023 is mandatory."
+  },
+  {
+   "num": "12",
+   "heading": "0 Breach of Licence Conditions",
+   "text": "a. Any breach of the licence terms and conditions may result in sanctions, including\nfines, suspension, or revocation of the licence.\nb. Non-compliance with tariff regulations, failure to meet security standards, or tax\nevasion will attract penalties as stipulated by the NCC."
+  },
+  {
+   "num": "13",
+   "heading": "0 Interconnection and Integration",
+   "text": "a. An International A2P Licensee will be required to interconnect its system with\nlicensees who provide voice and SMS services. Such licensees must interconnect\nthe A2P service provider pursuant to an Interconnect Agreement duly approved\nand filed by the Commission.\n\nb. All local MNOs and international A2P messaging service providers must\nintegrate their systems with the single gateway within a specified period, as\ndetermined by the Commission.\n\nPage 10 of 12"
+  },
+  {
+   "num": "14",
+   "heading": "0 General Conditions",
+   "text": "The general conditions applicable to individual licences granted by the Commission\nwill apply."
+  },
+  {
+   "num": "15",
+   "heading": "0 Framework Review",
+   "text": "The Commission will periodically review the licensing framework to reflect market\nchanges, technological advancements, and emerging threats in the A2P messaging\necosystem.\n\nPage 11 of 12\nDEFINITION OF TERMINOLOGIES\nA2P: Application –To-Person messaging is any kind of traffic in which a person is\nreceiving messages from an application.\nAPI: Application Programming Interface - is a software intermediary that allows two\napplications to talk to each other.\nIDA: International Data Access\nISPC: International Signaling Point Code\nMNO: Mobile Network Operator\nNDPR: Nigerian Data Protection Regulation\nOTT: Over-The-Top Service refers to technology (OTT services or platforms) that\ndelivers streamed content via internet-connected devices.\nSender ID: The name or number that is displayed as the sender of the SMS message to the\nreceiver of the SMS message\nSPAM: Any unsolicited communication sent in bulk. Usually sent via email, spam is also\ndistributed through text messages (SMS), social media, or phone calls.\nSMS: Short Message Service - is a text messaging service that allows the exchange of\nshort text messages between mobile devices.\n\nPage 12 of 12"
+  }
+ ],
+ "parser": 2
+}

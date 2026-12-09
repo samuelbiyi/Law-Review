@@ -1,0 +1,71 @@
+{
+ "id": "ncc-isp-form",
+ "title": "ISP FORM (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/ISP%20FORM%20%20%20.pdf"
+  }
+ ],
+ "text_hash": "65826e835d6201d9",
+ "sections": [
+  {
+   "num": "13",
+   "heading": "Total Number of 3G Subscriptions (Internet",
+   "text": "Subscriptions on 3G)\n\nNote: Indicator 1. Total Capacity Contained in All Existing Sites – (Edge, 3G, 4G & WIMAX) combined which includes\nthe total installed live capacity of all access sites (NodeB, eNodeB, PCU etc). Note Indicator 2. Provisioned Bandwidth\nCapacity from Int. Gateway or Submarine i.e The total live capacity that an operator has connected to the internet.\nNote Indicator 21. Total number of Satellite Internet Subscribers refers to the number of satellite internet subscriptions\nwith an advertised download speed of at least 256 kbit/s. It refers to the retail subscription technology and not the\nbackbone technology. Note indictor 22. Refers to the number of terrestrial fixed wireless Internet subscriptions with an\nadvertised download speed of at least 256 kbit/s. This includes fixed WiMAX and fixed wireless subscriptions, but\nexcludes occasional users at hotspots and WiFi hotspot subscribers."
+  },
+  {
+   "num": "14",
+   "heading": "Total Number of 4G Subscriptions (Internet",
+   "text": "Subscriptions on 4G)"
+  },
+  {
+   "num": "15",
+   "heading": "Data Usage in Terabyte (TB)",
+   "text": ""
+  },
+  {
+   "num": "16",
+   "heading": "Total Number of Active Internet Subscriptions Per State (Pls provide breakdown as an attachment)",
+   "text": ""
+  },
+  {
+   "num": "17",
+   "heading": "Total Number of Active Subscriptions Per Region",
+   "text": "Region:\n South South\n South West\n South East\n North West\n North East\n North Central"
+  },
+  {
+   "num": "18",
+   "heading": "Total Fixed [Wired] Internet Subscriptions:",
+   "text": "(a) Average Number of Users Per Fixed\n[Wired] Internet Subscriptions\n(b) Average Number of Users Per\nFixed Internet Subscriptions\n[Broadband]"
+  },
+  {
+   "num": "19",
+   "heading": "Average Number of Users Per",
+   "text": "Cable Modem Internet\nSubscriptions"
+  },
+  {
+   "num": "20",
+   "heading": "Fibre-To-The-Home/Building Internet Subscription",
+   "text": ""
+  },
+  {
+   "num": "21",
+   "heading": "Total number of Satellite Internet Subscribers",
+   "text": ""
+  },
+  {
+   "num": "22",
+   "heading": "Total Number of Terrestrial Subscriptions (Fixed and",
+   "text": "Fixed Wireless)\n\nNote: Indicator 1. Total Capacity Contained in All Existing Sites – (Edge, 3G, 4G & WIMAX) combined which includes\nthe total installed live capacity of all access sites (NodeB, eNodeB, PCU etc). Note Indicator 2. Provisioned Bandwidth\nCapacity from Int. Gateway or Submarine i.e The total live capacity that an operator has connected to the internet.\nNote Indicator 21. Total number of Satellite Internet Subscribers refers to the number of satellite internet subscriptions\nwith an advertised download speed of at least 256 kbit/s. It refers to the retail subscription technology and not the\nbackbone technology. Note indictor 22. Refers to the number of terrestrial fixed wireless Internet subscriptions with an\nadvertised download speed of at least 256 kbit/s. This includes fixed WiMAX and fixed wireless subscriptions, but\nexcludes occasional users at hotspots and WiFi hotspot subscribers."
+  }
+ ],
+ "parser": 2
+}

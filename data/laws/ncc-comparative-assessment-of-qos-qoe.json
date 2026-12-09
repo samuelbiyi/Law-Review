@@ -1,0 +1,26 @@
+{
+ "id": "ncc-comparative-assessment-of-qos-qoe",
+ "title": "Comparative Assessment of QoS QoE (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-11/Comparative-Assessment-of-QoS-QoE.pdf"
+  }
+ ],
+ "text_hash": "6c40b0f2ae7a7be3",
+ "sections": [
+  {
+   "num": "50",
+   "heading": "8 +7.8",
+   "text": "No operator leads on every\nmeasure and location, and\nthe urban–rural picture\ndepends on the service. MTN Speed Score, the highest nationally\n(48.7 in February) improvement\n\n+32% 52.7 vs 47.0\nurban download advantage over rural areas real-time readiness is higher in rural than\n(35.02 vs. 26.44 Mbps) urban areas\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nAll four operators raised their Speed Score\n04\nSPEED SCORE\nSpeed Score by operator\n\nAirtel and Glo improved\nmost, narrowing the gap to 48.7\nMTN. 41.2\n\nMTN Airtel\n\n■ By state, MTN leads in most states; T2 leads in Gombe, Kebbi, Katsina and Benue, and Glo leads in Taraba.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nMTN and T2 lead on download; MTN is the\n05 most stable\nSPEED AND STABILITY\n\nOperator Download (Mbps)\nT2's very low upload speed\nis its clearest weakness. Glo MTN 21.76 13.54 11.3\nhas the most room to\nimprove. T2 21.24 1.03 12.1\n\nAirtel 18.03 7.98 12.9\n\nGlo 10.45 3.41 16.1\n\nT2 has the lowest download latency under load; MTN has the lowest upload latency under load.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nUrban areas lead on browsing; rural areas\n06 lead on real-time services\nEXPERIENCE\nExperience score (higher is better)\n\nThe urban–rural gap is not\nuniform: it depends on the 64.9 67.2\n\nservice being used. 52.7\n49.5 47.0\n43.3\n\nWeb browsing Video streaming\n\n■ Leaders. MTN leads web browsing (62.11) and video streaming; T2 has the highest national real-time readiness\nscore (42.91).\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nPerformance varies widely from state to\n07 state\nSTATE HIGHLIGHTS\n\n■ Highest Speed Scores. Lagos (48.78), Delta (46.20) and the FCT (44.66).\nSome operators achieve ■ Lowest Speed Scores. Kogi, Ekiti, Ebonyi, Nasarawa, Niger, Borno and Osun all score below\nstrong local results even 36.\nwhere their national\naverages are lower. ■ Fastest downloads. Lagos (22.42 Mbps), Delta (20.35) and Edo (20.02) lead; Osun (9.38)\nand Ondo (10.18) trail.\n\n■ Most stable. Akwa Ibom (10.9 ms), Cross River (11.0 ms) and Lagos (11.3 ms) record the\nlowest jitter.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nProtecting the user experience\n08\nRECOMMENDATIONS\n\n■ Look beyond speed. Track latency, jitter and latency under load alongside throughput, as\nfast downloads do not guarantee a good real-time experience.\nMeasure quality on several\nindicators and target the ■ Target local gaps. Use state and local-area results to focus investment where several\nplaces that need it most. indicators are weak.\n\n■ Modernise the network. Accelerate the phase-out of 2G and 3G and refarm spectrum\ntoward 4G and 5G.\n\n■ Share infrastructure. Encourage infrastructure sharing to reduce regional gaps and\nimprove rural coverage.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nAbout this report\n\nThis summary is based on the NCC Advanced Analytics report “Comparative assessment\nof network QoS/QoE” (Q3 2026), prepared by Ookla Advanced Analytics Services under\nthe Network Improvement Programme.\n\nResults come from crowdsourced, user-initiated Speedtest® measurements (January 2025\n– August 2026). They indicate typical user experience and are not a measure of total\nnetwork capacity or coverage.\n\nAreas, operators or devices with too few valid tests are excluded or flagged. Comparisons\nrefer to the previous public report (Q1 2026).\n\nNigerian Communications Commission · Q3 2026 · Powered by Ookla Advanced Analytics"
+  }
+ ],
+ "parser": 2
+}

@@ -1,0 +1,66 @@
+{
+ "id": "ncc-ncc-fut-minna-seamless-data-and-voice-connection-using-multiple-operators-enabled-sim-moes-and-gsm-communi",
+ "title": "NCC FUT Minna Seamless Data and Voice Connection using Multiple Operators Enabled SIM (MOES) and GSM Communication based Walking Cane ROBOT (GWCR)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/Documents/research-development/compendium-of-report/NCC_FUT%20Minna%20Seamless%20Data%20and%20Voice%20Connection%20using%20Multiple%20Operators%20Enabled%20SIM%20%28MOES%29%20and%20GSM%20Communication%20based%20Walking%20Cane%20ROBOT%20%28GWCR%29.pdf"
+  }
+ ],
+ "text_hash": "7a649bf07ee40586",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Display and Key input Unit",
+   "text": "a. Display Unit\nThe display unit is implemented using a 16×2 Liquid Crystal\ndisplay (LCD) unit. It provides a means of displaying status and\ninformation about MCEWS. These include: Home menu\ncontaining base navigation menus for the entire functionalities\nof MCEWS such as: making phone calls, obtaining location,\nobtaining light status and making emergency phone call.\n\nFigure 1.0: MCEWS Display Unit\nFINAL PROJECT SUBMISSION REPORT 75\nFEATURES\nb. Key input Unit\nThe Keypad input Unit is implemented using a 4×4 keypad unit.\nIt provides the means for users of the MCEWS to make key\ninputs such as performing menu selection, navigating back to\nhome menu, selecting a menu option and making entry of\nphone number to be dialed.\n\nFigure 1.1: MCEWS Keypad input Unit\n76 FINAL PROJECT SUBMISSION REPORT\nFEATURES"
+  },
+  {
+   "num": "2",
+   "heading": "Obstacle sensing Unit",
+   "text": "The Obstacle sensing Unit is implemented using two ultrasonic\nsensors, one positioned almost at a ground level in order to\nacquire the position of ground obstacles such as stones while\nthe other is positioned about 20cm above the ground sensor so\nas to acquire the position of obstacles having a height similar to\nthat of the MCEWS and also obstacles which do not have\ncontact with the ground.\n\nFigure 1.2: MCEWS Obstacle sensing Unit\nFINAL PROJECT SUBMISSION REPORT 77\nFEATURES"
+  },
+  {
+   "num": "3",
+   "heading": "Fall Detection Unit",
+   "text": "The Fall Detection Unit is implemented using an Accelerometer\nand a Gyroscope. When a change in position and acceleration\noccurs, computation on whether a fall has occurred or not is\nperformed from the control panel providing a sound alert to\nnearby persons and also sends a text message to concerned\nservices.\n\nFigure 1.3: MCEWS Fall Detection Unit\n78 FINAL PROJECT SUBMISSION REPORT\nFEATURES"
+  },
+  {
+   "num": "4",
+   "heading": "Control Panel Unit",
+   "text": "The control panel unit is the section on the MCEWS where the\nmain operation of processing and control is performed. It\nconsists of two microcontroller boards providing parallel\ncomputing, processing and control task.\n\nFigure 1.4: MCEWS Control Panel Unit\nFINAL PROJECT SUBMISSION REPORT 79\nFEATURES\n5. Flash Light Unit\nThis unit is implemented using a parallel arrangement of\nultrahigh LEDs. It can aid an old person navigate his/her way\nthrough the mid night darkness.\n\nFigure 1.5: MCEWS Flash Light Unit\n80 FINAL PROJECT SUBMISSION REPORT\nFEATURES\n6. Mobile Communication Unit\nJust as other mobile phones are made up of a GSM/GPRS\nmodule that enables them perform mobile actions such as\nphone call, messaging, internet access and location ﬁnding,\nthis unit possess just the same capability enabling one who is a\nuser of the MCEWS perform mobile phone operation while on\nthe walk.\n\nFigure 1.6: MCEWS Mobile Phone Unit\nFINAL PROJECT SUBMISSION REPORT 81\nFUNCTIONALITIES\n\n82 FINAL PROJECT SUBMISSION REPORT\nHOW TO USE\nLighting\n1. The ﬂash light located at the trunk of the MCEWS is\noperated (i.e switched ON and OFF ) by the aid of a switch\nlocated just right below the head closer to the handle this is\nto ensure easy operation of the ﬂash light system\nMobile Communication System\n1. Accessing the phone capabilities of the MCEWS is done\nvia the menu options provided on the home menus.\n2. Selecting a phone system function such as making a\nphone call to a required inputted number or making a\ndistress call to a ﬁxed emergency line is performed by\nscrolling up and down using the ↑ (A) and ↓ (B) key while\nthe shift key is pressed.\n3. Phone system option can now be selected using the Ok(c)\nkey.\n4. Phone number entries are made using the number keys as\na prompt saying “Phone Number” appears.\nNote: The shift key should be on pressed mode before\nselection tasks can be performed\nFINAL PROJECT SUBMISSION REPORT 83\n7.0\n\n84 FINAL PROJECT SUBMISSION REPORT\nA DOCUMENTATION ON THE MULTIPLE SIM\nCARD READER AND ANALYZER (MSCR)\nVERSION 1.2\n\nNIGERIAN COMMUNICATIONS COMMISSION\nFunded Research Project\nNCC/CS/007/15/C/040 of 2014\n\nFINAL PROJECT SUBMISSION REPORT 85\nMulitiple Operator Enabled\nSIM (MOES) Card Reader\nand Analyzer\n\nFunded by Developed by\n\n86 FINAL PROJECT SUBMISSION REPORT\nA Documentation on the Multiple SIM\nCard Reader and Analyzer (MSCR)\nVersion 1.2\n\nThis is a device for reading pertinent information on SIM card\nand a tool for Forensic analysis. The developed prototype is\ndifferent from existing card reader in the market as it can read\nand analyze more than 1 SIM card at a time. It is based on the\nprinciple of Multiple Operator Enabled SIM (MOES) Card\nsystem. It can also logged pertinent and necessary information\nfrom a SIM card. It has mechanism for auto-detection, auto\nremoval, network quality of service monitoring and data can be\nexported to various text formating type inclusing .txt, .xls etc..\nClicking on the application icon, load the MOES Card Reader\nand Analyzer page as seen below. It’s sighted main\ncomponents are as marked in Figure 1.0 and detailed\ninformation are presented herewith.\n\nFINAL PROJECT SUBMISSION REPORT 87\n1.0 Generalized Components of the\nMultiple SIM Card Reader\nA B C D E F\n\nL M\n\nN\n\nFigure 1.0: MSCR Main Components\n\n88 FINAL PROJECT SUBMISSION REPORT\nFINAL PROJECT SUBMISSION REPORT 89\n90 FINAL PROJECT SUBMISSION REPORT\n2.0 File Menu Features and It’s Components\n\nA\n\nB\n\nC\n\nD\n\nFigure 2.0:File Menu Features\n\nA. Open: this menu item enables the user to open a\npreviously saved text file.\nB. Save: this menu item enables the user to save information\ndisplayed on the result display screen. If a text file has been\ncreated after clicking on “Save As”, on clicking “Save”\ndisplayed data would be saved in the previously created\n\nFINAL PROJECT SUBMISSION REPORT 91\nfile.\nC. Save As: this menu item enables the user to create a text\nfile in the desired file directory so that information on the\nresult display screen would be saved in the created text\nfile.\nD. Quit: this menu item enables the user to close the software\napplication by safely disconnects from the SIM card reader\n\n92 FINAL PROJECT SUBMISSION REPORT\n3.0 Edit Menu Features and It’s Components\n\nA\n\nB\n\nFigure 3.0: Edit Menu Features\n\nA. Clear screen1: This enables the user to clear information\ndisplayed on the result display screen in the “SIM Query”\ntab.\nB. Clear screen2: This enables the user to clear information\ndisplayed on the result display screen in the “Network\nQuery” tab.\n\nFINAL PROJECT SUBMISSION REPORT 93\n4.0 Help Menu Features and It’s Components\n\nA\n\nFigure 4.0: Help Menu Features\n\nA. About: This enables the user view documentation\ncontent about the multiple SIM Card Reader and analyzer\nsoftware.\n\n94 FINAL PROJECT SUBMISSION REPORT"
+  },
+  {
+   "num": "5",
+   "heading": "0 Query Type Menu Features and",
+   "text": "It’s Components\n\nA\n\nB\n\nFigure 5.0: Query Type Menu Features\n\nA. SIM Query Type: This menu item provides the user\nvarious SIM information that can be queried from a SIM\nCard.\nB. Network Query Type: This menu item provides the user\nvarious network information that can be queried from a\nSIM card.\n\nFINAL PROJECT SUBMISSION REPORT 95"
+  },
+  {
+   "num": "6",
+   "heading": "0 SIM Query Type Menu Features and",
+   "text": "It’s Components\n\nA\n\nC\nD\n\nF\n\nK\n\nFigure 6.0: SIM Query Type Menu Features\n\n96 FINAL PROJECT SUBMISSION REPORT\nA. Others: This menu contains other menu items like “Saved\nSMS”, “Phone Book Saved on SIM” and “ICCID”. “Saved\nSMS” menu items when selected retrieves saved SMS on\nthe SIM card. “Phone Book Saved on SIM” menu item\nwhen selected enables the reader to retrieve contacts\nsaved on the SIM card while “ICCID” menu item when\nselected enable the reader to retrieve the SIM card's ICCID\n(Integrated Circuit Card Identification) number. All\ninformation is retrieved after the “Send” button is clicked.\nB. Product Identification Information: When selected, it\nenables the reader to retrieve the hardware's product\nidentification information after the “Send” button is clicked.\nC. Current Configuration: When selected, it enables the\nreader to retrieve information about the current\nconfiguration setting of the hardware after the “Send”\nbutton is clicked.\nD. TA Capabilities: When selected, it enables the reader to\nretrieve information about the hardware additional\ncapabilities after the “Send” button is clicked.\n\nFINAL PROJECT SUBMISSION REPORT 97\nE. Manufacturer Identification: When selected, it enables\nthe reader to retrieve information about the hardware\nmanufacture after the “Send” button is clicked.\nF. TA Model Identification: When selected, it enables the\nreader to retrieve information about the hardware (SIM\ncard reader) model after the “Send” button is clicked.\nG. TA Revision Identification Software Release: When\nselected, it enables the reader to retrieve information about\nthe hardware's revision of software release after the\n“Send” button is clicked.\nH. Global Object Identification: When selected, it enables\nthe reader to retrieve information about the hardware type\nused in developing the SIM card reader after the “Send”\nbutton is clicked.\nI. TA Serial Number Identification (IMEI): When selected,\nit enables the reader to retrieve information about the SIM\ncard International Mobile Equipment Identification (IMEI)\nafter the “Send” button is clicked.\n\n98 FINAL PROJECT SUBMISSION REPORT\nJ. International Mobile Subscriber Identity: When\nselected, it enables the reader to retrieve information about\nthe SIM card's international Mobile Subscriber\nIdentification number (IMSI) after the “Send” button is\nclicked.\nK. Current Call at ME: When selected, it enables the reader\nto retrieve information about current calls of the SIM card\nreader if any after the “Send” button is clicked."
+  },
+  {
+   "num": "7",
+   "heading": "0 Network Query Type Menu Features",
+   "text": "and It’s Components\n\nFigure 7.0: Network Query Type Menu Features\n\nFINAL PROJECT SUBMISSION REPORT 99\nA. Signal Quality Report: On clicking this menu item a\nselection is made which enables the SIM Card Reader\nretrieve a signal quality on clicking the “Send” button. This\nreport includes the Operator Name, Mobile Network Code,\nMobile Country Code, Cell ID, and Received Signal\nStrength(RSS)level."
+  },
+  {
+   "num": "8",
+   "heading": "0 SIM Access Menu Features and",
+   "text": "It’s Components\n\nB\n\nFigure 8.0: SIM Access Menu Features\n\n100 FINAL PROJECT SUBMISSION REPORT\nA. Default (Single SIM): On clicking this menu item, it is\nselected which signifies that the reader is set to only read\nfrom a single SIM card (Single SIM Mode).\nB. Multiple SIM: On clicking this menu item, it is selected\nwhich signifies that the reader is set to read from the\nmultiple SIMs placed in the slot (Multiple SIM Mode)."
+  },
+  {
+   "num": "9",
+   "heading": "0 Analysis Menu Features and",
+   "text": "It’s Components\n\nA\n\nFigure 9.0: Analysis Menu Feature\n\nA. Quality of Service: The QoS features will be enabled in\nMSCR Version 1.3.\n\nFINAL PROJECT SUBMISSION REPORT 101"
+  }
+ ],
+ "parser": 2
+}

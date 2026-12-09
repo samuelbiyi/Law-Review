@@ -1,0 +1,101 @@
+{
+ "id": "ncc-amended-conditions-for-offering-cug-services-cug-services",
+ "title": "Amended Conditions for Offering CUG Services CUG Services (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2025,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2025-07/AMENDED-CONDITIONS-FOR-OFFERING-CUG-SERVICES.pdf"
+  }
+ ],
+ "text_hash": "0745b7933df8bace",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "CUG services may be offered to subscribers in the following entities:",
+   "text": "I. Large Corporate Organisations;\nII. Government;\nIII. Not-For-Profit Organisations;\nIV. Duly Registered Residential Estate Associations;\nV. Trade Associations; and\nVI. Medium Small and Medium Enterprises (MSMEs)."
+  },
+  {
+   "num": "2",
+   "heading": "A CUG offering must have a minimum of three (3) Mobile Station International",
+   "text": "Subscriber Directory Number (MSISDNs) (Subscribers) and maximum numbers\nas detailed in 3 below."
+  },
+  {
+   "num": "3",
+   "heading": "The maximum number of MSISDNs (Subscribers) permissible for the respective",
+   "text": "categories are presented below:\nI. MSME- 200;\nII. Resident Estates Associations- 2,000;\nIII. Not for Profit (NGO)- 10,000;\nIV. Government Agencies- 20,000;\nV. Large Corporate Organisations- 30,000; and\nVI. Trade Associations 2,000\nVII. Where a compelling justification is provided, the Commission will\nconsider on a case-by-case basis, an upward review of the maximum\nnumber for Government owned Security/Law Enforcement Agencies."
+  },
+  {
+   "num": "4",
+   "heading": "The minimum access fee for both prepaid and postpaid CUG Services shall be",
+   "text": "N400 while the maximum shall be N5,000."
+  },
+  {
+   "num": "5",
+   "heading": "CUG services should be restricted to the provision of Voice Calls and Short",
+   "text": "Messaging Service (SMS) only. CUG rental/access fee must not be bundled with\nData, VAS, or other ancillary services."
+  },
+  {
+   "num": "6",
+   "heading": "All Calls and SMS within a CUG (on net) shall not be below the rates of",
+   "text": "N0.50/min for voice services and N1.02 for SMS."
+  },
+  {
+   "num": "7",
+   "heading": "All calls outside the CUG (off net) shall not be below the price floor of",
+   "text": "N6.40/min for voice services and N1.02 for SMS."
+  },
+  {
+   "num": "8",
+   "heading": "The price cap for voice shall be N50/Min and N6 per SMS.",
+   "text": ""
+  },
+  {
+   "num": "9",
+   "heading": "Operators are advised to directly manage the relationship with the entities being",
+   "text": "offered CUG services by liaising directly with a designated staff of the\norganisation. However, in the event that a Third Party/Agent is engaged to\nmanage any CUG relationship, it is deemed that the Operator who engages a\nThird Party/Agent is vicariously liable for any infraction by same."
+  },
+  {
+   "num": "10",
+   "heading": "All SIM cards for CUG services shall be in accordance with the requirements for",
+   "text": "Corporate SIM registration as stated in the Registration of Communications\nSubscribers Regulations 2022 and SIM Replacement Guidelines 2022 as well\ntheir Business Rules."
+  },
+  {
+   "num": "11",
+   "heading": "In addition to the provisions of clause 10, the following documents are",
+   "text": "mandatory and must be submitted before onboarding for CUG services:\n\nA. Large Corporate Organisation, Not-for- Profit Organisation and\nMSME:\nI. Business Registration Document (Certificate for Business Names,\nCertificate of Incorporation, or Certificate of Registration of\nCooperatives/Associations, or Certificate of Incorporated Trustees);\nII. Provision of Tax Identification Number (TIN);\nIII. Signed and executed contract agreement between the organisation and\nthe MNO;\nIV. Proof of Identification of members within the given CUG;\nV. The NIN of two (2) company representatives either; C-Level Director,\nCEO or Executive Management Staff;\nVI. For MSME, the NIN of the person serving as CEO will be sufficient\nfor onboarding of CUG services.\nVII. A signed standard terms and conditions of service document with the\nMSME or a contract agreement will be considered as sufficient\ndocumentation, provided it is signed by both parties.\n\nVIII. A request for the service shall be signed by two (2) company\nrepresentatives either; C-Level Director, CEO or Board\nMember/Trustees or the Primary Telecom Master (Executive\nManagement Staff and above) on the letter head of the organisation;\nIX. A request for the service can also be signed by a Primary Telecom\nMaster, in accordance with the Registration of Communication\nSubscribers Regulation 2022 and Business Rules, 2024.”\nX. To add or remove members from an existing CUG Community, an\nemail from the authorized Primary Telecom Master from the\nOrganisation is considered a sufficient form of identification.\nXI. Student Union Associations are categorized as Not-for-Profit\nOrganisation\nB. Trade Associations and Resident Estates Associations:\nI. Business Registration Document (Certificate of Incorporation, or\nCertificate of Incorporated Trustees or Certificates for Registered\nCooperatives);\nII. Provision of Tax Identification Number (TIN);\nIII. Signed contract agreement between the organisation and the MNO;\nIV. Proof of Identification of members within the given CUG;\nV. The NIN of two (2) Association representatives either; Board Member\nor Trustees;\nVI. The request for the service shall be signed by two (2) Trustees or\nMembers of EXCO of the Association on the letter head of the\nAssociation;\nVII. Each subscriber shall provide a valid means of identification.\nVIII. A list of staff ID on a signed letter may surface in place of ID card\nC. Government Agencies (Federal, State and Local)\nI. Signed and executed contract agreement between the organisation and\nthe MNO;\nII. Proof of Identification of members within the given CUG;\nIII. A list of staff on a signed letter may suffice in place of an ID card.\n\nIV. The NIN of two (2) representatives of the agency either; Member of\nthe Agency’s Executive Management or a senior Executive\nManagement Staff;\nV. A request for the service shall be signed by two (2) company\nrepresentatives either; directorate cadre, CEO or senior executive\nmanagement staff on the letter head of the organisation;"
+  },
+  {
+   "num": "12",
+   "heading": "Organisations with subsidiaries should be treated as separate entities especially if",
+   "text": "the business functions are different; however, if such entities are registered under\nthe same Primary Telecom Master, they are considered as a single organisation."
+  },
+  {
+   "num": "13",
+   "heading": "The Operators would be required to withhold CUG Services from entities found",
+   "text": "to have contravened provisions of this Conditions. Also, this does not preclude\nthe Commission sanctioning the operators if deemed necessary."
+  },
+  {
+   "num": "14",
+   "heading": "Operators shall on a Quarterly basis furnish the Commission with a report",
+   "text": "detailing:\nI. All CUGs newly registered in the relevant Quarter;\nII. All new subscribers added to an existing CUG; and\nIII. All subscribers that have left an existing CUG."
+  },
+  {
+   "num": "15",
+   "heading": "The Amended Condition shall take effect from the 1st Day of July 2025 and will",
+   "text": "remain valid and binding on Licensees until further reviewed by the Commission;"
+  },
+  {
+   "num": "16",
+   "heading": "The Commission reserves the right to review, vary and modify these Conditions",
+   "text": "from time to time as it may deem fit.\nDated this 23rd Day of June 2025.\n\nDr. Aminu Maida\nExecutive Vice-Chairman\nNigerian Communications Commission"
+  }
+ ],
+ "parser": 2
+}

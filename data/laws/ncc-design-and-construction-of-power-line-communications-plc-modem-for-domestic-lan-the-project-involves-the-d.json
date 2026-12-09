@@ -1,0 +1,151 @@
+{
+ "id": "ncc-design-and-construction-of-power-line-communications-plc-modem-for-domestic-lan-the-project-involves-the-d",
+ "title": "Design and Construction of Power Line Communications (PLC) Modem for Domestic LAN The project involves the design and construction of a Power line communications (PLC) modem for domestic LAN. Various  (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/Documents/research-development/compendium-of-report/Design%20and%20Construction%20of%20Power%20Line%20Communications%20%28PLC%29%20Modem%20for%20Domestic%20LAN.pdf"
+  }
+ ],
+ "text_hash": "79feaf5403c431a3",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "40 1.17 35.511",
+   "text": "[ 5] 0.00-10.00 sec MBytes Mbits/sec\n537 49.857\n[ 5] 10.00-20.00 sec 656 KBytes Kbits/sec\n1.06 891 50.040\n[ 5] 20.00-30.01 sec MBytes Kbits/sec\n3.35 2.81 20.384\n[ 5] 30.01-40.00 sec MBytes Mbits/sec\n5.97 5.01 19.988\n[ 5] 40.00-50.01 sec MBytes Mbits/sec\n5.95 4.99 23.832\n[ 5] 50.01-60.01 sec MBytes Mbits/sec\n5.38 4.52 22.241\n[ 5] 60.01-70.00 sec MBytes Mbits/sec"
+  },
+  {
+   "num": "2",
+   "heading": "95 2.47 32.815",
+   "text": "[ 5] 70.00-80.01 sec MBytes Mbits/sec\n2.54 2.13 34.289\n[ 5] 80.01-90.00 sec MBytes Mbits/sec\n4.27 3.58 22.652\n[ 5] 90.00-100.00 sec MBytes Mbits/sec\n5.18 4.35 22.830\n[ 5] 100.00-110.00 sec MBytes Mbits/sec\n4.55 3.81 23.301\n[ 5] 110.00-120.00 sec MBytes Mbits/sec"
+  },
+  {
+   "num": "3",
+   "heading": "91 3.28 25.735",
+   "text": "[ 5] 120.00-130.01 sec MBytes Mbits/sec\n[ 5] 130.01-140.00 sec 4.66 3.91\n\n37\nMBytes Mbits/sec ms"
+  },
+  {
+   "num": "4",
+   "heading": "28 3.59 34.675",
+   "text": "[ 5] 140.00-150.01 sec MBytes Mbits/sec\n308 80.979\n[ 5] 150.01-160.01 sec 376 KBytes Kbits/sec\n498 41.797\n[ 5] 160.01-170.01 sec 608 KBytes Kbits/sec\n472 34.359\n[ 5] 170.01-180.00 sec 576 KBytes Kbits/sec\n[ 5] 180.00-190.01 sec 0.00 Bytes 0.00 bits/sec ms\n[ 5] 190.01-200.01 sec 0.00 Bytes 0.00 bits/sec ms\n[ 5] 200.01-210.01 sec 0.00 Bytes 0.00 bits/sec ms\n[ 5] 210.01-220.01 sec 0.00 Bytes 0.00 bits/sec ms\n1008 827 85.751\n[ 5] 220.01-230.00 sec KBytes Kbits/sec\n\n38\nFigure 18: CMD line for 10Mbps bandwidth\n\n39\nTable 13:- Measurement Of Time Interval, Total Datagrams On 10Mbps Bandwidth On\nPowerline With Generator (Server/Transmitting Module)\n\n[ ID] Interval Transfer\n[ 4] 0.00-10.00 sec 11.9 MBytes 9.94 Mbits/sec 1517\n[ 4] 10.00-20.00 sec 11.9 MBytes 9.99 Mbits/sec 1524\n[ 4] 20.00-30.00 sec 11.9 MBytes 10.0 Mbits/sec 1527\n[ 4] 30.00-40.00 sec 12.0 MBytes 10.0 Mbits/sec 1532\n[ 4] 40.00-50.00 sec 11.9 MBytes 9.95 Mbits/sec 1519\n[ 4] 50.00-60.00 sec 11.9 MBytes 9.98 Mbits/sec 1523\n[ 4] 60.00-70.00 sec 12.0 MBytes 10.0 Mbits/sec 1530\n[ 4] 70.00-80.00 sec 11.9 MBytes 10.0 Mbits/sec 1528\n[ 4] 80.00-90.01 sec 12.0 MBytes 10.0 Mbits/sec 1534\n[ 4] 90.01-100.00 sec 11.8 MBytes 9.93 Mbits/sec 1514\n[ 4] 100.00-110.00 sec 11.9 MBytes 9.98 Mbits/sec 1524\n[ 4] 110.00-120.00 sec 11.9 MBytes 10.0 Mbits/sec 1528\n[ 4] 120.00-130.01 sec 11.9 MBytes 9.98 Mbits/sec 1524\n[ 4] 130.01-140.00 sec 12.0 MBytes 10.1 Mbits/sec 1534\n[ 4] 140.00-150.00 sec 11.9 MBytes 9.97 Mbits/sec 1521\n[ 4] 150.00-160.00 sec 11.9 MBytes 10.0 Mbits/sec 1527\n[ 4] 160.00-170.00 sec 12.0 MBytes 10.0 Mbits/sec 1531\n[ 4] 170.00-180.00 sec 11.9 MBytes 9.95 Mbits/sec 1518\n[ 4] 180.00-190.00 sec 11.9 MBytes 10.0 Mbits/sec 1526\n[ 4] 190.00-200.00 sec 11.9 MBytes 10.0 Mbits/sec 1526\n[ 4] 200.00-210.00 sec 11.9 MBytes 10.0 Mbits/sec 1527\n[ 4] 210.00-220.00 sec 11.9 MBytes 10.0 Mbits/sec 1526\n\n40\nTable 14:- Measurement Of Time Interval, Jitter, Lost/Total Datagrams On 10Mbps Bandwidth\nOn Powerline With Generator (Client/Receiving Module)\n\n[ ID] Interval Transfer Bandwidth\n3.18 21.499\n[ 5] 0.00-10.01 sec 3.79 MBytes Mbits/sec"
+  },
+  {
+   "num": "10",
+   "heading": "01-20.00 1.90 30.334",
+   "text": "[ 5] sec 2.27 MBytes Mbits/sec"
+  },
+  {
+   "num": "20",
+   "heading": "00-30.00 1.51 33.761",
+   "text": "[ 5] sec 1.80 MBytes Mbits/sec"
+  },
+  {
+   "num": "30",
+   "heading": "00-40.00 33.110",
+   "text": "[ 5] sec 904 KBytes 741 Kbits/sec ms"
+  },
+  {
+   "num": "40",
+   "heading": "00-50.00 1.97 18.404",
+   "text": "[ 5] sec 2.34 MBytes Mbits/sec"
+  },
+  {
+   "num": "50",
+   "heading": "00-60.00 1.39 27.077",
+   "text": "[ 5] sec 1.66 MBytes Mbits/sec"
+  },
+  {
+   "num": "60",
+   "heading": "00-70.01 1.82 54.089",
+   "text": "[ 5] sec 2.17 MBytes Mbits/sec"
+  },
+  {
+   "num": "70",
+   "heading": "01-80.01 1.23 23.485",
+   "text": "[ 5] sec 1.47 MBytes Mbits/sec"
+  },
+  {
+   "num": "80",
+   "heading": "01-90.01 1.64 53.961",
+   "text": "[ 5] sec 1.95 MBytes Mbits/sec"
+  },
+  {
+   "num": "90",
+   "heading": "01-100.01 45.402",
+   "text": "[ 5] sec 960 KBytes 786 Kbits/sec ms"
+  },
+  {
+   "num": "100",
+   "heading": "01-110.00 1000 59.309",
+   "text": "[ 5] sec KBytes 820 Kbits/sec ms"
+  },
+  {
+   "num": "110",
+   "heading": "00-120.00 64.886",
+   "text": "[ 5] sec 1.16 MBytes 970 Kbits/sec\n\n41"
+  },
+  {
+   "num": "120",
+   "heading": "00-130.01 1.17 52.047",
+   "text": "[ 5] sec 1.40 MBytes Mbits/sec"
+  },
+  {
+   "num": "130",
+   "heading": "01-140.00 41.729",
+   "text": "[ 5] sec 1.17 MBytes 983 Kbits/sec"
+  },
+  {
+   "num": "140",
+   "heading": "00-150.01 178.736",
+   "text": "[ 5] sec 752 KBytes 616 Kbits/sec"
+  },
+  {
+   "num": "150",
+   "heading": "01-160.01 1.25 90.323",
+   "text": "[ 5] sec 1.48 MBytes Mbits/sec"
+  },
+  {
+   "num": "160",
+   "heading": "01-170.01 2.06 35.497",
+   "text": "[ 5] sec 2.45 MBytes Mbits/sec"
+  },
+  {
+   "num": "170",
+   "heading": "01-180.01 1.02 57.105",
+   "text": "[ 5] sec 1.22 MBytes Mbits/sec"
+  },
+  {
+   "num": "180",
+   "heading": "01-190.00 67.494",
+   "text": "[ 5] sec 816 KBytes 669 Kbits/sec"
+  },
+  {
+   "num": "190",
+   "heading": "00-200.00 1.07 87.733",
+   "text": "[ 5] sec 1.27 MBytes Mbits/sec"
+  },
+  {
+   "num": "200",
+   "heading": "00-210.01 48.406",
+   "text": "[ 5] sec 712 KBytes 583 Kbits/sec"
+  },
+  {
+   "num": "210",
+   "heading": "01-220.01 1.59 33.971",
+   "text": "[ 5] sec 1.89 MBytes Mbits/sec"
+  },
+  {
+   "num": "220",
+   "heading": "01-230.01 2.43 48.991",
+   "text": "[ 5] sec 2.90 MBytes Mbits/sec\n\n42\nFigure 19: CMD Line for 50MBps bandwidth\n\n43\nTable 15:- Measurement Of Time Interval, Total Datagrams On 50Mbps Bandwidth On\nPowerline With PHCN (Server/Transmitting Module)\n\n[ ID] Interval Transfer\n[ 4] 0.00-10.00 sec 59.5 MBytes 49.9 Mbits/sec 7618\n[ 4] 10.00-20.01 sec 59.2 MBytes 49.6 Mbits/sec 7577\n[ 4] 20.01-30.00 sec 59.6 MBytes 50.0 Mbits/sec 7630\n[ 4] 30.00-40.00 sec 59.7 MBytes 50.0 Mbits/sec 7636\n[ 4] 40.00-50.00 sec 59.5 MBytes 49.9 Mbits/sec 7621\n[ 4] 50.00-60.00 sec 59.9 MBytes 50.2 Mbits/sec 7665\n[ 4] 60.00-70.00 sec 59.3 MBytes 49.8 Mbits/sec 7595\n[ 4] 70.00-80.00 sec 59.6 MBytes 50.0 Mbits/sec 7630\n[ 4] 80.00-90.00 sec 59.6 MBytes 50.0 Mbits/sec 7629\n[ 4] 90.00-100.00 sec 59.6 MBytes 50.0 Mbits/sec 7634\n[ 4] 100.00-110.00 sec 59.6 MBytes 50.0 Mbits/sec 7623\n[ 4] 110.00-120.00 sec 59.6 MBytes 50.0 Mbits/sec 7630\n[ 4] 120.00-130.00 sec 59.6 MBytes 50.0 Mbits/sec 7623\n[ 4] 130.00-140.00 sec 59.7 MBytes 50.0 Mbits/sec 7636\n[ 4] 140.00-150.00 sec 59.7 MBytes 50.1 Mbits/sec 7637\n[ 4] 150.00-160.00 sec 59.5 MBytes 49.9 Mbits/sec 7621\n\n44\nTable 16:- Measurement Of Time Interval, Jitter, Lost/Total Datagrams On 50Mbps Bandwidth\nOn Powerline With PHCN (Client/Receiving Module)\n\n[ ID] Interval Transfer Bandwidth\n[ 5] 0.00-10.00 sec 4.34 MBytes 3.64 Mbits/sec 57.246 ms\n[ 5] 10.00-20.00 sec 896 KBytes 734 Kbits/sec ms\n[ 5] 20.00-30.00 sec 1.66 MBytes 1.40 Mbits/sec 18.238 ms\n[ 5] 30.00-40.01 sec 3.20 MBytes 2.69 Mbits/sec 18.696 ms\n[ 5] 40.01-50.01 sec 1.36 MBytes 1.14 Mbits/sec 75.181 ms\n[ 5] 50.01-60.01 sec 1.02 MBytes 858 Kbits/sec ms\n[ 5] 60.01-70.01 sec 1.90 MBytes 1.59 Mbits/sec 59.946 ms\n[ 5] 70.01-80.00 sec 2.88 MBytes 2.42 Mbits/sec 36.624 ms\n[ 5] 80.00-90.02 sec 2.85 MBytes 2.39 Mbits/sec 36.457 ms\n[ 5] 90.02-100.00 sec 2.83 MBytes 2.38 Mbits/sec 45.422 ms\n100.00-110.01\n[ 5] sec 1.27 MBytes 1.07 Mbits/sec 60.835 ms\n110.01-120.00\n[ 5] sec 2.37 MBytes 1.99 Mbits/sec 20.356 ms\n120.00-130.01\n[ 5] sec 3.13 MBytes 2.63 Mbits/sec 13.927 ms\n130.01-140.01\n[ 5] sec 4.23 MBytes 3.55 Mbits/sec 24.342 ms\n140.01-150.01 107.571\n[ 5] sec 984 KBytes 806 Kbits/sec ms\n150.01-160.00\n[ 5] sec 920 KBytes 755 Kbits/sec 52.544 ms\n160.00-170.00\n[ 5] sec 1.07 MBytes 898 Kbits/sec 74.601 ms\n\nTable 17:- Measurement Of Time Interval, Total Datagrams On 1Mbps Bandwidth On Powerline\nWith PHCN (Server/Transmitting Module)\n\n[ ID] Interval Transfer\n[ 4] 0.00-10.00 sec 1.52 MBytes 1.27 Mbits/sec 194\n[ 4] 10.00-20.00 sec 1.50 MBytes 1.26 Mbits/sec 192\n[ 4] 20.00-30.00 sec 1.49 MBytes 1.25 Mbits/sec 191\n[ 4] 30.00-40.00 sec 1.48 MBytes 1.25 Mbits/sec 190\n[ 4] 40.00-50.00 sec 1.49 MBytes 1.25 Mbits/sec 191\n[ 4] 50.00-60.00 sec 1.48 MBytes 1.25 Mbits/sec 190\n[ 4] 60.00-70.00 sec 1.51 MBytes 1.26 Mbits/sec 193\n[ 4] 70.00-80.00 sec 1.49 MBytes 1.25 Mbits/sec 191\n[ 4] 80.00-90.00 sec 1.29 MBytes 1.08 Mbits/sec 165\n[ 4] 90.00-100.00 sec 1.51 MBytes 1.26 Mbits/sec 193\n[ 4] 100.00-110.01 sec 968 KBytes 793 Kbits/sec 121\n[ 4] 110.01-120.01 sec 840 KBytes 688 Kbits/sec 105\n[ 4] 120.01-130.01 sec 912 KBytes 747 Kbits/sec 114\n[ 4] 130.01-140.00 sec 856 KBytes 701 Kbits/sec 107\n[ 4] 140.00-150.00 sec 816 KBytes 669 Kbits/sec 102\n[ 4] 150.00-160.00 sec 1.51 MBytes 1.26 Mbits/sec 193\n[ 4] 160.00-170.00 sec 1.05 MBytes 885 Kbits/sec 135\n\nTable 18:- Measurement Of Time Interval, Jitter, Lost/Total Datagrams On 1Mbps Bandwidth\nOn Powerline With PHCN (Client/Receiving Module)\n\n[ ID] Interval Transfer Bandwidth\n[ 10] 0.00-10.00 sec 1.49 MBytes 1.25 Mbits/sec\n[ 10] 10.00-20.01 sec 1.52 MBytes 1.27 Mbits/sec\n[ 10] 20.01-30.01 sec 1.48 MBytes 1.25 Mbits/sec\n[ 10] 30.01-40.01 sec 1.49 MBytes 1.25 Mbits/sec\n[ 10] 40.01-50.01 sec 1.49 MBytes 1.25 Mbits/sec\n[ 10] 50.01-60.00 sec 1.48 MBytes 1.25 Mbits/sec\n[ 10] 60.00-70.00 sec 1.50 MBytes 1.26 Mbits/sec\n[ 10] 70.00-80.01 sec 1.49 MBytes 1.25 Mbits/sec\n[ 10] 80.01-90.01 sec 1.29 MBytes 1.08 Mbits/sec\n[ 10] 90.01-100.01 sec 1.51 MBytes 1.26 Mbits/sec\n\n[ 10] 100.01-110.01 sec 976 KBytes 799 Kbits/sec\n[ 10] 110.01-120.01 sec 840 KBytes 688 Kbits/sec\n[ 10] 120.01-130.00 sec 912 KBytes 748 Kbits/sec\n[ 10] 130.00-140.00 sec 856 KBytes 701 Kbits/sec\n[ 10] 140.00-150.01 sec 808 KBytes 662 Kbits/sec\n[ 10] 150.01-160.01 sec 1.51 MBytes 1.26 Mbits/sec\n[ 10] 160.01-170.01 sec 1.06 MBytes 891 Kbits/sec\n\nAnother test was taken this time in a 4 storey plaza with about 80 offices and over a distance of\n300m. Table 19 shows the bandwidth and transfer rate. As can be seen the bandwidth drastically\nreduced based on the distance and size of the building. The routes data travels is almost infinite.\n\nTable 19:- Measurement Of Time Interval, Jitter, Lost/Total Datagrams On 1Mbps Bandwidth\nOn Powerline With PHCN (Client/Receiving Module)\n\n[ ID] Interval Transfer\n[ 4] 0.00-10.00 sec 512 KBytes\n[ 4] 10.00-20.01 sec 256 KBytes\n[ 4] 20.01-30.01 sec 256 KBytes\n[ 4] 30.01-40.01 sec 384 KBytes\n[ 4] 40.01-50.00 sec 384 KBytes\n[ 4] 50.00-60.00 sec 384 KBytes\n[ 4] 60.00-70.00 sec 512 KBytes\n[ 4] 70.00-80.00 sec 384 KBytes\n[ 4] 80.00-90.00 sec 384 KBytes\n[ 4] 90.00-100.00 sec 384 KBytes\n[ 4] 100.00-110.00 sec 384 KBytes\n[ 4] 110.00-120.00 sec 256 KBytes\n[ 4] 120.00-130.00 sec 384 KBytes\n[ 4] 130.00-140.00 sec 512 KBytes\n[ 4] 140.00-150.00 sec 256 KBytes\n[ 4] 150.00-160.00 sec 384 KBytes\n[ 4] 160.00-170.00 sec 256 KBytes\n[ 4] 170.00-180.00 sec 384 KBytes\n[ 4] 180.00-190.00 sec 384 KBytes\n[ 4] 190.00-200.00 sec 512 KBytes\n[ 4] 200.00-210.00 sec 384 KBytes\n[ 4] 210.00-220.00 sec 512 KBytes\n[ 4] 220.00-230.00 sec 640 KBytes\n[ 4] 230.00-240.00 sec 512 KBytes\n[ 4] 240.00-250.00 sec 512 KBytes\n\n49\n[ 4] 250.00-260.00 sec 640 KBytes\n[ 4] 260.00-270.00 sec 640 KBytes\n[ 4] 270.00-280.00 sec 512 KBytes\n[ 4] 280.00-290.00 sec 512 KBytes\n[ 4] 290.00-300.01 sec 384 KBytes\n[ 4] 300.01-310.00 sec 384 KBytes\n[ 4] 310.00-320.01 sec 512 KBytes\n[ 4] 320.01-330.00 sec 512 KBytes\n\nFrom Table 7 - 19 we can see that as bandwidth increases, the data packets received also\nincreased but as there are packet loss too confirming Shannon Hartley theory for data\ntransmisison. At 1MBPS bandwidth the packet loss was totally lost but at 5MBps to 50MBPS\nthere was considerable improvement.\n\nIn PLC there are three main factor responsible for packet losses\n\n1. Noise\n2. Multi routes packet travel\n3. Distance\n\nElectric appliances and loads that are arbitrarily linked to and detached from the powerline grid,\naffecting the network topology, also cause interference and noise to in-home PLC. Multipath\nexists in the powerline channel, and the channel response changes with time and frequency.\n\nHowever, the advantage is that the packets lost can be recovered and used for other points in case\nthe server modem is sending to multiple client modem. And this is the basics of Internet of\nthings. Also note the datagram received are payloads from the iper3 tool. In real use like\nmultimedia or internet streaming more data will be sent through the bandwidth than those\nreported in Table 5.\n\nThe usage of powerline communication for domestic LAN is for data transmission and internet\nsharing in an aggressive channel is made possible by OFDM. When connected to the internet the\n\nmodules were able to provide internet usability between speeds of 88Mbps to 1.3Mbps. The\nspeed will greatly be affected by the internet service providers and the factors above.\n\nFigure 22-25 shows the spectrum diagrams displaying the center frequencies, harmonics and\nwaveform as recorded by the analyzer. The center frequency is gotten from the formular.\n\nf osc\nfc =\n64\n\nWhere:\n\nfc is carrier frequency.\n\nfosc is total oscillation frequencies.\n\n64 is OFDM carriers.\n\nFigure 22: Carrier waveform\n\nFigure 23: Center Carrier frequency of upper range 64KHz (On LV Line)\n\nFigure 24: Speed test (Airtel 4G HBB)\n\n52\nFigure 25: Center Carrier frequency of lower range 13KHz (On LV Line) with harmonic\n\n53\nSECTION 4\n\n4.1 Summary of Findings\n\nThe best modulation OFDM (bits per carrier) is chosen with the goal of maximizing transmission\nspeed while preserving the appropriate bit error rate (BER). DHS MAC offers further flexibility,\nsuch as alternative scheduling transmission formats based on impulsive noise and channel\nimpedance. As can be seen, the two layers PHY and MAC cooperate, interact, and share\ninformation, resulting in a cross-layer design of the adapters that aims to improve performance.\nTo keep BER at acceptable levels for multimedia services, it is better to reduce throughput\n(transmission speed).\n\nTheses readings were taken between 12am -3pm\n\nTable 20\n\nHome (Airtel HBB)\n\nInternet Speed Distance(m) Off live (Mbps)\n(Mbps)\n17 30 14 3.2\n60 13 3.0\n90 6.4 2.0\n120 5.3 1.8\n\nInternet Speed Distance(m) Off live (Mbps)\n(Mbps)\n3.7 30 3.3 2.2\n60 3.1 2.1\n90 2.9 1.5\n120 2.5 0.9\n150 Module pair but Module pair but\nnot data transfer not data transfer\n\nOffice (Galaxy back bone)\n\nInternet Speed Distance(m) Off live (Mbps)\n(Mbps)\n16 30 Reading could 2.9\n60 not be taken in 2.2\n90 this mode due to 2.1\n120 office restrictions Module pair but\n150 Module pair but\n\n55\nSCREENSHOTS OF VARIOUS SPEED TEST\n\n56\n57\n58\nTable 21: Summary of Speed and SNR\n\nParameters Results\nSpeed off LV powerlines 88 Mbps\nSpeed on LV powerlines 3.2 Mbps\nCarrier frequency 13-64KHz\nMaximum distance of data transmission\nSNR 39.017dB\nSINAD (SIgnal-to-Noise and Distortion.)\n\nIn conclusion the prototype was designed and fabricated, and testing carried out shows a\nminimum speed of 3MBPS and maximum of 88MBPS.The module can be successfully\nimplemented into a IOT systems, smart grids, machine automation and energy monitoring\nsystems with recommended data rates between 3-5MBps.\n\nFURTHER RESEARCH\n\nThe following are further research areas from this work.\n\n1. Phase noise (VCO with high spectral purity and harmonic suppression).\n2. Termination at Domestic distribution board.\n3. Harmonic suppression techniques.\n4. Multi carrier modulation for 5G standards.\n5. Implementation of IoT application for home automation, energy\nconsumption and security.\n6. Adaptive filtering\n\nOLUSEUN.D.OYELEKE (PI)\n\nDYAJI CHARLES\n\nTALATU ADAM\n\nALEX ANDREW\n\n08036546874\n\ncontactseun@gmail.com\n\n60\nAPPENDIX\n\nADDITIONAL READING TAKEN\n\n100Mbps\nC:\\iperf>iperf3 -c 192.168.10.100 -w -u -64k -p -i 10 -t2000 -b 100M\nConnecting to host 192.168.10.100, port 5201\n[ 4] local 192.168.10.101 port 63637 connected to 192.168.10.100 port 5201\n[ ID] Interval Transfer Bandwidth\n[ 4] 0.00-10.00 sec 9.75 MBytes 8.18 Mbits/sec\n[ 4] 10.00-20.00 sec 8.12 MBytes 6.82 Mbits/sec\n[ 4] 20.00-30.00 sec 8.00 MBytes 6.71 Mbits/sec\n[ 4] 30.00-40.00 sec 7.88 MBytes 6.61 Mbits/sec\n[ 4] 40.00-50.00 sec 8.25 MBytes 6.92 Mbits/sec\n[ 4] 50.00-60.00 sec 8.75 MBytes 7.34 Mbits/sec\n[ 4] 60.00-70.00 sec 8.00 MBytes 6.71 Mbits/sec\n[ 4] 70.00-80.00 sec 4.88 MBytes 4.09 Mbits/sec\n[ 4] 80.00-90.00 sec 0.00 Bytes 0.00 bits/sec\n[ 4] 90.00-100.00 sec 0.00 Bytes 0.00 bits/sec\n[ 4] 100.00-110.00 sec 0.00 Bytes 0.00 bits/sec\n[ 4] 110.00-120.00 sec 0.00 Bytes 0.00 bits/sec\n[ 4] 120.00-130.00 sec 0.00 Bytes 0.00 bits/sec\n[ 4] 130.00-140.00 sec 0.00 Bytes 0.00 bits/sec\n[ 4] 140.00-150.00 sec 0.00 Bytes 0.00 bits/sec\n[ 4] 150.00-160.01 sec 0.00 Bytes 0.00 bits/sec\n[ 4] 160.01-170.01 sec 0.00 Bytes 0.00 bits/sec\n[ 4] 170.01-180.01 sec 256 KBytes 210 Kbits/sec\n[ 4] 180.01-190.00 sec 0.00 Bytes 0.00 bits/sec\n[ 4] 190.00-200.00 sec 0.00 Bytes 0.00 bits/sec\n[ 4] 200.00-210.00 sec 1.00 MBytes 839 Kbits/sec\n[ 4] 210.00-220.00 sec 8.75 MBytes 7.34 Mbits/sec\n[ 4] 220.00-230.00 sec 7.75 MBytes 6.50 Mbits/sec\n\n[ 4] 230.00-240.00 sec 7.38 MBytes 6.19 Mbits/sec\n[ 4] 240.00-250.00 sec 7.62 MBytes 6.40 Mbits/sec\n[ 4] 250.00-260.00 sec 7.38 MBytes 6.19 Mbits/sec\n[ 4] 260.00-270.00 sec 7.75 MBytes 6.50 Mbits/sec\n[ 4] 270.00-280.00 sec 7.50 MBytes 6.29 Mbits/sec\n[ 4] 280.00-290.01 sec 8.38 MBytes 7.02 Mbits/sec\n[ 4] 290.01-300.01 sec 7.38 MBytes 6.19 Mbits/sec\n[ 4] 300.01-310.00 sec 7.00 MBytes 5.88 Mbits/sec\n[ 4] 310.00-320.00 sec 7.75 MBytes 6.50 Mbits/sec\n[ 4] 320.00-330.00 sec 9.88 MBytes 8.28 Mbits/sec\n[ 4] 330.00-340.00 sec 7.25 MBytes 6.08 Mbits/sec\n[ 4] 340.00-350.00 sec 7.50 MBytes 6.29 Mbits/sec\n[ 4] 350.00-360.00 sec 8.75 MBytes 7.34 Mbits/sec\n[ 4] 360.00-370.00 sec 7.88 MBytes 6.61 Mbits/sec\n[ 4] 370.00-380.00 sec 7.25 MBytes 6.08 Mbits/sec\n[ 4] 380.00-390.00 sec 7.12 MBytes 5.98 Mbits/sec\n[ 4] 390.00-400.00 sec 7.25 MBytes 6.08 Mbits/sec\n[ 4] 400.00-410.00 sec 6.25 MBytes 5.24 Mbits/sec\n[ 4] 410.00-420.01 sec 2.12 MBytes 1.78 Mbits/sec\n[ 4] 420.01-430.00 sec 4.88 MBytes 4.09 Mbits/sec\n[ 4] 430.00-440.00 sec 3.00 MBytes 2.52 Mbits/sec\n[ 4] 440.00-450.00 sec 4.38 MBytes 3.67 Mbits/sec\n[ 4] 450.00-460.01 sec 6.50 MBytes 5.45 Mbits/sec\n[ 4] 460.01-470.01 sec 5.75 MBytes 4.82 Mbits/sec\n[ 4] 470.01-480.01 sec 6.00 MBytes 5.03 Mbits/sec\n[ 4] 480.01-490.00 sec 7.00 MBytes 5.88 Mbits/sec\n[ 4] 490.00-500.00 sec 7.88 MBytes 6.61 Mbits/sec\n[ 4] 500.00-510.00 sec 8.50 MBytes 7.13 Mbits/sec\n[ 4] 510.00-520.00 sec 8.50 MBytes 7.13 Mbits/sec\n[ 4] 520.00-530.00 sec 9.12 MBytes 7.66 Mbits/sec\n[ 4] 530.00-540.00 sec 7.38 MBytes 6.19 Mbits/sec\n\n62\n[ 4] 540.00-550.00 sec 6.75 MBytes 5.66 Mbits/sec\n[ 4] 550.00-560.00 sec 7.00 MBytes 5.87 Mbits/sec\n[ 4] 560.00-570.00 sec 8.12 MBytes 6.82 Mbits/sec\n[ 4] 570.00-580.00 sec 8.00 MBytes 6.71 Mbits/sec\n[ 4] 580.00-590.00 sec 7.25 MBytes 6.08 Mbits/sec\n[ 4] 590.00-600.00 sec 8.25 MBytes 6.92 Mbits/sec\n[ 4] 600.00-610.00 sec 6.38 MBytes 5.35 Mbits/sec\n[ 4] 610.00-620.00 sec 6.50 MBytes 5.45 Mbits/sec\n[ 4] 620.00-630.00 sec 8.12 MBytes 6.82 Mbits/sec\n[ 4] 630.00-640.00 sec 8.12 MBytes 6.82 Mbits/sec\n[ 4] 640.00-650.00 sec 7.62 MBytes 6.40 Mbits/sec\n[ 4] 650.00-660.00 sec 8.25 MBytes 6.92 Mbits/sec\n[ 4] 660.00-670.00 sec 6.25 MBytes 5.24 Mbits/sec\n[ 4] 670.00-680.00 sec 8.38 MBytes 7.02 Mbits/sec\n[ 4] 680.00-690.00 sec 8.12 MBytes 6.82 Mbits/sec\n[ 4] 690.00-700.00 sec 6.62 MBytes 5.56 Mbits/sec\n[ 4] 700.00-710.00 sec 7.62 MBytes 6.39 Mbits/sec\n[ 4] 710.00-720.01 sec 9.00 MBytes 7.55 Mbits/sec\n[ 4] 720.01-730.00 sec 7.38 MBytes 6.19 Mbits/sec\n[ 4] 730.00-740.00 sec 7.38 MBytes 6.19 Mbits/sec\n[ 4] 740.00-750.00 sec 7.88 MBytes 6.61 Mbits/sec\n[ 4] 750.00-760.00 sec 7.75 MBytes 6.50 Mbits/sec\n[ 4] 760.00-770.01 sec 7.75 MBytes 6.50 Mbits/sec\n[ 4] 770.01-780.00 sec 7.62 MBytes 6.40 Mbits/sec\n[ 4] 780.00-790.00 sec 7.75 MBytes 6.50 Mbits/sec\n[ 4] 790.00-800.00 sec 7.88 MBytes 6.61 Mbits/sec\n[ 4] 800.00-810.00 sec 7.25 MBytes 6.08 Mbits/sec\n[ 4] 810.00-820.00 sec 6.62 MBytes 5.56 Mbits/sec\n[ 4] 820.00-830.00 sec 5.88 MBytes 4.93 Mbits/sec\n[ 4] 830.00-840.00 sec 6.12 MBytes 5.14 Mbits/sec\n[ 4] 840.00-850.00 sec 7.25 MBytes 6.08 Mbits/sec\n\n63\n[ 4] 850.00-860.00 sec 7.62 MBytes 6.40 Mbits/sec\n[ 4] 860.00-870.00 sec 7.38 MBytes 6.19 Mbits/sec\n[ 4] 870.00-880.00 sec 7.38 MBytes 6.19 Mbits/sec\n[ 4] 880.00-890.01 sec 7.75 MBytes 6.50 Mbits/sec\n[ 4] 890.01-900.01 sec 8.00 MBytes 6.71 Mbits/sec\n[ 4] 900.01-910.00 sec 7.00 MBytes 5.88 Mbits/sec\n[ 4] 910.00-920.00 sec 8.38 MBytes 7.02 Mbits/sec\n[ 4] 920.00-930.00 sec 7.62 MBytes 6.39 Mbits/sec\n[ 4] 930.00-940.01 sec 8.38 MBytes 7.02 Mbits/sec\n[ 4] 940.01-950.01 sec 7.25 MBytes 6.08 Mbits/sec\n[ 4] 950.01-960.01 sec 7.62 MBytes 6.39 Mbits/sec\n[ 4] 960.01-970.00 sec 7.25 MBytes 6.09 Mbits/sec\n[ 4] 970.00-980.00 sec 6.88 MBytes 5.77 Mbits/sec\n[ 4] 980.00-990.00 sec 8.12 MBytes 6.82 Mbits/sec\n[ 4] 990.00-1000.00 sec 8.12 MBytes 6.82 Mbits/sec\n[ 4] 1000.00-1010.00 sec 7.12 MBytes 5.98 Mbits/sec\n[ 4] 1010.00-1020.00 sec 8.00 MBytes 6.71 Mbits/sec\n[ 4] 1020.00-1030.00 sec 8.12 MBytes 6.82 Mbits/sec\n[ 4] 1030.00-1040.00 sec 7.12 MBytes 5.98 Mbits/sec\n[ 4] 1040.00-1050.01 sec 6.75 MBytes 5.66 Mbits/sec\n[ 4] 1050.01-1060.00 sec 8.00 MBytes 6.72 Mbits/sec\n[ 4] 1060.00-1070.01 sec 8.25 MBytes 6.92 Mbits/sec\n[ 4] 1070.01-1080.00 sec 8.88 MBytes 7.45 Mbits/sec\n[ 4] 1080.00-1090.00 sec 8.38 MBytes 7.03 Mbits/sec\n[ 4] 1090.00-1100.00 sec 7.25 MBytes 6.08 Mbits/sec\n[ 4] 1100.00-1110.00 sec 7.88 MBytes 6.61 Mbits/sec\n[ 4] 1110.00-1120.00 sec 7.38 MBytes 6.19 Mbits/sec\n[ 4] 1120.00-1130.01 sec 7.75 MBytes 6.50 Mbits/sec\n[ 4] 1130.01-1140.00 sec 7.62 MBytes 6.40 Mbits/sec\n[ 4] 1140.00-1150.00 sec 6.88 MBytes 5.77 Mbits/sec\n[ 4] 1150.00-1160.00 sec 7.88 MBytes 6.61 Mbits/sec\n\n64\n[ 4] 1160.00-1170.00 sec 7.38 MBytes 6.19 Mbits/sec\n[ 4] 1170.00-1180.00 sec 8.38 MBytes 7.03 Mbits/sec\n[ 4] 1180.00-1190.00 sec 7.25 MBytes 6.08 Mbits/sec\n[ 4] 1190.00-1200.00 sec 8.38 MBytes 7.02 Mbits/sec\n[ 4] 1200.00-1210.00 sec 4.50 MBytes 3.78 Mbits/sec\n\nC:\\Users\\LENOVO\\Documents\\iperf>iperf3 -s -1 10\n-----------------------------------------------------------\nServer listening on 5201\n-----------------------------------------------------------\nAccepted connection from 192.168.10.101, port 63636\n[ 5] local 192.168.10.100 port 5201 connected to 192.168.10.101 port 63637\n[ ID] Interval Transfer\n[ 5] 0.00-1.01 sec 964 KBytes 7.84 Mbits/sec\n[ 5] 1.01-2.00 sec 1.23 MBytes 10.4 Mbits/sec\n[ 5] 2.00-3.00 sec 1.13 MBytes 9.47 Mbits/sec\n[ 5] 3.00-4.00 sec 1008 KBytes 8.27 Mbits/sec\n[ 5] 4.00-5.00 sec 997 KBytes 8.16 Mbits/sec\n[ 5] 5.00-6.00 sec 1.03 MBytes 8.64 Mbits/sec\n[ 5] 6.00-7.00 sec 1015 KBytes 8.32 Mbits/sec\n[ 5] 7.00-8.00 sec 883 KBytes 7.23 Mbits/sec\n[ 5] 8.00-9.00 sec 738 KBytes 6.04 Mbits/sec\n[ 5] 9.00-10.00 sec 702 KBytes 5.77 Mbits/sec\n[ 5] 10.00-11.00 sec 902 KBytes 7.38 Mbits/sec\n[ 5] 11.00-12.00 sec 906 KBytes 7.42 Mbits/sec\n[ 5] 12.00-13.00 sec 895 KBytes 7.33 Mbits/sec\n[ 5] 13.00-14.00 sec 781 KBytes 6.39 Mbits/sec\n[ 5] 14.00-15.00 sec 849 KBytes 6.96 Mbits/sec\n[ 5] 15.00-16.00 sec 872 KBytes 7.14 Mbits/sec\n[ 5] 16.00-17.00 sec 868 KBytes 7.11 Mbits/sec\n\n[ 5] 17.00-18.00 sec 758 KBytes 6.21 Mbits/sec\n[ 5] 18.00-19.00 sec 700 KBytes 5.72 Mbits/sec\n[ 5] 19.00-20.00 sec 801 KBytes 6.56 Mbits/sec\n[ 5] 20.00-21.00 sec 906 KBytes 7.42 Mbits/sec\n[ 5] 21.00-22.01 sec 1.02 MBytes 8.56 Mbits/sec\n[ 5] 22.01-23.01 sec 984 KBytes 8.06 Mbits/sec\n[ 5] 23.01-24.01 sec 816 KBytes 6.69 Mbits/sec\n[ 5] 24.01-25.01 sec 802 KBytes 6.57 Mbits/sec\n[ 5] 25.01-26.01 sec 744 KBytes 6.10 Mbits/sec\n[ 5] 26.01-27.00 sec 752 KBytes 6.19 Mbits/sec\n[ 5] 27.00-28.00 sec 712 KBytes 5.84 Mbits/sec\n[ 5] 28.00-29.00 sec 688 KBytes 5.64 Mbits/sec\n[ 5] 29.00-30.00 sec 704 KBytes 5.76 Mbits/sec\n[ 5] 30.00-31.01 sec 708 KBytes 5.76 Mbits/sec\n[ 5] 31.01-32.00 sec 765 KBytes 6.32 Mbits/sec\n[ 5] 32.00-33.00 sec 634 KBytes 5.20 Mbits/sec\n[ 5] 33.00-34.00 sec 744 KBytes 6.09 Mbits/sec\n[ 5] 34.00-35.00 sec 761 KBytes 6.23 Mbits/sec\n[ 5] 35.00-36.00 sec 787 KBytes 6.45 Mbits/sec\n[ 5] 36.00-37.00 sec 795 KBytes 6.50 Mbits/sec\n[ 5] 37.00-38.00 sec 815 KBytes 6.69 Mbits/sec\n[ 5] 38.00-39.00 sec 1.00 MBytes 8.41 Mbits/sec\n[ 5] 39.00-40.00 sec 992 KBytes 8.14 Mbits/sec\n[ 5] 40.00-41.00 sec 1.02 MBytes 8.54 Mbits/sec\n[ 5] 41.00-42.01 sec 774 KBytes 6.30 Mbits/sec\n[ 5] 42.01-43.00 sec 691 KBytes 5.70 Mbits/sec\n[ 5] 43.00-44.00 sec 792 KBytes 6.49 Mbits/sec\n[ 5] 44.00-45.01 sec 784 KBytes 6.39 Mbits/sec\n[ 5] 45.01-46.00 sec 749 KBytes 6.17 Mbits/sec\n[ 5] 46.00-47.00 sec 830 KBytes 6.79 Mbits/sec\n[ 5] 47.00-48.00 sec 866 KBytes 7.08 Mbits/sec\n\n66\n[ 5] 48.00-49.00 sec 892 KBytes 7.31 Mbits/sec\n[ 5] 49.00-50.00 sec 1.03 MBytes 8.63 Mbits/sec\n[ 5] 50.00-51.00 sec 1.10 MBytes 9.19 Mbits/sec\n[ 5] 51.00-52.01 sec 903 KBytes 7.39 Mbits/sec\n[ 5] 52.01-53.00 sec 835 KBytes 6.87 Mbits/sec\n[ 5] 53.00-54.00 sec 838 KBytes 6.86 Mbits/sec\n[ 5] 54.00-55.00 sec 936 KBytes 7.65 Mbits/sec\n[ 5] 55.00-56.00 sec 1017 KBytes 8.33 Mbits/sec\n[ 5] 56.00-57.01 sec 964 KBytes 7.87 Mbits/sec\n[ 5] 57.01-58.00 sec 739 KBytes 6.07 Mbits/sec\n[ 5] 58.00-59.00 sec 749 KBytes 6.15 Mbits/sec\n[ 5] 59.00-60.00 sec 896 KBytes 7.33 Mbits/sec\n[ 5] 60.00-61.00 sec 886 KBytes 7.27 Mbits/sec\n[ 5] 61.00-62.00 sec 842 KBytes 6.90 Mbits/sec\n[ 5] 62.00-63.00 sec 771 KBytes 6.31 Mbits/sec\n[ 5] 63.00-64.00 sec 808 KBytes 6.62 Mbits/sec\n[ 5] 64.00-65.00 sec 771 KBytes 6.31 Mbits/sec\n[ 5] 65.00-66.00 sec 788 KBytes 6.46 Mbits/sec\n[ 5] 66.00-67.00 sec 818 KBytes 6.69 Mbits/sec\n[ 5] 67.00-68.01 sec 816 KBytes 6.66 Mbits/sec\n[ 5] 68.01-69.00 sec 802 KBytes 6.61 Mbits/sec\n[ 5] 69.00-70.00 sec 852 KBytes 6.98 Mbits/sec\n[ 5] 70.00-71.00 sec 868 KBytes 7.09 Mbits/sec\n[ 5] 71.00-72.00 sec 973 KBytes 7.99 Mbits/sec\n[ 5] 72.00-73.00 sec 906 KBytes 7.42 Mbits/sec\n[ 5] 73.00-74.01 sec 850 KBytes 6.91 Mbits/sec\n[ 5] 74.01-75.01 sec 1.00 MBytes 8.42 Mbits/sec\n[ 5] 75.01-176.73 sec 128 KBytes 10.3 Kbits/sec\n[ 5] 176.73-179.46 sec 0.00 Bytes 0.00 bits/sec\n[ 5] 179.46-180.02 sec 0.00 Bytes 0.00 bits/sec\n[ 5] 180.02-180.46 sec 0.00 Bytes 0.00 bits/sec\n\n[ 5] 180.46-181.09 sec 0.00 Bytes 0.00 bits/sec"
+  }
+ ],
+ "parser": 2
+}

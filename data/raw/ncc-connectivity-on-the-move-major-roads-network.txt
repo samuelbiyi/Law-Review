@@ -1,0 +1,159 @@
+Connectivity on the Move: Major Roads Network Report
+Roads Coverage & Signal Quality Trends | Advanced Analytics Services| December 2025
+
+
+
+
+                                                Proprietary & Confidential            Powered by Ookla AAS
+    Agenda
+
+       1. Executive Overview: The Highway Experience
+       2. National Connectivity Status
+       3. Operator Performance on the Go
+       4. Technology on the Road
+       5. Road Type Trends
+       6. Actionable Recommendations
+
+
+
+
+2    Proprietary & Confidential
+Services Offerings
+ 1. Executive  Overview: The Highway Experience
+
+                                 “Your Network on the Road”
+     Infrastructure
+     Network coverage mirrors road density. Southern and
+     Central corridors (Lagos-Abuja-Port Harcourt) enjoy robust
+     signal, while the Northern borders face significant sparse
+     coverage
+                                                 The Dead Zones
+                                                 While total blackouts are rare, they are concentrated.
+                                                 Primary Roads account for the largest "Zero Service" gaps
+                                                 (326 km), compared to just 51 km on Trunk roads.
+
+     Operator Lead
+     In a shift from national averages, T2 leads the technical
+     compliance on roads, outperforming larger legacy
+     carriers in keeping signals strictly within technical
+     standards along highways
+3   Proprietary & Confidential
+Services Offerings
+ 2. National  Connectivity Status
+                                                             What is included in this analysis?
+       Total Road Network Analyzed: ~292,000 km of
+       Primary, Secondary, and Trunk roads.
+
+       The "Zero Service" Reality:
+
+       •      Primary Roads: 0.27% (326 km) have no
+              service from any operator.
+
+       •      Secondary/Trunk: Much lower gaps
+              (<0.06%), indicating that main arteries are
+              generally covered, but feeder roads face
+              dead zones.
+
+       Takeaway: Major highways are safe for
+                                                                                    Red: Primary Roads
+       connectivity, but deeper primary routes still carry                          Blue: Secondary Roads
+       a risk of total disconnection.                                               Green: Trunk
+
+
+
+
+4   Proprietary & Confidential
+Services Offerings
+ 3. Operator   Performance on the Go
+
+
+
+
+                                       1. Compliant (Covered / In-Service)
+                                       A road segment is considered "Compliant" or "Covered" only when it meets
+                                       both the signal strength and signal quality thresholds simultaneously.
+
+                                       Signal Strength: RSRP (4G/5G) or RSCP (3G) must be greater than -95 dBm.
+                                       Signal Quality: RSRQ (4G/5G) or Ec/No (3G) must be greater than -15 dB.
+
+                                       2. Zero Coverage (Zero-Service)
+                                       A road segment is classified as having "Zero Coverage" when the signal is
+                                       effectively unusable or marginal.
+
+                                       Signal Strength: RSRP (4G/5G) or RSCP (3G) is less than -100 dBm.
+                                       Signal Quality: RSRQ (4G/5G) or Ec/No (3G) is less than or equal to -20 dB.
+
+
+
+
+5   Proprietary & Confidential
+Services Offeringson the Road
+ 4. Technology
+                   4G is the Highway Standard.
+
+
+          Signal Strength: 5G actually delivers the
+          strongest raw signal (-96 to -98 dBm) on roads,
+          but its reach is limited.
+
+          Signal Quality: 4G (LTE) is the most balanced
+          performer, with >97% quality compliance. It is
+          the reliable workhorse for GPS and streaming
+          on the move.
+
+          Legacy Reliance: 3G remains critical for
+          "reach," providing a fallback in rural areas where
+          4G fades, despite lower speeds
+
+
+
+
+6   Proprietary & Confidential
+Services
+ 5. RoadOfferings
+         Type Trends
+            Trunk vs. Primary Routes
+
+
+         Best Performance: Secondary Roads have the
+         highest technical compliance (85.7%), likely due
+         to their proximity to populated towns.
+
+         The Challenge: Trunk Roads (major interstate
+         highways) have the lowest compliance (79.1%).
+
+         Why it Matters: High speeds on highways +
+         lower compliance = higher risk of dropped calls
+         during interstate travel
+
+
+
+
+7   Proprietary & Confidential
+    6. Actionable Recommendations
+     For Consumers
+
+     Download Maps Offline: With 326 km of zero service
+     on primary roads, don't rely solely on live streaming for
+     navigation.
+
+     Hardware Matters: A 4G-enabled phone is essential.
+     3G is a fallback, but 4G offers 97% better signal
+     quality to keep you connected at highway speeds.
+                                                    For the Industry
+
+                                                    Fill the Primary Gaps: Targeted deployment is needed to
+                                                    close the 326 km "Zero Service" gap on Primary roads.
+
+                                                    Trunk Road Densification: Operators need to densify sites
+                                                    along Trunk roads (currently the lowest compliance at 79%)
+                                                    to support seamless handovers for vehicles moving at speed.
+
+8    Proprietary & Confidential
+                                 Thank You
+
+
+
+
+9   Proprietary & Confidential
+

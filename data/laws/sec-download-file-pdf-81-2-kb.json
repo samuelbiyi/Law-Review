@@ -1,0 +1,26 @@
+{
+ "id": "sec-download-file-pdf-81-2-kb",
+ "title": "Download File pdf • 81.2 KB (SEC)",
+ "cap": null,
+ "collection": "Rules (SEC)",
+ "jurisdiction": "Federal",
+ "year": null,
+ "status": "Issued by the Securities and Exchange Commission",
+ "regulator": "SEC",
+ "instrument": "Rules",
+ "sources": [
+  {
+   "name": "Securities and Exchange Commission website",
+   "url": "https://sec.gov.ng/documents/89/Proposed-Amendment-To-Rule-234-Inter-Dealer-Broker.pdf"
+  }
+ ],
+ "text_hash": "726c3040be6c656c",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Proposed Amendment To Rule 234- Inter-Dealer Broker",
+   "text": "Proposed Amendment To Rule 234- Inter-Dealer Broker\nDetails of the proposals are as follows:\n\nLegend:\nAdditions are underlined\nDeletions are struck through\nJustifications are italicized\n\nName/citation of the Rule – Inter-Dealer Broker\n\nFull text of Existing Rule\nInter-Dealer Broker (IDB) means a financial intermediary operating in the bonds or\nOTC derivatives market, which acts as an intermediary between major dealers and\nother financial institutions in the capital market such as but not limited to brokers,\nmarket makers, pension funds, fund managers and insurance companies.\n\nProposed Amendment\n\nInter-Dealer Broker (IDB) means a financial intermediary operating in the bonds, or\nOTC and Exchange-traded derivatives market, which acts as an intermediary between\nmajor dealers and other financial institutions in the capital market such as but not\nlimited to brokers, market makers, pension funds, fund managers and insurance\ncompanies.\n\nJustification\n\nTo expand the scope of the activities of Inter-Dealer Brokers and allow them\nparticipate in both OTC and Exchange-traded Derivatives markets with the overall\nobjective of deepening the market and enhancing market liquidity."
+  }
+ ],
+ "parser": 2
+}

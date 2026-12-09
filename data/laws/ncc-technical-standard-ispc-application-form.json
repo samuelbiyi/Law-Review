@@ -1,0 +1,41 @@
+{
+ "id": "ncc-technical-standard-ispc-application-form",
+ "title": "Technical Standard ISPC Application Form (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/TechnicalStandard-ISPC_ApplicationForm.pdf"
+  }
+ ],
+ "text_hash": "5ad49bbccaac3313",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Provide details in table 1 below for each of the ISPC required (NB: You",
+   "text": "do not need to select the codes)."
+  },
+  {
+   "num": "2",
+   "heading": "Provide details in table 2 on the next page of any ISPC(s) you have",
+   "text": "been allocated to date if any."
+  },
+  {
+   "num": "3",
+   "heading": "Provide a justification where more than one ISPC on the same switch",
+   "text": "for the same switch function."
+  },
+  {
+   "num": "4",
+   "heading": "Confirmation that the ISPC will be used on an international gateway",
+   "text": "exchange that forms part of Nigeria Network C7 network, and that\ninterconnects with one or more overseas international gateway\nexchanges that operate within international signaling point code.\nTable1. ISPC requirement information.\nName of the Type of Switch\nswitch where switch and function\nthe ISPC will manufacturer (e.g. ISC,\nbe located MSC,\n(Switch ID) SCP,\nSSP, submitted more\nSTP, e.t.c) than 6 months\n1st\nISPC\n2nd\nISPC\n3rd\nISPC\n4th\nISPC\n5th\nISPC\n\nTable 2. Existing ISPC (The ones you were assigned before).\nS/N Existing Name of Type of switch Switch Physical\nISPC(s) the switch and\nwhere the manufacturer (e.g. ISC,\nISPC is where the MSC,\nlocated ISPC is SCP,\n(Switch ID) located SSP, Lagos VI)\n1\n\n2\n\n3\n\n4\n\n5\n\n6\nTable 3. Overseas interconnection arrangements.\nFor each of the ISPC applied for above, confirm in the space below that it will be\nused on an international gateway exchange that forms part of Nigeria C7\nnetwork, and that interconnects with one or more overseas international gateway\nexchanges that operate within the International Signaling Point network.\n\nACRONYMS\n\nISC – International Switching Center.\nMSC – Mobile Switching Center.\nSCP – Service Control Platform.\nSSP – Service Switching Platform.\nSTP – Signal Transfer Point.\n\nN.B.\na) Since the ISPC are limited, the allocation strictly depends upon usage and\navailability.\nb) The Commission has power to withdraw any ISPC allocation that is not\nput in service for more than six (6) months.\nc) Should you need further information on filling of this form feel free to\ncontact the Commission.\nd) The completed form should be accompanied with a covering letter\nindicating the request of, or additional ISPC to the Commission."
+  }
+ ],
+ "parser": 2
+}

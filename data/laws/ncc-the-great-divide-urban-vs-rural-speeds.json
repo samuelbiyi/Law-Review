@@ -1,0 +1,56 @@
+{
+ "id": "ncc-the-great-divide-urban-vs-rural-speeds",
+ "title": "The Great Divide Urban vs. Rural Speeds (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2025,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2025-10/The-Great-Divide--Urban-vs.-Rural-Speeds.pdf"
+  }
+ ],
+ "text_hash": "a8bc6ca8421eb21e",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Beyond the Map: Classifying Your Connection Based on How You Use It",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "The Connectivity Gap: Your Speed is Faster in the City",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "Rural Performance is Improving, But The Urban Edge is Maintained",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "Operator Rural Performance",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "Technology: LTE is The Backbone, 5G is Niche",
+   "text": ""
+  },
+  {
+   "num": "6",
+   "heading": "Key Takeaways and Investing in Equitable Connectivity",
+   "text": "2 Proprietary & Confidential\nServices\nBeyondOfferings\nthe Map: Classifying Your Connection Based on How\nYou Use It\n\nFind the Hotspots. When we\nrecord high activity, the map\nautomatically splits that region\nStart Big. The whole country is\ndivided into large map regions. process repeats several times to Rural (Low-Density). Large\nIf a large region has low activity, pinpoint dense usage areas.\nit remains a large tile spread over a wide area.\n\n3 Proprietary & Confidential\nServices Offerings Gap: Your Speed is Faster in the City\nThe Connectivity\n\nUrban speeds are solid for streaming, calls, and office tools\n\nThe 3.5 Mbps absolute upload gap in rural areas curbs deeper digital\n4 Proprietary & Confidential\nRural Performance is Improving, But The Urban Edge is\nMaintained\nProgress Highlight: Rural median\ndownload speeds improved\nsignificantly, roughly doubling from"
+  },
+  {
+   "num": "7",
+   "heading": "5 Mbps in January to 15.0 Mbps",
+   "text": "by September.\n\nReality Check: Despite this strong\ngrowth, the absolute speed gap\nbetween urban and rural networks\nmaintained a consistent 5-6 Mbps\ndifference.\n\nInterpretation: Urban infrastructure\nkeeps pace with rural gains, locking\nin a tiered performance model.\nT2 had limited market presence and no recorded DL limitations in this analysis\n\n5 Proprietary & Confidential\nOperator Rural Performance\n\nT2 had limited market presence and no\nrecorded UL limitations in this analysis\n\n6 Proprietary & Confidential\nTechnology: LTE is The Backbone, 5G is Niche\n\nLTE (4G) is The Core: LTE performance is\nconsistently reliable, positioning it as the main mobile\nbroadband option through at least 2028-2030. Rural\nLTE speeds are climbing, reaching up to 15 Mbps.\n\n5G is Niche: Urban 5G reaches impressive\ndownload speeds (180-220 Mbps), but it trends\ndownward and lacks latency gains over LTE, keeping\nit niche for now.\n\n3G is Winding Down: 3G speeds are flatlining,\nindicating operators are maintaining but not\nexpanding these assets ahead of a phase-out\n\n7 Proprietary & Confidential\nKey Takeaways and Investing in Equitable Connectivity\n\nUsage Concentration: high percentage of mobile usage activity is concentrated in a dense area,\ncreating an enduring performance gap.\n\nRural Quality Challenge: Rural access supports basic tasks, but the upload bottleneck hinders\nadvanced digital use.\n\nStrategy: Performance is a layered system: LTE is the core engine, 5G is the urban premium\noption, and 3G is winding down.\n\n“ NCC Commitment\nThe NCC is committed to addressing connectivity inequality by\npromoting targeted investment in rural areas and accelerating the\n\nnational shift to 4G/5G networks to ensure equitable quality of\nexperience (QoE) for all Nigerians\n8 Proprietary & Confidential\nThank You\n\n9 Proprietary & Confidential"
+  }
+ ],
+ "parser": 2
+}

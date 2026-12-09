@@ -1,0 +1,1506 @@
+    Executive Summary
+Information about NCC funded projects to be submitted here today
+are hereby presented in this document. In the next section, you will
+read about the approaches and processes developed for MOES
+card and this will be followed by short introduction to the
+development of Mobile Communication Enabled Walking Stick.
+This document also provides information about areas of application
+of the approach developed from these two funded projects, hence,
+you will see user’s manual of some of the products developed by
+applying the results from these projects.
+Hence, going through this document will aﬀord you the opportunity
+of knowing what we have done and achieved from these two
+projects. You will observe that we have presented our
+achievements and methodologies in a narrative form without too
+much technical details as necessary technical contributions have
+published in appropriate quarters and some are well documented
+in thesis submitted by some of the research students that were
+trained from these projects.
+We thank and appreciate NCC for funding these research projects.
+
+
+                            FINAL PROJECT SUBMISSION REPORT    1
+ NCC Funded Research Projects
+
+
+                  Fabrication of GSM Communication
+                  Based Walking Cane Robot (GWCR) for
+2016              Enhancing Ambulation, funded by
+                  Nigerian Communications Commission
+                  (NCC), =N=3,096,840
+
+                  Seamless Data and Voice Connection
+                  Using Multiple Operators Enabled SIM
+2015              (MOES) card, funded by Nigerian
+                  Communications Commission (NCC),
+                  =N=2,961,561.15
+
+
+
+
+2   FINAL PROJECT SUBMISSION REPORT
+    Content
+1.0 Our Story                                       4 - 18
+2.0 About FUT Minna and NCC                        19 - 25
+3.0 NCC Funded Research:                           26 - 40
+    Multiple Operators Enabled SIM Card (MOES)
+4.0 NCC Funded Research:                           41 - 49
+    Mobile Communication Enabled Walking Stick
+5.0 MOES Tracker                                   50 - 72
+6.0 MCEWS Manual                                   73 - 83
+7.0 SIM Card Information System                    84 - 101
+
+
+
+
+                      FINAL PROJECT SUBMISSION REPORT   3
+           1.0
+                          Our Story
+
+
+
+
+4   FINAL PROJECT SUBMISSION REPORT
+    Cognitive Phone and Multiple Operators
+    Enabled SIM (MOES) Cards
+
+The advent of the Global System for Mobile communications
+(GSM) in Nigeria has revolutionized the country's mobile
+c o m m u n i c a t i o n s e c t o r. C o n s e q u e n t l y, t h e G S M
+telecommunication industry has recorded tremendous growth
+since its debut in Nigeria. You will agree with me that mobile
+communication has become a powerful tool for liberating
+Nigerians from the shackles of the once powerful, but now
+extinct, national telecoms monopoly, popularly known as the
+Nigerian Telecommunication (NITEL). And it has signiﬁcantly
+contributed positively in boosting economic activities in all
+sectors in Nigeria. The technology provided by the currently
+existing GSM service providers in Nigeria ranges from the
+progress in the network, from 2G to 3G and to 3.5G today. In
+addition, because mobile communication has become
+essential for easing communication, our country has over the
+years, been ﬂooded with diﬀerent grades of mobile phones
+from diﬀerent manufacturers.
+                              FINAL PROJECT SUBMISSION REPORT        5
+    Problem to be Solved
+Not quite long ago, we came to the knowledge during our
+research that, despite the obvious beneﬁts of mobile cellular
+communication, the increasing poor QoS experienced by
+subscribers do manifest itself in the forms of: Call failure, call
+drops, and low received signal strength. These problems have
+continuously been raising a great deal of worries and
+uncertainty among the populace and the network providers. In
+making eﬀorts to solve the problem of poor QoS coupled with
+the high demand for quality and eﬃcient on-the-go
+communication capabilities, MNOs have resulted into
+deployment of mobile cellular network stations in form of Base
+Transceiver Station (BTS).
+But the increase in the number of BTS has not resolved the
+problems. On the other hand, as subscribers, we have resulted
+to the use of mobile phones with multiple SIM slots in providing
+temporary solution to these non-abating problems. Some of us
+even have more than one mobile phone with the hope of
+enjoying good QoS using the appropriate SIM or phone where
+   6   FINAL PROJECT SUBMISSION REPORT
+necessary. In some instances, “porting” of mobile numbers is
+suggested. “Porting” as used in the community simply means
+retaining the mobile identity number but changing the network
+or service provider.
+In summary, the problem can simply be solved by asking the
+following question: how can a subscriber enjoy better mobile
+communication QoS through seamless transfer of service from
+one MNO provider to another with little or no disruption to an
+active communication service?
+
+
+
+
+                         FINAL PROJECT SUBMISSION REPORT   7
+   What We Planned to Achieve
+The development of an artiﬁcial intelligence based portable
+device, in form of mobile phones, capable of providing
+seamless data and voice connections over the existing MNOs,
+is envisioned as the solution to the QoS-induced problems
+which are experienced by mobile communication subscribers
+in Nigeria. The proposed device is expected to provide
+subscribers with the privilege of enjoying good services from
+available operators without the added expenses of having more
+than one phone or a phone with multiple SIM slots.
+Furthermore, the proposed cognitive phone is expected to
+guarantee all time access to networks with the best available
+signal strength and QoS, even while on transit on Nigerian
+highways and roads.
+
+
+
+
+  8   FINAL PROJECT SUBMISSION REPORT
+   Our Approach and How Far
+   We have Gone
+The seamless data and voice connection involves the
+development and fabrication of a miniaturised embedded
+system integrating the existing mobile communication SIM card
+information and mobile communication hardware with artiﬁcial
+intelligent based MNOs handover software applications.
+Herewith, I present the evolution of the work till date.
+
+
+
+
+                         FINAL PROJECT SUBMISSION REPORT   9
+    Stage 1. 2013 - 2014:
+    Development of SIM Card Information Extraction
+    Software and Switching Interface System
+
+The work started from ground zero in 2013 with a team of about
+twelve researchers comprising eight research fellows and 4
+students. Our objectives included: ﬁnding a method of
+extracting appropriate information from SIM card, determining
+method of categorizing SIM card parameters, and determining
+relevant pin conﬁguration for SIM Card switching. Let me
+remind us that SIM is an acronym for Subscriber Identity
+Module. And SIM is a logical module that runs on an Integrated
+Circuit Card (ICC) type of smart card called Universal
+Integrated Circuit Card (UICC). The UICC and the logical
+application/module running it are commonly referred to as a
+SIM card. The main purpose of the SIM card is to provide a
+compact and secure storage of the components required for the
+GSM/UMTS authentication scheme. This is usually achieved
+by the authentication and key generation algorithms which
+make use of the International Mobile Subscriber Identity (IMSI)
+and the Subscriber Authentication key (Ki). A typical SIM card
+  10   FINAL PROJECT SUBMISSION REPORT
+with its physical contact interface is as shown in Figure 1
+
+
+
+
+                     Figure 1: A typical SIM Card
+
+We constructed testbeds and SIM cards with programmable
+Micro-controller having various Graphical User Interfaces. And
+we also conducted tests over several months. In our tests, we
+observed that information contained in a typical SIM card can
+be categorised into two broad categories namely MNO
+dependent and MNO independent parameters. Only few of
+these parameters in the MNO independent cluster are
+appropriate for MOES work. We also observed that irrespective
+of the SIM card type and size, the pins' conﬁguration in a SIM
+always remains the same; however their functions may diﬀer.
+
+                            FINAL PROJECT SUBMISSION REPORT   11
+From testbed experiments conducted, it was identiﬁed that
+switching from one SIM card to another can be best achieved
+by switching the clock pin of the SIM card. This produces better
+results than the use of Vcc pin (C1) and the Input/Output pin
+(C7). In addition to received signal strength, Channel
+availability and GPS coordinate can be used for handover
+criteria in the proposed cognitive phone. This forms the basis of
+our subsequent research and endeavour in this ﬁeld.
+
+
+
+
+  12   FINAL PROJECT SUBMISSION REPORT
+    Stage 2. 2014 - 2017
+    Development of Hybrid AI System for Handover in
+    MOES System and Cognitive Phone
+
+Handover (also known as Handoﬀ) refers to the process of
+transferring the point of attachment of mobile phone to the
+network, from a BTS to another BTS. This occurs as the mobile
+station moves from the region of coverage of the initial BTS to
+the coverage region of the target BTS. The process is expected
+to be seamless, thus ensuring that any ongoing mobile activity
+is not dropped, and we the users do not experience poor QoS.
+In developing this algorithm, we made use of our knowledge of
+parametric signal modeling. We adopted the use of a two-stage
+approach with the ﬁrst stage involving the development of
+mathematical steps, which in turn involved the k _ step ahead
+ANN based prediction algorithm. The second stage involved
+the development of Fuzzy logic based Handover decision
+making algorithm. The block diagram is as shown in Figure 2
+
+                          FINAL PROJECT SUBMISSION REPORT   13
+Figure 2: The block diagram of the proposed Hybrid AI based Handover Decision Algorithm
+
+The k _ step ahead ANN based RSS prediction model
+coeﬃcients are estimated from the synaptic weights. They are
+also estimated with the coeﬃcients of the adaptive activation
+function of a properly trained two-layer ANN. The extracted
+coeﬃcients were used to form a matrix from which appropriate
+prediction level can be easily obtained via simple matrix
+multiplication.
+Similarly, for the second stage, the developed Fuzzy logic
+based handover decision algorithm consists of three diﬀerent
+stages, namely Fuzziﬁcation stage, Fuzzy inference stage and
+Defuzziﬁcation stage. It is from here that the handover
+decisions are being taken. Details from this work have been
+published and are freely available online.
+
+  14     FINAL PROJECT SUBMISSION REPORT
+    Stage 3. 2015 - Till Date
+    Fabrication of Cognitive Mobile Phone and
+    Evaluation of Its Performance
+
+Since 2015, we have been working tirelessly in fabricating
+laboratory scale model of this work. We produced our ﬁrst
+MOES card in 2015 and evolving over time, we are presently in
+version 4 of the work. Table 1 shows the evolution and
+capabilities of each model over the other while Figure 2 shows
+the MOES card system.
+
+
+
+
+                      Figure 2: MOES Card System
+                         FINAL PROJECT SUBMISSION REPORT   15
+Table 1: MOES Card Evolution
+
+
+
+
+In addition, we have applied the concepts from this work
+successfully to the design and development of Emergency
+Phone booth system and Tracking system. I am happy to inform
+us all that the laboratory models of these two designs have been
+produced and are presently being optimised for production of
+market ready prototype.
+  16   FINAL PROJECT SUBMISSION REPORT
+    Research Funding, Supervision
+    and Awards
+
+We could not have gone this far without ﬁnancial funding from
+the Nigerian Communications Commission (NCC), under
+research funding NCC/CS/007/15/C/040 of 2014. Similarly, in
+2017, we exhibited this research work at the Federal University
+of Technology, Minna 26 th Convocation Research and
+Development (R&D) Exhibition in 2017 and were given the best
+research award. I am also pleased to inform us that till date, the
+work has been used to train over 16 students in Nigeria at both
+undergraduate and post graduate levels. With some of the
+ﬁndings, we shall soon be completing the patent ﬁling of this
+work.
+
+
+
+
+                           FINAL PROJECT SUBMISSION REPORT   17
+    Bibliography
+Aibinu, A. M. (2017). Spiritual Intelligence: Beyond Mechatronics
+Engineering and Artiﬁcial Intelligence. Inaugural Lecture Series No. 60,
+Federal University of Technology Minna, Minna Nigeria.
+Aibinu, A. M., A. J. Onumanyi, A. Adedigba, M. Ipinyomi, T.A. Folorunso
+and M.J.E. Salami (2017). Development Of Hybrid Artiﬁcial Intelligent
+Based Handover Decision Algorithm. Engineering Science and
+Technology, an International Journal.
+Doyle C., & McShane, P. (2003). On the design and implementation of
+the GSM auction in Nigeria- the world's ﬁrst ascending clock spectrum
+auction. Telecommunications Policy. 27.5 pp.383-405. (2003)
+Licennsing and Regulations, accessed online on October 2nd 2017 at
+www.ncc.gov.ng
+Mutolib H., Aibinu A. M.,Adedigba A.P, Folorunso T. A., Salami, M. J.E.,
+& Onwuka E. N. (2017). Realization of Low Cost GSM Signal Booster
+for Communication Industry.. Accepted for publication at 2017 13th
+International Conference on Electronics, Computer and Computation
+(pp. 1-5). 28th-29th Nov. 2017.
+Handover in Communication System, Class note, 2016, available
+online at www.aibinu.com.ng, prepared by AEIRG FUT Minna, Nigeria
+
+
+  18    FINAL PROJECT SUBMISSION REPORT
+ 2.0
+ABOUT FEDERAL UNIVERSITY OF TECHNOLOGY
+(FUT), MINNA AND NIGERIAN COMMUNICATIONS
+COMMISSION (NCC)
+
+
+
+
+                FINAL PROJECT SUBMISSION REPORT   19
+    About FUT Minna
+
+                    Federal University of Technology, Minna as
+                    a specialized university is committed to the
+                    training of skilled and innovative work-force
+                    that would transform Nigeria’s natural
+                    resources into goods and services, driven
+                    by entrepreneurship, and information and
+                    communication technology (ICT), to
+positively aﬀect the economy and thus the quality of life of her
+people.
+
+
+
+
+The University strives to become a world class and Nigeria’s
+leading university recognized for its excellence in capacity
+building and service delivery.
+
+
+
+
+  20   FINAL PROJECT SUBMISSION REPORT
+    About NIGERIAN COMMUNICATIONS COMMISSION
+
+
+                      The Nigerian Communications
+                      Commission is the independent
+                      National Regulatory Authority for the
+                      telecommunications industry in Nigeria.
+                      The Commission is responsible for
+                      creating an enabling environment for
+                      competition among operators in the
+industry as well as ensuring the provision of qualitative and
+eﬃcient telecommunications services throughout the country.
+
+
+
+
+                         FINAL PROJECT SUBMISSION REPORT   21
+   My Vision - NCC’s EVC
+
+Prof. Umar Danbatta’s Vision and 8-Point Agenda
+To take the telecommunications industry to new heights by
+undertaking constructive engagements with key stakeholders
+whose activities are quite capable of sustaining growth and
+promoting an industry that is primed to play a positively
+determinant role in making Nigeria a connected country.
+
+My 8-Point Agenda
+1. Facilitate Broadband Penetration
+2. Improve Quality of Service
+3. Optimize Usage and Beneﬁts of Spectrum
+4. Promote ICT Innovation and Investment Opportunities
+5. Facilitate Strategic Collaboration and Partnership
+6. Protect and Empower Consumers
+7. Promote Fair Competition and Inclusive growth
+8. Ensure Regulatory Excellence and Operational Eﬃciency.
+ SOURCE: OKOH AIHE: BEYOND TELECOMS REGULATION, DANBATTA AS A DIPLOMAT?
+
+
+  22   FINAL PROJECT SUBMISSION REPORT
+     Our Interest
+
+
+FUT Minna is interested in contributing to the EVC’S vision and
+agenda in the following areas:
+
+
+CONSTRUCTIVE ENGAGEMENTS                     1. Improve Quality of Service
+W I T H K E Y S TA K E H O L D E R S         2.Promote ICT Innovation and
+WHOSE ACTIVITIES ARE QUITE                       Investment Opportunities
+C A PA B L E O F S U S TA I N I N G          3. Facilitate Strategic Collaboration
+GROWTH                                           and Partnership
+
+
+
+
+  SOURCE: OKOH AIHE: BEYOND TELECOMS REGULATION, DANBATTA AS A DIPLOMAT?
+
+
+                                 FINAL PROJECT SUBMISSION REPORT           23
+   NCC Funded Research Projects
+
+These two projects headed by Prof. Abiodun Musa Aibinu
+are among NCC funded projects at FUT Minna
+
+
+                    Fabrication of GSM Communication
+                    Based Walking Cane Robot (GWCR) for
+ 2016               Enhancing Ambulation, funded by
+                    Nigerian Communications Commission
+                    (NCC), =N=3,096,840
+
+                    Seamless Data and Voice Connection
+                    Using Multiple Operators Enabled SIM
+ 2015               (MOES) card, funded by Nigerian
+                    Communications Commission (NCC),
+                    =N=2,961,561.15
+
+
+
+
+ 24   FINAL PROJECT SUBMISSION REPORT
+    Summary of our Achievements
+
+From these two funded research projects, we have been able to
+achieve the following:
+
+No. Descrip on                Quan ty Explana on
+ 1. Products/Hardware            5    Development of 5 diﬀerent
+                                      market ready products
+ 2. So ware                      3    Number of so ware developed
+                                      while execu ng the projects
+
+ 3. Publica ons                  6    Contribu on to knowledge
+                                      through publica on in conference
+                                      proceedings and high impact
+                                      journal
+ 4. Manpower                    16    Number of manpower trained
+    Development                       from the projects aside the lead
+                                      researchers and academia that
+                                      par cipated in the projects.
+ 5. Patent and Intellectual      4    Number of patentable products
+    Property                          from the research projects.
+
+
+                              FINAL PROJECT SUBMISSION REPORT     25
+ 3.0
+NCC FUNDED RESEARCH
+MULTIPLE OPERATORS ENABLED SIM CARD (MOES)
+
+
+
+                      Our Approach
+
+
+
+26   FINAL PROJECT SUBMISSION REPORT
+   The Problem
+
+
+The increasing poor QoS experienced
+by subscribers which manifest itself in
+the forms of Call failure, call drops, and
+low received signal strength.
+The use of mobile phones with
+multiple SIM slots in providing
+temporary solution to these non-
+abating problems.
+
+
+
+
+                           FINAL PROJECT SUBMISSION REPORT   27
+   Our Thinking
+
+
+
+
+What make up a Network?
+                                  What make up a Mobile Phone?
+
+ We believe that by developing a system that can integrate
+ Artiﬁcial Intelligence (AI) and embedded system, we can
+ provide solution to the aforementioned problems on either
+ the access network in a mobile network aarchitecture or on
+ the mobile phone architecture itself.
+
+
+
+
+  28   FINAL PROJECT SUBMISSION REPORT
+    What We Intend to Achieve
+
+The development of an AI based
+portable device, in form of mobile
+phones, capable of providing seamless
+data and voice connections over the
+existing MNOs
+The proposed device is expected to
+provide subscribers with the privilege of
+enjoying good services from available
+operators without the added expenses
+of having more than one phone or a
+phone with multiple SIM slots.
+The proposed cognitive phone is
+expected to guarantee all time access to
+networks with the best available signal
+strength and QoS, even while on transit
+on Nigerian highways and roads.
+                          FINAL PROJECT SUBMISSION REPORT   29
+ Research Expected Deliverables
+Objectives        Statement of the Objectives
+Objective One     Develop Software to Identify SIM Information Extraction Technique
+
+Objective Two     Develop SIM Information Extraction Technique
+
+Objective Three   Develop Hybrid MOES, Fabricate Prototype, Test and Evaluate Its
+                  Performance
+Stage Four        Present One of the Twin Prototype to NCC
+
+
+
+ Our Deliverables
+Objectives        Statement of the Objectives
+Objective One     Software Development Completed. SIM Information Extraction
+                  Completed.
+
+Objective Two     New Method of SIM Card Forensic has been developed and a
+                  commercially viable product fabricated.
+Objective Three   The fabricated E-MOES Systems have been tested, exhibited and
+                  applied in the development of various commercially viable products,
+                  such as:
+                  1. Development of Multiple Operators Emergency Calling System.
+                  2. Vehicle Tracking using Multiple Operator Enable System.
+
+Stage Four        Tested Prototype to be delivered to NCC on May 21, 2018.
+
+
+30   FINAL PROJECT SUBMISSION REPORT
+How We Achieved Our Objectives
+
+
+
+
+             FINAL PROJECT SUBMISSION REPORT   31
+ Where We Are
+           Steps                   Descrip on of Ac vi es                   Status
+         Task -1   Extensive study of SIM, USIM, ESIM: pin out;          Completed
+                   architecture; conﬁg& ming ﬁg.
+         Task-2    SIM Extrac on S/W & Preliminary E-MOES circuit        Completed
+                   design, simula on and 3D
+         Task-3    Components and Equipment ordering.                    Completed
+         Task-4    Design and Development of 1-Mobile Network E-         Completed
+                   MOES Lab Scale model
+         Task-5    Se ng up of Mobile Network Simulator Environment      Completed
+
+         Task-6    Extensive Tes ng of the Developed 1-M Network E-      Completed
+                   MOES Lab Scale model
+         Task-7    Design and Development of N-Mobile Network E-         Completed
+                   MOES Lab Scale Model
+         Task-8    Extensive Tes ng of the Developed N-M Network E-      Completed
+                   MOES Lab Scale model
+         Task-9    Development of Mobile apps and Graphical User         Completed
+                   Interface for Tes ng
+         Task-10   Integra on of Developed GUI with the E-MOES           Completed
+                   pla orm
+         Task-11   Tes ng of the GUI and E-MOES models                   Completed
+         Task-12   Printed Circuit Board Design and fabrica on for the   Completed
+                   Lab scale model
+         Task-13   3D Casing Design and Fabrica on of the Lab scale      Completed
+                   model
+         Task-14   System Integra on and tes ng                          Completed
+         Task-15   Performance analysis of the Lab scale model           Completed
+
+32   FINAL PROJECT SUBMISSION REPORT
+     Where We Are
+
+  Tasks                  Descrip on of Ac vi es                              Status
+Task-1    Extensive Study of SIM card, UICC and ISO7806; Extrac on       Completed
+          techniques, Parameters and conﬁgura on of SIM, ESIM and USIM
+Task-2    Preliminary Design and Simula on and selec on of necessary     Completed
+          design parameters
+Task-3    Components and Equipment ordering                              Completed
+Task-4    Development and Programing of MOES -SS system                  Completed
+Task-5    Se ng up of Mobile Network Simulator Environment               Completed
+Task-6    Development of Mobile apps and Graphical User Interface for    Completed
+          Tes ng MOES-SS
+Task-7    Integra on of Developed GUI with the MOES -SS pla orm          Completed
+Task-8    Tes ng of the GUI and MOES -SS models                          Completed
+Task-9    System Integra on and tes ng                                   Completed
+Task-10   Performance analysis of the Lab scale model                    Completed
+
+
+
+
+                                 Super SIM Model
+                                    FINAL PROJECT SUBMISSION REPORT                  33
+  Summary of Achievements from
+  this Project
+
+                             Objective 1 & 2
+                             1. Fabrication of Multiple SIM
+                                Cards Reader and Analyzer
+                                (MSCR)
+
+                             Objective 3
+                             2. Fabrication of Multiple
+Hardware                        Operators Enabled SIM
+                                (MOES) card system (3
+                                diﬀerent types)
+
+                             3. Tracking System Using
+                                MOES Card
+
+
+                             4. Fabrication of Emergency
+                                Phone Call System MOES
+                                Card
+
+ 34   FINAL PROJECT SUBMISSION REPORT
+  Summary of Achievements from
+  this Project
+
+                Objective 1 & 2
+Software
+                1. Development of SIM Card
+                   Information extraction Software
+
+                Objective 3
+                2. Development of Artiﬁcial Neural
+                   Network based Autoregressive
+                   Model Received Signal Strength
+                   Prediction Algorithm.
+                3. Development of Hybrid Artiﬁcial
+                   Intelligence Handover Decision
+                   Algorithm.
+                4. Development of Genetic Algorithm
+                   based Handover Decision
+                   Algorithm.
+                5. SIM Card Proﬁle Programming
+                   Algorithm.
+
+               FINAL PROJECT SUBMISSION REPORT   35
+  Summary of Achievements from
+  this Project
+PUBLICATION
+
+
+
+
+ 36   FINAL PROJECT SUBMISSION REPORT
+  Summary of Achievements from
+  this Project
+
+PUBLICATION (TEXTBOOK)
+                Objective 1 & 2
+
+                ­   Basic Information to SIM Card
+                    (Presently under typesetting
+                    process)
+
+
+               Objective 3
+               ­    Basic Introduction to Handover
+               ­    Basic Introduction to Artiﬁcial
+                    Intelligence (Presently under
+                    typesetting process)
+
+
+
+
+               FINAL PROJECT SUBMISSION REPORT   37
+    Summary of Achievements from
+    this Project
+
+MANPOWER DEVELOPMENT
+Research Outputs: Under Graduate Students
+The following under-graduate research projects have been
+conducted as part of activities towards the realisation of this
+project:
+ü Design and Development of an Emergency Call System
+ü Design and Fabrication of a Low GSM Signal Booster
+ü Design and Construction of Embedded Multiple Operator
+    Enabled SIM (E-MOES) Card.
+ü Realisation of Multiple Operator SIM (MOES) Card Lab Scale
+    Model.
+ü Design and Construction of an Operator Selective Interface
+    Circuitry for GSM Modem.
+ü Design and Construction of a Mobile Operator SIM Selector
+    Interface.
+ü Design and Construction of Multiple Operators GSM SIM
+ü Design and Construction of Operator’s Selective GSM SIM.
+
+  38   FINAL PROJECT SUBMISSION REPORT
+   Summary of Achievements from
+   this Project
+
+PATENT AND INTELLECTUAL PROPERTY
+Objective 1 & 2
+Subscribers Identity Mobile (SIM) Reader
+
+
+Objective 3
+1. Development of Multiple Operators Enabled SIM Card for
+   Seamless Voice and Data Connection.
+2. Development of MOES Card
+3. Development of Super SIM MOES Card
+4. Tracking Device Using MOES Card
+5. Multiple Operators based Emergency call System.
+
+
+
+
+                         FINAL PROJECT SUBMISSION REPORT   39
+  Summary of Achievements from
+  this Project
+
+EXHIBITION
+                  WON BEST OVERALL EXHIBITED PROJECT
+                   FEDERAL UNIVERSITY OF TECHNOLOGY
+                   MINNA 26TH CONVOCATION RESEARCH
+                   A N D I N N O VAT I O N E X H I B I T I O N H E L D
+                   B E T W E E N J A N U A RY 3 0 T H A N D 1 S T
+                   FEBRUARY, 2017.
+
+                   ALSO EXHIBITED AT
+                   A. FIRST NIGERIA ARMY RESEARCH AND
+                      INNOVATION HELD AT ABUJA FROM
+                      APRIL 2ND - 6TH, 2018.
+                   B. TRAINING AND DOCTRINE COMMAND
+                      RESEARCH EXHIBITION, LOKOJA,
+                      APRIL.
+                   C. SECOND NIGERIA ARMY RESEARCH
+                      AND INNOVATION HELD AT ABUJA
+                      FROM APRIL 17TH-20TH, 2018.
+
+ 40   FINAL PROJECT SUBMISSION REPORT
+  4.0
+NCC FUNDED RESEARCH
+MOBILE COMMUNICATION ENABLED WALKING STICK
+
+
+
+                Our Approach
+
+
+
+                 FINAL PROJECT SUBMISSION REPORT   41
+                                       EW
+                                       N
+
+
+                         MOBILE
+                         COMMUNICATION
+                         ENBALED WALKING
+                         STICK (MCEWS)
+
+
+
+
+42   FINAL PROJECT SUBMISSION REPORT
+One of the major reasons
+identified for increase in
+number of falls by the aged,
+senior citizens and people
+with disability is use of
+MOBILE Phone
+
+
+
+  FINAL PROJECT SUBMISSION REPORT   43
+                            Imbalance sometimes
+                            do arise in an attempt
+                            to: receive call,
+                            initiate phone call,
+                            send or read SMS
+                            while holding onto the
+                            walking stick during a
+                            mobile phone call
+                            session
+
+
+
+
+44   FINAL PROJECT SUBMISSION REPORT
+       Thus leading to
+       increase in fatality
+       experienced by the
+       aged and disabled
+       people
+
+
+
+
+FINAL PROJECT SUBMISSION REPORT   45
+                            We present a novel
+                            solution to solve this
+                            problem : The Mobile
+                            Communication
+                            Enabled Walking Stick
+                            (MCEWS)
+
+
+
+
+46   FINAL PROJECT SUBMISSION REPORT
+Our Solution – Mobile Communication
+Enabled Walking Stick (MCEWS) is made
+up of:
+                  § Mobile Communication
+                    Enabled System
+                  § Fall Detection Algorithm
+                  § Obstacle Detection
+                    System
+                  § Phone Call Initiation to
+                      Predeﬁned Caregivers or
+                      Health Centres
+                  §   Real Time Transmission
+                      of Vital Signals to
+                      Remote Health Workers
+                  §   Flash Light
+                  §   Bluetooth
+                  §   Battery Charging System
+
+              FINAL PROJECT SUBMISSION REPORT   47
+48   FINAL PROJECT SUBMISSION REPORT
+     If you must walk and
+     talk on phone, then
+     use the Mobile
+     Communication
+     Enabled Walking
+     Stick
+
+
+
+
+FINAL PROJECT SUBMISSION REPORT   49
+ 5.0
+
+
+
+
+50   FINAL PROJECT SUBMISSION REPORT
+FEDERAL UNIVERSITY OF TECHNOLOGY MINNA,
+          MINNA, NIGER STATE,
+                NIGERIA.
+
+       MOES TRACKER APPLICATION
+
+             DEVELOPED BY
+                AEIRG
+
+             FUNDED BY
+ NIGERIAN COMMUNICATIONS COMMISSION
+               (NCC)
+
+
+               FINAL PROJECT SUBMISSION REPORT   51
+    MOES TRACKER DOCUMENTATION
+
+Multiple Operators Enabled SIM (MOES) tracker is an advance
+innovative tracking device that uses the embedded MOES
+system to track an object. The device to enables wider
+coverage and increase the security of tracking an asset.
+Included in every MOES trackers are:
+  ¨    A MOES tracking hardware
+  ¨    A CD containing this documentations and android
+       application.
+  ¨    A hard copy of this manual.
+It is very important that you read this manual before you start
+using this device in order to enable you get the best from this
+device.
+
+
+
+
+  52   FINAL PROJECT SUBMISSION REPORT
+    INSTALLATION STEPS
+
+Step 1: Select the menu button on your phone and go in the
+        displayed menus and settings.
+
+
+
+
+When in general settings, then select security.
+                         FINAL PROJECT SUBMISSION REPORT   53
+    INSTALLATION STEPS
+
+When in general settings, then select security.
+
+
+
+
+  54   FINAL PROJECT SUBMISSION REPORT
+Step 2: Select allow installation from unknown sources.
+
+
+
+
+                         FINAL PROJECT SUBMISSION REPORT   55
+Step 3: Transfer the MOES app to your phone and click to
+        install the app on your phone. The will be as seen
+        below;
+
+
+
+
+  56   FINAL PROJECT SUBMISSION REPORT
+The app will show the following on successful installation.
+
+
+
+
+                           FINAL PROJECT SUBMISSION REPORT    57
+    REGISTRATION
+
+MOES tracking app requires that a onetime registration in other
+to manage and provide help services to the user of the device.
+The installation page is only displayed on ﬁrst time the app is
+opened or when the app is reinstalled.
+
+
+
+
+Fill the required ﬁelds and press activates to get started.
+  58   FINAL PROJECT SUBMISSION REPORT
+    TRACKING A DEVICE
+
+To track the location of your device, login to the MOES tracking
+app installed on your phone as shown below:
+
+
+
+
+Typed in the username and login pin you created at registration
+stage.
+                          FINAL PROJECT SUBMISSION REPORT   59
+You will see the activity below if login is successful. Now enter
+the tracker ID for your MOES device and press “TRACK
+DEVICE” to get the current location of your device. The MOES
+tracker id looks like SA1234.
+
+
+
+
+  60   FINAL PROJECT SUBMISSION REPORT
+If the provided tracker id is corresponding to the registered
+devices or any added MOES device, then it will display the
+progress below showing that app is fetching current device
+location.
+
+
+
+
+                         FINAL PROJECT SUBMISSION REPORT   61
+After the progress you will see this home below:
+
+
+
+
+  62   FINAL PROJECT SUBMISSION REPORT
+Press the get location details to view device current location as
+below:
+
+
+
+
+                           FINAL PROJECT SUBMISSION REPORT   63
+On pressing the get map view you will see a locations
+populated in google map As below:
+
+
+
+
+ 64   FINAL PROJECT SUBMISSION REPORT
+the last button on the home view is the device switch which
+allow you to take full control of your device. By toggling the OFF
+and ON you can deactivate your electronic asset from
+functioning and vice versa. See the image below:
+
+
+
+
+                           FINAL PROJECT SUBMISSION REPORT   65
+    ADDING A NEW MOES DEVICE
+To add a new MOES device in case you have more than one
+assets to track, it is simple just click on the Plus as the right top
+of the home as shown below:
+
+
+
+
+  66    FINAL PROJECT SUBMISSION REPORT
+Fill the require information as shown below:
+
+
+
+
+                          FINAL PROJECT SUBMISSION REPORT   67
+Then press add tracker to save your new device. Once it is
+successful you get the dialog below:
+
+
+
+
+ 68   FINAL PROJECT SUBMISSION REPORT
+   LOGIN PIN RECOVERY
+To reset your login pin when forgotten you will need your MOES
+device tracker id. Once you have your device id then press the
+recover pin below:
+
+
+
+
+                         FINAL PROJECT SUBMISSION REPORT   69
+Enter your tracker id as shown below:
+
+
+
+
+  70   FINAL PROJECT SUBMISSION REPORT
+Then select new login pin as shown below:
+
+
+
+
+                         FINAL PROJECT SUBMISSION REPORT   71
+Then click reset pin, on successful pin reset you will get the
+dialog below:
+
+
+
+
+Tracker ID Recovery
+  72   FINAL PROJECT SUBMISSION REPORT
+6.0
+
+
+
+
+      FINAL PROJECT SUBMISSION REPORT   73
+ IWCR Manual
+
+
+
+
+74   FINAL PROJECT SUBMISSION REPORT
+    FEATURES
+1. Display and Key input Unit
+a. Display Unit
+The display unit is implemented using a 16×2 Liquid Crystal
+display (LCD) unit. It provides a means of displaying status and
+information about MCEWS. These include: Home menu
+containing base navigation menus for the entire functionalities
+of MCEWS such as: making phone calls, obtaining location,
+obtaining light status and making emergency phone call.
+
+
+
+
+                  Figure 1.0: MCEWS Display Unit
+                           FINAL PROJECT SUBMISSION REPORT   75
+    FEATURES
+b. Key input Unit
+The Keypad input Unit is implemented using a 4×4 keypad unit.
+It provides the means for users of the MCEWS to make key
+inputs such as performing menu selection, navigating back to
+home menu, selecting a menu option and making entry of
+phone number to be dialed.
+
+
+
+
+             Figure 1.1: MCEWS Keypad input Unit
+  76   FINAL PROJECT SUBMISSION REPORT
+    FEATURES
+2. Obstacle sensing Unit
+The Obstacle sensing Unit is implemented using two ultrasonic
+sensors, one positioned almost at a ground level in order to
+acquire the position of ground obstacles such as stones while
+the other is positioned about 20cm above the ground sensor so
+as to acquire the position of obstacles having a height similar to
+that of the MCEWS and also obstacles which do not have
+contact with the ground.
+
+
+
+
+            Figure 1.2: MCEWS Obstacle sensing Unit
+                           FINAL PROJECT SUBMISSION REPORT   77
+    FEATURES
+3. Fall Detection Unit
+The Fall Detection Unit is implemented using an Accelerometer
+and a Gyroscope. When a change in position and acceleration
+occurs, computation on whether a fall has occurred or not is
+performed from the control panel providing a sound alert to
+nearby persons and also sends a text message to concerned
+services.
+
+
+
+
+             Figure 1.3: MCEWS Fall Detection Unit
+  78   FINAL PROJECT SUBMISSION REPORT
+   FEATURES
+4. Control Panel Unit
+The control panel unit is the section on the MCEWS where the
+main operation of processing and control is performed. It
+consists of two microcontroller boards providing parallel
+computing, processing and control task.
+
+
+
+
+            Figure 1.4: MCEWS Control Panel Unit
+                        FINAL PROJECT SUBMISSION REPORT   79
+    FEATURES
+5. Flash Light Unit
+This unit is implemented using a parallel arrangement of
+ultrahigh LEDs. It can aid an old person navigate his/her way
+through the mid night darkness.
+
+
+
+
+              Figure 1.5: MCEWS Flash Light Unit
+  80   FINAL PROJECT SUBMISSION REPORT
+    FEATURES
+6. Mobile Communication Unit
+Just as other mobile phones are made up of a GSM/GPRS
+module that enables them perform mobile actions such as
+phone call, messaging, internet access and location ﬁnding,
+this unit possess just the same capability enabling one who is a
+user of the MCEWS perform mobile phone operation while on
+the walk.
+
+
+
+
+             Figure 1.6: MCEWS Mobile Phone Unit
+                          FINAL PROJECT SUBMISSION REPORT   81
+ FUNCTIONALITIES
+
+
+
+
+82   FINAL PROJECT SUBMISSION REPORT
+    HOW TO USE
+Lighting
+1. The ﬂash light located at the trunk of the MCEWS is
+    operated (i.e switched ON and OFF ) by the aid of a switch
+    located just right below the head closer to the handle this is
+    to ensure easy operation of the ﬂash light system
+Mobile Communication System
+1. Accessing the phone capabilities of the MCEWS is done
+    via the menu options provided on the home menus.
+2. Selecting a phone system function such as making a
+    phone call to a required inputted number or making a
+    distress call to a ﬁxed emergency line is performed by
+    scrolling up and down using the ↑ (A) and ↓ (B) key while
+    the shift key is pressed.
+3. Phone system option can now be selected using the Ok(c)
+    key.
+4. Phone number entries are made using the number keys as
+    a prompt saying “Phone Number” appears.
+Note: The shift key should be on pressed mode before
+       selection tasks can be performed
+                           FINAL PROJECT SUBMISSION REPORT   83
+ 7.0
+
+
+
+
+84   FINAL PROJECT SUBMISSION REPORT
+A DOCUMENTATION ON THE MULTIPLE SIM
+CARD READER AND ANALYZER (MSCR)
+VERSION 1.2
+
+
+
+
+       NIGERIAN COMMUNICATIONS COMMISSION
+       Funded Research Project
+       NCC/CS/007/15/C/040 of 2014
+
+
+
+                    FINAL PROJECT SUBMISSION REPORT   85
+          Mulitiple Operator Enabled
+           SIM (MOES) Card Reader
+                  and Analyzer
+
+
+
+
+      Funded by                        Developed by
+
+
+
+
+86   FINAL PROJECT SUBMISSION REPORT
+   A Documentation on the Multiple SIM
+   Card Reader and Analyzer (MSCR)
+   Version 1.2
+
+This is a device for reading pertinent information on SIM card
+and a tool for Forensic analysis. The developed prototype is
+different from existing card reader in the market as it can read
+and analyze more than 1 SIM card at a time. It is based on the
+principle of Multiple Operator Enabled SIM (MOES) Card
+system. It can also logged pertinent and necessary information
+from a SIM card. It has mechanism for auto-detection, auto
+removal, network quality of service monitoring and data can be
+exported to various text formating type inclusing .txt, .xls etc..
+Clicking on the application icon, load the MOES Card Reader
+and Analyzer page as seen below. It’s sighted main
+components are as marked in Figure 1.0 and detailed
+information are presented herewith.
+
+
+
+
+                           FINAL PROJECT SUBMISSION REPORT   87
+    1.0 Generalized  Components of the
+        Multiple SIM Card Reader
+A   B   C   D     E   F
+
+
+
+
+                                                  G   H           I
+
+
+
+
+                                                          J           K
+
+    L       M
+
+
+
+
+                                            N
+
+
+
+
+                                                              O
+
+
+
+
+Figure 1.0: MSCR Main Components
+
+
+
+
+    88          FINAL PROJECT SUBMISSION REPORT
+FINAL PROJECT SUBMISSION REPORT   89
+90   FINAL PROJECT SUBMISSION REPORT
+ 2.0 File Menu Features and It’s Components
+
+
+
+                 A
+
+                B
+
+                    C
+
+                D
+
+
+
+
+                        Figure 2.0:File Menu Features
+
+A. Open: this menu item enables the user to open a
+   previously saved text file.
+B. Save: this menu item enables the user to save information
+   displayed on the result display screen. If a text file has been
+   created after clicking on “Save As”, on clicking “Save”
+   displayed data would be saved in the previously created
+
+                               FINAL PROJECT SUBMISSION REPORT   91
+    file.
+C. Save As: this menu item enables the user to create a text
+   file in the desired file directory so that information on the
+   result display screen would be saved in the created text
+   file.
+D. Quit: this menu item enables the user to close the software
+   application by safely disconnects from the SIM card reader
+
+
+
+
+  92   FINAL PROJECT SUBMISSION REPORT
+3.0 Edit Menu Features and It’s Components
+
+
+
+
+                                        A
+
+                                        B
+
+
+
+
+         Figure 3.0:       Edit Menu Features
+
+A. Clear screen1: This enables the user to clear information
+   displayed on the result display screen in the “SIM Query”
+   tab.
+B. Clear screen2: This enables the user to clear information
+   displayed on the result display screen in the “Network
+   Query” tab.
+
+
+                        FINAL PROJECT SUBMISSION REPORT   93
+4.0 Help Menu Features and It’s Components
+
+
+
+
+                                   A
+
+
+
+
+         Figure 4.0:        Help Menu Features
+
+
+A. About: This enables the user view documentation
+   content about the multiple SIM Card Reader and analyzer
+   software.
+
+
+
+
+ 94   FINAL PROJECT SUBMISSION REPORT
+5.0 Query Type Menu Features and
+    It’s Components
+
+
+
+
+                                A
+
+
+                                     B
+
+         Figure 5.0: Query Type Menu Features
+
+
+A. SIM Query Type: This menu item provides the user
+   various SIM information that can be queried from a SIM
+   Card.
+B. Network Query Type: This menu item provides the user
+   various network information that can be queried from a
+   SIM card.
+
+
+                       FINAL PROJECT SUBMISSION REPORT   95
+6.0 SIM Query Type Menu Features and
+    It’s Components
+
+
+
+                             A
+
+                                                    B
+
+                                            C
+                                        D
+
+                                                E
+                                            F
+
+                                                                G
+
+                                                H
+                                                        I
+
+                                                            J
+                                        K
+
+
+         Figure 6.0: SIM Query Type Menu Features
+
+ 96   FINAL PROJECT SUBMISSION REPORT
+A. Others: This menu contains other menu items like “Saved
+   SMS”, “Phone Book Saved on SIM” and “ICCID”. “Saved
+   SMS” menu items when selected retrieves saved SMS on
+   the SIM card. “Phone Book Saved on SIM” menu item
+   when selected enables the reader to retrieve contacts
+   saved on the SIM card while “ICCID” menu item when
+   selected enable the reader to retrieve the SIM card's ICCID
+   (Integrated Circuit Card Identification) number. All
+   information is retrieved after the “Send” button is clicked.
+B. Product Identification Information: When selected, it
+   enables the reader to retrieve the hardware's product
+   identification information after the “Send” button is clicked.
+C. Current Configuration: When selected, it enables the
+   reader to retrieve information about the current
+   configuration setting of the hardware after the “Send”
+   button is clicked.
+D. TA Capabilities: When selected, it enables the reader to
+   retrieve information about the hardware additional
+   capabilities after the “Send” button is clicked.
+
+                          FINAL PROJECT SUBMISSION REPORT   97
+E. Manufacturer Identification: When selected, it enables
+   the reader to retrieve information about the hardware
+   manufacture after the “Send” button is clicked.
+F.    TA Model Identification: When selected, it enables the
+      reader to retrieve information about the hardware (SIM
+      card reader) model after the “Send” button is clicked.
+G. TA Revision Identification Software Release: When
+   selected, it enables the reader to retrieve information about
+   the hardware's revision of software release after the
+   “Send” button is clicked.
+H. Global Object Identification: When selected, it enables
+   the reader to retrieve information about the hardware type
+   used in developing the SIM card reader after the “Send”
+   button is clicked.
+I.    TA Serial Number Identification (IMEI): When selected,
+      it enables the reader to retrieve information about the SIM
+      card International Mobile Equipment Identification (IMEI)
+      after the “Send” button is clicked.
+
+
+     98   FINAL PROJECT SUBMISSION REPORT
+J.   International Mobile Subscriber Identity: When
+     selected, it enables the reader to retrieve information about
+     the SIM card's international Mobile Subscriber
+     Identification number (IMSI) after the “Send” button is
+     clicked.
+K. Current Call at ME: When selected, it enables the reader
+   to retrieve information about current calls of the SIM card
+   reader if any after the “Send” button is clicked.
+
+
+7.0 Network Query Type Menu Features
+    and It’s Components
+
+
+
+
+                                                           A
+
+
+
+          Figure 7.0: Network Query Type Menu Features
+
+                             FINAL PROJECT SUBMISSION REPORT   99
+A. Signal Quality Report: On clicking this menu item a
+   selection is made which enables the SIM Card Reader
+   retrieve a signal quality on clicking the “Send” button. This
+   report includes the Operator Name, Mobile Network Code,
+   Mobile Country Code, Cell ID, and Received Signal
+   Strength(RSS)level.
+
+
+8.0 SIM Access Menu Features and
+    It’s Components
+
+
+
+
+                                                    A
+
+                                         B
+
+             Figure 8.0: SIM Access Menu Features
+
+
+
+ 100 FINAL PROJECT SUBMISSION REPORT
+A.   Default (Single SIM): On clicking this menu item, it is
+     selected which signifies that the reader is set to only read
+     from a single SIM card (Single SIM Mode).
+B.   Multiple SIM: On clicking this menu item, it is selected
+     which signifies that the reader is set to read from the
+     multiple SIMs placed in the slot (Multiple SIM Mode).
+
+9.0 Analysis Menu Features and
+    It’s Components
+
+
+
+                                            A
+
+
+
+
+        Figure 9.0: Analysis Menu Feature
+
+A. Quality of Service: The QoS features will be enabled in
+   MSCR Version 1.3.
+
+                           FINAL PROJECT SUBMISSION REPORT   101
+

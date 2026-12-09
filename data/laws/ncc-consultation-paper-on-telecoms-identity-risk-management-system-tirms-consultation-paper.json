@@ -1,0 +1,46 @@
+{
+ "id": "ncc-consultation-paper-on-telecoms-identity-risk-management-system-tirms-consultation-paper",
+ "title": "Consultation Paper on Telecoms Identity Risk Management System (TIRMS) Consultation Paper (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-02/Consultation-Paper-on-Telecoms-Identity-Risk-Management-System-%28TIRMS%29.pdf"
+  }
+ ],
+ "text_hash": "eee012eabcc62fb8",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Background",
+   "text": "The Commission has commenced the process of implementing a cross-sector Platform,\nthe Telecoms Identity Risk Management System (TIRMS). The TIRMS is a secure,\nregulatory-backed Platform that helps prevent fraud stemming from churned, swapped,\nbarred Mobile Station International Subscriber Directory Number (MSISDNs)2 in\nNigeria. The TIRMS is a multi-regulatory effort of the Nigerian Communications\nCommission (NCC) and it will provide an avenue to manage all risks that relate to\nidentity management for all telecoms services in Nigeria. It will support security agencies\nand key regulators such as Central Bank of Nigeria (CBN), National Pension\nCommission (PENCOM), National Identity Management Commission (NIMC),\nNational Insurance Commission (NAICOM), Corporate Affairs Commission (CAC),\netc.\n\nThe Commission intends to strengthen its regulatory processes, regulations and rules to\nsupport the implementation of the TIRMS Platform. It is in this regard that the\nCommission initiates this stakeholder’s consultation process to highlight the changes it\nproposes and give stakeholders the opportunity to respond. The Commission will hold\na Stakeholders Forum to discuss collated stakeholders’ comments and feedback in line\nwith the expectations of Section 58 of the Nigerian Communications Act 2003.\nStakeholders will also be allowed to provide feedback at the Forum.\n\nTIRMS’s Objectives:\n\nThe objectives of the TIRMS are as follows:\n\n1. Improve access to mobile number services across key sectors to aid user\naccountability.\n2. Reducing fraud risks by enabling service providers verify mobile numbers that have\nbeen recycled, swapped, barred and/or backlisted for dormancy, suspicious, criminal\nand fraudulent activities before granting access to services.\n3. Enhancing digital and mobile number services security by ensuring service providers\nacross all sectors can proactively verify and validate customer mobile numbers status.\nTo achieve this, the Commission is working closely with key regulators, particularly the\nCentral Bank of Nigeria (CBN) to develop the required comprehensive framework by\nputting together a consolidated and joint effort. This joint effort will cover existing areas\nof collaboration and is flexible enough to cover future needs. These combined\nregulatory efforts will focus on these key areas:\n\n2 This well known in Nigeria as SIM Number or Mobile Phone Number\n\n1. Strengthening Payment Systems\n2. Prevention of E-fraud\n3. Implementation of the TIRMS as a Cross Sectoral mechanism and system.\n4. Collaborative framework/governance for other issues that arise from time to time\n\nThe TIRMS Implementation\n\nThe first phase of the TIRMS Platform will focus on churned (inactive due to\ndormancy), recycled (reassigned), and swapped numbers. The Commission will initiate\nthe following steps as part of the first phase of implementation:\n1. Develop, test, and launch the TIRMS Platform with an initial scope of providing\nnumber status limited to churned, recycled, and swapped numbers to key regulators\nand their licensees. This will allow the Commission and stakeholders to address the\nmost immediate risk, identify takeovers due to number recycling while establishing a\nrobust foundation for the Platform.\n2. Review, update and formal collaboration between the Commission and other sector\nregulators.\n3. The Mobile Network Operators (MNOs) will provide the data baselines for\nrecycled/churned in real time or within a specified timeframe to minimize gaps in\nstatus visibility.\n4. Other sector regulators and their licensees will be on board the TIRMS Platform for\ncoordination and alignment of all fraud prevention processes.\n5. Sector regulators will access the cross-sectoral TIRMS when required for any anti-\nfraud or verification process within their sectors."
+  },
+  {
+   "num": "2",
+   "heading": "Regulatory Review",
+   "text": "The regulatory review will make changes to the Quality of Service (QoS) Business Rules\nand the Registration of Communications Subscribers Business Rules and below are the\nspecific proposals for these changes:\n\nQuality of Service (QoS) Business Rules\n\nSection Existing Provisions\n\nSection 2.3.1 Disconnection Resolution Time\n(Item 36) (i) A text notice after reaching 75% of\nLine I credit limit (ii) On reaching 100%\nof credit limit a constant IVR post-paid line, the Operator\nnotice of credit expiry remains ON\nfor the next 1 week, during which\nthe Operator is at liberty to an alternative line or an email\nallow/disallow outgoing calls until\ndebt is settled. (b) If there is\ndispute, resolution time < 24\nHours This notification shall be sent\n(ii)  1/30th of average monthly\nspending should be allowed for\nout-going calls to be used by the\ncustomer within the dispute number.\nresolution time.\nSection 2.3.1 Disconnection Resolution Time\n(Item 36) A subscriber line may be deactivated if it\nLine II has not been used, within six (6) months,\nfor a Revenue Generating Event (RGE).\nIf the situation persists for another 6\nmonths the subscriber may lose his/her\nnumber, except for Network related fault\ninhibiting an RGE. on the pending churning of\n Monies left in account on deactivation\ncan be claimed by subscribers once proof\nof ownership can be established at any\ngiven time within 1 year (less any fee paid final date for the churn of the\nby the operator for the number within the\n1-year of non-RGE).\n\nDeduction of Line rental charge (if any) is\nregarded as an RGE.  A subscriber with\na proof of good reason for absence is at\nliberty to request for line parking\nSection 2.3.2 New provisions An Operator shall submit\n\nRegistration of Communications Subscribers Regulations Business Rules\n\nSection Existing Provisions\n\nPart VI Communications Service Provider to\nGovernance have a mechanism for flagging off\nsuspected infractions in sim registration that will set out the\nSection 6.1 (10) and the SIMs involved in such infractions procedures for blocking\nshould be deactivated or blocked from\nthe network. These include SIMs that\nwere registered using fraudulent NINs.\n\nPart VII New Part & will aggregate all provisions\nMSISDN on blocking and limited access of\nBlocking and MSISDNs blocking fraudulently\nAccess registered MSISDNs and\nLimitations MSISDNs identified to"
+  },
+  {
+   "num": "3",
+   "heading": "Stakeholders Consultation Process",
+   "text": "This Consultation process is for twenty-one thirty (21) days from the date of its\npublication on the website of the Commission. The expected comments/feedback will\nguide the Commission in determining the specific areas for review and changes when it\ncommences its rule making process as outlined by Section 71 of the Nigerian\nCommunications Act 2003. The Process is open to licensees in the Nigerian\nCommunications Sector, consumers, agencies of government, international agencies\nand Civil Society Organisations (CSOs)."
+  },
+  {
+   "num": "4",
+   "heading": "Submission and Feedback Process",
+   "text": "All feedback and comments on this Consultation document should be sent on or before\nFriday, 20 March 2026 via email to stakeholders@ncc.gov.ng."
+  },
+  {
+   "num": "5",
+   "heading": "Conclusion",
+   "text": "The Commission has created a consultation layer in its rule making process to open it\nup for more participation and engagement. This is also intended to help the Commission\nfeel the pulse of the Nigerian Communications Sector in its review procedure. Clearly,\nthis approach will enhance the rule making process, build cross-sectoral consensus and\nease the bottlenecks in the legislative process. The Commission looks forward to robust\nfeedback from all stakeholders, within and outside Nigeria.\n\nDated 26th February 2026\n\nDr. Aminu Maida\nEVC/CEO\nNigerian Communications Commission"
+  }
+ ],
+ "parser": 2
+}

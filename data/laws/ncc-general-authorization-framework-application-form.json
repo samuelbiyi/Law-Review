@@ -1,0 +1,136 @@
+{
+ "id": "ncc-general-authorization-framework-application-form",
+ "title": "General Authorization Framework Application Form (NCC)",
+ "cap": null,
+ "collection": "Framework (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Framework",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-02/General-Authorization-Framework-Application-Form.pdf"
+  }
+ ],
+ "text_hash": "c802412aea06d1a5",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Name of Company: -----------------------------------------------------------------",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "Address: ------------------------------------------------------------------------------",
+   "text": "-----------------------------------------------------------------------------------------"
+  },
+  {
+   "num": "3",
+   "heading": "Telephone: ---------------------------------------------------------------------------",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "E-mail: --------------------------------------------------------------------------------",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "Name of Authorized Representative: --------------------------------------------",
+   "text": ""
+  },
+  {
+   "num": "6",
+   "heading": "Representative Contact Number: ------------------------------------------------",
+   "text": ""
+  },
+  {
+   "num": "7",
+   "heading": "Ownership Structure",
+   "text": "Directors:\n\nS/N NAME OF ADDRESS\nDIRECTORS\n\nShareholders:\n\nS/N NAME OF ADDRESS\nSHAREHOLDERS"
+  },
+  {
+   "num": "8",
+   "heading": "Registration status with the Corporate Affairs Commission (CAC)?",
+   "text": "• Limited Liability RC No.__________________________\n• Business Name BN_____________________________"
+  },
+  {
+   "num": "9",
+   "heading": "Provide details of current or previous licence(s) issued by the Commission",
+   "text": "(if applicable)\nLicence type: ________________________________________________\nLicence Number: ____________________________________________\n\nValidity Period: ______________________________________________"
+  },
+  {
+   "num": "10",
+   "heading": "What is the General Authorisation required for:",
+   "text": "a. Proof-of-Concept\nb. Regulatory Sandbox\nc. Interim Service Authorisation"
+  },
+  {
+   "num": "11",
+   "heading": "Is the Authorisation required for use by, or to advance the business",
+   "text": "interests of a current licensee of the Commission (if yes, please provide details,\nincluding copies of relevant agreements, memorandum of understanding or\nother instrument signed, or proposed to be signed by the parties)"
+  },
+  {
+   "num": "12",
+   "heading": "Are there individuals connected to the applicant, that",
+   "text": "Director, Shareholder or member of any licensee of the Commission?\nYes\nNo"
+  },
+  {
+   "num": "13",
+   "heading": "Category of specific service(s) you intend to offer",
+   "text": "• Voice services\n• Data services\n• SMS services\nOthers (please specify) ______________________________________"
+  },
+  {
+   "num": "14",
+   "heading": "(a) Provide a brief Description of Proposed Service:",
+   "text": "(a) Provide a brief Description of Proposed Service:\n____________________________________________________________\n____________________________________________________________\n____________________________________________________________\n(b) Attach detailed description of Proposed Service:\n____________________________________________________________\n__________________________________________________________\n\nTECHNICAL INFORMATION"
+  },
+  {
+   "num": "15",
+   "heading": "Provide full particulars of the company’s experience and expertise,",
+   "text": "including those of its Partners, Suppliers, Contractors, and Providers of\nTechnical support. (attach documents): ---------------------------------------------\n----------------------------------------------------------------------------------------------\n-------------"
+  },
+  {
+   "num": "16",
+   "heading": "Do you require approval from other relevant Regulatory Agencies?",
+   "text": "• Yes\n• No\nIf yes, list the Agencies and Type of approval: ______________\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n__________________________________________"
+  },
+  {
+   "num": "17",
+   "heading": "Network resources required, (select where applicable)",
+   "text": "a. Numbering\ni.Short Code\nii.National Numbering Plan\nb. Frequency\n\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________\n\nBUSINESS & FINANCIAL INFORMATION"
+  },
+  {
+   "num": "18",
+   "heading": "provide details of financial capability (attach evidence of funding)",
+   "text": "_____________________________________________________________\n_____________________________________________________________\n_____________________________________________________________"
+  },
+  {
+   "num": "19",
+   "heading": "Submit Details of financial plan, including:",
+   "text": "• Projected revenues for the next three months (where applicable)\n• Projected expenditures (CAPEX and OPEX) for the next three\nmonths (where applicable)\n• Breakdown of startup costs\n• Funding sources\n\n• Location and coverage of service. National\n• Regional\n• Specify State/city/locality:\n________________________________________________________\n________________________________________________________\n________________________________________________________\n________________________________________________________"
+  },
+  {
+   "num": "20",
+   "heading": "Provide details of the proposed timeline for service commencement.",
+   "text": "• Launch date\n• Roll out Plan/Milestones\n___________________________________________________________\n___________________________________________________________\n___________________________________________________________\n___________________________________________________________\n____________________________________________"
+  },
+  {
+   "num": "21",
+   "heading": "What strategies will you implement to monitor service quality and",
+   "text": "performance metrics?\n• Network monitoring tools\n• Customer feedback mechanisms\n• Quality of service (QoS) standards\n• Performance reporting and analytics\n\nOTHER INFORMATION\n________________________________________________________________\n________________________________________________________________\n________________________________________________________________\n________________________________________________________________\n________________________________________________________________\n________________________________________________________________\n________________________________________________________________\n________________________________________________________________\n______________________________________________"
+  },
+  {
+   "num": "22",
+   "heading": "Indicate if your operations under this Authorisation involve the",
+   "text": "collection, processing, storage, or handling of consumer personal data?\nYes\nNo\nIf yes, please provide details of the type of personal data and the purpose for\nwhich it will be used."
+  },
+  {
+   "num": "23",
+   "heading": "What measures will you take to ensure compliance with environmental",
+   "text": "regulations? (if applicable)\n• Environmental Impact Assessment\n• Sustainable practices\n• Waste management\n• Energy efficiency\no * Please note that your application must be supported with documents\nsuch as Business Plan, Technical Documentation, Consumer Protection, Data\nProtection and Data Retention Policy, Complaint & Dispute Resolution Policy\nDocuments, Certificate of Incorporation, Certified True copy of Articles &\nMemo of Association, Valid Tax Clearance, Passport photograph of the\nDirectors and Shareholders, Or passport photograph of the applicant),\nCertified True Copy of Company’s Registered Address, CAC Status Report and\nMemorandum of Understanding with Operator. (An applicant for an ISA may be\nrequired to provide additional information)\n\no Applicant is to ensure that all submitted documents are clear, legible, and\nduly authenticated.\n\nUndertaking:\n\nI/We ____________________________________ hereby certify that the\ninformation supplied in this application form is true in all respects and I/We\nhereby give an undertaking that upon grant of the Licence, I/We shall abide by\nthe terms and conditions upon which the Licence is granted. I/We accept that\nmy/our Licence may be revoked, and the appropriate penalty applied if it\nis established that I/We have been granted Licence based on incorrect\ninformation.\n\nSigned_________________________ Date _______________________\n\nCertified Passport Photographs of authorised representative & Company Seal.\nAppendix 2\n\nChecklist for General Authorisation Application\nS/N REQUIREMENTS NOTE\n1. Applicant information\n2. Business Registration with Corporate Affairs\nCommission: CAC Incorporation Certificate,\nMemorandum & Articles of Association and\nStatus Report\n3. Technical Requirements: Service/ Technology to\nbe used; MoU with Operators\n4. Security Requirements (if applicable)\n5. Financial Requirements\nInvestment/Investors\nEvidence of Funding\n6. Fees: Authorisation Fees & Other Fees\n7. Documentation (e.g., business plan, network\ndiagram)\n8. Compliance with Regulatory Framework\n9. + Approval from Regulatory Authorities\n10. Ongoing Compliance Monitoring\n11. Other regulatory Permits (where applicable)\n\nApplication Review Officer:\nObservation:\nRemarks:\n\nNIGERIAN COMMUNICATIONS COMMISSION\nAppendix 3\nAuthorisation No.\n0000 0000 0000\n\nGeneral Authorisation\nThe Nigerian Communications Commission, in exercise of\nthe powers conferred on it by the Nigerian Communications\nAct 2003 hereby grants to\n________________________________________________\n____________________________________________\nThe Holder is hereby authorised to run\nthe communications service described hereunder:\n\nwithin ………………………. geographical area.\nThis General Authorisation shall commence on\n__________and expire on ___________ (YYYY) subject to\nthe specific Conditions hereto attached.\n\n_____________\nDr. Aminu Maida\nExecutive Vice-Chairman\nGeneral Authorisation\nTerms & Conditions\n\nThe General Authorisation granted to ……………………………. for\n………………………………………. has the following Authorisation\nConditions:\n\n1. Scope:\nThis Authorisation shall be for the\n……….………………… only\n2. Duration:\nProvided that the commencement date of each Authorisation shall\ntake effect from the date of receipt of the Authorisation fee, the\nduration of each Authorization shall be as follows:\na. Interim Service Authorisation shall have a duration of\nthree (3) months which may be renewed twice for a period not\nexceeding three (3) months each/respectively.\nb. Proof of Concept shall have a duration of three (3)\nmonths which may be renewed once for a period of three (3)\nmonths.\nc. Regulatory Sandbox shall be issued with a duration not\nexceeding 1 year/12 months.\n\n3. Limitation:\nThe Authorisation is limited to the specific service(s) mentioned in the\napplication and approved by the Commission. The licensee may not\nprovide additional or unrelated services outside the approved scope\nwithout obtaining prior approval from the Commission.\n\n4. Liability:\nThe Commission's total liability, cumulative or otherwise, under this\nAuthorisation and regarding any\nAuthorisation shall at all times be limited to the actual cumulative\namount paid at any given time to the Commission by the\nLicensee pursuant to this Authorisation.\n\n5. Technical & Network Conditions:\nThe Holder shall comply with the technical standards specified by the\nCommission. It shall introduce measures and always use its resources\nto ensure that equipment\nthe Holder complies with network interoperability and interface.\n6. Geographical Coverage\nThe General Authorisation is restricted to the geographical\nlocations designated by the Commission. The Holder is permitted to\ndeploy and test services only within these defined boundaries in\nNigeria.\n7. Consumer Protection Conditions\nThe Holder shall prepare and submit to the Commission its\nConsumer Protection Policy which includes:\na. Guidance to their\nemployees in respect of disputes or complaints relating to the\nprovision of service by them and the time frame for handling\ncomplaints through this procedure.\nb. Further recourse available to a customer who is dissatisfied\nwith the Authorisation\nhandling procedure.\nc. Advice to customers on charging, billing and enquiries in\nrelation thereof.\nd. Advice and procedures on the proper use of the service by\nsuch customers.\n\n8. Consumer Disclosure\nThe Holder shall ensure that consumers are informed ahead that\nservices are experimental and time limited. Disclosures should be clear,\ndetailing the service’s nature, risks, and test duration. Consumers must\nacknowledge understanding before participating. Non-compliance\nmay lead to exclusion or regulatory action.\n9. Data Protection and Cyber-Security Conditions\na. The Holder must abide with all Data Protection and Retention\npolicies and laws in place and ensure full compliance.\nb. The Holder shall apply industry-standard Cyber-Security measures\nto safeguard systems.\nc. Other regulatory bodies will be identified as relevant in the cause of\nevaluation of the application, for compliance.\n10. Competition Conditions\nThe Holder shall comply with all competition requirements in the\nNigerian Communications Act (NCA), 2003 and the Competition\nPractices Regulations issued by the Commission.\n11. Interoperability\nThe Holder is required to ensure that all network infrastructure and\nequipment deployed during the testing phase are Type-Approved to\nensure interoperability with existing networks and services. This is\nto maintain seamless integration and service quality across the\ncommunications ecosystem in line with type approval regulations by\nthe Commission.\n12. Accounts, Documentation and Reporting Obligations\nThe Commission may request the Holder to submit periodic reports,\nfinancial statements, corporate information, statistics and other\ndata regarding the operations and activities of the company. The\nCommission may publish such\nexception of confidential information, privileged information and\ntrade secrets.\n\nThe Commission shall have the right to inspect or to instruct an\nauditor or other personnel to (at the expense of the Company) review\nthe files, records and other data of the Company with a view to\nmonitoring anti-competitive practices and ensuring compliance to the\nterms of this Authorisation and extant laws effectively. In giving such\ninstructions, the Commission shall be mindful, fair and reasonable and\nmust not present an undue burden on the Holder of the General\nAuthorisation.\n\n13. Regulatory Supervision\nThe Commission will closely supervise the Holder during the validity\nof the Authorisation. The Commission reserves the right to amend or\nrevoke the General Authorisation if the Holder fails to comply\nwith the stipulated terms or if the service poses risks to the public,\nconsumers, or other operators.\n\n14. Suspension and Termination\nThis Authorisation may\nCommission determines that the Holder is engaging in anti-\ncompetitive practices or breach of corporate governance codes, and\nother regulations, until such issue is rectified. The Authorisation can\nbe terminated for repeated breaches, offering of services outside the\napproved scope or where the commission determines that continued\nprovision of the services is against public interest.\n\n15. Agreements & Arrangements\nThe Holder shall submit particulars of any of the agreements or\narrangements with other Companies or Licensees of the Commission,\nwhich is executed for the purpose of providing communications\nservices.\n\n16. Commencement of Service\nThe Commission will determine the commencement of each\nAuthorization on evaluation.\n\n17. Compliance with Regulations:\nThroughout the period of operation under the General\nAuthorisation, the holder will be subject to the provisions of the\nNigerian Communications Act (NCA), 2003 and its subsidiary\nlegislation and all terms and conditions as may be specified by the\nCommission.\n18. Indemnification:\nThe Holder must provide indemnification against harm caused by\nauthorized testing. This applies to consumers, third parties, and\nstakeholders within the\nframework. Compensation terms, limits, and claims process must be\nclearly outlined in the agreement. Negligence, misconduct, or\nunauthorized deviations are not covered.\n19. Amendment of Authorisation:\nThe Commission may amend this Authorisation from time to time\nwhere objectively justifiable, if the Commission determines that such\nmodification or amendment is necessary to achieve the objectives of\nthe Act or relevant regulations, or is in the public interest, taking into\nconsideration the reasonable interest and contractual rights of\nthe Holder.\n20. Payment of Fees:\nThe Applicant for a General Authorisation shall pay the sum of Two\nHundred and Fifty Thousand Naira (N250, 000.00) only\nas administrative fees. The Applicant will be requested to pay the\napplicable fees for Spectrum and Numbering."
+  }
+ ],
+ "parser": 2
+}

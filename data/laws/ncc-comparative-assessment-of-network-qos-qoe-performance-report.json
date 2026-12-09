@@ -1,0 +1,51 @@
+{
+ "id": "ncc-comparative-assessment-of-network-qos-qoe-performance-report",
+ "title": "Comparative Assessment of Network QoS QoE Performance Report (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-05/Comparative-Assessment-of-Network-QoS-QoE.pdf"
+  }
+ ],
+ "text_hash": "4159c73c95aaf21a",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Executive Summary",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "National QoS: Speed & Stability Progress",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "Operator Comparison: Quality of Service Score",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "Quality of Experience (QoE): Video & Web",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "Recommendations: Protecting the User Journey",
+   "text": "2 Pro prietary\nServices Offerings\nExecutive Summary\n\nQuality You Can Feel: The Evolution of Nigeria’s Digital Experience\n\n• Service Evolution: The February 2026 report indicates a stabilization in national download speeds\nbut a major breakthrough in network stability metrics.\n\n• Consistent Leadership: MTN remains the performance benchmark for technical quality (QoS), while\nthe gap between operators is narrowing in everyday tasks like web browsing.\n\n• The Stability Factor: For the first time, data shows that Latency and Jitter are the primary drivers of\nuser satisfaction for modern real-time services.\n\n• Regional Experience Gap: Despite national growth, rural areas continue to face a \"legacy\nbottleneck\" where reliance on 3G limits the quality of modern digital tools.\n\n3 Pro prietary\nServices\nNationalOfferings\nQoS: Speed & Stability Progress\nVelocity vs. Reliability: 6 Months of Technical Growth\n\n• Throughput Trends: National median download speeds have seen a minor adjustment,\nreflecting increased network load and a maturing 4G user base.\n\n• Gaming & Interaction: A key success in early 2026 is the 8.5% improvement in Game\nLatency, enabling more responsive interactive applications.\n\nMetric (Median) August 2025 February 2026\nDownload\nThroughput 20.1 Mbps 19.8 Mbps\n\nUpload Throughput 9.5 Mbps 9.8 Mbps\n\nGame Latency (ms) 35.0 ms 32.0 ms\n\nJitter (ms) 12.0 ms 10.5 ms\n\n4 Pro prietary\nOperator Comparison: Quality of Service Score\nCompetitive Benchmarking: Technical Performance Scores\n\n• MTN: Highest Speed Score, driven by their extensive and mature 5G infrastructure.\n\n• Airtel & T2: Show the most significant progress in stability, actively closing the Jitter gap\nrelative to the market leader.\n\n• Glo: Continues to see the highest potential for improvement in network stability for high-\ndemand consumers.\nSpeed Score Speed Score\nOperator (Aug '25) (Feb '26)\nMTN 45.2 48.7 +3.5\nAirtel 32.1 33.5 +1.4\nT2 28.5 30.2 +1.7\nGlo 18.9 19.5 +0.6\n\n5 Pro prietary\nQuality of Experience (QoE): Video & Web\n\nReal-World Outcomes: Smooth Streaming and Fast Browsing\n\n• Video Streaming: Consumer experience has improved due to better buffer optimization; \"Smooth\nHD\" playback availability increased by 5.4%.\n\n• Web Browsing: Average page load times have decreased by 0.4 seconds nationally, significantly\nimproving the perception of network \"snappiness\".\n\nExperience Layer Aug 2025 Score Feb 2026 Score Delta (%)\nVideo\nExperience 68.4\nWeb Browsing 75.2\n\n6 Proprietary\nRecommendations: Protecting the User Journey\n\nMoving Toward a \"Zero-Frustration\" Network\n\n• Prioritize Jitter Reduction: Operators should focus on stability over raw speed to enhance\nquality in video and voice calls.\n• Transparency in Technology: Consumers are encouraged to prioritize 4G/LTE for critical\ntasks, as it currently offers the best balance of availability and consistency.\n• Regional Modernization: The report confirms an urgent need for infrastructure upgrades in the\nNorthwest to equalize the digital experience with the South.\n\nNote: While the slight dip in median download speeds (-1.5%) might look negative, it actually\nsignifies a maturing market with higher network utilization. The real victory for consumers is the"
+  },
+  {
+   "num": "12",
+   "heading": "5% reduction in Jitter, which directly reduces dropped calls and ensures a more reliable digital",
+   "text": "lifestyle for Nigerians.\n\n7 Pro prietary\nThank You\n\n8 Proprietary"
+  }
+ ],
+ "parser": 2
+}

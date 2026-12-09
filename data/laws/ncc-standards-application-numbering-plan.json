@@ -1,0 +1,121 @@
+{
+ "id": "ncc-standards-application-numbering-plan",
+ "title": "Standards Application Numbering Plan (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/Standards-Application_Numbering_Plan.pdf"
+  }
+ ],
+ "text_hash": "9680a6e3012811fd",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Photocopy of receipt for the purchase of Application Form OR one thousand Naira",
+   "text": "(N1,000.00) bank draft only made payable to the Nigerian Communications\nCommission for Application Form downloaded from NCC website.\n\n2 Evidence of both Type Approval of Equipment and Site Approval.\n\n3. Five years forecast plan for the required numbering plan.\n\n4. Utilisation plan of previously allocated number range. (Any service provider\napplying for number range expansion must supply this.)\nSECTION 1: APPLICANT DATA"
+  },
+  {
+   "num": "1A",
+   "heading": "Name of Company:",
+   "text": ""
+  },
+  {
+   "num": "1B",
+   "heading": "Address:",
+   "text": "Telephone No.\nFax No.\nEmail\n\n1B1. Correspondence (If different from above)\nMailing\n\nTelephone No.\nFax No.\nE- mail"
+  },
+  {
+   "num": "1C",
+   "heading": "Name of Company’s Representative (in full)",
+   "text": "Title\nSurname\nFirst Name\nMiddle Name"
+  },
+  {
+   "num": "1D",
+   "heading": "Type of Service for which Numbering is required",
+   "text": "Service\nCoverage Area"
+  },
+  {
+   "num": "1E",
+   "heading": "Operating Licence",
+   "text": "For 1D. above.\nOthers\n(Please include\nlicense Nos.)"
+  },
+  {
+   "num": "1F",
+   "heading": "Do you presently hold any Numbering Allocation in respect of the licence(s) stated in",
+   "text": "1E above?\nYes No\n\nIf yes please give details.\nS/N Numbering Range Area Code Actual Number Series\n\nHave you met all financial requirements for use of Numbering? Yes"
+  },
+  {
+   "num": "1G",
+   "heading": "State all the telecomms companies you are already interconnected with, indicate",
+   "text": "points of interconnection, and dates.\nS/N Name of Company Points of Interconnection\n\nPlease attach the interconnectivity agreements.\nSECTION 2: EQUIPMENT/NETWORK INFORMATION"
+  },
+  {
+   "num": "2A",
+   "heading": "What is the intended Area/Access Code?",
+   "text": "2A1. What is your intended Numbering Range?"
+  },
+  {
+   "num": "2B",
+   "heading": "Would service be on (please tick as appropriate)",
+   "text": "Radio configuration (cell sites)\n\nCable configuration\n\nBoth configurations\n\nIf radio configuration, please state the No. of cell sites (and their addresses) as/to be\ndeployed.\n\n-------------------------------------------------------------------------------------------------------\n-------------------------------------------------------------------------------------------------------\n-------------------------------------------------------------------------------------------------------\n-------------------------------------------------------------------------------------------------------\n-------------------------------------------------------------------------------------------------------\n-------------------------------------------------------------------------------------------------------\n\nHave you got frequency assignment?\n\nIf yes, please list frequencies and coverage area.\nS/N Frequency"
+  },
+  {
+   "num": "2C",
+   "heading": "How many existing telecommunications companies do you intend to get",
+   "text": "interconnected with for the new services (give names where applicable).\n\n-------------------------------------------------------------------------------------------------------\n-------------------------------------------------------------------------------------------------------\n-------------------------------------------------------------------------------------------------------\n-------------------------------------------------------------------------------------------------------\n-------------------------------------------------------------------------------------------------------"
+  },
+  {
+   "num": "2D",
+   "heading": "Have you reached an agreement on interconnectivity with any of these companies?",
+   "text": "Yes No\n\nIf yes, attach the agreement document(s)."
+  },
+  {
+   "num": "2E",
+   "heading": "Equipment Type",
+   "text": "Make/Manufacturer:\n\nDate of manufacture:\n\nModel:\n\nType:\n\nInstalled capacity:\n\nMaximum Capacity:\n\n(Additional information can be provided as attachment to this Application Form)\nSECTION 3: FINANCIAL STATUS\n(Please tick as appropriate)\n\nPAYMENTS REMARKS\n\n3A Licenses Full Part\n\n3A1 Renewal Full Part\n\n3B Frequencies Full Part\n\n3B1 Renewal Full Part\n\n3C Equipment Approval Full Part\n\n3D Site Approval Full Part\n\n3E Area code Full Part\n\n3E1 Renewal Full Part\n\n3F Numbers Full Part\n\n3F1 Renewal Full Part\nSECTION 4: UNDERTAKING\n\nI/We --------------------------------------------------------------------------------- hereby certify that\nthe information supplied in this Application Form is true in all respects and I/We hereby give\nundertaking that upon assignment of number, I/We shall abide by the terms and conditions\nupon which the Number Authorization/Allocation is granted.\nNumber Authorization may be revoked and appropriate penalty applied if it is found that\nI/We have been granted Number Authorization/Allocation based on incorrect information\nfurnished to the Commission in this form or during implementation.\n\nSignature: Date:\n\nNB: THIS APPLICATION FORM IS SUBJECT TO CHANGE FROM TIME TO\nTIME.\nFOR OFFICIAL USE ONLY\n\n1. Date Application Submitted Day\n\n2. Eligibility for Number Allocation"
+  },
+  {
+   "num": "3",
+   "heading": "Number Range Allocated",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "Date of Notification of Offer",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "Payment of Number Range Allocated",
+   "text": ""
+  },
+  {
+   "num": "6",
+   "heading": "Receipt No.",
+   "text": "Date: Day"
+  },
+  {
+   "num": "7",
+   "heading": "Operating Licence/Frequency No",
+   "text": "Validity period(s)"
+  },
+  {
+   "num": "8",
+   "heading": "Is operator a debtor to NCC Yes",
+   "text": ""
+  },
+  {
+   "num": "9",
+   "heading": "Is operator in good standing with NCC",
+   "text": ""
+  }
+ ],
+ "parser": 2
+}

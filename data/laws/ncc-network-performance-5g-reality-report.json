@@ -1,0 +1,51 @@
+{
+ "id": "ncc-network-performance-5g-reality-report",
+ "title": "Network Performance & 5G Reality Report (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-07/Network-Performance-%26-5G-Reality-Report.pdf"
+  }
+ ],
+ "text_hash": "8425aba91e6c5506",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Executive Overview",
+   "text": "“” Connecting Nigeria's Digital Experience\n\nWhat this report does: A nationwide assessment\ntracking real-world mobile network experiences across\nNigeria between June 2025 and May 2026\n\nThe Main Takeaway: Your digital experience is heavily\nshaped by the generation of technology available in your\narea (4G and 5G) rather than just the brand name of your\nThis presentation breaks down What we found\nregarding network performance ➔ What it means for\nyou as a daily user ➔ What steps are next to improve\nour digital spaces\n\n3 Proprietary & Confidential\nServices Offerings"
+  },
+  {
+   "num": "2",
+   "heading": "Regional Realities",
+   "text": "What we found: A distinct performance gap exists between high-density urban centers and rural or northern\ncommunities.\n\nUrban hubs like Lagos, Rivers, and the Federal Capital Territory (FCT) experience network performance that is\n30% to 40% stronger than rural and northern regions\n\nWhat it means for you: While city centers transition toward advanced features, rural environments continue\nto experience basic connections, creating variations in how everyday applications perform.\n\nRegional Disparity National Trend Urban vs. Rural Performance Gap\n\n30.0% - 40.0% Margin by which major cities outperform rural areas\n\n4 Proprietary & Confidential\nServices Offerings"
+  },
+  {
+   "num": "3",
+   "heading": "Everyday Usability & User Sentiment",
+   "text": "Stability Matters: How Connections Match Consumer\nExpectations\nWhat we found: Survey responses from active users reveal a strong demand for more consistent\nday-to-day network behavior.\n\nThe Real-World Test: Basic web browsing and video streaming generally work well, but real-time\ninteractive activities act as the ultimate stress test:\n\n• Video Calls & Distance Learning: Vulnerable to connection lag and stuttering.\n\n• Mobile Banking & Digital Payments: Highly dependent on network availability rather than\npeak burst speeds.\n\nThe Device vs. Network Contrast: Interestingly, consumers express significantly higher satisfaction\nwith their physical mobile hardware than with the services delivering the connection\n\n5 Proprietary & Confidential\nServices Offerings"
+  },
+  {
+   "num": "4",
+   "heading": "The 5G Availability Puzzle",
+   "text": "Device Ready, Network Transitional: The Modern Smartphone\nExperience\nWhat we found: There is an active, rapidly growing population of 5G-capable\nsmartphones across Nigeria's major cities, but actual 5G utilization lags behind this\ndevice readiness.\n\nThe Breakdown: * Lagos: Active 5G usage among capable devices sits at\napproximately 46.0%.\nAbuja (FCT): Active 5G usage among capable devices sits at\napproximately 53.1%.\n\nWhat it means for you: In major urban centers, more than half of the time a 5G-\nready phone is active, it falls back to 4G or legacy connections due to network\ndensity limitations\n\n6 Proprietary & Confidential"
+  },
+  {
+   "num": "5",
+   "heading": "Strategic Urban Spotlights",
+   "text": "Where are the Coverage Gaps? High-Traffic Priority Clusters\n\nWhat we found: 5G availability gaps are not random anomalies; they follow specific structural patterns\nacross our major administrative and commercial cities.\n\nKey Growth Zones Identified:\n\nCivic & Institutional Centers: High device density but limited effective advanced coverage.\n\nMixed Business & Residential Districts: Subject to sustained daily traffic where performance drops\nare highly visible to users.\n\nTransport & Mobility Corridors: Airport-adjacent pathways and transit hubs experience high\ndemands for continuous connectivity.\n\n7 Proprietary & Confidential"
+  },
+  {
+   "num": "6",
+   "heading": "The Way Forward",
+   "text": "What's Next: Creating a Balanced Digital Future\n\nSpectrum Refarming: Gradually moving away from legacy 2G and 3G systems to open up\nlanes for stronger, modern 4G and 5G networks.\n\nTargeted Geographic Investment: Shifting focus from \"national averages\" to targeted\ninfrastructure expansion in underperforming states and rural corridors.\n\nInfrastructure Sharing: Encouraging network operators to share baseline physical structures\n(towers, fiber links) to quickly eliminate rural coverage gaps.\n\nExperience-Driven Metrics: Prioritizing network stability and response times within national\nmonitoring frameworks to directly reflect consumer realities.\n\n8 Proprietary & Confidential\nThank You\n\n9 Proprietary & Confidential"
+  }
+ ],
+ "parser": 2
+}

@@ -1,0 +1,26 @@
+{
+ "id": "ncc-spectrum-2-3ghz-assignments",
+ "title": "Spectrum 2.3Ghz Assignments (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-06/Spectrum-2.3Ghz-Assignments.pdf"
+  }
+ ],
+ "text_hash": "7e376f6ad4c7572b",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "STATES Guard BLOCK A1 BLOCK B1 BLOCK C1",
+   "text": "STATES Guard BLOCK A1 BLOCK B1 BLOCK C1\n2300-2320 2320-2340 2340-2360 2360-2390 2390-2400\nLAGOS CYBERSPACE OGUN OGUN ONDO ONDO OSUN OSUN EKITI EKITI OYO OYO KWARA KWARA EDO EDO DELTA CYBERSPACE TIZETI RIVERS TIZETI BAYELSA BAYELSA AKWA IBOM TIZETI CROSS RIVER CROSS RIVER EBONYI EBONYI ABIA FIELDBASE IMO FIELDBASE ANAMBRA FIELDBASE TIZETI ENUGU ENUGU BENUE BENUE KOGI KOGI NIGER NIGER ABUJA ABUJA CYBERSPACE RATEL PLUS NASSARAWA NASSARAWA TARABA TARABA PLATEAU PLATEAU BAUCHI BAUCHI GOMBE FIELDBASE ADAMAWA FIELDBASE BORNO BORNO YOBE YOBE JIGAWA JIGAWA KANO RATEL PLUS TIZETI KADUNA TIZETI KATSINA KATSINA ZAMFARA ZAMFARA KEBBI KEBBI SOKOTO SOKOTO"
+  }
+ ],
+ "parser": 2
+}

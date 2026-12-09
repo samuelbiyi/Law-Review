@@ -1,0 +1,1068 @@
+          BUSINESS RULES
+                 FOR
+MOBILE VIRTUAL NETWORK OPERATIONS
+             IN NIGERIA
+
+
+
+
+             MAY 2026
+
+
+
+
+                1
+Version   2.0                     Date          10 April 2026
+Status    Amended Working Draft   Prepared by   Nigerian Communications Commission
+                                                Clarify licence scope and address operational
+Subject   MVNO Business Rules     Purpose
+                                                challenges
+
+
+
+
+                                        2
+Content
+1.    Interpretations ................................................................................................................................................. 4
+2.    Introduction ..................................................................................................................................................... 7
+3.    Commencement and Application .................................................................................................................... 7
+4.    Amendment and Publication of the Business Rules ....................................................................................... 7
+5.    Objectives ....................................................................................................................................................... 8
+6.    General Regulatory Principles ........................................................................................................................ 9
+7.    Tier Structure and Scope Clarification ............................................................................................................ 9
+8.    Hosting, Access, Onboarding and Integration Framework ........................................................................... 11
+9.    Commercial Agreements and Change Management ................................................................................... 13
+10. Revenue Sharing, Benchmark Selling Price and Shareable Revenue ......................................................... 14
+11. Interconnection and Traffic Routing .............................................................................................................. 16
+12. Numbering, SIM, eSIM and Remote Subscriber Onboarding ....................................................................... 17
+13. Infrastructure Planning, Capacity Allocation and Technical Visibility ............................................................ 18
+14. Quality of Service and Consumer Protection ................................................................................................ 20
+15. Reporting, Audit and Information Furnishing ................................................................................................ 20
+16. Dispute Avoidance, Escalation and Resolution ............................................................................................ 21
+17. Enforcement ................................................................................................................................................. 21
+18. Transitional Provisions.................................................................................................................................. 22
+Schedule A - Operational Timelines .................................................................................................................... 23
+Schedule B - Clarifying Notes by Tier .................................................................................................................. 24
+
+
+
+
+                                                                                  3
+1. Interpretations
+   For the purposes of these Business Rules, the terms below shall have the meanings assigned to
+   them, unless the context otherwise requires. Where a term is defined in the Nigerian
+   Communications Act, 2003 and as may be amended the applicable subsidiary legislation, or an
+   MVNO licence document, that definition shall prevail.
+
+    Term                 Definition
+   Act                   The Nigerian Communications Act, 2003, as amended from time to time.
+
+                         Means the Commission-approved or Commission-determined reference
+                         selling price applicable to a specified service, namely voice, data, SMS or
+   Benchmark
+                         USSD, and shall constitute the sole regulatory starting price for the
+   Selling Price
+                         determination of Shareable Revenue for that service under these Business
+                         Rules, unless otherwise expressly determined by the Commission.
+
+
+
+                         Any written and duly executed lawful agreement governing hosting, access,
+   Commercial            integration, rollout, interconnection support, numbering, billing,
+   Agreement             settlement, revenue sharing, service levels, security and related operational
+                         arrangements between parties.
+
+   Commission            The Nigerian Communications Commission.
+
+                         An embedded subscriber identity module or any other remote SIM
+   eSIM
+                         provisioning technology approved by the Commission from time to time.
+                         The total revenue attributable to a relevant service before authorised
+                         deduction and, for the purposes of revenue sharing under these Business
+   Gross Revenue
+                         Rules, shall be deemed to be the re]venue represented by the applicable
+                         Benchmark Selling Price for the service.
+   Host                  An HNO, Tier 4 and Tier 5 MVNO licensee lawfully permitted to host,
+                         enable or otherwise support the service delivery architecture of other
+                         MVNO Tiers under these Business Rules, relevant licences and any
+                         applicable approval of the Commission.
+
+
+   Host Network          An MNO or other licensed communications carrier that provides access
+   Operator or HNO       capacity to an MVNO based on a commercial agreement.
+
+
+                         The end-to-end technical and operational process by which an MVNO is
+                         onboarded onto, connected to, configured with, and enabled to use the
+                         relevant network, platform and service components of a Host Network
+   Integration           Operator or other authorised provider, including but not limited to
+                         interfaces, Application Programming Interfaces (APIs), provisioning
+                         systems, billing systems, customer management systems, numbering
+                         resources, SIM enablement, testing environments, signaling arrangements
+                                              4
+                     and related dependencies as may be necessary for service rollout and
+                     operation.
+Integration          The approved period within which parties carry out technical design, API
+Window               exposure, configuration, testing, acceptance and cut-over activities.
+                     The physical and logical linking of communications systems for the
+Interconnection      conveyance of traffic between networks in accordance with licence scope
+                     and applicable interconnection regulations.
+Limited Tariff       The restricted ability of a Tier 1 MVNO to propose, package, brand, market
+Control              or retail communications service offerings to its subscribers, subject at all
+                     times to the applicable wholesale pricing arrangements, billing capabilities,
+                     service configurations, technical dependencies, operational limitations,
+                     regulatory requirements and other constraints of its Host and the relevant
+                     commercial agreement; and does not include independent control of core
+                     tariff architecture, interconnection-related pricing elements, network-based
+                     charging functions, numbering-based pricing rights, or any other tariff
+                     element requiring facilities, systems or authorisations outside the scope of
+                     a Tier 1 Licence.
+
+MNO                  A Mobile Network Operator licensed to operate in Nigeria.
+
+                     A licensee authorised by the Commission to provide mobile
+Mobile Virtual
+                     telecommunications services by relying, in whole or in part, on the network
+Network Operator
+                     or enabling facilities of a Host Network Operator, within the scope of its
+or MVNO
+                     licence tier.
+
+Numbering            Number blocks, ranges, codes or other numbering assets assigned by the
+Resources            Commission in accordance with the National Numbering Plan and the
+                     scope and limitations of the licence.
+                     The end-to-end process for commencing service, including commercial
+Onboarding           negotiations, technical planning, access provisioning, configuration, testing,
+                     service acceptance and launch readiness.
+                     Objectively verifiable deductions directly attributable to the relevant service
+Permitted            (applicable interconnect charges for voice and SMS and wholesale
+Deductions           bandwidth or capacity procurement costs for data) as approved by the
+                     Commission.
+
+Quality of Service   The performance standards, thresholds and service quality obligations
+or QoS               prescribed by the Commission and applicable regulatory instruments.
+
+Reference            The standard host information pack that describes the technical,
+Onboarding           commercial and process requirements for MVNO onboarding, integration,
+Information Pack     testing, launch readiness and escalation.
+
+
+
+                                          5
+               Any digital or remote process for customer acquisition, identity capture,
+Remote
+               verification, activation or provisioning in compliance with the Registration
+Subscriber
+               of Communications Subscribers Regulations 2022 and its Business Rules,
+Onboarding
+               in force at any material time, security and audit requirements.
+
+Shareable      Gross Revenue less only those deductions that are expressly permitted as
+Revenue        prescribed by the Commission and these Business Rules.
+
+               The set of activities relating to issuance, profile creation, provisioning,
+SIM and eSIM
+               registration, activation, suspension, replacement, audit trail maintenance
+Management
+               and regulatory compliance for physical SIMs and embedded SIMs.
+
+               An MVNO operating as a Services Virtual Network Operator (S-VNO)
+Tier 1 MVNO    that totally relies on the switching, interconnect, and service facilities of its
+               HNO(s) but is permitted to develop and deliver its own VAS content but
+               through its HNO(s).
+
+               An MVNO operating as a Simple-Facilities Virtual Network Operator (SF-
+Tier 2 MVNO    VNO) that totally relies on the switching and interconnect layer elements
+               of its HNO but is permitted to own elements in the service layer such as
+               Intelligent Networks, Home Locator Register / Home Subscriber Saver
+               and billing systems.
+
+Tier 3 MVNO    An MVNO operating as a Core-Facilities Virtual Network Operator (CF-
+               VNO) which is permitted to own and operate interconnect and switching
+               layer elements in a network.
+
+
+               An MVNO operating as a Virtual Network Aggregator /Enabler
+Tier 4 MVNO    (MVNA/MVNE) implementing mobile virtual network business models
+               that allow a mobile virtual network provider to provide aggregation and an
+               enabling platform and applicable network capacity for lower tier MVNOs,
+               thereby facilitating their commercial launch.
+               An MVNO operating as a Unified Virtual Network Operator (UVNO) that
+Tier 5 MVNO    can offer a range of services as an operator from the lower tiers in the tiered
+               system.
+
+
+
+
+                                     6
+2. Introduction
+
+  (1)   These Business Rules for Mobile Virtual Network Operations in Nigeria are made by the
+        Nigerian Communications Commission (the Commission) pursuant to the powers conferred
+        on it under Sections 4 and 70, and other enabling provisions of the Nigerian Communications
+        Act, 2003.
+
+
+  (2)   These Business Rules provide an operational, commercial and compliance framework for
+        Mobile Virtual Network Operators (MVNOs) and Host Network Operators (HNOs) in
+        Nigeria. They supplement, and do not replace, the Nigerian Communications Act, 2003 as
+        may be amended, subsidiary legislations made thereunder, and the terms and conditions of
+        the applicable MVNO Licence.
+
+
+  (3)   The Business Rules clarify key aspects of MVNO operations including onboarding,
+        integration, interconnection, numbering, SIM management, revenue-sharing, quality of
+        service, consumer obligations, eSIM onboarding, and the respective rights and limitations of
+        each MVNO licence tier.
+
+  (4)   Where any provision of these Business Rules conflicts with the Nigerian Communications
+        Act, 2003, any subsidiary legislation, or a licence condition, the provisions of the Act or such
+        other subsidiary legislation shall prevail to the extent of the inconsistency.
+
+
+3. Commencement and Application
+  (1) These Rules shall come into force on the date specified by the Commission.
+  (2) These Rules apply to all MVNO licensees, all HNOs and all technical, operational and
+      commercial arrangements for MVNO service delivery in Nigeria.
+
+
+4. Amendment and Publication of the Business Rules
+   (1) These Business Rules may be reviewed, modified or updated by the Commission from time
+       to time, and such amendments shall be published on the Commission’s website.
+
+   (2) Any MVNO or HNO, or other relevant licensee may submit a written proposal to the
+       Commission requesting the review, amendment, or introduction of any provision in these
+       Business Rules.
+
+  (3) A proposal submitted under subsection (2) shall—
+
+
+
+                                               7
+      (a) clearly identify the specific provision or provisions proposed for amendment or
+          introduction;
+      (b) set out the grounds and rationale for the proposal; and
+      (c) be accompanied by such technical, operational, or commercial justification as may be
+          relevant to support the proposal.
+
+  (4) Upon receipt of a proposal submitted under subsection (2), the Commission may—
+      (a) conduct an internal review of the proposal;
+      (b) require the proposing party to furnish such additional information as the Commission
+          considers necessary; and
+      (c) where the Commission deems it appropriate, circulate the proposal to relevant
+          stakeholders for their observations and comments.
+
+  (5) Following its review, the Commission shall accept, modify, or reject the proposal and shall,
+      where applicable, issue an amendment or introduce a new provision in accordance with that
+      proposal.
+
+  (6) Any amendment to, or introduction of, a new provision in these Business Rules shall come
+      into force on such date as the Commission shall specify.
+
+  (7) For the avoidance of doubt, the Commission may, on its own initiative, undertake a review of,
+      or propose amendments to, these Business Rules, or introduce new provisions, irrespective of
+      whether a proposal has been received under this section.
+
+
+5. Objectives
+  The objectives of the Business Rules are to:
+
+  (1) Establish clear and enforceable rights, obligations, and compliance requirements for MVNOs
+      and HNOs, enabling effective monitoring, supervision, and enforcement by the Commission.
+  (2) Ensure that each MVNO operates strictly within the scope and limitations of its respective
+      licence tier;
+  (3) Promote fair, transparent and non-discriminatory access to network resources and hosting
+      arrangements;
+  (4) Reduce onboarding and integration delays between MVNOs and HNOs;
+  (5) Provide regulatory clarity on MVNO integration, interconnection, numbering, SIM and eSIM
+      responsibilities and related operational arrangements;
+  (6) Promote effective competition in the mobile communications sector by broadening
+      participation, thereby improving service quality, affordability, and consumer choice;
+
+
+
+                                                 8
+  (7) Ensure that MVNO services meet prescribed standards of quality, reliability, transparency,
+      data protection, and customer care, consistent with existing consumer protection regulations.
+  (8) Support innovation, competition, and sustainable industry growth.
+
+
+6. General Regulatory Principles
+   (1) All parties shall act in good faith, on fair, reasonable and non-discriminatory terms, and in a
+       manner consistent with the Act, Competition Practices Regulations, 2007, Consumer Code of
+       Practice Regulations 2024, Registration of Communications Subscribers Regulations 2022,
+       Numbering Regulations 2008, QoS obligations and all other applicable regulatory instruments
+       issued by the Commission, as may be amended or issued from time to time.
+
+   (2) No HNO, Tier 4 or Tier 5 MVNO licensee shall discriminate unjustifiably between similarly
+       situated MVNOs in relation to access, onboarding sequence, technical support, quality,
+       commercial treatment or information required for integration.
+
+   (3) An HNO shall not use delay, withholding of technical information, restrictive onboarding
+       practices, or unreasonable commercial conditions to frustrate or unduly impede the
+       operationalisation of an MVNO.
+
+   (4) An MVNO shall not, whether directly or through any contractual, technical, operational or
+       outsourcing arrangement, undertake or seek to undertake any activity beyond the scope of its
+       licence.
+
+
+7. Tier Structure and Scope Clarification
+   (1) The scope of each tier shall be construed subject to the applicable licence conditions issued
+       by the Commission, and the matrix below specifies the minimum operational parameters for
+       the purposes of these rules.
+
+                                                       May Own
+                                                       Switching
+                 Permitted   May Own/                              Retail   Service
+         Tier                                          /                                Key Limitations
+                 Role        Service Layer                         Position
+                                                       Interconn
+                                                       ect
+                             No        service-layer                                    No spectrum, RAN,
+                             ownership for core                                         switching/interconnect,
+                                                                   Retail service
+                             service delivery; may                                      numbering ownership or
+                 Service-                                          provider; may
+                             own brand, Limited                                         direct HNO integration
+       Tier 1    based                                 No          integrate directly
+                             Tariff       Customer                                      for live service delivery
+                 MVNO                                              with HNO or via
+                             Relationship                                               unless           expressly
+                                                                   Tier 4/Tier 5
+                             Management (CRM,)                                          authorised     by      the
+                             content             and                                    Commission.
+
+                                                  9
+                                                         May Own
+                                                         Switching
+                  Permitted    May Own/                              Retail   Service
+          Tier                                           /                                Key Limitations
+                  Role         Service Layer                         Position
+                                                         Interconn
+                                                         ect
+                               applications,    VAS
+                               hosting and SMSC
+                               only where lawful.
+                                                                                          No spectrum, RAN,
+                               Yes - including SIM                                        switching/interconnect;
+                               issuance, intelligent                 Retail service       must obtain numbering
+                  Simple-      network,                              provider; may        through Tier 4 or Tier 5
+        Tier 2    facilities   EIR/HLR/AuC/HSS           No          integrate directly   host unless expressly
+                  MVNO         , billing and customer                with HNO or via      authorised     by    the
+                               platforms        within               Tier 4/Tier 5        Commission;           no
+                               licence scope.                                             aggregator role.
+
+                                                                                          No spectrum ownership;
+                                                                     Retail service       no aggregator licence;
+                  Core-                                              provider; may        shared rural coverage and
+        Tier 3    facilities   Yes                       Yes         integrate directly   other functions remain
+                  MVNO                                               with HNO or via      subject to licence and
+                                                                     Tier 4/Tier 5        approval.
+
+                                                                     Primarily
+                                                                     wholesale/enabli
+                                                                     ng; may host or
+                                                                     enable Tiers 1-3;
+                               Yes     -     enabling,
+                                                                     direct retail        Not a general retail
+                  MVNE/M       aggregation, OSS/BSS
+        Tier 4                                           Yes         restricted to        MVNO; must not exceed
+                  VNA          and shared platforms
+                                                                     unserved or          licence scope.
+                               for lower tiers.
+                                                                     underserved
+                                                                     regions only, in
+                                                                     the capacity of a
+                                                                     Tier 3 operator.
+                                                                                          Subject to all licence
+                                                                                          limits,         approvals,
+                                                                                          numbering              and
+                                                                                          interconnection
+                                                                     May       operate
+                                                                                          obligations; may not own
+                                                                     across lower-tier
+                  Unified                                                                 spectrum or frequency
+        Tier 5                 Yes                       Yes         layers and may
+                  MVNO                                                                    resources; may not
+                                                                     host or enable
+                                                                                          provide backhaul to
+                                                                     Tiers 1-3
+                                                                                          MNOs; may provide
+                                                                                          direct retail restricted to
+                                                                                          unserved/underserved
+                                                                                          regions only.
+
+
+(2) An MVNO licensed under a particular tier shall be authorised to deploy and operate only such
+    infrastructure, systems and functionalities as are expressly permitted under the Licence conditions
+    applicable to that tier.
+
+
+
+
+                                                   10
+(3) An MVNO shall not, without the prior written approval of the Commission, partially or selectively
+    deploy services or functionalities in a manner that results in the deliberate under-utilisation,
+    circumvention or fragmentation of its licensed scope.
+
+(4) Tier 1 and Tier 2 MVNOs shall integrate for service delivery through an HNO, or through a Tier
+    4 or Tier 5 MVNO acting as an enabling platform, as may be applicable under their respective
+    licences.
+(5) Tier 2 MVNOs may operate specified service-layer elements and issue SIMs, but shall onboard and
+    integrate through a Host for switching, interconnect elements, numbering and transmission
+    functions.
+
+(6) Tier 3 may own switching and interconnect elements and may interconnect as may be required; it
+    may integrate directly with an HNO or through a Tier 4 or Tier 5 Host.
+
+(7) Tier 4 MVNO shall function as enabling and aggregation platforms for lower-tier MVNOs and
+    may provide shared infrastructure, systems and services to Tier 1, Tier 2 and Tier 3 MVNOs;
+
+(8) For the avoidance of doubt, a Tier 4 MVNO shall not operate as a general retail service provider
+    except to the extent expressly permitted under its licence, including shared rural coverage and
+    permitted lower-tier MVNO functionality in underserved or unserved areas.
+
+(9) A Tier 5 MVNO may, within the scope of its licence and subject to applicable approvals, act as
+    Hosts or enabling platforms for Tiers 1, 2 and 3 MVNOs. Every lower-tier MVNO hosted through
+    such an arrangement shall remain responsible for complying with the licence conditions and
+    limitations applicable to its own licence.
+
+
+(10)No MVNO licensee of any tier is permitted to provide Value Added Service or International Data
+    Access bundled within the MVNO licence independently of a host network arrangement. All such
+    services must be deployed through a Host Network Operator, or through a Tier 4 or Tier 5
+    MVNO as applicable.
+
+
+(11)For the avoidance of doubt, no MVNO licensee shall provide services independently of a host
+    network. Any contravention of this provision shall constitute a breach of licence conditions and
+    shall be subject to regulatory action in accordance with the provisions of the applicable
+    regulatory instruments of the Commission.
+
+
+
+8. Hosting, Access, Onboarding and Integration Framework
+    (1) Every HNO, Tier 4 licensee and Tier 5 licensee that offers hosting or enabling support shall
+        maintain and make available to a prospective MVNO a Reference Onboarding Information
+        Pack approved by the Commission. The Reference Onboarding Information Pack shall
+        contain at least the following:
+                                               11
+      (a) commercial engagement process and contact points;
+      (b) standard non-disclosure, term-sheet and agreement workflow;
+      (c) network architecture options supported for each eligible tier;
+      (d) technical prerequisites, APIs, interfaces, test environment requirements and acceptance
+          criteria;
+      (e) security, lawful interception, fraud management (including Simboxing and Call Masking
+          requirements), numbering, signaling and billing requirements;
+      (f) indicative implementation phases and escalation paths;
+      (g) high-level pricing principles or methodology sufficient to ensure transparency and
+          comparability of wholesale arrangements, without prejudice to commercial negotiations;
+          and
+      (h) standard service readiness checklist.
+
+(2) Within ten (10) days of a written hosting request from a duly licensed MVNO, the proposed
+    Host shall acknowledge receipt in writing and identify a negotiation lead and a technical lead
+    to the MVNO. A hosting request of the MVNO shall clearly state the proposed service scope,
+    covering Voice, Data, SMS and VAS as applicable, and shall provide sufficient details for
+    evaluation including but not limited to, the proposed integration model, target integration date,
+    estimated capacity requirements and other relevant information as the proposed Host may
+    reasonably require for evaluation purposes.
+
+(3) Within twenty (20) days of receipt of the required documents from the MVNO, as stated
+    above or as may be determined by the Commission from time to time, the proposed Host
+    Network Operator shall respond in writing and shall either:
+
+      (a) issue a reasoned statement confirming its technical and commercial readiness to proceed,
+          including an indicative implementation timeline; or
+
+      (b) notify the MVNO, with specificity of any additional information or conditions reasonably
+          required to continue the onboarding process.
+
+(4)   Where the proposed Host Network Operator declines or is unable to proceed with the
+      hosting request under (a) and (b) above, it shall provide a written and justified explanation
+      for such refusal to both the MVNO and the Commission within the same twenty (20) days
+      period.
+
+(5)   Following a positive response, the MVNO and HNO shall commence technical negotiations
+      to define interconnection parameters within 10 days. This phase includes validation and
+      approval of High-Level Design (HLD) and Low-Level Design (LLD) documents, with the
+      HNO responsible for reviewing and approving the designs and interconnection terms. The
+      Commission may intervene if negotiations encounter significant delays, setting up a firm
+      deadline for completion to ensure progress.
+
+(6)   Once commercial terms are agreed, the parties shall within Ten (10) days constitute a joint
+      onboarding working group and adopt a project plan covering design, integration, testing,
+                                             12
+         interconnection, numbering or SIM dependencies, customer care readiness, billing settlement
+         and launch milestones.
+
+  (7)    A Host shall not defer an MVNO indefinitely or apply sequencing practices that are non-
+         transparent of incapable of objective justification. Where onboarding is staggered across
+         multiple MVNOs, the Host shall apply transparent and objectively justifiable criteria and shall
+         provide the Commission, upon request, with the basis for such sequencing. The Commission
+         may direct adjustments to the sequencing criteria as may be applicable to ensure fair and non-
+         discriminatory access.
+
+  (8)    A Host shall provide required configuration information, API documentation, signaling
+         parameters, test access, and technical support resources necessary for the agreed integration
+         model within the timelines in the project plan.
+
+  (9)    Tier 1, Tier 2 and Tier 3 MVNOs shall onboard and integrate through a Host, while Tier 4
+         and Tier 5 MVNO shall onboard and integrate through a HNO. Onboarding and integration
+         shall in each case be subject to the applicable licence scope, technical readiness, and
+         regulatory compliance.
+
+  (10)   Delays arising from internal restructuring, competing corporate priorities, network
+         expansion programmes or non-regulatory internal approvals of the HNO shall not
+         constitute sufficient justification for indefinite onboarding and integration delay.
+
+  (11)    All HNOs shall onboard and integrate all Licensed Tier 4 and Tier 5 MVNOs..
+
+
+  (12)   Connectivity establishment shall be completed within timelines agreed in the onboarding
+         project plan, consistent with Section 8(6) of these Business Rules.
+
+
+  (13)   The Commission shall maintain oversight throughout, with authority to intervene, enforce
+         timelines, resolve disputes, and ensure compliance with national standards; all systems must
+         remain NCC Type-Approved.
+
+
+  (14)   Upon completion, both parties shall sign the Technical Readiness Certificate (TRC) and
+         notify the Commission in line with Section 8, marking readiness for commercial operations.
+
+
+9. Commercial Agreements and Change Management
+  (1)    All commercial agreements shall be in writing, signed by authorised representatives, and filed
+         with the Commission within fourteen (14) days of execution unless a shorter or longer period
+         is directed by the Commission.
+
+
+  (2)    Any material amendment affecting pricing, onboarding model, service scope, numbering,
+         interconnection architecture, SIM ownership, eSIM enablement, customer migration,
+         branding, settlement, suspension rights or termination rights shall be notified to the
+                                                13
+        Commission not later than thirty (30) days after execution and before implementation where
+        prior regulatory consent is required.
+
+
+  (3)   A party shall not unilaterally revise already agreed rollout milestones or technical
+        commitments except for documented reasons relating to security, fraud prevention, lawful
+        direction, force majeure or other objectively justifiable operational constraints.
+
+
+  (4)   Where negotiations fail after a reasonable period or reach deadlock on material terms, either
+        party may refer the matter to the Commission together with a statement of issues, negotiation
+        record and the last exchanged positions.
+
+
+  (5)   Host Network Operators shall conclude commercial and technical agreements with MVNOs
+        within a maximum period of one hundred and twenty (120) days from the date of a formal
+        request. Internal approval processes shall not override this timeline.
+
+
+10. Revenue Sharing, Benchmark Selling Price and Shareable Revenue
+  (1)     Revenue sharing shall be in line with Tariff/Pricing Framework for Mobile Virtual
+          Network Operator (MVNO) Services in the Nigerian Telecoms Industry issued by the
+          Commission. However, the Commission may review arrangements and where necessary,
+          intervene to ensure that tariffs, charges, fees and settlement structures are fair, reasonable,
+          non-discriminatory and not anti-competitive.
+
+
+  (2)     Cost Recovery - Interconnect rates shall be deemed to adequately reflect the cost-of-
+          service provision and a reasonable margin. Accordingly, no licensee shall impose or
+          demand additional wholesale charges or pricing adjustments based on cost recovery
+          beyond the approved framework, except as may be expressly approved by the
+          Commission.
+
+  (3)     Benchmark Selling Price
+          (a)   Revenue sharing between an MVNO and a Host shall be based on the applicable
+                Benchmark Selling Price (less permitted deductions) for the relevant service, as
+                approved or otherwise determined by the Commission from time to time.
+
+          (b)     The Commission may approve or determine Benchmark Selling Prices for each of
+                  the following services:
+                   (i) voice;
+                   (ii) data;
+                   (iii) SMS; and
+                   (iv) USSD.
+
+
+        (c) In approving, determining or reviewing the Benchmark Selling Price for any service, the
+            Commission shall have regard to:
+                                               14
+           (i) prevailing retail prices for comparable offerings of that service in the market;
+           (ii) the need to ensure that the Benchmark Selling Price remains workable across the
+                 applicable tier-based revenue sharing structure;
+           (iii) the permitted deductions applicable to the relevant service in determining Shareable
+                 Revenue;
+           (iv) the need to prevent pricing outcomes that frustrate, restrict or render uneconomic
+                 the sustainable operation of applicable Licensees; and
+           (v) such other factors as the Commission may consider relevant from time to time.
+           (vi) In determining the Benchmark Selling Price for any service, the Commission may
+                 disregard promotional, time-limited, bundled, loyalty-based, segmented or other
+                 non-comparable retail offers.
+           (vii) The Benchmark Selling Price shall constitute the reference selling price and starting
+                 revenue point for the determination of Shareable Revenue for the relevant service.
+
+    (4) In assessing pricing fairness, consideration shall be given to the actual operational
+        responsibilities undertaken by the MVNO, including brand ownership, customer
+        acquisition, billing, SIM responsibility, service platforms, switching, interconnection,
+        numbering costs, customer care, fraud management and other relevant cost drivers.
+
+
+    (5) Shareable Revenue and Permitted Deductions
+
+             (a)   Shareable Revenue shall be determined in accordance with the definition set out
+                   in this Part. A Host or MVNO shall not introduce, apply or recognise any
+                   charge, cost item, adjustment, allocation or mechanism as a deduction from
+                   Benchmark Selling Price for the purpose of determining Shareable Revenue
+                   unless such item is expressly permitted under these Business Rules or otherwise
+                   approved or determined by the Commission.
+
+             (b)   Where a higher-tier licensee Hosts or enables a lower-tier MVNO, the revenue-
+                   sharing model shall reflect the actual architecture deployed and shall not assume
+                   functions that the MVNO does not in fact perform.
+
+(6) Permitted deductions shall be limited to objectively verifiable items directly attributable to the
+     relevant service. Such costs shall be clearly documented, auditable, and capable of
+     independent verification by the Commission. No deduction shall be made in arriving at
+     Shareable Revenue except:
+     (a)    Interconnect Costs, in the case of voice and SMS services;
+     (b)    Bandwidth Costs, in the case of data services; or
+     (c)    such other deduction as may be expressly approved or determined by the
+            Commission.
+                                             15
+   (7)   Permitted deduction shall not be applied in a manner that results in margin squeeze or
+         otherwise undermines effective competition.
+
+
+   (8)   The following benchmark applicable to Revenue Sharing percentages (Gross revenue less
+         permitted deductions) shall be applied to the Shareable Revenue for the relevant service.
+
+
+
+           MVNO          Indicative MVNO Share              Indicative HNO/Host Share
+           Tier
+           Tier 1        25%                                75%
+           Tier 2        30%                                70%
+           Tier 3        40%                                60%
+           Tier 4        50%                                50%
+           Tier 5        50%                                50%
+
+
+   (9)   The benchmark ranges above are to be taken into cognizance in the lawful commercial
+          arrangement that reflects actual responsibilities and market realities.
+
+   (10) An MVNO operating at a particular Tier shall have the applicable Revenue share of that Tier.
+
+   (11) Billing records, call data records, traffic summaries, recharge data, bundle usage data,
+         discounts, adjustments and settlement reports shall be maintained in a form capable of
+         reconciliation and independent verification by the Commission.
+
+   (12) Settlement disputes shall not, by themselves, justify arbitrary degradation, blocking or
+        suspension of service except in accordance with the agreement and applicable regulatory
+        requirements
+
+   (13) Nothing in this section shall be interpreted or applied in a manner that results in predatory
+         pricing, cross-subsidisation, margin squeeze or any other conduct that distorts competition
+         or materially undermines effective competition in the market.
+
+
+
+
+11. Interconnection and Traffic Routing
+
+    (1) Interconnection rights and obligations shall follow the licence scope of the relevant MVNO
+        tier and the Interconnection Regulations.
+
+
+
+                                              16
+   (2) Where an MVNO is lawfully entitled to interconnect, the Host or other relevant operator shall
+       cooperate in good faith to establish the required arrangements within reasonable time.
+
+   (3) For lower-tier MVNOs not entitled to own or operate switching and interconnect elements,
+       traffic shall be routed through the host architecture applicable to that tier.
+
+   (4) A HNO shall not use control of originating or terminating arrangements to delay voice or
+       SMS reachability for an MVNO that has met the relevant technical and commercial
+       prerequisites.
+
+   (5) No MVNO shall structure traffic in a manner that circumvents licence obligations, limitations,
+       interconnect obligations, prohibitions on Call Masking and Sim boxing, numbering rules,
+       quality obligations, settlement obligations or lawful interception requirements or any
+       applicable regulatory requirement.
+
+
+12. Numbering, SIM, eSIM and Remote Subscriber Onboarding
+
+  (1) Tier 1 shall not be assigned numbering resources by the Commission, and shall not own
+      switching, interconnect or service-layer elements for core service delivery.
+
+  (2) Tier 1 and Tier 2 MVNOs shall obtain numbering resources through their Host and shall not
+      hold independent numbering resources unless expressly authorised in writing by the
+      Commission.
+
+  (3) Tier 3 and Tier 5 MVNOs may request or obtain numbering resources to the extent permitted
+      by their licences and Commission approvals, while Tier 4 MVNOs may hold or manage
+      numbering resources where permitted for the purpose of hosting or enabling lower-tier
+      MVNOs or providing services in unserved or under-served areas as authorised by the
+      Commission.
+
+   (2) Tier 2 rights relating to SIM issuance and service-layer control shall not be construed as
+       authority to operate switching/interconnect functions or to hold numbering outside the
+       hosting structure permitted by these Rules.
+
+   (3) SIM issuance, storage, activation, swap, replacement, suspension, deactivation and audit trail
+       responsibilities shall be expressly allocated in the commercial agreement and shall remain
+       consistent with the applicable licence scope.
+
+
+
+                                              17
+  (4) No MVNO shall commence eSIM or remote subscriber onboarding unless its end-to-end
+      customer verification, KYC, device compatibility, audit trail, activation controls, fraud checks
+      and records-retention procedures comply with all applicable regulations and are capable of
+      regulatory inspection.
+
+  (5) Where an MVNO relies on a Host platform for eSIM or remote provisioning, the outsourcing
+      of technology shall not transfer away the MVNO’s regulatory responsibility for lawful customer
+      onboarding, unless the Commission expressly directs otherwise.
+
+  (6) The commercial agreement shall specify responsibility for profile download, activation approval,
+      KYC verification, exception handling, duplicate identity checks, deactivation triggers and
+      subscriber complaint management for eSIM services.
+
+  (7) Every MVNO and every relevant host shall comply fully with the Registration of
+      Communications Subscribers Regulations, 2022 and its Business Rules as amended from time
+      to time, the NIN-SIM linkage requirements, data protection obligations, lawful identity
+      verification requirements and any subsequent directive of the Commission.
+
+
+13. Infrastructure Planning, Capacity Allocation and Technical Visibility
+  (1)   A Host shall provide to an MVNO, on a need-to-know basis and within such time as is
+        reasonably required for implementation, sufficient technical, operational and implementation
+        visibility necessary for onboarding, integration, testing, commercial launch and ongoing
+        service delivery, including visibility relating to capacity planning assumptions, traffic
+        thresholds, provisioning dependencies, interface specifications, environment readiness,
+        testing windows, acceptance requirements and implementation milestones.
+
+   (2) A Host shall make available such network capacity, platform access, interfaces, technical
+       resources, testing environments, provisioning support and implementation assistance as are
+       reasonably required for the MVNO’s approved service model and for the timely onboarding
+       and commencement of service by the MVNO.
+
+   (3) A Host shall not engage in any act or omission, nor impose any process, condition,
+       dependency, sequence, approval requirement, technical restriction, documentation
+       requirement, resource constraint or other measure, which has the purpose or effect of delaying,
+       frustrating, restricting or preventing the onboarding, integration, testing, launch or scale-up of
+       an MVNO operating within the scope of its Licence.
+
+   (4) Without prejudice to the generality of subsection (3)(3), a Host shall not:
+                                                18
+       (a) subject an MVNO to arbitrary, opaque, discriminatory or unjustified capacity allocation;
+       (b) impose non-essential or duplicative procedural, technical or administrative requirements;
+       (c) delay the release of configurations, interfaces, APIs, credentials, test access, technical
+           information or approvals reasonably required for implementation;
+       (d) apply internal sequencing, prioritisation or resourcing practices in a manner that unfairly
+           postpones or impedes the onboarding of an MVNO; or
+       (e) otherwise withhold, defer or limit any dependency necessary for onboarding except on
+           objectively justifiable technical, legal, security or regulatory grounds.
+
+ (5) A Host shall allocate and maintain capacity and implementation resources in a manner that is
+     fair, reasonable, non-discriminatory, transparent and commensurate with the agreed service
+     model, forecast demand, implementation plan and applicable service requirements. and shall
+     not allocate capacity in a manner that restricts, degrades or otherwise impairs the MVNO’s
+     ability to compete effectively in the market.
+
+(6) Where a genuine technical, operational or capacity constraint arises, the Host shall promptly
+    notify the affected MVNO and the Commission in writing, stating:
+
+       (a)   the nature of the constraint;
+       (b)   the cause of the constraint;
+       (c)   the services, functions or milestones affected;
+       (d)   the likely operational impact;
+       (e)   the interim measures proposed to mitigate such impact; and
+       (f)   the remediation plan and timeline for resolution.
+
+(7)     Any claim by a Host of technical infeasibility, capacity limitation, dependency failure,
+        readiness delay or other implementation constraint shall be objectively justifiable, supported
+        by contemporaneous records, and capable of verification by the Commission upon request.
+
+(8)     Infrastructure alignment, capacity provisioning, API readiness, service-platform
+        provisioning, technical configurations, testing activities, issue resolution, approvals and
+        launch readiness milestones shall be jointly tracked by the parties under a written
+        implementation plan executed by authorised representatives of both parties.
+
+ (9)    The implementation plan referred to in subsection 13(9) shall, at a minimum, identify
+        deliverables, responsible parties, dependencies, target dates, acceptance criteria, escalation
+        points, risk items and issue-resolution procedures, and shall be updated as may be necessary
+        throughout the onboarding process.
+
+                                               19
+  (10) A Host shall not withhold or delay any approval, access, configuration, interface, parameter,
+       credential, resource, test environment or other item reasonably required for onboarding
+       except on grounds that are lawful, objectively justifiable and communicated in writing to the
+       MVNO and, where required, to the Commission.
+
+  (11) Where the Commission determines that a Host has engaged in any conduct, practice or
+       omission that unreasonably delays or prevents the onboarding, integration, launch or
+       operation of an MVNO, the Commission may issue such directions as it deems fit, including
+       directions relating to access, capacity allocation, technical enablement, milestone compliance,
+       implementation support, interim measures and such other remedial actions as may be
+       necessary to give effect to these Business Rules.
+
+
+14. Quality of Service and Consumer Protection
+  (1)   MVNOs shall comply with all applicable QoS standards and consumer protection
+        instruments of the Commission.
+
+
+  (2)   An HNO or other Host shall ensure that MVNO traffic is not degraded, throttled,
+        deprioritized or treated unfairly relative to comparable traffic on the same network, except
+        as may be required by law, security controls, or regulatory requirements.
+
+
+  (3)   Each MVNO shall maintain transparent tariffs, clear service descriptions, complaint
+        channels, dispute handling procedures, outage notices, itemised billing where applicable and
+        an approved customer service agreement or code where required.
+
+
+  (4)   The MVNO shall be responsible for managing its relationship with its subscribers, including
+        customer care and related obligations, in accordance with the Consumer Code of Practice
+        Regulations 2024, without prejudice to any obligations of the Host under the relevant
+        agreement.
+
+
+  (5)   All billing and tariff frameworks adopted by the MVNOs must conform to the Tariff
+        Simplification Guidelines issued by the Commission.
+
+
+
+15. Reporting, Audit and Information Furnishing
+  (1)   MVNOs and Hosts shall provide such periodic and ad hoc reports as the Commission may
+        require, including reports on onboarding status, integration route by tier, integration delays,
+        interconnection readiness, service launch, traffic, settlements, numbering utilisation, SIM or
+        eSIM statistics, complaints, outages and quality indicators.
+                                               20
+  (2)   The Commission may inspect systems, records, interfaces, technical logs, agreements,
+        settlements and subscriber management records for the purpose of verifying compliance.
+
+
+
+  (3)   Each party shall maintain proper records sufficient to show compliance with these Rules and
+        with the relevant licence conditions.
+
+
+16. Dispute Avoidance, Escalation and Resolution
+  (1)   Each commercial agreement shall contain an escalation ladder with named commercial,
+        technical and executive contact information.
+
+
+  (2)   A technical dispute affecting onboarding or service continuity shall first be escalated between
+        the designated technical leads within five (5) days.
+
+
+  (3)   A commercial or contractual dispute not resolved at working-group level within ten (10)
+        daysshall be escalated to executive representatives of the parties.
+
+
+  (4)   Either party may thereafter refer the unresolved matter to the Commission. Upon referral,
+        the Commission may call for documents, convene meetings, issue interim directions, impose
+        timelines, or make such determination as it considers appropriate under the Act and
+        applicable regulations.
+
+
+  (5)   Pending final resolution, neither party shall take retaliatory measures that unreasonably
+        jeopardise subscribers, unless such action is required by law or expressly authorised by the
+        Commission.
+
+
+17. Enforcement
+
+  (1) Any breach of these Rules shall constitute a contravention and may attract directives,
+      corrective measures, administrative sanctions, licence enforcement action, or any other
+      measure permitted by the Act and subsidiary legislation.
+
+  (2) Without limiting the generality of sub-section 17(1), the following may constitute material
+      breaches:
+      (a) operating outside the scope of a licence tier;
+      (b) unreasonable delay of onboarding or integration;
+      (c) withholding technical information necessary for agreed integration;
+      (d) discriminatory quality treatment or capacity allocation;
+
+                                               21
+       (e) non-compliant eSIM or remote subscriber onboarding;
+       (f) bypass or circumvention of lawful routing or licensing limits; and
+       (g) anti-competitive pricing or revenue-sharing conduct.
+
+
+
+
+18. Transitional Provisions
+    (1) Existing agreements shall be reviewed and aligned with these Rules within thirty (30) days of
+        commencement, unless the Commission specifies otherwise.
+
+
+    (2) Ongoing negotiations or onboarding programmes shall be migrated to the processes detailed
+        in these Business Rules from the commencement date
+
+
+    (3) Nothing in these Rules validates any existing arrangement that is inconsistent with the Act,
+        an applicable regulation or an express licence limitation.
+
+
+
+
+                                              22
+      Schedule A - Operational Timelines
+S/N        Activity             Responsible    Timeline                  Notes
+                                Party
+           Acknowledge
+                                Proposed       10 days from receipt of Confirm commercial and
+1          written hosting
+                                Host           hosting request         technical contacts.
+           request
+           State readiness or   Proposed     20 days from receipt of Response must be specific
+2
+           information gaps     Host         required documents      and reasoned.
+           Negotiate                                                 Agreement must be in line
+           commercial           All affected 120 days from receipt with applicable regulatory
+3          integration and                                           instruments. Start time
+                                parties      of hosting request
+           onboarding                                                commences from Activity 1
+           agreement                                                 commencement date
+           Constitute
+                                               10 days after principal   Adopt project plan and
+4          onboarding           Both parties
+                                               commercial agreement      milestones.
+           working group
+           File     executed                                             Or such other    period
+5          commercial           Both parties   14 days after execution   directed    by      the
+           agreement                                                     Commission.
+           Escalate
+                                                                         Use named     escalation
+6          unresolved           Either party   5 days after deadlock
+                                                                         ladder.
+           technical dispute
+           Escalate
+           unresolved                                                    May thereafter refer to
+7                               Either party   10 days after deadlock
+           commercial                                                    Commission.
+           dispute
+           Review existing
+                                All affected Within 30 days from Subject to          Commission
+8          agreements for
+                                parties      commencement        direction.
+           alignment
+
+
+
+
+                                               23
+       Schedule B - Clarifying Notes by Tier
+1. Tier 1 MVNO
+  (1) A Tier 1 MVNO shall operate strictly as a service-based MVNO within the scope of its licence.
+  (2) A Tier 1 MVNO shall provide retail services only through a Host.
+  (3)A Tier 1 MVNO shall not own or operate spectrum, radio access network, switching, interconnection
+     or service-layer elements for core service delivery.
+  (4) A Tier 1 MVNO shall utilise the numbering resources of its Host.
+  (5) A Tier 1 MVNO may own or manage its brand, customer relationship management, content and
+     applications, and such VAS hosting or SMSC-related functionality as may be lawful under its licence
+     and any applicable regulatory instrument.
+  (6)The limited tariff control of a Tier 1 MVNO shall not be construed as permitting independent control
+     of core tariff architecture, interconnection-related pricing elements, network-based charging
+     functions, numbering-based pricing rights or any other function outside the scope of a Tier 1 licence.
+
+
+2. Tier 2 MVNO
+  (1) A Tier 2 MVNO may own or operate permitted service-layer elements, including SIM-related
+     platforms, intelligent network elements, EIR, HLR, AuC, HSS, billing platforms and customer
+     management platforms, to the extent permitted by its licence.
+  (2)A Tier 2 MVNO shall provide retail services through a Host and shall onboard and integrate through
+     a Host for switching, interconnection, numbering and transmission functions.
+  (3) A Tier 2 MVNO shall not own or operate spectrum, radio access network, switching or
+     interconnection elements.
+  (4) A Tier 2 MVNO shall obtain its numbering resources through a Tier 4 or Tier 5 Host.
+  (5) The authority of a Tier 2 MVNO to issue SIMs or operate service-layer platforms shall not be
+     construed as authority to operate switching or interconnection functions, or to hold numbering
+     resources outside the hosting structure permitted by these Business Rules.
+  (6) A Tier 2 MVNO shall not undertake an aggregator or enabling role unless separately licensed and
+     expressly authorised to do so.
+3. Tier 3 MVNO
+  (1) A Tier 3 MVNO may, within the scope of its licence and subject to applicable approvals, own or
+     operate service-layer, switching and interconnection elements.
+  (2)A Tier 3 MVNO may provide retail services and may integrate either directly with an HNO or through
+     a Tier 4 or Tier 5 Host, subject in each case to licence scope, technical readiness and regulatory
+     compliance.
+  (3) A Tier 3 MVNO may interconnect in accordance with its licence, the applicable interconnection
+     regulations and other relevant instruments issued by the Commission.
+  (4) A Tier 3 MVNO shall remain subject to all applicable obligations relating to interconnection,
+     numbering, QoS, subscriber protection and regulatory compliance.
+
+
+
+                                                    24
+ (5) A Tier 3 MVNO shall not own spectrum or frequency resources, and shall not be treated as an
+    aggregator or enabler solely by reason of its ownership or operation of switching or interconnection
+    elements.
+ (6)Shared rural coverage, numbering, interconnection and related extended functions of a Tier 3 MVNO
+    shall remain subject to the express terms of its licence and any further approval of the Commission.
+4. Tier 4 MVNO
+  (1) A Tier 4 MVNO shall primarily operate as an enabling and aggregation platform for lower-tier
+     MVNOs within the scope of its licence.
+  (2) A Tier 4 MVNO may host or enable Tier 1, Tier 2 and Tier 3 MVNOs, and may provide shared
+     infrastructure, OSS/BSS platforms, service provisioning support and related enabling functions to
+     such lower-tier MVNOs.
+  (3)A Tier 4 MVNO may host or enable Tier 1, Tier 2 and Tier 3 MVNOs, subject to applicable licence
+     conditions, numbering and interconnection obligations.
+  (4) A Tier 4 MVNO may own or operate enabling, aggregation, OSS/BSS and shared platforms, and
+     may own switching and interconnection elements to the extent permitted by its licence.
+  (5)A Tier 4 MVNO is not a general retail MVNO and shall not provide direct retail services except to
+     the limited extent expressly permitted under its licence, including direct retail restricted to unserved
+     or underserved regions only in the capacity of a Tier 3 operator.
+  (6)A Tier 4 MVNO may hold or manage numbering resources as assigned by the Commission for the
+     purpose of hosting or enabling lower-tier MVNOs or providing services in unserved or underserved
+     areas as authorised by the Commission.
+  (7) A Tier 4 MVNO shall remain subject to all applicable obligations relating to hosting, onboarding,
+     interconnection, numbering, QoS, subscriber protection and regulatory compliance
+  (8) A Tier 4 MVNO shall not exceed its licence scope by assuming functions not expressly permitted
+     under its licence.
+5. Tier 5 MVNO
+  (1)A Tier 5 MVNO may combine lower-tier MVNO capabilities to the extent expressly permitted under
+     its licence and applicable regulatory instruments.
+  (2)A Tier 5 MVNO may host or enable Tier 1, Tier 2 and Tier 3 MVNOs, subject to applicable licence
+     conditions, numbering and interconnection obligations.
+  (3)A Tier 5 MVNO may operate across lower-tier layers and may provide retail services only within the
+     limits of its licence.
+  (4) A Tier 5 MVNO shall remain subject to all applicable obligations relating to hosting, onboarding,
+     interconnection, numbering, QoS, subscriber protection and regulatory compliance.
+6. General Clarifications Applicable to All Tiers
+  (1) In all cases, actual implementation shall remain strictly within:
+    (a) the exact licence scope granted to the operator;
+    (b) the approved hosting and integration model; and
+    (c) any applicable approval, direction or determination of the Commission.
+
+
+
+
+                                                     25
+ (2)No MVNO shall, whether by contract, branding arrangement, outsourcing model, routing structure,
+    technical architecture or other means, operate beyond the scope and limitations of its licence.
+ (3) No MVNO licensee of any tier shall provide Value Added Services or International Data Access
+    independently of a lawful host arrangement; all such services shall be deployed through an HNO, or
+    through a Tier 4 or Tier 5 Host, as applicable.
+ (4) No MVNO Licensee shall own frequency spectrum resources.
+ (5)A Host shall not use onboarding, sequencing, technical information asymmetry, capacity allocation,
+    access provisioning or related implementation processes to delay, frustrate or prevent the lawful
+    operationalisation of an MVNO.
+
+(6) Where any doubt arises as to the permitted scope of a tier, the applicable licence, the Act,
+
+
+
+
+                                                     26
+

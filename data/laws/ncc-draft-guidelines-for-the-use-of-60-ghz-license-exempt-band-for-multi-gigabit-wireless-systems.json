@@ -1,0 +1,80 @@
+{
+ "id": "ncc-draft-guidelines-for-the-use-of-60-ghz-license-exempt-band-for-multi-gigabit-wireless-systems",
+ "title": "Draft Guidelines for the use of 60 GHz License Exempt Band for Multi Gigabit Wireless Systems (NCC)",
+ "cap": null,
+ "collection": "Guidelines (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Guidelines",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-01/Draft-Guidelines-for-the-use-of-60-GHz-License-Exempt-Band-for-Multi-Gigabit-Wireless-Systems.pdf"
+  },
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2025-12/Draft-Guidelines-for-the-use-of-60-Ghz-License-Exempt-Band-for-Multi-Gigabit-Wireless-Systems_0.pdf"
+  }
+ ],
+ "text_hash": "8ada002ed5c3cd64",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Introduction",
+   "text": "The use of licence-exempt Spectrum for wireless broadband and last mile access allows home-based\nusers to have access to varieties of IP-based services thereby enhancing universal service objectives.\nThe Nigerian Communications Commission (Commission) hereby provides guidelines for the use of\nthe 60 GHz spectrum band for Wi-Fi access, Wireless Gigabit (WiGig), 5G offload and related\ntechnologies to ensure rapid expansion of services and accelerated increase in Internet penetration in\nNigeria at affordable prices to all categories of users.\nThe Commission, therefore, sets out rules on unlicensed basis in the 60 GHz spectrum (57 – 66) GHz\nband to achieve the following:\n(a) To allow wider coverage distances for unlicensed 60 GHz to deliver Multi-gigabit Wireless\nSystem (MGWS) services such as Wireless Personal Area Network (WPAN), Wireless Access\nService (WAS), Radio Local Area Network (RLAN) and Fixed Wireless Services (FWS) etc. to\nsupport broadband service provision in Nigeria.\n(b) To complement other licensed-exempt bands from congestion due to higher bandwidth.\n(c) To enable wireless broadband technology that can meet backhaul requirements of modern\ncommunication systems.\n(d) To ensure equipment comply with the technical specifications in section 5 of these Guidelines.\n\n(e) Enabling small business, enterprise, and campus-level connectivity thus enabling\ninnovation that supports service delivery."
+  },
+  {
+   "num": "2",
+   "heading": "Objectives of Guidelines",
+   "text": "The main objective of these Guidelines is to ensure interference-free operation of the 60GHz band\nand to ensure that a “best-effort” Quality of Service is available to the users."
+  },
+  {
+   "num": "3",
+   "heading": "Operational Conditions",
+   "text": "To assist with the planning of links/hotspots, a “self-coordination” approach similar to the “light\nlicensing”, will be applied where a simplified set of conventional mechanisms and attributes will be\ndefined. This planning will be delegated to the operators.\n\nThis process requires each operator to record the following set of simple criteria for each authorised\nlink or hotspot and make the data available publicly to assist in the identification of operational\nparameters and to conduct interference analyses:\n\ni. Date of deployment (In order to assign priority);\n\nii. Transmit and receive centre frequencies and occupied bandwidth;\n\niii. Equipment type, specifying relevant transmitter/receiver parameters;\n\niv. Link/Hot spot location (geographic coordinates, height/direction of antenna, etc…);\n\nv. The antenna gains and radiation pattern.\n\nSubject to the above conditions set by the Commission, it is left to the operators to conduct any\ncompatibility studies or coordinate as necessary to ensure that harmful interference is not caused to\nexisting links registered in the database.\n\nFor such protection to be established, the Commission defines a set of conditions as follows:\n(a) Access to the spectrum will be on shared basis. There will be no exclusive assignment to\nany individual or organizations, whether for private, public or commercial use.\n(b) All private and commercial service providers will be guided by the same technical\nspecifications and operational restrictions, with respect to WAS/RLAN systems.\n(c) All equipment to be deployed must be type approved by the Commission prior to\nimportation and deployment in compliance with Section 132 of NCA 2003.\n(d) All sites in which commercial deployments are to be provided on the 60 GHz band shall\nbe registered with the Commission.\n(e) The use of the 60 GHz band shall be permitted for both indoor and outdoor use.\nWide area deployment shall not be allowed. Coverage or transmission distance from a single hotspot\nshall be within the distance stipulated in the technical specification. Transmit power, antenna height\nand gain shall be selected in order to keep emission within stipulated distances. Users of the 60 GHz\nband are required to notify the Commission upon deployment of services on this band using the\ntemplate on the Commission’s website via the link with the heading “License Exempt Spectrum\nRegistration Form.”"
+  },
+  {
+   "num": "4",
+   "heading": "Licensing Conditions",
+   "text": "(a) All Wi-Fi Hotspots/PP links shall be registered and authorised by the Commission.\n(b) All authorized Wi-Fi Hotspot/PP links shall be reported annually.\n(c) All commercial Wi-Fi Hotspot/PP link operators shall possess an operational Licence\nfrom the Commission.\n\n(d) All equipment to be deployed must be type approved by the Commission.\n(e) Users of the 60 GHz band are required to notify the Commission upon deployment of\nservices on this band using the template on the Commission’s website via the link with\nthe heading “License Exempt Spectrum Registration Form. Existing users are equally\nrequired to submit data on utilization of the frequency on a biannual basis or upon request\nby the Commission.\n(f) All customer premises equipment deployed by the operator shall conform to the items\nlisted in the “TECHNICAL SPECIFICATIONS” section."
+  },
+  {
+   "num": "5",
+   "heading": "Technical Specifications",
+   "text": "Table 1: Basic Specifications: (Industry open standard)\n\nS/N Parameter\n\n1. Operating Frequency: 60 GHz\n\n2. Operating Frequency Range:\n\n3. Authorization: Licence-exempt\n\n4. Data Rate: 100 Mbps ~ 10 Gbps Ethernet Systems\n\n5. Multiple Access Method:\n6. Digital Modulation Scheme:\n7. Media Access Protocol:\nTable 2: Basic Specifications: (Industry open standard)\n\n(a) Operational Features:\nAn additional limit on the transmit output power density (-10dBm/MHz) in the 57 – 66 GHz can\nbe implemented to support the deployment of wideband systems (i.e. bandwidth higher than 100\nMHz) by consequently limiting the maximum transmitter output power for narrow band systems\n(i.e. bandwidth lower than 100 MHz) below that of the maximum (+10dBm) allowed in the 57 -\n66 GHz band. This limit will not apply if the Commission wishes to implement narrowband\nsystems in the band.\n\nFrequency Applicatio Maximum Technical\nBand n radiated Power of Conditions\nField Strength n\nLimits Requirements\nSRD • 40 dBm (10 W) Adequate\nWAS mean e.i.r.p. Spectrum\nRLAN (indoor only) Sharing\n• 23 dBm/MHz mechanism shall s are EN 302 567\ne.i.r.p density be implemented\nSRD • 40 dBm (10 W) Adequate\nWAS mean e.i.r.p. Spectrum EN 303 722\n(indoor only) Sharing • ETSI standard:\n• 23 dBm/MHz mechanism shall EN 303 753\ne.i.r.p density be implemented\n(57 – 66) maximum\nGHz transmit power of n 70-03\n27 dBm at the\nantenna ports or\nports\nSRD 55 dBm (316 W) Mean e.i.r.p. for Applies\nWAS mean e.i.r.p. indoor band only to draft EN 303\n38 dBm/MHz emissions - fixed 722\ne.i.r.p density 38dBm/MHz\ntransmit antenna and transmit\ngain >- 30dBi antenna >- 30\ndBi Recommendatio\n\nTable 3: Wi-Fi deployments shall be compatible with IEEE 802.11 standards.\n\n(b) Automatic Transmit Power Control (ATPC):\nATPC feature shall be declared with the ranges and the related tolerances.\n\n(c) Dynamic Frequency Selection/Adaptive Frequency Hopping Technique:\nThe equipment shall have the capability for dynamic frequency selection from the range of\nhopping frequencies.\n\n(d) Modulation:\nThe Modulation type shall be wideband digital modulation system, using spread spectrum\ntechniques to transmit and receive.\n\n(e) Spectrum Mask:\nThe Spectral mask is set to establish clear boundaries between adjacent licensees. The spectral\nmask shall apply to 60 GHz band according to the Recommendations in the ITU-R M.2003-2\nand ITU Radio Regulations."
+  },
+  {
+   "num": "6",
+   "heading": "Channel Bandwidth",
+   "text": "(a) Each channel shall have a bandwidth of 2160 MHz for single channels.\n(b) Concatenation of single channels shall be allowed in line with ITU channelization standards in\norder to promote better coexistence.\n(c) Centre frequencies for single channels are recommended to be at 58.32, 60.48, 62.64 and 64.80\nGHz.\n(d) For concatenated channels, center frequencies depend on how many single channels are\naggregated but shall be uniformly spaced with respect to the single channel center frequencies."
+  },
+  {
+   "num": "7",
+   "heading": "Quality of Service",
+   "text": "(a) Interference:\nNo interference shall be caused to any systems operating in any of the primary allocations in the\nband (e.g. FSS and Radiolocation).\n\n(b) Availability of Connection:\nThe Service provider is to guarantee 99% availability of its service to its subscribers.\n\n(c) Security:\nThe provider shall take adequate measures to protect the data traffic to ensure the subscriber’s\nright to privacy, as entrenched in the constitution of the Federal Republic of Nigeria.\n\n(d) After-sale Support and Maintenance:\nThere shall be adequate support system to the subscriber in terms of repairs of equipment,\nupgrade facilities and other service failure reports on mutually acceptable terms and conditions.\n\n(e) Service Agreement:\n\nThe Service Agreement between the Provider and Subscriber shall be subject to approval by\nthe Commission.\n\n(f) Bit Error Rate (BER):\n\nBER objective: 10-6 Max\n\n(g) Hotpots:\n\nThe number of permissible hotspots in any given area will take cognizance of acceptable quality\nof service, and the interference factor."
+  },
+  {
+   "num": "8",
+   "heading": "Type Approval",
+   "text": "All equipment to be deployed must be Type-Approved by the Commission prior to importation and\ndeployment in compliance with Section 132 of NCA 2003, Type Approval Regulations 2024 and its\nBusiness Rules published by the Commission before it can be sold or utilized in Nigeria.\n\nAn application for Type Approval shall be made using the standard Type Approval application form\nwhich may be obtained from the Commission on request or downloaded from its website –\nwww.ncc.gov.ng.\n\nAll equipment subject to these Guidelines shall only be supplied or sold to any user if such devices or\nsystems have satisfied the technical provisions stated in these Guidelines on use of 60 GHz band.\n\nUsers of WAS which have been Type-Approved by the Commission shall not Operate outside of the\n60 GHz frequency range.\n\nIn the event of any alteration by a User, such Operator shall be sanctioned as appropriate pursuant to\nPart XI of the Type Approval Regulations 2024, published by the Commission."
+  },
+  {
+   "num": "9",
+   "heading": "Backhaul Frequencies",
+   "text": "For the purpose of connecting Wi-Fi hotspots to the nearest switch/router for onward connection to\nthe internet or other global/national networks, the under- listed point-to-point (PP) backhaul methods\nwill be permitted.\n(a) Exclusive (FWA) Backhaul Frequency:\nFWA licensees or other operators with frequency licenses consisting of multiple\nchannels/slots are free to reserve one of the slots for PP backhaul links. This can be used to\nbackhaul their Wi-Fi hotspot traffic or to service ISPs and cyber-cafés.\n(b) Microwave Backhaul Frequencies:\nOperators requiring secured high capacity backhaul links are free to apply for additional\nmicrowave link frequency license from the Commission.\n(c) Satellite Backhaul:\nOperators can use satellite backhaul to concentrate Wi-Fi hotspot traffic.\n(d) Leased Backhaul Links:\nOperators, private individuals or organizations can lease bandwidth from National Long-\nDistance Operators or from domestic satellite providers for the purpose of linking their\nhotspot to internet access points or for concentrating hotspot traffic."
+  },
+  {
+   "num": "10",
+   "heading": "Applicable Industry Standards",
+   "text": "The above specifications are broadly based on ITU recommendations, ETSI, IEEE standards and\nWireless Ethernet Compatibility Alliance (WECA) guidelines."
+  },
+  {
+   "num": "11",
+   "heading": "Definitions",
+   "text": "In these Guidelines terms defined in the Act shall have the same meanings as in the Act and in addition\nto the following:\n(A) “Band”: A defined range of frequencies that may be allocated for a particular radio service or\nshared between radio services.\n(B) “Coordination”: This term refers to the process under which a new user seeks the agreement\nof existing users to share access to a particular range of frequencies while avoiding harmful\ninterference.\n(C) “dBm” – decibels of power referenced to one milliwatt\n(D) “ETSI” – European Technical Standards Institute\n(E) “GHz”: Gigahertz: a unit of frequency equal to 1000 million Hz or cycles per second.\n\n(F) “Interference”: The effect of unwanted signals upon the reception of a wanted signal in a radio\nsystem, resulting in degradation of performance, misinterpretation or loss of information\ncompared with that which would have been received in the absence of the unwanted signal.\n(G) “WiGig” – Wireless Gigabit or 802.11ad is a high-speed wireless technology operating in the\n60 GHz frequency band, designed for multi-gigabit data transfer rates. Is a technology that\nenables ultra-fast wireless communication for various applications, including VR/AR, wireless\ndocking, and high-definition multimedia streaming.\n(H) MHz: Megahertz: a unit of frequency, equal to 1,000,000 (1X106) Hz or cycles per second.\n\nThese guidelines may be cited as the Guidelines for the use of 60 GHz License-Exempt Band Multi\nGigabit Wireless System, 2025.\n\nDATED THIS _____ DAY OF ________ 2025.\n\nDr. Aminu Maida\nExecutive Vice-Chairman/CEO\nNigerian Communications Commission"
+  }
+ ],
+ "parser": 2
+}

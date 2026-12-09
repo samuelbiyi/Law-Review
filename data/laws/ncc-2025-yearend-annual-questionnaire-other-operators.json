@@ -1,0 +1,156 @@
+{
+ "id": "ncc-2025-yearend-annual-questionnaire-other-operators",
+ "title": "2025 Yearend Annual Questionnaire Other Operators (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2025,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2025-12/2025-Yearend-Annual-Questionnaire---Other-Operators.pdf"
+  }
+ ],
+ "text_hash": "29d067b030a93405",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Company Details:",
+   "text": "Legal Name:\n\nOperating Or Trade Name:\nAddress:\nCity: State:\n\nTelephone(local):\n\nEmail: Website:\n\nType of Service Provided:\nList corporate branches below (if any)"
+  },
+  {
+   "num": "2",
+   "heading": "Contact Person/Focal Point (for operating statistics):",
+   "text": "(a) Name: ……………………………………………………………………..\n(b) Designation: ………………………………………………………………\n(c) Telephone (local): Fixed: …………… Mobile:…..……………………….\n(d) E-mail Address: ……………………………………………………………"
+  },
+  {
+   "num": "3",
+   "heading": "Date of Commencement of Service: …………………………………………..",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "General Information:",
+   "text": "(a) Operational Status: ………………………………………………………..\n\nSECTION B. NETWORK DATA"
+  },
+  {
+   "num": "5",
+   "heading": "List locations of service coverage (Geographic Information):",
+   "text": "Coverage area (please specify all the states where company has network operations and facilities):\nState Presence State Presence State Presence\nAbia Delta Kaduna\nAdamawa Ebonyi Kano\nAkwa Ibom Edo Katsina\nAnambra Ekiti Kebbi\nBauchi Enugu Kogi\nBayelsa FCT Kwara\nBenue Gombe Lagos\nBorno Imo Nassarawa\nCross River Jigawa Niger\nZamfara\nTotal"
+  },
+  {
+   "num": "6",
+   "heading": "Infrastructure Deployment:",
+   "text": "Type Of Infrastructure/ As At December 2024 As at December 2025\nTransmission Facility\nLong Distance Cable Network (in\nKm either leased/owned)\nFibre Optics Network (in Km\neither leased/owned):\na) On-land\nb) Submarine\n\nMicrowave Radio (in Km either\nleased/owned)\nNumber of Trunks (E1/STM1) in\nuse\nNumber of Leased Lines in use\nNumber of Gateways in use\nOthers\n*Kindly complete this section if applicable\n\n6a. Number and location of towers owned across the State in Nigeria (Please do not report\nleased or collocation sites and attach a breakdown of this information per State) as at\nDecember 31, 2025:\n\nPlease Specify the Number and location of towers owned across the States\nState Number State Number State Number\nAbia Delta\nAdamawa Ebonyi\nAkwa Ibom Edo\nAnambra Ekiti\nBauchi Enugu Kogi\nBayelsa FCT Kwara\nBenue Gombe Lagos\nBorno Imo Nassarawa\nCross River Jigawa\nZamfara\nTotal\nLocation in States should be included in your attachment i.e if Abia State has 10 towers that\nmeans the location these towers exist should be given to sum up the 10 towers referred to.\n*Kindly complete this section if applicable\n\nSECTION C: SUBSCRIBER & SERVICES DATA"
+  },
+  {
+   "num": "7",
+   "heading": "Numbers of Subscriptions",
+   "text": "S/N Subscriber Category Number of Subscribers (as at 31st December)\n(for each service, please use additional\npaper if required)\n(a) Installed capacity\n(b) Active Subscriptions (within 90\ndays Revenue Generating Event):"
+  },
+  {
+   "num": "8",
+   "heading": "Number of Subscribers by Services offered:",
+   "text": "S/N Service Category\n1. Tracking Services\n2. Trunk Radio\n3. Metropolitan Fiber\nInterconnect Exchange/Internet\n4.\nExchange Services\n5. Others (Please Specify)\n\nSECTION D: CONSUMER ISSUES"
+  },
+  {
+   "num": "9",
+   "heading": "Consumer Issues",
+   "text": "Consumer Issues Yes\nIs your Company aware of the Consumer Code of\nPractice Regulations, 2007 (General Code)?\nDoes your Company have channels through which\nconsumers can lodge complaints and seek redress\n(customer care help-lines and customer care\nCentre’s)\nPlease use additional paper if required\n\nSECTION E: FINANCIAL DATA\nPlease ensure all sections are duly completed. Where exact figures are not available,\nplease provide estimates rather than leave blank."
+  },
+  {
+   "num": "10",
+   "heading": "Revenue: (=N= million)",
+   "text": "S/N Revenue Source Amount (N million as at 31st December)\n\n(a) Connection Charges\n\n(b) Access Charges\n\n(c) Monthly Subscription\n\n(d) Data Services\n\n(e) Other Services\n\nTotal"
+  },
+  {
+   "num": "11",
+   "heading": "Operating Costs: (=N= million)",
+   "text": "S/N Cost Centre Amount (N million as at 31st December)\n\n1. Personnel\n\n2. Interconnection\na) Local\nb) International\n\n3. Energy (electricity, etc)\n\n4. Recharge cards cost\n\n5. International Bandwidth cost\n\n6. Others\n\nTotal"
+  },
+  {
+   "num": "12",
+   "heading": "Assets: (=N= million)",
+   "text": "Item 2024 2025\n\na. Fixed Assets (less depreciation)\n\nSwitching Equipment\n\nTransmission Equipment/Facilities\n\nAir-Interface Equipment (BTS etc.)\n\nMotor Vehicles\n\nLand & Building\n\nIT Equipment\n\nElectricity Generators\n\nOther Fixed Assets\n\nNet Fixed Assets\n\nb. Current Assets\n\na. Value of Stock\n\nb. Account Receivable from:\n\ni. Local Sources\n\nii. Abroad\n\nc. Bank and Cash Balances\n\nd. Prepaid Expenses\n\ne. Other Current Assets\n\nc. Other Assets\n\nConsultancy, Insurance and Pension Funds\nMiscellaneous\n\nTOTAL"
+  },
+  {
+   "num": "13",
+   "heading": "Liabilities: (=N= million)",
+   "text": "Item 2024 2025\n\nAccount repayable to:\n\na. Nigerian Creditors\n\n-short-term within one year\n\n-medium term within 2-5 years\n\n-long term over 5 years\n\nb. Banks and other financial institutions\n\nCommercial Papers\n\nBankers Acceptances\n\nOverseas Creditors\n\nEquity\n\n-Paid up Capital\n\n-Reserves\n\n-Others\n\nc. Other Liabilities\n\nTOTAL\n* Please use additional paper if required"
+  },
+  {
+   "num": "14",
+   "heading": "Investments: (=N= million)",
+   "text": "Item 2024 2025\n\nTOTAL\n\n Annual Investments in telecommunication services refers to the investment during the financial year\nmade by licensees providing telecommunications network and / or service for acquiring or upgrading\ntelecommunication assets (CAPEX)\n\nSECTION F: STAFF PROFILE AND COMPENSATION"
+  },
+  {
+   "num": "15",
+   "heading": "Category and Number of Staff:",
+   "text": "S/N Category of Staff Number of Staff (2025)\nNigerian Expatriate\nMale Female Male\n1. Managerial\n2. Senior Technical\n\n3. Junior Technical\n4. Others\nTotal\n\nSECTION I: BUSINESS OUTLOOK QUESTIONS"
+  },
+  {
+   "num": "16",
+   "heading": "State the problems encountered by your company during the period.",
+   "text": "(i) Business outlook (please state):\n\n(ii) Give reasons (use additional papers if required):\n\n________________________________________________________________________\n\n________________________________________________________________________\n\n________________________________________________________________________\n\n________________________________________________________________________\n\nSECTION J: CHALLENGES"
+  },
+  {
+   "num": "17",
+   "heading": "Please indicate the major challenges facing your Organization, Please Select Applicable Options (0 for low",
+   "text": "and 5 for high)\nItem\nLow High\n1. Achieving adequate bandwidth 0 1 2 3 4 5\n2. Insufficient trunks (E1s/leased lines, etc.) 0 1 2 3 4 5\n3. Quality of service 0 1 2 3 4 5\n4. Logistics and network operations 0 1 2 3 4 5\n5. Interconnectivity 0 1 2 3 4 5\n6. Security (Hackers and network abuse) 0 1 2 3 4 5\n7. Access to capital and funding 0 1 2 3 4 5\n8. High cost of funds 0 1 2 3 4 5\n9. Staff loyalty and retention 0 1 2 3 4 5\n10. Inadequate skilled manpower 0 1 2 3 4 5\n11. Unfair competition 0 1 2 3 4 5\n12. Inadequate industry regulation 0 1 2 3 4 5\n13. Low level of patronage 0 1 2 3 4 5\n14. Customer churn (migration of users to other\n0 1 2 3 4 5\nnetworks)\n15. Knowing what users want 0 1 2 3 4 5\n16. Appropriate pricing of services 0 1 2 3 4 5\n17. User or subscriber ignorance 0 1 2 3 4 5"
+  },
+  {
+   "num": "18",
+   "heading": "Poor national infrastructure (utilities) 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "19",
+   "heading": "Physical security (staff and equipment) 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "20",
+   "heading": "High duty and tariffs on imports 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "21",
+   "heading": "Multiple taxation 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "22",
+   "heading": "Deregulation and privatization 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "23",
+   "heading": "Multiple regulation 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "24",
+   "heading": "Disruptive Telecom Services",
+   "text": "0 1 2 3 4 5\ne.g. Whatsapp, Facebook"
+  },
+  {
+   "num": "25",
+   "heading": "Downtime rectification time 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "26",
+   "heading": "Regulatory delays 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "27",
+   "heading": "Others 0 1 2 3 4 5",
+   "text": "SECTION K: REMARKS\n\n18. Please indicate constraints and suggestions for improving Operator-Regulator relationships\n(use additional papers if required):\n\n----------------------------------------------------------------------------------------------------------------------------\n\n-----------------------------------------------------------------------------------------------------------------------------\n\n----------------------------------------------------------------------------------------------------------------------------\n\n----------------------------------------------------------------------------------------------------------------------------\n----------------------------------------------------------------------------------------------------------------------------\n\n---------------------------------------------------------------------------------------------------------------------------\n\n----------------------------------------------------------------------------------------------------------------------------"
+  }
+ ],
+ "parser": 2
+}

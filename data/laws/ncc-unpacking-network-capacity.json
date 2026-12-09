@@ -1,0 +1,51 @@
+{
+ "id": "ncc-unpacking-network-capacity",
+ "title": "Unpacking Network Capacity (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2025,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2025-10/Unpacking-Network-Capacity.pdf"
+  }
+ ],
+ "text_hash": "b037cbb091bdacf0",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Network Capacity: The Hidden Factor Affecting Your Daily Life",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "Nigeria's Network Health: Capacity is Generally Good, But Local Issues",
+   "text": "Persist"
+  },
+  {
+   "num": "3",
+   "heading": "Peak-Hour Download Congestion: Impact",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "Capacity Crunch: Why Your Connection Slows Down During the Day",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "Upload Speed: Capacity Issues Overview",
+   "text": ""
+  },
+  {
+   "num": "6",
+   "heading": "Key Takeaways",
+   "text": "2 Proprietary & Confidential\nServices\nNetwork Offerings\nCapacity: The Hidden Factor Affecting Your Daily Life\n\nCapacity Limitation Defined: When\nthe Day Speed (06:00 to 23:59) drops\nbelow 50% of the Night Speed (00:00\nto 06:00) in a specific area.\n\nWhat this means for you?\nDropped video calls, buffering on\nstreams, failed mobile payments, and\nslow downloads\n\nparticularly where active user density is high\n\n3 Proprietary & Confidential\nServices Offerings\nNigeria's Network Health: Capacity is Generally Good, But\nLocal Issues Persist\nOverall, network capacity for data services across the country appears good.\nHowever, capacity issues have been observed in urban areas across all major operators.\nThis isn't a widespread fault, but a need for targeted investment\n\nMost capacity restrictions are\nconcentrated in major cities\nThe Path Forward: The most effective strategy to relieve capacity strain in cities is a\nmulti-faceted approach focusing on two goals: aggressively deploying 5G technology\nand optimizing the capacity of the existing 4G (LTE) network to improve performance for\nall users.\n4 Proprietary & Confidential\nPeak-Hour Download Congestion: Impact\n\nDownload Capacity constraints are primarily a localized problem. While the National Proportion\nshows a minimal overall impact across the country, the issue is intensified in high-density urban\nareas. This localized congestion leads directly to peak-hour performance degradation, confirming\nthat targeted infrastructure investment in these urban zones is most critical to ensure consistent\nservice quality\n5 Proprietary & Confidential\nCapacity Crunch: Why Your Connection Slows Down During\nthe Day\n\nMost capacity restrictions are focused in\nurban areas, impacting operators with\ndominant presence in those areas.\n\nHuman Impact Examples Capacity issues areas for an operator in Abuja\n\nEducation: Students in high-density areas may struggle with e-learning applications due to\npoor Quality of Experience (QoE).\n\nPayments: Mobile payment processing can be delayed or fail during peak business hours.\n\nCalls: Video call quality and reliability suffer significantly when network capacity is strained.\n6 Proprietary & Confidential\nUpload Speed: Capacity Issues Overview\n\nCapacity restrictions are concentrated in urban zones, the impact on rural service is\nextremely low, reinforcing that this constraint is a localized issue tied to high-density areas\n\n7 Proprietary & Confidential\nKey Takeaways\n\nUrban Pressure: Capacity congestion is overwhelmingly an urban problem, concentrated in\nhigh-traffic zones.\n\nDownload Impact: Download speeds are the most significantly impacted aspect of service\nduring peak hours.\n\nStrategic Solution: Targeted investment, especially in 5G infrastructure in dense urban areas,\nis the best strategy to relieve congestion and secure reliable data services.\n\n“ NCC Commitment\nThe NCC is dedicated to ensuring transparency and fostering a\ncompetitive environment that drives operators to eliminate these local\n\nbottlenecks, securing reliable connectivity for every Nigerian consumer\n\n8 Proprietary & Confidential\nThank You\n\n9 Proprietary & Confidential"
+  }
+ ],
+ "parser": 2
+}

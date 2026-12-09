@@ -1,0 +1,91 @@
+{
+ "id": "ncc-spectrum-application-surrender-frequency",
+ "title": "Spectrum Application Surrender Frequency (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/Spectrum-Application_Surrender_Frequency.pdf"
+  }
+ ],
+ "text_hash": "dda52090cc3e3480",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Applicant Name: …………….……………………………………………………………...",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "Address: ……………………………………………………………………………………….",
+   "text": "………………………………………………………………………………………………………\n………………………………………………………………………………………………………"
+  },
+  {
+   "num": "3",
+   "heading": "Address for correspondence (if different from above): …………………................",
+   "text": "………………………………………………………………………………………………………\n………………………………………………………………………………………………………"
+  },
+  {
+   "num": "4",
+   "heading": "Contact Person:",
+   "text": "Name: ……………….………………………………………………………..................\n\nTelephone: ……………………………………………………………………………….\n\nFax: …………………………………………………………………………....................\n\nE-mail:- ……………………………………………………………………….................."
+  },
+  {
+   "num": "5",
+   "heading": "Type of Operational Licence(s) held:",
+   "text": "…………...……………………………………….…………………………………………...……\n………………………………………………………………………………………………………"
+  },
+  {
+   "num": "6",
+   "heading": "Type of Frequency Licence:",
+   "text": "Wireless Local Loop (WLL)\n-Not Applicable-\n\nE-Band\n-Not Applicable-\n\nMicrowave\n-Not Applicable-"
+  },
+  {
+   "num": "7",
+   "heading": "Brief Description of Frequency Licence: ………........................................................",
+   "text": "………………………………………………………………………………………………………\n………………………………………………………………………………………………………\n………………………………………………………………………………………………………"
+  },
+  {
+   "num": "8",
+   "heading": "Frequency to surrender: …………………………………………………………………",
+   "text": ""
+  },
+  {
+   "num": "9",
+   "heading": "Method of Initial Acquisition of Frequency Licence:",
+   "text": "………………………………………...……………………………………………………………\n………………………………………………………………………………………………………\n………………………………………………………………………………………………………"
+  },
+  {
+   "num": "10",
+   "heading": "Method of Current Acquisition of Frequency to be surrendered:",
+   "text": "………………………………………...……………………………………………………………\n………………………………………………………………………………………………………"
+  },
+  {
+   "num": "11",
+   "heading": "Any outstanding Obligations from Acquisition process: ……….…………………..",
+   "text": "………………………………………………………………………………………………………\n………………………………………………………………………………………………………"
+  },
+  {
+   "num": "12",
+   "heading": "Location of Operation(s): ……….…………………....................................................",
+   "text": "………………………………………………………………………………………………………"
+  },
+  {
+   "num": "13",
+   "heading": "Date of Assignment: ………………………………………………………………………",
+   "text": ""
+  },
+  {
+   "num": "14",
+   "heading": "Date of Last Renewal(s): ……….………………...………………………………………",
+   "text": "SECTION B: DECLARATION\n\nWe, hereby, declare that the information supplied in this Application Form is true\nin all respects and we hereby undertake that upon Surrender of Frequency, we\nshall abide by all the stated terms and conditions preceding the surrender. This\nundertaking applies to all existing regulatory and financial obligations to the\nCommission. That this surrender can only be effected on completion of all\napplication processes and indemnifies the Commission from any loss related to\nnon-disclosure of material facts or misrepresentation of its activities.\n\nAttach One (1) passport sized photograph each of the Two (2) authorized\nrepresentatives of the company and company seal.\n\nName: ………………………………….. Name: ……………………………………\n\nDesignation: …………………………… Designation: ……………………………\n\nSignature: ……………………………… Signature: ………………………………."
+  }
+ ],
+ "parser": 2
+}

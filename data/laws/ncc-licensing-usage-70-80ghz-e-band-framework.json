@@ -1,0 +1,106 @@
+{
+ "id": "ncc-licensing-usage-70-80ghz-e-band-framework",
+ "title": "Licensing Usage 70-80GHz E-Band Framework (NCC)",
+ "cap": null,
+ "collection": "Framework (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Framework",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-12/Licensing-Usage_70-80GHz_E-Band_Framework.pdf"
+  }
+ ],
+ "text_hash": "735dc57ebe030906",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Introduction",
+   "text": "The Nigerian Communications Commission (NCC) is making available"
+  },
+  {
+   "num": "2",
+   "heading": "875GHz Bandwidth each in the Uplink and the Downlink directions of the",
+   "text": "70/80GHz (71-74 and 81-84 GHz) Spectrum Band, for Point to Point\nApplications, using a Light Licensing Model.\n\nAdoption of the Light Licensing Model will ensure that the Spectrum\nLicence issued for these bands are low cost and available on application\nto anyone meeting the eligibility criteria which is typically not stringent.\n\nThe highly directional pencil beam characteristics of the band will permit\nsystems to be engineered in close proximity without causing interference.\n\nThe opening up of this Band will ease the pressure on the Microwave\nBands. It will also provide socio-economic\nenhancement of more capacity for backhaul links to support 4G/LTE as\nhigh capacity layer on top of the existing 2G/3G Network infrastructure.\n\n2. Objectives of the Licence\n\nThe main objectives of granting a 70/80GHz Spectrum Licence are to\nensure interference-free operation by all users of the Band and optimal\n\nutilization of the band as well as to set out the usage rights of the\nLicensee."
+  },
+  {
+   "num": "3",
+   "heading": "Scope and Operation",
+   "text": "(1) The band can be used for Backhaul, Last mile and Enterprise applications,\nsubject to the conditions of the Communication/Operational Licence of\neach user.\n(2) A basic Channel Spacing of 250 MHz is specified allowing for aggregation\nof Channels up to 2.875GHz for those applications requiring high\nthroughputs."
+  },
+  {
+   "num": "4",
+   "heading": "Eligibility Criteria",
+   "text": "(1) To be eligible for the grant of the 70/80 GHz Spectrum Licence, an\napplicant must possess a\nCommunication/Operational Licence.\n\n(2) Such an applicant must be up-to-date in the payment of all regulatory\nfees to the Commission such as Annual Operating Levy, Spectrum Fees,\nNational Numbering Plan Fees; etc. on its Communication/Operational\nLicence."
+  },
+  {
+   "num": "5",
+   "heading": "Application Process",
+   "text": "(1) Link Registration Database System\nThe band is intended to be administered online, using the Link Registration\nDatabase Management System. In the interim, the band will be\nadministered using manual licensing. The manual process shall cease to\n\nexist when the Commission makes available a permanent Link Registration\nDatabase Management System on its website.\n\n(2) Application form\nAn applicant for a Licence in the 70/80 GHz Bands is required to\ndownload and complete an application form (FORM EBLL and Schedule\nD) on the Commission’s Website www.ncc.gov.ng. Spectrum\nAdministration Application form.\n\n(3) Licence Fee\nThe cost of a Link shall be calculated using the subsisting Frequency\nSpectrum (Fees and Pricing etc.) Regulations and the 70/80 GHz Light\nLicence band Factors issued by the Commission.\n\nThe unit price for the 70/80 GHz Frequencies will be uniform throughout\nthe Federal Republic of Nigeria. These prices shall be subject to review\nfrom time to time.\n\nThe Fee for 70/80 GHz Frequency is calculated using the formula below.\n\nPrice per Hop = (U) × (F1) × (F2) × (N+1) per Annum.\n\nWhere;\nU= Unit Price: N18, 000\nN= Total number of RF Channels (for N + 1 Systems)\nF1 = Band Factor\n0.1 = 71-76/81-86GHz\nF2 = Bandwidth Factor, 8 = 250 MHz, 16 = 500MHz\n\nExample\nFor 1 hop of 250MHz bandwidth\n\nPrice per Hop = (U) × (F1) × (F2) × (N+1) per Annum.\n= 18,000 × 0.1 × 8 × 1\n= #14,400\nFor 1 hop of 500MHz bandwidth\n\nPrice per Hop = (U) × (F1) × (F2) × (N+1) per Annum.\n= 18,000 × 0.1 × 16 × 1\n= #28,800\n\n(4) Licence Processing Time\nAs prescribed in the Nigerian Communications Act (NCA) 2003, the\nSpectrum licence for an applicant will be processed within a maximum\nperiod of 90 days on receipt of a properly completed application form\nand the specified payment."
+  },
+  {
+   "num": "6",
+   "heading": "Service Area",
+   "text": "The service area will be as indicated in the Communications/Operational\nLicence issued by the Commission to the applicant."
+  },
+  {
+   "num": "7",
+   "heading": "Link Deployment Register",
+   "text": "(1) All commissioned and decommissioned Links must be immediately\nregistered with the Commission with the date and time of deployment via\nthe Data Deployment Template on the Commission’s Website. The\nCommission shall maintain a master database that would be used for the\npurpose of interference resolution based on First-in-Time and Date criteria.\n\nThe Register will be on the Commission’s Website for reference purpose.\nThe Register shall be updated each time a link is commissioned or\ndecommissioned.\n\n(2) Failure to register successfully deployed links may lead to sanctions."
+  },
+  {
+   "num": "8",
+   "heading": "Technical Specifications for the Use of 70/80GHz Band",
+   "text": "The Technical Specifications below shall apply to every Licensee granted a\n70/80GHz Spectrum Licence.\n\n(1) Operational Frequency\n\nFrequency Band Channel plan\n70 GHz (71.125 – 75.825 GHz) ITU R F.2006-3-12 Minimum of 250 MHz\n80 GHz (81.125 – 85.875 GHz) ITU R F.2006-3-12 Minimum of 250 MHz\n\n(2) Technical Restrictions\n\nA. Maximum power at Antenna port\n\nB. Maximum E.I.R.P 55 dBW\n\nC. Automatic Transmitter Power Control (ATPC)\n\nD. Transmitter Maximum Power\n15 dBW/MHz Offset (0-20% of aggregated Channels)\n\nE. Minimum Antenna Gain 38dBi\n\nF. The Maximum Equivalent Isotropic Radiated Power (E.I.R.P) of the\nstation with Antenna Gain (Gi) is defined by the rules):\n\ni. E.I.R.P ≤ +55 [dBw] for Gi ≥ 55 dBi.\n\nii. E.I.R.P ≤ +55 – (55 – Gi) [dBw]\n\niii. E.I.R.P ≤ +55 – 2(45 – Gi) [dBw]\n\nG. The output Power Spectral Density, at Antenna port, falling\noutside the edges of the band 71-76 GHz or below the lower\nedge of the band 81-86 GHz shall be further limited to a\nmaximum of –50 dBW/MHz.\n\nH. For the protection of passive services, in particular the EESS\npassive, the unwanted emissions of FS systems shall respect, at\nthe antenna port, the limit mask provided by –40 dBW/100 MHz\nat 86 GHz and reducing to –50 dBW/100 MHz at 87 GHz.\n\nI. For collocation of services as an interference mitigation measure\nan Antenna vertical separation distance of 1.5 – 2m should be\nmaintained."
+  },
+  {
+   "num": "9",
+   "heading": "Licence Conditions",
+   "text": "(1) The Licence will be issued by the Nigerian Communications Commission\npursuant to section 121 of Nigerian Communication Act No. 19 of 2003\nand Section 6 of Wireless Telegraphy Act of 1990.\n\n(2) The 70/80 GHz is a shared band, therefore a Licensee must take\nreasonable steps as necessary to ensure that harmful interference is not\ncaused to existing links."
+  },
+  {
+   "num": "10",
+   "heading": "Licence Tenure",
+   "text": "(1) Every 70/80 GHz Spectrum Licence will have a tenure of one (1) year\nfrom the date it is issued with an option for renewal on such terms and\nconditions as the Commission may stipulate.\n\n(2) A Licence would be eligible for renewal if the Licensee has no\noutstanding obligation to the Commission.\n\n(3) A licence would be automatically renewed provided the licensee\nmeets all obligations except where a licensee has sent a written request\nnot to renew its licence."
+  },
+  {
+   "num": "11",
+   "heading": "Rollout Obligations",
+   "text": "The use it-or-lose it condition applies to the Spectrum Licence. Licensees\nare given 12 Months within which to roll out service, otherwise the\nAssignment will be forfeited after the expiration of 12 months from the\ndate of Assignment."
+  },
+  {
+   "num": "12",
+   "heading": "Access to site for Inspection",
+   "text": "The Licensee shall permit any person authorized by the Commission to\nhave access to its Radio Equipment for the purpose of investigation at any\ntime."
+  },
+  {
+   "num": "13",
+   "heading": "Revocation",
+   "text": "The Commission may withdraw the Assignment and invoke sanctions if it is\nused contrary to the conditions of the Spectrum Licence without written\napproval from the Commission; or if found that false information on actual\nutilization of the Spectrum was provided to the Commission."
+  },
+  {
+   "num": "14",
+   "heading": "Interference Management",
+   "text": "Licensees will be expected to coordinate and resolve interference\nproblems among themselves. Where such interference issues cannot be\nresolved it should be referred to the Commission."
+  },
+  {
+   "num": "15",
+   "heading": "Dispute Resolution",
+   "text": "(1) In the event of an interference dispute, the Commission shall give\npriority to the first link registered.\n\n(2) A new entrant causing interference to a registered user may be\nrequired to decommission the link.\n\n(3) The decision of the Commission in this regard will be binding on all the\nparties involved in the dispute."
+  },
+  {
+   "num": "16",
+   "heading": "Equipment Type Approval",
+   "text": "All equipment to be deployed must be duly Type Approved by the\nCommission. For Type Approval requirements visit www.ncc.gov.ng\nStandard Type Approval."
+  },
+  {
+   "num": "17",
+   "heading": "Definition of Terms",
+   "text": "EBLL E-Band Light Licensing\nE.I.R.P Effective Isotropic Radiated Power\nEESS Earth Exploration Satellite Services\nFS Fixed Services\nITU International Telecommunication Union\nLTE Long-Term Evolution\nNCC Nigerian Communications Commission\n\nIssued by the\nNigerian Communications Commission\nThis ___________ day of _________ 2015"
+  }
+ ],
+ "parser": 2
+}

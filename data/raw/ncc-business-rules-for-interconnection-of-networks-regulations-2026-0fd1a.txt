@@ -1,0 +1,533 @@
+Communications Networks Interconnection
+Regulations – Business Rules 2026
+
+
+
+
+               December, 2026
+
+
+
+
+                                      1
+                  TABLE OF CONTENTS
+
+
+                                                      Page
+Part I- General …………………………………………………………….. 3
+Part II- Threshold Targets and KPIs………………………………………… 5
+Part III- Change Process ……………………………………………………. 6
+Part IV- KPI Definition of Terms and Parameters…………………………….8
+
+
+
+
+                                                               2
+PART I: GENERAL
+
+1. Introduction
+
+In furtherance of the Nigerian Communications Commission’s (NCC) objectives to
+develop and monitor performance standards and indices relating to the quality of
+telephone and other communications services in Nigeria, in line with international best
+practices and the Nigerian Communications Act (NCA) 2003 as may be amended from
+time to time, it is necessary to review the existing Interconnection Regulations. This
+review considers new and emerging technologies, as well as prevailing operational
+challenges, to ensure the NCC’s exclusive regulatory authority over communications
+services is effectively exercised. This document sets out the Business Rules for the
+implementation, monitoring, and effective management of communications quality of
+service at the Points of Interconnection by the NCC in Nigeria.
+Any changes to these Business Rules shall be subject to the change control procedure
+as outlined in the ‘Change Control’ section of this document.
+
+2. Definitions
+All terms used in these Business Rules have their meanings defined in the Nigerian
+Communications Act, 2003 (the “Act”) and the Interconnection Regulations, unless
+otherwise specified herein.
+
+3. Scope of the Business Rules
+The Business Rules stipulate the minimum quality and standards of service, associated
+measurements, and key performance indicators (KPI) for measuring quality of service
+at the Points of Interconnection.
+
+4. Interconnect Model
+(a) A licensed communications operator shall have the right to interconnect its network
+    with the network of the Carrier or any other licensee, provided that the licensee has
+    met all the conditions for interconnection stipulated in the relevant regulatory
+    instruments of the Commission.
+
+(b) Furthermore, the requesting licensee shall be interconnected based on the
+    requirements specified in the mode of interconnection defined in Tables i and ii, for
+    direct and indirect interconnection.
+(i) Direct interconnection:
+
+                                                                                       3
+This refers to a dedicated link established between two or more entities (licensees),
+which allows for the exchange of traffic (data or voice services) without going through
+a third-party or intermediary network, provided that the requesting party satisfies
+conditions in Table i.
+(ii) Indirect Interconnection:
+This refers to the establishment of a link for the purpose of interconnection between
+two or more entities (licensees), through a third-party or intermediary network
+(Interconnect Clearing House), for the exchange of traffic (data or voice services),
+provided that the requesting party satisfies the conditions in Table ii.
+ Table i.
+ Direct
+ Interconnection
+
+                    VOLUME
+                        OF
+                                                                  TYPE OF
+ No. OF E1s        EXPECTED INTERCONNECTI
+                                                              INTERCONNECTI
+ REQUIRED           TRAFFIC   ON METHOD
+                                                                    ON
+                   PER PoI AT
+                     0.5 GOS
+  Above 30E1s                                                         Direct
+                    above 2000erl         TDM/IP
+                                                                 interconnection
+ Table ii.
+ Indirect
+ Interconnecti
+ on
+                    VOLUME
+                        OF
+                                                                  TYPE OF
+ No. OF E1s        EXPECTED INTERCONNECTI
+                                                              INTERCONNECTI
+ REQUIRED           TRAFFIC   ON METHOD
+                                                                    ON
+                   PER PoI AT
+                     0.5 GOS
+   1 to 30E1s                                                   Indirect (Through
+                       857.2erl           TDM/IP
+                                                                      ICH)
+
+
+
+
+                                                                                     4
+PART II: THRESHOLD TARGETS AND KPIs
+
+A. POINT OF INTERCONNECTION KPIs
+        KPI                                      Target          Comment
+ 1      ASR Incoming                             ≥35%            35% for MNOs and
+                                                                 ICHs and 40% for
+                                                                 PNLs/fixed line
+ 2      ASR Outgoing                             ≥35%            35% for MNOs and
+                                                                 ICH and 40% for
+                                                                 PNLs/fixed line
+ 3      Congestion Incoming                      ≤0.5%
+ 4      Congestion Outgoing                      ≤0.5%
+ 5      Utilization                              ≤70%
+ 6      Availability                             ≥99.99%
+
+B. BUSY HOUR
+All KPI measurements shall be made at Busy Hours specified in table:
+
+ S/No Operator          Busy Hour
+
+ 1       MNOS           20:00 – 21:00 pm
+ 2       ICH            20:00 – 21:00 pm
+ 3       PNL            10:00 – 11:00 am
+
+C. CLI SPOOFING AND SIMBOXING
+
+1. Calling Line Identification (CLI) Spoofing level (as inferred by Any Time
+   Interrogation (ATI) to mobile number = idle, NotReachable, or unknown) should
+   not exceed 0.1%.
+2. 99% of ATIs shall be processed within 300ms (Timeout on ATI less than 1%,
+   measured on hourly basis).
+3. The acceptable level for Multicall traffic shall not exceed 1% unless there is proof
+   of high genuine Multicall traffic for some special reason during the reporting period.
+4. Correct responses on mobile numbers state (busy, idle, not reachable, or unknown)
+   shall be sent for all ATI requests to mobile numbers.
+
+
+
+                                                                                       5
+  PART III: CHANGE PROCESS
+
+
+  i.     Proposed amendments to the current document should be submitted to the
+         Steering Group (SG) in advance of the next planned meeting. It is recommended
+         that proposed amendments include the following information:
+       • Originator
+       • Date originated
+       • Proposed change (including textual amendments to the document)
+       • Benefits of change
+       • Objectives of change
+       • Risk if the change is not implemented
+       • Assessment of scope of work
+       • Proposed implementation date.
+
+ ii.     Proposed amendment requests will only be considered by the SG if the originator
+         is a service provider in Nigeria or the NCC. Any proposed amendment requests
+         originated by other third parties shall be referred to the NCC for consideration. If
+         the NCC deems the requests appropriate, the NCC will refer the request to the SG,
+         in accordance with the terms of the change control provisions.
+
+iii.     It is mandatory that amendment requests be circulated to the SG members for
+         consideration at least ten (10) working days prior to the next scheduled meeting of
+         the SG. If no meeting is planned within a month of receipt of the request, an ad
+         hoc meeting shall be convened to discuss the proposed amendment.
+
+iv.      Attendance at the SG meetings to discuss proposed agreement amendments is open
+         to all service providers or their authorized representatives.
+
+v.       Amendment requests will be debated in the relevant SG meeting and accepted or
+         rejected by consensus or majority voting, in accordance with the following rules:
+
+         (a) A voting quorum will be achieved if each of the service provider receives a
+             minimum of ten (10) working days’ advance notice of the meeting and a majority
+             of service providers are present. The quorum shall be deemed formed, only
+             when at least six (6) mobile service providers are present.
+
+
+                                                                                           6
+         (b) Each Nigeria mobile service provider present at SG meetings shall have one
+             vote.
+         (c) In the absence of a consensus view, majority voting shall apply.
+         (d) For the avoidance of doubt, voting rights shall only be exercisable by mobile
+         service providers and other members of the SG with at least a 10% market share in
+         their respective segments. At the NCC's sole discretion, voting rights may be
+         extended to other appropriate stakeholders, including:
+        • Fixed Service Providers
+        • Internet Service Providers
+        • International Gateway Operators
+        • Collocation Service Providers
+        • Aggregators
+        • Interconnect Clearing Houses
+        • Value-Added Service Providers.
+
+ vi.     All recommendations and decisions agreed upon by the SG will be referred to the
+         NCC for final review and approval. For the avoidance of doubt, SG
+         recommendations and decisions can only be actioned and implemented once
+         formal written approval from the NCC has been granted. The NCC will
+         communicate its decision within two (2) weeks of receipt of the outcome of the SG
+         deliberations.
+
+vii.     When amendments are approved by the NCC this document will be revised and
+         reissued as appropriate.
+
+viii.    It is the responsibility of the SG Chairperson to ensure that accepted changes are
+         incorporated into the Business Rules and that the updated document is re-issued in
+         a timely manner to the members of the SG, starting from the meeting where the
+         change is agreed upon.
+
+ ix.     The QoS Steering Group members shall be drawn from the following categories:
+
+        • The Commission
+        • Senior Management or authorized representatives of:
+            ▪ Mobile Network Operators
+            ▪ Fixed Service Providers
+            ▪ Interconnect Clearing Houses
+
+                                                                                         7
+       ▪   Internet Service Providers
+       ▪   International Gateway Operators
+       ▪   Aggregators
+       ▪   Collocation Service Providers
+       ▪   Value-Added Service Providers (one representative)
+
+PART IV: KPI DEFINITION AND PARAMETERS
+
+
+The following terms shall have the meanings ascribed to them herein, in the context of
+these regulations. Formula-based definitions may be implemented using the formula
+specified herein or a formula with similar effect, should the counters specified not be
+directly available.
+           a. Operators with Huawei Equipment
+ S/N KPI                                Formula/Counter
+                                        {(Total incoming Traffic + Total
+ 1     Route Utilization (SIP) %        Outgoing Traffic)/ traffic capacity
+                                        of channels specified for the SIP}
+                                        {Total seizure Traffic/Traffic
+ 2     Route Utilization (ISUP)%        capacity of Available Circuits} *
+                                        100
+                                        {Incoming Answer
+ 3     ASR Incoming (SIP) %             Times/Incoming Seizure times}
+                                        *100
+                                        {Incoming Answer
+ 4     ASR Incoming (ISUP) %            Times/Incoming Seizure times}
+                                        *100
+                                        {Outgoing Answer
+ 5     ASR Outgoing (SIP) %             Times/Outgoing Seizure times}
+                                        *100
+                                        {Outgoing Answer
+ 6     ASR Outgoing (ISUP) %            Times/Outgoing Seizure times}
+                                        *100
+       Incoming Congestion Ratio (SIP)  {Incoming congestion Times
+ 7
+       %                                /Incoming Seizure Times} *100
+       Incoming Congestion Ratio (ISUP) {Incoming congestion Times
+ 8
+       %                                /Incoming Seizure Times} *100
+
+
+                                                                                     8
+     Outgoing Congestion Ratio (SIP)    {Outgoing congestion Times
+9
+     %                                  /outgoing Seizure Times} *100
+     Outgoing Congestion Ratio (ISUP)   {Outgoing congestion Times
+10
+     %                                  /outgoing Seizure Times} *100
+                                        {Number of Available Circuits
+     Route Availability % (Trunk
+11                                      /Number of Installed Circuits}
+     Availability)
+                                        *100
+                                        {Incoming call Completion
+     Incoming Call Completion Rate
+12                                      times/Incoming seizure times}
+     (SIP) %
+                                        *100;
+                                        {Incoming call Completion
+     Incoming Call Completion Rate
+13                                      times/Incoming seizure times}
+     (ISUP) %
+                                        *100;
+                                        {Outgoing call Completion
+     Outgoing Call Completion Rate
+14                                      times/Outgoing seizure times}
+     (SIP) %
+                                        *100;
+                                        {Outgoing call Completion
+     Outgoing Call Completion Rate
+15                                      times/Outgoing seizure times}
+     (ISUP) %
+                                        *100;
+                                        ErlangB Table capacity of channels
+                                        at 0.5% Grade of Service
+     Traffic Capacity of channels
+16                                      (for SIP routes, PCM codec G.711
+     (Erlangs)
+                                        is used for determining erlang
+                                        capacity)
+
+      b. Operators with Ericsson
+         Equipment
+S/N KPI Name                            Formula
+                                        {(Total incoming Traffic + Total
+                                        Outgoing Traffic)/traffic capacity
+1    Route Utilization (SIP) %
+                                        of maximum concurrent sessions
+                                        specified for the SIP}
+                                        100*(NTRALACCI
+2    Route Utilization (ISUP) %         +NTRALACCO)/ (NSCAN *
+                                        (NDEV-BLOL))
+3    ASR (Incoming for SIP) %           100 * (IANSWER/NCALLSI)
+4    ASR (Incoming for ISUP ) %         100 * (NANSWERSI/NCALLSI)
+5    ASR(Outgoing for SIP) %            100 * (OANSWER/NCALLSO)
+
+
+                                                                             9
+                                       100 * (NANSWERSO/
+6    ASR(Outgoing for ISUP) %
+                                       NCALLSO)
+7    Incoming Congestion(SIP) %        IOVERFL*100/NCALLSI
+8    Incoming Congestion(ISUP) %       NOVERFLOWI*100/NCALLSI
+9    Outgoing Congestion(SIP) %        OOVERFL*100/NCALLSO
+10   Outgoing Congestion (ISUP) %      NOVERFLOWO*100/NCALLSO
+11   Route Availability %              (NDEV - BLOL)*100/NDEV
+     Incoming Call Completion Rate
+12                                     As determined by the Commission
+     (SIP)
+     Incoming Call Completion Rate
+13                                     As determined by the Commission
+     (ISUP)
+     Outgoing Call Completion Rate
+14                                     As determined by the Commission
+     (SIP)
+     Outgoing Call Completion Rate
+15                                     As determined by the Commission
+     (ISUP)
+     Traffic Capacity of channels      ErlangB Table capacity of
+     (Erlang)                          channnels at 0.5% Grade of Service
+16                                     (for SIP routes, PCM codec G.711
+                                       is used for determining erlang
+                                       capacity)
+
+      c. Interconnect Clearing
+         House
+S/N KPI                               Formula/Counter
+                                      [(Incoming maximum busy
+     Incoming Route Utilization (SIP)
+1                                     Erlangs/Maximum available Erlangs
+     %
+                                      capacity)] *100
+                                      [(Incoming maximum busy
+     incoming Route Utilization
+2                                     Erlangs/Maximum available Erlangs
+     (ISUP) %
+                                      capacity)] *100
+                                      [(Outgoing maximum busy
+     Outgoing Route Utilization (SIP)
+3                                     Erlangs/Maximum available Erlangs
+     %
+                                      capacity)] *100
+                                      [(Outgoing maximum busy
+     Outgoing Route Utilization
+4                                     Erlangs/Maximum available Erlangs
+     (ISUP) %
+                                      capacity)] *100
+                                      [(Number of Incoming Answered
+5    ASR Incoming (SIP) %             Calls/Total number of seizure
+                                      times)]*100
+
+                                                                            10
+                                     [(Number of Incoming Answered
+6    ASR Incoming (ISUP) %           Calls/Total number of seizure
+                                     times)]*100
+                                     [(Number of Outgoing Answered
+7    ASR Outgoing (SIP) %            Calls/Total number of seizure
+                                     times)]*100
+                                     [(Number of Outgoing Answered
+8    ASR Outgoing (ISUP) %           Calls/Total number of seizure
+                                     times)]*100
+     Incoming Congestion Ratio (SIP) Incoming (Unavailable + Failed)/Total
+9
+     %                               number of seizure times
+     Incoming Congestion Ratio        Number of Incoming (Unavailable +
+10
+     (ISUP) %                         Failed)/Total number of seizure times
+
+     Outgoing Congestion Ratio (SIP) Number of Outgoing (Unavailable +
+11
+     %                               Failed)/Total number of seizure times
+
+     Outgoing Congestion Ratio        Number of Outgoing (Unavailable +
+12
+     (ISUP) %                         Failed)/Total number of seizure times
+      Incoming Route Availability     [1- (Incoming unavailable/Total
+13
+     (SIP) %                          number of seizure times)] *100
+     Incoming Route Availability      [1- (Incoming unavailable/Total
+14
+     (ISUP) %                         number of seizure times)] *100
+     Outgoing Route Availability      [1- (Outgoing unavailable/Total
+15
+     (SIP) %                          number of seizure times)] *100
+     Outgoing Route Availability      [1- (Outgoing unavailable/Total
+16
+     (ISUP) %                         number of seizure times)] *100
+                                       [(Number of Incoming Answered
+     Incoming Call Completion Rate    Calls + Number of Incoming
+17
+     (SIP) %                          Completed Calls) / Total number of
+                                      seizure times] * 100
+                                       [(Number of Incoming Answered
+     Incoming Call Completion Rate    Calls + Number of Incoming
+18
+     (ISUP) %                         Completed Calls) / Total number of
+                                      seizure times] * 100
+                                       [(Number of Outgoing Answered
+     Outgoing Call Completion Rate    Calls + Number of Outgoing
+19
+     (SIP) %                          Completed Calls) / Total number of
+                                      seizure times] * 100
+                                                                              11
+                                        [(Number of Outgoing Answered
+     Outgoing Call Completion Rate     Calls + Number of Outgoing
+20
+     (ISUP) %                          Completed Calls) / Total number of
+                                       seizure times] * 100
+                                       ErlangB Table capacity of channels at
+     Traffic Capacity of channels      0.5% Grade of Service (for SIP routes,
+21
+     (Erlang)                          PCM codec G.711 is used for
+                                       determining erlang capacity)
+
+      d. Private Network Link
+         (PNL)
+S/N KPI                              Formula/Counter
+                                     {(Total incoming Traffic + Total
+1    Route Utilization (SIP) %       Outgoing Traffic)/ traffic capacity of
+                                     channels specified for the SIP}
+                                     {Total seizure Traffic/Traffic capacity of
+2    Route Utilization (ISUP)%
+                                     Available Circuits} * 100
+                                     {Incoming Answer Times/Incoming
+3    ASR Incoming (SIP) %
+                                     Seizure times} *100
+                                     {Incoming Answer Times/Incoming
+4    ASR Incoming (ISUP) %
+                                     Seizure times} *100
+                                     {Outgoing Answer Times/Outgoing
+5    ASR Outgoing (SIP) %
+                                     Seizure times} *100
+                                     {Outgoing Answer Times/Outgoing
+6    ASR Outgoing (ISUP) %
+                                     Seizure times} *100
+     Incoming Congestion Ratio (SIP) {Incoming congestion Times /Incoming
+7
+     %                               Seizure Times} *100
+     Incoming Congestion Ratio       {Incoming congestion Times /Incoming
+8
+     (ISUP) %                        Seizure Times} *100
+     Outgoing Congestion Ratio (SIP) {Outgoing congestion Times /outgoing
+9
+     %                               Seizure Times} *100
+     Outgoing Congestion Ratio       {Outgoing congestion Times /outgoing
+10
+     (ISUP) %                        Seizure Times} *100
+      Route Availability % (Trunk    {Number of Available Circuits /Number
+11
+     Availability)                   of Installed Circuits} *100
+     Incoming Call Completion        {Incoming call Completion
+12
+     Rate (SIP) %                    times/Incoming seizure times} *100;
+     Incoming Call Completion        {Incoming call Completion
+13
+     Rate (ISUP) %                   times/Incoming seizure times} *100;
+
+                                                                                12
+     Outgoing Call Completion Rate       {Outgoing call Completion
+14
+     (SIP) %                             times/Outgoing seizure times} *100;
+     Outgoing Call Completion Rate       {Outgoing call Completion
+15
+     (ISUP) %                            times/Outgoing seizure times} *100;
+                                         ErlangB Table capacity of channels at
+     Traffic Capacity of channels        0.5% Grade of Service
+16
+     (Erlangs)                           (for SIP routes, PCM codec G.711 is
+                                         used for determining erlang capacity)
+
+
+                                    ( ( Incoming Answer Times (times) + Incoming
+                                    Releases Before Ringing (times) + incoming Releases
+                                    After Ringing (times) + incoming Callee No Answer
+                                    Times (times) + incoming User Determined User
+                                    Busy Times (times) + incoming User Busy Times
+Incoming Call Completion
+                                    (times) + incoming Address Invalid Times (times) +
+times
+                                    incoming Subscriber Absent Times (times) + incoming
+                                    subscriber Service Barred Times (times) + incoming
+                                    special Signal Tone Played Times (times) + incoming
+                                    number Unallocated Times (times) ) / Incoming
+                                    Seizure Times (times) )
+                                    ( ( Outgoing Answer Times (times) + Outgoing
+                                    Releases Before Ringing (times) + Outgoing Releases
+                                    After Ringing (times) + Outgoing Callee No Answer
+                                    Times (times) + Outgoing User Determined User Busy
+                                    Times (times) + Outgoing User Busy Times (times) +
+                                    Outgoing Address Invalid Times (times) + Outgoing
+                                    Subscriber Absent Times (times) +
+Outgoing Call Completion            Outgoing Subscriber Service Barred Times (times) +
+times                               Outgoing Special Signal Tone Played Times (times) +
+                                    Outgoing Release Times Of Normal Call Clearing
+                                    After Alerting (times) + Outgoing Release Times Of
+                                    Normal Unspecified After Alerting (times) + Outgoing
+                                    Release Times Of Normal Call Clearing Before
+                                    Alerting (times) + Outgoing Release Times Of Normal
+                                    Unspecified Before Alerting (times) ) / outgoing
+                                    Seizure Times )
+
+
+
+
+                                                                                 13
+

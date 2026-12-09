@@ -1,0 +1,26 @@
+{
+ "id": "ncc-spectrum-assignments-800mhz-list-of-cdma-channel-assignments-in-various-states-and-mtn-s-frequency-bands-i",
+ "title": "Spectrum Assignments 800MHz List of CDMA channel assignments in various states and MTN's frequency bands in the 800MHz range Spectrum Assignments CDMA 800MHz MTN (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/Spectrum-Assignments_202208_800MHz.pdf"
+  }
+ ],
+ "text_hash": "442b2d025a4842e2",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "800MHz BAND",
+   "text": "800MHz BAND\nCDMA Channel No CH 1 CH 2 CH 3\nRx MHz 791 - 801 801 - 811 811 - 821\nTx MHz 832 - 842 842 - 852 852 - 862\n\nState Of Operation State Of Operation\n\nLAGOS LAGOS\nOGUN OGUN\nONDO ONDO\nOSUN OSUN\nEKITI EKITI\nOYO OYO\nKWARA KWARA\nEDO EDO\nDELTA DELTA\nRIVERS RIVERS\n\nBAYELSA BAYELSA\nAKWA IBOM AKWA IBOM\nCROSS RIVER CROSS RIVER\nEBONYI EBONYI\nABIA ABIA\nIMO IMO\nANAMBRA ANAMBRA\nENUGU ENUGU\nBENUE MTN MTN SMILE\nKOGI KOGI\nNIGER NIGER\nABUJA, FCT ABUJA, FCT\nNASSARAWA NASSARAWA\nTARABA TARABA\nPLATEAU PLATEAU\nBAUCHI BAUCHI\nGOMBE GOMBE\nADAMAWA ADAMAWA\nBORNO BORNO\nYOBE YOBE\nJIGAWA JIGAWA\nKANO KANO\nKADUNA KADUNA\nKATSINA KATSINA\nZAMFARA ZAMFARA\nKEBBI KEBBI\nSOKOTO SOKOTO"
+  }
+ ],
+ "parser": 2
+}

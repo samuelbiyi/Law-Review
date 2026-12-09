@@ -1,0 +1,51 @@
+{
+ "id": "ncc-draft-guidelines-for-the-use-of-60-ghz-license-exempt-band-for-multi-gigabit-wireless-systems-af1cb",
+ "title": "Draft Guidelines for the use of 60 Ghz License Exempt Band for Multi Gigabit Wireless Systems (NCC)",
+ "cap": null,
+ "collection": "Guidelines (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2025,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Guidelines",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2025-12/Draft-Guidelines-for-the-use-of-60-Ghz-License-Exempt-Band-for-Multi-Gigabit-Wireless-Systems.pdf"
+  }
+ ],
+ "text_hash": "41c8d2ae78ff2452",
+ "sections": [
+  {
+   "num": "6",
+   "heading": "Channel Bandwidth",
+   "text": "(a) Each channel shall have a bandwidth of 2160 MHz for single channels.\n(b) Concatenation of single channels shall be allowed in line with ITU channelization standards in\norder to promote better coexistence.\n(c) Centre frequencies for single channels are recommended to be at 58.32, 60.48, 62.64 and 64.80\nGHz.\n(d) For concatenated channels, center frequencies depend on how many single channels are\naggregated but shall be uniformly spaced with respect to the single channel center frequencies."
+  },
+  {
+   "num": "7",
+   "heading": "Quality of Service",
+   "text": "(a) Interference:\nNo interference shall be caused to any systems operating in any of the primary allocations in the\nband (e.g. FSS and Radiolocation).\n\n(b) Availability of Connection:\nThe Service provider is to guarantee 99% availability of its service to its subscribers.\n\n(c) Security:\nThe provider shall take adequate measures to protect the data traffic to ensure the subscriber’s\nright to privacy, as entrenched in the constitution of the Federal Republic of Nigeria.\n\n(d) After-sale Support and Maintenance:\nThere shall be adequate support system to the subscriber in terms of repairs of equipment,\nupgrade facilities and other service failure reports on mutually acceptable terms and conditions.\n\n(e) Service Agreement:\n\nThe Service Agreement between the Provider and Subscriber shall be subject to approval by\nthe Commission.\n\n(f) Bit Error Rate (BER):\n\nBER objective: 10-6 Max\n\n(g) Hotpots:\n\nThe number of permissible hotspots in any given area will take cognizance of acceptable quality\nof service, and the interference factor."
+  },
+  {
+   "num": "8",
+   "heading": "Type Approval",
+   "text": "All equipment to be deployed must be Type-Approved by the Commission prior to importation and\ndeployment in compliance with Section 132 of NCA 2003, Type Approval Regulations 2024 and its\nBusiness Rules published by the Commission before it can be sold or utilized in Nigeria.\n\nAn application for Type Approval shall be made using the standard Type Approval application form\nwhich may be obtained from the Commission on request or downloaded from its website –\nwww.ncc.gov.ng.\n\nAll equipment subject to these Guidelines shall only be supplied or sold to any user if such devices or\nsystems have satisfied the technical provisions stated in these Guidelines on use of 60 GHz band.\n\nUsers of WAS which have been Type-Approved by the Commission shall not Operate outside of the\n60 GHz frequency range.\n\nIn the event of any alteration by a User, such Operator shall be sanctioned as appropriate pursuant to\nPart XI of the Type Approval Regulations 2024, published by the Commission."
+  },
+  {
+   "num": "9",
+   "heading": "Backhaul Frequencies",
+   "text": "For the purpose of connecting Wi-Fi hotspots to the nearest switch/router for onward connection to\nthe internet or other global/national networks, the under- listed point-to-point (PP) backhaul methods\nwill be permitted.\n(a) Exclusive (FWA) Backhaul Frequency:\nFWA licensees or other operators with frequency licenses consisting of multiple\nchannels/slots are free to reserve one of the slots for PP backhaul links. This can be used to\nbackhaul their Wi-Fi hotspot traffic or to service ISPs and cyber-cafés.\n(b) Microwave Backhaul Frequencies:\nOperators requiring secured high capacity backhaul links are free to apply for additional\nmicrowave link frequency license from the Commission.\n(c) Satellite Backhaul:\nOperators can use satellite backhaul to concentrate Wi-Fi hotspot traffic.\n(d) Leased Backhaul Links:\nOperators, private individuals or organizations can lease bandwidth from National Long-\nDistance Operators or from domestic satellite providers for the purpose of linking their\nhotspot to internet access points or for concentrating hotspot traffic."
+  },
+  {
+   "num": "10",
+   "heading": "Applicable Industry Standards",
+   "text": "The above specifications are broadly based on ITU recommendations, ETSI, IEEE standards and\nWireless Ethernet Compatibility Alliance (WECA) guidelines."
+  },
+  {
+   "num": "11",
+   "heading": "Definitions",
+   "text": "In these Guidelines terms defined in the Act shall have the same meanings as in the Act and in addition\nto the following:\n(A) “Band”: A defined range of frequencies that may be allocated for a particular radio service or\nshared between radio services.\n(B) “Coordination”: This term refers to the process under which a new user seeks the agreement\nof existing users to share access to a particular range of frequencies while avoiding harmful\ninterference.\n(C) “dBm” – decibels of power referenced to one milliwatt\n(D) “ETSI” – European Technical Standards Institute\n(E) “GHz”: Gigahertz: a unit of frequency equal to 1000 million Hz or cycles per second.\n\n(F) “Interference”: The effect of unwanted signals upon the reception of a wanted signal in a radio\nsystem, resulting in degradation of performance, misinterpretation or loss of information\ncompared with that which would have been received in the absence of the unwanted signal.\n(G) “WiGig” – Wireless Gigabit or 802.11ad is a high-speed wireless technology operating in the\n60 GHz frequency band, designed for multi-gigabit data transfer rates. Is a technology that\nenables ultra-fast wireless communication for various applications, including VR/AR, wireless\ndocking, and high-definition multimedia streaming.\n(H) MHz: Megahertz: a unit of frequency, equal to 1,000,000 (1X106) Hz or cycles per second.\n\nThese guidelines may be cited as the Guidelines for the use of 60 GHz License-Exempt Band Multi\nGigabit Wireless System, 2025.\n\nDATED THIS _____ DAY OF ________ 2025.\n\nDr. Aminu Maida\nExecutive Vice-Chairman/CEO\nNigerian Communications Commission"
+  }
+ ],
+ "parser": 2
+}

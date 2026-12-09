@@ -1,0 +1,206 @@
+                    Nigerian Communications Commission
+                    Network Improvement Programme
+
+
+
+
+Capacity Limitation
+Detection and its
+Impact on QoS
+Q3 2026 Public Report | Data: up to August 2026
+
+
+
+
+Public report · Powered by Ookla Advanced Analytics
+                             What this report covers
+02
+CONTENTS
+
+                             03             Key findings at a glance
+This report asks whether
+mobile networks have         04             Urban congestion by operator
+enough room to handle
+everyone using data at the   05             Urban footprint growth
+same time, especially at
+peak hours.                  06             Downloads vs. uploads
+
+                             07             Where congestion appears
+
+                             08             How we detect congestion
+
+
+
+
+                             Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                                Capacity is good nationally. Congestion is
+03                              concentrated in busy urban areas.
+AT A GLANCE
+
+
+
+
+                                7.5%                                                                       +1.8 pts
+Mobile data capacity is
+healthy overall. Where
+congestion exists it is local
+and urban, which calls for      of MTN's urban area shows download                                         rise in Airtel's urban congestion since
+targeted rather than            congestion, the highest of the four operators                              February 2026, the largest increase
+nationwide investment.
+
+
+
+                                ≤0.2%                                                                      0 km²
+                                of rural area is affected, for every operator                              of T2's urban footprint shows download
+                                                                                                           congestion
+
+
+
+
+                                Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                               Urban download congestion rose for three of
+04                             the four operators
+TREND
+                               Share of urban area with download congestion (%)
+
+                                                                                            Feb 2026       Aug 2026
+Urban footprints grew 17–
+32%, yet the congested                                7.5%
+share still rose for MTN,              6.7%
+Airtel and Glo. Demand in
+busy areas is growing faster                                                               4.4%
+                                                                                                                             3.9%
+than capacity.
+                                                                           2.6%                                2.8%
+
+
+
+                                                                                                                                            0.0%        0.0%
+
+                                              MTN                                 Airtel                               Glo                         T2
+
+                               ■    Airtel saw the largest rise from 2.6% to 4.4%, after being the least-affected major operator in February.
+                               ■    T2 stays clear its smaller, localised user base keeps it free of download congestion.
+
+
+
+                               Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                              Every operator expanded its urban footprint
+05                            again
+FOOTPRINT
+
+                                                        Urban area Feb 2026             Urban area Aug 2026
+                               Operator                                                                                        Growth      Congested area (km²)
+                                                                      (km²)                           (km²)
+T2 grew fastest in relative
+terms (+32.2%), while MTN      MTN                                       23,376                           27,417               +17.3%                    2,068
+still has the largest urban
+footprint at 27,417 km².       Airtel                                    19,899                           24,451               +22.9%                    1,080
+
+
+                               Glo                                       15,496                           18,972               +22.4%                      746
+
+
+                               T2                                          1,951                           2,579               +32.2%                        0
+
+
+
+                              Rural footprints: Airtel 129,241 km² and MTN 118,118 km² remain the largest.
+
+
+
+
+                              Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                              Downloads are far more affected than
+06                            uploads
+DOWNLOADS VS. UPLOADS
+                              Share of urban area with congestion, August 2026 (%)
+
+                                                                                           Upload       Download
+Congestion is driven mainly
+by consumption-heavy use                             7.5%
+such as video streaming and
+large downloads, not by
+uploads.                                                                                  4.4%
+                                                                                                                            3.9%
+
+
+
+
+                                      0.8%                                1.0%                                0.7%
+                                                                                                                                           0.2%        0.0%
+
+                                             MTN                                 Airtel                               Glo                         T2
+
+                              ■    Upload congestion affects 1% or less of urban area for every operator.
+
+
+
+
+                              Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                              Congestion is local and mostly urban
+07
+WHERE CONGESTION APPEARS
+
+                              ■    Cities. Maps of Abuja, Kano, Ibadan, Lagos and Benin show congestion concentrated in the
+                                   densest, highest-activity zones of each city.
+Most rural areas show no
+capacity problems, but        ■    Rural areas. 0.2% or less of rural area shows download congestion for any operator.
+many have too few tests for
+a firm assessment.            ■    Network reach. MTN and Airtel have the widest coverage; T2's presence remains limited
+                                   to specific markets.
+
+                              ■    What it means. Because congestion sits where transport infrastructure already exists,
+                                   expanding 5G in busy urban areas is the most effective response.
+
+
+
+
+                              Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+                               How we detect congestion: the night vs. day
+08                             test
+METHODOLOGY
+
+
+
+Each area's daytime speed is   1              Night baseline
+                                              Speeds measured 00:00–06:00, when networks are quiet.
+compared with its own
+quiet-hours speed.
+
+                               2              Daytime check
+                                              Speeds measured 06:00–23:59, during normal and peak use.
+
+
+
+
+                               3              Flag congestion
+                                              An area is congested if daytime speed falls below 50% of its night speed.
+
+
+
+                               Nigeria is divided into grid squares from ~5,660 km² down to 5 km². An area needs more than 10 tests by day and by night to be
+                               assessed.
+
+
+
+                               Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.
+About this report
+
+This summary is based on the NCC Advanced Analytics report “Capacity limitation
+detection and its impact on QoS” (Q3 2026), prepared by Ookla Advanced Analytics
+Services under the Network Improvement Programme.
+
+Results come from crowdsourced, user-initiated Speedtest® measurements (up to August
+2026). They indicate typical user experience and are not a measure of total network
+capacity or coverage.
+
+Areas, operators or devices with too few valid tests are excluded or flagged. Comparisons
+refer to the previous public report (Q1 2026).
+                                                                                            Thank you
+
+
+
+
+Nigerian Communications Commission · Q3 2026 · Powered by Ookla Advanced Analytics
+

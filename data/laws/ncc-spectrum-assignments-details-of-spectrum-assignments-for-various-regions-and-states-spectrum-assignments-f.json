@@ -1,0 +1,26 @@
+{
+ "id": "ncc-spectrum-assignments-details-of-spectrum-assignments-for-various-regions-and-states-spectrum-assignments-f",
+ "title": "Spectrum Assignments Details of spectrum assignments for various regions and states Spectrum Assignments Frequency Blocks Regional Assignments State Assignments (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/Spectrum-Assignments_202208_5.4GHz.pdf"
+  }
+ ],
+ "text_hash": "7bf4c93da7a45fe8",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "30MHz 30MHz 30MHz 30MHz 30MHz",
+   "text": "30MHz 30MHz 30MHz 30MHz 30MHz\nSTATES Guard REGIONS BLOCK A1 BLOCK B1 BLOCK C1 BLOCK D1 BLOCK E1 BLOCK F1 BLOCK G1 BLOCK H1 REGIONS Guard\n5480-5510 5510-5540 5540-5570 5570-5600 5600-5630 5630-5660 5660-5685 5685-5710\n\nREGIONAL REGIONAL REGIONAL REGIONAL REGIONAL REGIONAL STATE BY STATE STATE BY STATE\n\nLAGOS SWIFT COBRANET\nOGUN OGUN\nONDO South\nMAINONE TIZETI\nOSUN West\nEKITI EKITI\nOYO OYO\nEDO EDO\nDELTA DELTA\nRIVERS South MAIN ONE IPNX\nBAYELSA South\n\nAKWA IBOM AKWA IBOM\nCROSS RIVER CROSS RIVER\n\nGUARD BAND GUARD BAND\nEBONYI EBONYI\n\nABIA ABIA\nIMO South East\nANAMBRA ANAMBRA\n\nENUGU ENUGU\nBENUE BENUE\nNIGER NIGER\nKOGI KOGI\n\nNorth North\nKWARA\nCentral IPNX\nABUJA STEAM B&C COBRANET\nNASSARAWA NASSARAWA\nPLATEAU PLATEAU\nTARABA TARABA\nBAUCHI BAUCHI\nGOMBE North\nNorth East\nADAMAWA East\nBORNO BORNO\n\nYOBE YOBE\nJIGAWA JIGAWA\nKANO IPNX\nKADUNA KADUNA\nNorth North\nKATSINA West\nZAMFARA ZAMFARA\nKEBBI KEBBI\nSOKOTO SOKOTO\nNB BLOCKS G1 and H1 ARE 25 MHz EACH NB BLOCKS G1 and H1 ARE 25 MHz EACH"
+  }
+ ],
+ "parser": 2
+}

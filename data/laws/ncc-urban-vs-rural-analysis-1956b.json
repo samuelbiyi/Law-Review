@@ -1,0 +1,61 @@
+{
+ "id": "ncc-urban-vs-rural-analysis-1956b",
+ "title": "Urban vs Rural Analysis (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-01/Urban-vs-Rural-Analysis.pdf"
+  }
+ ],
+ "text_hash": "1e8891138230ee70",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Executive Overview",
+   "text": "Mapping the Reality of Nigerian Connectivity.\n\nMethodology\nWe analyzed 377,135 tests using geospatial \"tiles\" rather than just administrative boundaries.\n\nUrban Behavior\nIdentified by high activity (>200 tests/tile), covering 5.2% of the land but 96.7% of activity.\n\nRural Behavior\nSparse activity covering 93.4% of the land area.\n\nKey Insight\nCarrier choice often matters more than location—MTN's rural performance (15.8 Mbps)\nactually outperforms Glo's urban performance (9.5 Mbps).\n\n3 Proprietary & Confidential\nServices"
+  },
+  {
+   "num": "2",
+   "heading": "SpeedOfferings",
+   "text": "and Stability\nThe Performance Gap by the Numbers.\n\nMetric: Median values (Robust to outliers).\n\nDownload Speed:\n\nUrban: 20.5 Mbps\nRural: 11.0 Mbps\n\nThe Gap: Urban areas are ~40% faster than rural areas.\n\nUpload Speed:\n\nUrban (10.5 Mbps) vs. Rural (6.1 Mbps) — a 65% advantage for urban users.\n\nLatency (Responsiveness):\n\nRural latency is 8.0 ms higher (slower) than urban, impacting real-time calls.\n\n4 Proprietary & Confidential\nServices Offerings on the Move: The Highway Spotlight"
+  },
+  {
+   "num": "3",
+   "heading": "Connectivity",
+   "text": "Tracing Digital Corridors Along National Arteries\nThe Highway Effect: Network activity \"strings along\" the primary highways linking major cities,\ncreating reliable digital corridors for travelers.\n\nThe Lagos–Abuja Link:\n\n• Lagos Region: Represents the broadest expanse of consistent high-density\ncoverage, serving as the southern anchor.\n\n• Abuja (FCT): Functions as a concentrated digital hub with high\nresponsiveness, anchoring northern-bound transit.\n\nTown vs. Village: Rural towns along these routes often see higher speeds than deep\ninterior villages, as road and network infrastructure grow in tandem.\n\n5 Proprietary & Confidential"
+  },
+  {
+   "num": "4",
+   "heading": "Bridging the Divide: Urban vs. Rural Trends",
+   "text": "Progress and Regional Patterns\n\nThe Performance Gap: Urban users typically experience speeds roughly 40% faster than those in rural\nareas.\n\nUrban: 20.5 Mbps download.\nRural: 11.0 Mbps download (up from 8.5 Mbps in January).\n\nDigital Symmetry: Urban networks show stronger balance between download and upload speeds, while\nrural areas encounter more variability in upload performance.\n\nKey Regional Anchors: Cities like Ibadan, Benin City, Enugu, and Jos extend urban-standard\nconnectivity into surrounding rural landscapes.\n\n6 Proprietary & Confidential"
+  },
+  {
+   "num": "5",
+   "heading": "Technology Shifts: The Backbone of Broadband",
+   "text": "4G is the Anchor; 5G is the Urban Premium\n\nLTE (4G) - The National Anchor: Serves as the primary broadband option for\ntravelers and rural residents, with rural speeds climbing from 10 to 20 Mbps in\nseveral regions. Reliable backbone for the next 3–5 years."
+  },
+  {
+   "num": "5G",
+   "heading": "Urban Innovation: Offers speeds of 180–220 Mbps in cities. It provides a",
+   "text": "7ms latency advantage over 4G, though its footprint currently remains focused\non dense urban centers.\n\n3G - Legacy Support: Networks are in a steady retreat, holding at 5–8 Mbps\nurban speeds as the industry prioritizes upgrades to more modern technologies.\n\n7 Proprietary & Confidential\nServices Offerings"
+  },
+  {
+   "num": "6",
+   "heading": "Operator Profiles: Geographic Performance",
+   "text": "MTN: Maintains a consistent experience across different settings. Notably, its rural performance\nlevels often align with or exceed urban performance seen elsewhere in the market, with rural\ndownload speeds averaging 15.8 Mbps.\n\nAirtel: Demonstrates a balanced approach between urban centers and rural areas. It maintains\na reliable middle position with urban download speeds clustering around 15.9 Mbps and rural\nspeeds at 10.6 Mbps, showing predictable service delivery\n\nT2: Shows high localized capacity, particularly in rural environments where it records a median\ndownload speed of 24.9 Mbps. While urban performance averages 18.5 Mbps, the higher rural\nfigures suggest a targeted infrastructure presence in specific regional markets\n\nGlo: Serves as a vital link for baseline connectivity nationwide. In urban settings, it averages 9.5\nMbps download, while its rural performance remains similar at 9.5 Mbps, indicating a focus on\nconsistent baseline availability across both environments.\n8 Proprietary & Confidential"
+  },
+  {
+   "num": "7",
+   "heading": "The Path Forward: Closing the Digital Gap",
+   "text": "National Goals for an Inclusive Future\n\nPrioritize Rural Upgrades. Rural areas have improved (8.5 → 11 Mbps), but the 40% gap\npersists. The disparity is more evident in parts of the country with historically lower network\ndensity and higher infrastructure deployment challenges, underscoring the need for continued\ntargeted upgrades to ensure more balanced national connectivity.\n\nAddress Upload Bottlenecks. With rural upload speeds at just 6.1 Mbps, the digital\neconomy (sending files, video calls) is stifled outside cities.\n\nQuality Standards: Moving beyond \"speed\" to ensure high stability standards for remote\nwork, e-government, and digital education.\n\n9 Proprietary & Confidential\nThank You\n\n10 Proprietary & Confidential"
+  }
+ ],
+ "parser": 2
+}

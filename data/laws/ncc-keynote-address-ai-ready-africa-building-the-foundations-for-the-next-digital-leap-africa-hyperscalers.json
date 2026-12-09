@@ -1,0 +1,36 @@
+{
+ "id": "ncc-keynote-address-ai-ready-africa-building-the-foundations-for-the-next-digital-leap-africa-hyperscalers",
+ "title": "Keynote Address AI Ready Africa Building the Foundations for the Next Digital Leap Africa Hyperscalers (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-02/Keynote-Address-AI-Ready-Africa-Building-the-Foundations-for-the-Next-Digital-Leap-Africa-Hyperscalers.pdf"
+  }
+ ],
+ "text_hash": "60f9b70373276ee6",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Connectivity – The Starting Point",
+   "text": "First, connectivity. Without robust, affordable, widespread connectivity, there is no AI-ready\nAfrica.\n\nNigeria’s National Broadband Plan 2020–2025 has guided efforts to expand fibre, reduce costs,\nimprove quality and deepen last-mile access. Today, broadband penetration is approaching half of\nthe population, 4G covers most population centres, 5G has been launched, and coverage in\nunderserved areas is expanding.\n\nWe are investing in broadband intelligence – national coverage maps, broadband mapping tools\nand crowdsourced quality-of-service data. This evidence guides decisions on where to deploy new\nfibre, where to focus universal service support and where future compute clusters and edge nodes\ncan be located.\n\nWe are also advancing a wholesale broadband and open-access framework to unlock more\nvalue from networks, lower barriers for smaller ISPs, encourage infrastructure sharing and support\nfibre expansion to homes, schools, businesses and public institutions."
+  },
+  {
+   "num": "2",
+   "heading": "Compute, Cloud and Data Centres – The Engine Room",
+   "text": "Second, compute, cloud and data centres.\n\nNigeria’s data centre market is growing strongly. Our role is not to build data centres, but to create\na stable, predictable and competitive environment where investors can do so with confidence\n– from hyperscale facilities in major hubs to edge data centres closer to users.\n\nWe recognise the interdependence between AI, compute and power. AI needs compute;\ncompute needs power; power needs resilience. We are therefore working with other\ngovernment agencies and partners to improve power reliability for digital infrastructure, support\nhybrid and green energy solutions, and ensure data centres and networks can operate sustainably\nand efficiently.\nOn the cloud side, we see cloud as a great equaliser. It allows governments, start-ups, SMEs,\nhospitals and schools to use AI without owning expensive hardware, and we are seeing growing\ninvestments and adoption across sectors."
+  },
+  {
+   "num": "3",
+   "heading": "Governance and Adaptive Regulation – Making AI Safe and Trusted",
+   "text": "Third, governance and adaptive regulation.\n\nInfrastructure alone does not make a system AI-ready. It must also be well-governed, safe and\ntrusted.\n\nNCC is moving toward a more adaptive regulatory model to keep up with technological change.\nThis includes innovation sandboxes and proof-of-concept windows, interim authorisations and\ntechnology-neutral licensing that allow operators to modernise networks without complex re-\nlicensing.\n\nWe are finalising a cybersecurity framework for the communications sector and strengthening\nprotections for users, including against misinformation and synthetic media. We are also working\nwith stakeholders to protect fibre routes, submarine cables and base stations, and to improve right-\nof-way and infrastructure protection. Infrastructure has little value if it is constantly under threat.\n\nOur work at NCC is closely linked to the National Artificial Intelligence Strategy, led by the\nFederal Ministry of Communications, Innovation and Digital Economy. One of its flagship\ninitiatives is the development of Nigeria’s first multilingual large language model, trained in\nseveral low-resource Nigerian languages and accented English. This sends a clear message: African\nvoices and contexts must be visible in the datasets that shape global AI.\n\nBy pairing local innovation on the AI side with strong connectivity and computing\ninfrastructure, we begin to close all three divides at once – compute, algorithms and data.\n\nClosing Reflections\n\nLet me close with two simple questions for all of us.\n\nFirst, how do we ensure that Africa’s AI journey reduces, rather than reinforces, old\ninequalities – between urban and rural, men and women, large and small enterprises, connected\nand unconnected?\n\nSecond, what new models of collaboration will we need – between hyperscalers, regulators,\nenergy providers, infrastructure companies, innovators and development partners – to build AI-\nready infrastructure at the scale and speed Africa requires?\n\nThese are shared questions, because the digital future is a shared future.\nI thank you for your attention and look forward to a practical conversation and to the partnerships\nthat will grow out of this forum.\n\nDr. Aminu\nExecutive Vice\nNigerian Communications Commission (NCC)"
+  }
+ ],
+ "parser": 2
+}

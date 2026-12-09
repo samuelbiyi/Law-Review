@@ -1,0 +1,66 @@
+{
+ "id": "ncc-application-form-for-virtual-network-operator",
+ "title": "APPLICATION FORM FOR VIRTUAL NETWORK OPERATOR (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/APPLICATION-FORMFOR-VIRTUAL-NETWORK-OPERATOR.pdf"
+  }
+ ],
+ "text_hash": "a180b4bf88003c08",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "1. MVNO Service Tier Selection",
+   "text": "Tier - 1 Tier - 2 Tier - 3 Tier - 4 Tier - 5\nService Virtual Simple Facilities Core Facilities\nOperator Operator Operator\n1.2. Service Coverage Area\nRural Urban\n\n2. Company Information:\n\n2.1 Company Name:_______________________________________________________\n\n2.2 Name of Authorized Representative:_________________________________________"
+  },
+  {
+   "num": "2",
+   "heading": "3. Address (not Postal) ______________________________________________________",
+   "text": "_________________________________________________________________________________\n\n2.4. Telephone/fax Number(s) _____________________________________________________\n\n3. Corporate Profile:\n\n3.1. Registered Name of Company __________________________________________________\n\n3.2. Registration Number ________________________________________________________\n\n3.3 Date of Incorporation _______________________________________________________\n3.4 Address (Head Office) ______________________________________________________\n\n3.5. Telephone/Fax_______________________________________________________________\n\n3.6 E-mail_____________________________________________________________________"
+  },
+  {
+   "num": "3",
+   "heading": "7 Please attached the following documents:",
+   "text": "Please attach the following documents along with this form:\n Certificate of Incorporation\n Certified true copy of Articles & Memo of Association\n Current Tax Clearance Certificate\n Brief profile and Passport of the Directors and Shareholders (a representative of a\ncompany that is a shareholder can be used)\n Certified true copy of Company’s registered address\n Certified true copy of form C07 (list of directors)\n Memorandum of understanding with Host Operator which should state that they are\nwilling to enter negotiations for wholesale capacity with applicant\n Summary of Capital structure\n Financial Bank Guarantee and/or Performance Bank Guarantee\n\n4. Ownership Structure\n\n4.1 Directors:\n\nS/N NAME OF ADDRESS\nDIRECTORS"
+  },
+  {
+   "num": "4",
+   "heading": "2. Shareholders (holding 5% or more shares):",
+   "text": "S/N NAME OF ADDRESS\nSHAREHOLDERS"
+  },
+  {
+   "num": "5",
+   "heading": "Experience:",
+   "text": "Provide full particulars of the company’s experience and expertise, including those of its Partners,\nSuppliers, Contractors, and Providers of Technical support."
+  },
+  {
+   "num": "6",
+   "heading": "Host Operator Agreement Information",
+   "text": "a. Operator’s Name\n\nb. Operator’s License Number\n\nc. Contact Person Name & Role\n\nd. Contact Person Telephone/Fax\n\ne. Contact Person Email\n\nf. Agreed Date of Commencement of Negotiations"
+  },
+  {
+   "num": "7",
+   "heading": "Project Feasibility:",
+   "text": "A feasibility report is required to accompany your application. This should include details on\nthe following items of information:-\nA. Business and Market Analysis relative to proposed telecommunications undertaking;\nB. Detailed Description of the proposed service;\nC. Technical layout/systems description;\nD. Frequency requirements;\nE. Metering and Billing System;\nF. Proposed Grade of Service;\nG. Proposed Code of Practice/compensation for loss of service;\nH. Implementation Schedule and growth plan;\nI. Location & Coverage of service;\nJ. Proposed Community Service Obligation;\nK. Ownership, Organisation and Management Structure, including staffing and training;\nL. Financial projections, including fundamental assumptions, tariff structure, Profit & Loss\naccounts, and cash-flow statements over the licence period, as well as project financing\narrangements."
+  },
+  {
+   "num": "8",
+   "heading": "Number of employees (Actual and/or Proposed)",
+   "text": ""
+  },
+  {
+   "num": "9",
+   "heading": "Undertaking:",
+   "text": "I/We _____________________________________________ hereby certify that the\ninformation supplied in this application form is true in all respects and I/We hereby give an\nundertaking that upon grant of the Licence, I/We shall abide by the terms and conditions upon\nwhich the Licence is granted. I/We accept that my/our Licence may be revoked and the\nappropriate penalty applied if it is established that I/We have been granted Licence based on\nincorrect information.\n\nSigned ___________________________\n\nCertified Passport Photographs (3 copies) of authorised representative & Company Seal."
+  }
+ ],
+ "parser": 2
+}

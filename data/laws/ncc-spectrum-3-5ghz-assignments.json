@@ -1,0 +1,26 @@
+{
+ "id": "ncc-spectrum-3-5ghz-assignments",
+ "title": "Spectrum 3.5GHz Assignments (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-08/Spectrum-3.5GHz-Assignments.pdf"
+  }
+ ],
+ "text_hash": "5d118de6d2d1ecc0",
+ "sections": [
+  {
+   "num": "3",
+   "heading": "5GHz SPECTRUM BAND",
+   "text": "CHANNEL BW 100MHz 100MHz\nFREQ. RANGE 3300 - 3400 3400 - 3500 3500 - 3600 3600 - 3700 3700 - 3800\n\nSTATES STATES\nLAGOS LAGOS\nOGUN OGUN\nONDO ONDO\nOSUN OSUN\nEKITI EKITI\nOYO OYO\nKWARA KWARA\nEDO EDO\nDELTA DELTA\nRIVERS RIVERS\nBAYELSA BAYELSA\nAKWA IBOM AKWA IBOM\nCROSS RIVER CROSS RIVER\nEBONYI EBONYI\nABIA ABIA\n\nAIRTEL MAFAB\nIMO IMO\n\nANAMBRA ANAMBRA\nENUGU ENUGU\nBENUE BENUE\nKOGI KOGI\nNIGER NIGER\nABUJA ABUJA\nNASSARAWA NASSARAWA\nTARABA TARABA\nPLATEAU PLATEAU\nBAUCHI BAUCHI\nGOMBE GOMBE\nADAMAWA ADAMAWA\nBORNO BORNO\nYOBE YOBE\nJIGAWA JIGAWA\nKANO KANO\nKADUNA KADUNA\nKATSINA KATSINA\nZAMFARA ZAMFARA\nKEBBI KEBBI\nSOKOTO SOKOTO"
+  }
+ ],
+ "parser": 2
+}

@@ -1,0 +1,41 @@
+{
+ "id": "sec-for-a-comprehensive-understanding-of-these-guidelines-for-rating-agencies-we-invite-you-to-download-the-fu",
+ "title": "For a comprehensive understanding of these guidelines for rating agencies, we invite you to download the full document. pdf • 321.3 KB (SEC)",
+ "cap": null,
+ "collection": "Guidelines (SEC)",
+ "jurisdiction": "Federal",
+ "year": null,
+ "status": "Issued by the Securities and Exchange Commission",
+ "regulator": "SEC",
+ "instrument": "Guidelines",
+ "sources": [
+  {
+   "name": "Securities and Exchange Commission website",
+   "url": "https://sec.gov.ng/documents/30/CODE-OF-CONDUCT-FOR-RATING-AGENCIES_17415.pdf"
+  }
+ ],
+ "text_hash": "11929f74e542a386",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Quality of the Rating Process:",
+   "text": "A Rating Agency shall:\n\na. prohibit Rating Agent analysts from making proposals or recommendations\nregarding the design of structured finance products that the Rating Agency\nrates;\n\nb. adopt reasonable measures so that the information they use is of sufficient\nquality to support a credible rating.\n\nc. establish and implement a rigorous and formal review function for\nperiodically reviewing the methodologies models and significant changes to\nthe methodologies and models it uses;\n\nd. ensure that the decision-making process for reviewing and potentially up\ngrading or downgrading a current rating of a product is conducted in an\nobjective manner. The review of the rating report shall be published;\n\ne. ensure that Rating Agency employees that make up the Rating Agency rating\ncommittees have appropriate knowledge and experience in developing a\nrating opinion for the relevant type of credit;\n\nf. establish new products review process for reviewing the feasibility of\nproviding a rating for a structure that is materially different from the\nstructures a Rating Agency currently rates;\n\n1|Page\ng. assess whether existing methodologies and models for determining credit\nratings of structured products are appropriate when the risk characteristics\nof the assets underlying a structured product change materially;\n\nh. ensure that adequate resources are allocated to monitoring and updating its\nratings."
+  },
+  {
+   "num": "2",
+   "heading": "Independence and avoidance of conflicts of interest",
+   "text": "A Rating Agency shall:-\n\na. disclose whether any issuer, originator, issuing house, subscriber or other\nclient and its affiliates make up more than 10% of the Rating Agency’s\nannual revenue;\n\nb. establish policy and procedures for reviewing the past work of analysts that\nleave the employment of the Rating Agency;\n\nc. conduct formal and periodic reviews of remuneration policy and practices\nfor Rating Agency analysts to ensure that these policy and practices do not\ncompromise the objectivity of the Rating Agency’s rating process;\n\nd. define what it considers or not to be an ancillary business;\n\ne. Not rate an issuer that own the rating agency."
+  },
+  {
+   "num": "3",
+   "heading": "Responsibilities to the Investing Public and Issuers",
+   "text": "A Rating Agency shall:-\n\na. publish verifiable, quantifiable historical information about its rating\nopinions, and where possible, standardized in such a way to assist investors\nin drawing performance comparisons between different Rating Agencies;\n\n2|Page\nb. differentiate ratings of structured finance products from other ratings,\npreferably through different rating symbols;\n\nc. indicate the attribute and limitations of each credit opinion, and the limits to\nwhich it verifies information provided to it by the issuer or originator of a\nrated security;\n\nd. provide investors and/or subscribers (depending on the Rating Agency\nbusiness model) with sufficient information about its loss and cash-flow\nanalysis of structured finance products;\n\ne. disclose the principal methodology in use in determining a rating."
+  },
+  {
+   "num": "4",
+   "heading": "Disclosure of the Code of Conduct and Communications with Market",
+   "text": "Participants\n\nA Rating Agency shall publish in a prominent position on its home\nwebpage links to the Rating Agency’s code of conduct, a description of the\nmethodologies it uses and information about the Rating Agency’s historic\nperformance data.\n\n3|Page"
+  }
+ ],
+ "parser": 2
+}

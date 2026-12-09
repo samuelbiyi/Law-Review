@@ -1,0 +1,51 @@
+{
+ "id": "ncc-network-performance-performance-report",
+ "title": "Network Performance Performance Report (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-05/Network-Performance.pdf"
+  }
+ ],
+ "text_hash": "0edf92f84e640774",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Executive Summary",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "National QoS Comparison",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "User Sentiment & Satisfaction",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "5G Coverage Gap (Lagos & Abuja)",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "Human Impact: Beyond Speed",
+   "text": "2 Pro prietary\nServices Offerings\nExecutive Summary\n\n• Technology-Driven Outcomes: Real-world user experience in early 2026 is determined primarily by\naccess to 4G and 5G, rather than operator branding.\n\n• Persistent Benchmarks: While MTN continues to set the national performance standard, no single\noperator provides uniform quality across all states.\n\n• Regional Fragmentation: Improvements remain concentrated in high-density urban zones like Lagos\nand FCT, with limited spillover into rural or northern regions.\n\n• The 5G Utilization Gap: A significant gap persists between \"device readiness\" and \"effective\nutilization,\" meaning many 5G-capable devices are still falling back to older technologies\n\n3 Pro prietary\nServices\nNationalOfferings\nQoS Comparison\nStability and Throughput Evolution (Aug 2025 vs. Feb 2026)\n\n• Urban Dominance: High-density states (Lagos, FCT, Rivers) consistently outperform the\nnational average by 30–40%.\n\n• QoE Bottleneck: Reliance on legacy 2G and 3G continues to depress national averages,\nhighlighting the urgency of spectrum refarming toward 4G/5G\n\nOperator Key Characteristic\n\nMTN Sustained Growth\n\nAirtel Steady\n\nT2 Localized Peaks\n\nGlo Persistent Bottlenecks\n4 Pro prietary\nUser Sentiment & Satisfaction\nConnecting Availability to Consumer Recommendation\n\n• Coverage over Speed: User dissatisfaction is more closely linked to network availability\nand technology access (e.g., lack of 5G) than to peak download speeds.\n\n• NPS Rankings: Despite performance leads, all major operators currently hold negative\nNPS scores, reflecting high consumer expectations for network consistency\n\nCarrier NPS (Feb 2026) NPS (Aug 2025) Satisfaction Trend\nGlo -0.22\nT2 -0.22\nMTN -0.26\nAirtel -0.36\n\n5 Pro prietary\n5G Coverage Gap (Lagos & Abuja)\nThe Utilization Gap in Nigeria's Biggest Hubs\n\n• The Challenge: Device readiness far exceeds network availability. Most 5G-capable devices are\nstill falling back to older networks.\n\n• Effective Usage: Only 27% to 31% of capable devices are actually utilizing 5G services in major\ncommercial centers.\n\n• Strategic Opportunity: Priority areas include cultural centers, hospitals, and transport hubs where\ndemand is proven but service is limited\n\n• Growing Demand vs. Static Supply: Although the effective utilization percentages for Lagos and\nAbuja remain identical to the previous report , it is critical to highlight that the absolute volume of"
+  },
+  {
+   "num": "5G",
+   "heading": "capable devices has increased significantly.",
+   "text": "Usage Feb 2026 Usage Aug 2025\nMarket Gap to Full Readiness (%)\n(%) (%)\n\nAbuja (FCT) 31.4% 31.4%\n\nLagos 27.5% 27.5%\n\n6 Proprietary\nHuman Impact: Beyond Speed\n\nFrom Connectivity to Quality: Delivering a Reliable Digital Future\n\n• The Latency Dividend: Improving stability (jitter and latency) is now more critical for user satisfaction\nthan increasing peak speeds. Reliable latency ensures that real-time services like VoIP calls, online\ngaming, and live fintech transactions function without interruption.\n• Targeting \"Critical Clusters\": The identification of 27 critical priority clusters in Lagos and Abuja\nrepresents a direct opportunity for operators to capture high-value demand by fixing 5G gaps in cultural\nand institutional centers.\n• Phasing Out the Past: Accelerating the retirement of 2G and 3G networks is essential to liberate\nspectrum for high-capacity 4G and 5G services. This transition is the primary path to closing the 30-40%\nurban-rural performance gap.\n• Infrastructure Sharing: To ensure digital equity, the industry must promote coordinated deployment and\ntower sharing, particularly in underserved northern regions where solo investment is economically\nchallenging\n\n7 Pro prietary\nThank You\n\n8 Proprietary"
+  }
+ ],
+ "parser": 2
+}

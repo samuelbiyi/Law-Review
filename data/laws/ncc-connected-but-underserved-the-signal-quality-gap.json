@@ -1,0 +1,46 @@
+{
+ "id": "ncc-connected-but-underserved-the-signal-quality-gap",
+ "title": "Connected but Underserved The Signal Quality Gap (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-01/Connected-but-Underserved-The-Signal-Quality-Gap.pdf"
+  }
+ ],
+ "text_hash": "5675a2616150d530",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Executive Summary: Coverage vs. Connection",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "What Makes a \"Good\" Signal?",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "The Performance Gap: How Much Does Signal Matter?",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "Where it happens the most?",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "Why This Matters for You (The Consumer)",
+   "text": "2 Pro prietary & Confidential\nServices Offerings\nExecutive Summary: Coverage vs. Connection\n\nMobile connectivity in Nigeria has expanded rapidly, but having \"bars\" on your phone doesn't\nalways mean you have a usable connection. Coverage maps often suggest availability, but the\nreality on the ground can be very different.\n\nThis report digs deeper into the Nigerian mobile network to identify \"Underserved Zones\"—\nareas where users are technically connected but receive a signal too weak or unstable to\nsupport modern digital life\n\nThe Goal: To move beyond simple coverage maps and identify\nwhere the network needs to become stronger and clearer for the\naverage consumer.\n\n3 Pro prietary & Confidential\nServices Offerings\nWhat Makes a \"Good\" Signal?\nWe analyzed millions of signal scans across the country, looking at two key technical\nmetrics that determine your daily experience:\n\n• Signal Strength (RSRP): How \"loud\" the signal is. A weak signal makes your phone\nstruggle to maintain a connection.\n\n• Signal Quality (RSRQ): How \"clear\" the signal is. A low-quality signal has interference\nor \"noise,\" which causes data errors.\n\nWe classified every area into two groups for comparison:\n\nGood Signal Zones: Areas with strong, clear connections (RSRP ≥ -100 dBm and\nRSRQ ≥ -15 dB).\n\nUnderserved Zones: Areas with weak or noisy signals (RSRP < -100 dBm or RSRQ < -\n15 dB).\n\n4 Pro prietary & Confidential\nThe Performance Gap: How Much Does Signal Matter?\nThe Cost of a Weak Signal\nLiving in an underserved zone means significant penalties in performance compared to neighbors with\ngood signals:\n\nDownload Speed: 40% Slower\n\nReal-World Impact: Web pages load slower, and apps take nearly twice as long to open.\n\nUpload Speed: 40% Slower\n\nReal-World Impact: Sending photos, videos, or work files becomes frustratingly slow.\n\nLatency (Lag): +3 ms Higher\n\nReal-World Impact: This added delay makes video calls choppy and online gaming less responsive.\n\n5 Pro prietary & Confidential\nThe Performance Gap: How Much Does Signal Matter? (II)\n\n6 Pro prietary & Confidential\nWhere it happens the most?\n\n7 Pro prietary & Confidential\nWhy This Matters for You (The Consumer)\nIdentifying these underserved areas is the first step toward fixing them.\n\n• It confirms your experience: If you have full bars but slow internet, it is likely due to poor signal\nquality, not just strength.\n• Digital Exclusion: Users in these zones are \"technically connected\" but effectively excluded from\nhigh-quality services like HD video streaming or remote learning.\n\nNext Steps:\n\n• By pinpointing exactly where the signal is too weak—rather than just looking at where towers are\nlocated—we can better target neighbourhoods and rural areas for infrastructure upgrades.\n• The emphasis is on ensuring that \"coverage\" means a truly usable connection for every Nigerian\n\n8 Pro prietary & Confidential\nThank You\n\n9 Proprietary & Confidential"
+  }
+ ],
+ "parser": 2
+}

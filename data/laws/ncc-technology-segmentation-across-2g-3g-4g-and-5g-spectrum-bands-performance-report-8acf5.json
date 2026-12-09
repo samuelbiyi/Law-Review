@@ -1,0 +1,46 @@
+{
+ "id": "ncc-technology-segmentation-across-2g-3g-4g-and-5g-spectrum-bands-performance-report-8acf5",
+ "title": "Technology segmentation across 2G, 3G, 4G and 5G spectrum bands Performance Report (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-05/Technology-segmentation-across-2G%2C-3G%2C-4G-and-5G-spectrum-bands.pdf"
+  }
+ ],
+ "text_hash": "1f1efedf5664f480",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Executive Summary",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "The Airwaves: Frequency Band Utilization",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "Regional Spectrum Performance",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "Human Impact – What it Means for You",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "The Spectrum Evolution – Clearing the High-Speed Lanes",
+   "text": "2 Pro prietary\nServices Offerings\nExecutive Summary\n• Strategic Spectrum Migration: Over the last six months, Nigeria has seen a decisive shift as operators\nre-farm legacy airwaves. Reliance on the 900 MHz (3G) band is declining, particularly in rural states\nlike Sokoto, where resources are being moved to higher-capacity 1800/2100 MHz (4G) \"highways\".\n\n• The 5G Powerhouse (n77): The n77 (3.5 GHz) band has emerged as the definitive fast lane. In early\n2026, this spectrum is delivering speeds up to 10x faster than average 4G, with Airtel and MTN\nleading the adoption surge—increasing 5G test volumes by up to 44% since late 2025.\n\n• Closing the Urban-Rural Gap: By deploying \"High-Band\" spectrum further into the regions, operators\nare improving digital equity. High-density hubs like Lagos and the FCT continue to set the benchmark\nfor performance, but rural transitions from 3G to 4G are unlocking essential services like e-learning\nand digital payments for millions.\n\n• Consumer Roadmap: To access these advancements, consumers are encouraged to use devices\ncompatible with the n77 (5G) and 2100 MHz (4G) bands. The NCC remains committed to ensuring\nthese airwaves are utilized efficiently to guarantee quality connectivity as a national right\n\n3 Pro prietary\nServices OfferingsFrequency Band Utilization\nThe Airwaves:\nUnderstanding the Lanes of Communication\n\n• 4G Highways: Most 4G traffic travels on the 1800 MHz and 2100 MHz bands, which\nbalance distance and speed.\n\n• 5G Fast Lane: The ultra-high speeds found in cities like Lagos and Abuja are delivered\nprimarily via the n77 (3.5 GHz) band.\n\n• Consumer Impact: The n77 band provides the highest download throughput for data-\nheavy tasks like video streaming\n\n4 Pro prietary\nRegional Spectrum Performance\nWhy Your Location Affects Your Speed\n\n• Urban Capacity: High-density hubs like Lagos and the FCT utilize advanced spectrum layers,\nleading to higher test counts and better throughput.\n\n• Rural Reliance: States like Sokoto or Imo show a higher continued reliance on 3G bands,\nwhich can limit the experience for modern applications.\n\n5 Pro prietary\nHuman Impact – What it Means for You\n\nChoosing the Right Tool for the Job\n\n• For Work & Gaming: Devices supporting the n77 (5G) band\nprovide the \"Rocket\" experience in major cities.\n\n• For Everyday Tasks: 4G (1800/2100 MHz) is the national\nstandard for payments, social media, and calls.\n\n• The Rural Gap: Reliance on 3G in specific states highlights\nthe NCC's priority to upgrade these regions to modern\n4G/5G standards to support e-learning.\n\n6 Proprietary\nThe Spectrum Evolution – Clearing the High-Speed Lanes\nFrom Legacy to Leading Edge: How Nigeria’s Airwaves are Evolving.\n\n• Retiring the Past: Operators have made significant progress in moving users off the legacy 900 MHz (3G)\nbands and onto the 1800/2100 MHz (4G) \"Highways\".\n• 5G Concentration: The n77 (3.5 GHz) band has become the definitive \"Fast Lane,\" with leading operators\ndelivering download speeds exceeding 250 Mbps in urban centers.\n• Band Optimization: In states like Sokoto, we have seen a massive migration toward 4G bands, drastically\nreducing the reliance on slower 3G spectrum\n\n7 Pro prietary\nThank You\n\n8 Proprietary"
+  }
+ ],
+ "parser": 2
+}

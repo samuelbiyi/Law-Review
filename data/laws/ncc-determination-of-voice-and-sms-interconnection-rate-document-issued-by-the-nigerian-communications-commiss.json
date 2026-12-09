@@ -1,0 +1,856 @@
+{
+ "id": "ncc-determination-of-voice-and-sms-interconnection-rate-document-issued-by-the-nigerian-communications-commiss",
+ "title": "DETERMINATION OF VOICE AND SMS INTERCONNECTION RATE Document issued by the Nigerian Communications Commission regarding interconnection rates for voice and SMS services Interconnection Rate Voice Serv (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/Legal-Determination_Voice_SMS_Determination_Rate.pdf"
+  }
+ ],
+ "text_hash": "c5332695aab47dbb",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Interconnection is critical to the proper functioning of a competitive communications market.",
+   "text": "This is recognised in the Nigerian Communications Act 2003 (The Act), which requires\nnetwork facilities providers and network service providers to provide other licensees with\ninterconnection on request at any technically feasible location."
+  },
+  {
+   "num": "2",
+   "heading": "The current regime of interconnection rate regulation was implemented through the",
+   "text": "Commission’s Interconnection Rate Determination issued on 21 June 2006. Since then, the\nNigerian communications market has seen further market entry by new operators, the\nintroduction of a Unified Access Service Licence (UASL) regime, and tremendous growth in\nboth subscriber numbers as well as call (and data) volumes."
+  },
+  {
+   "num": "3",
+   "heading": "In the light of these developments, the Commission decided to review the rates set in its 2006",
+   "text": "Determination in view of current information including technological changes as well as\nmarket evolution."
+  },
+  {
+   "num": "4",
+   "heading": "A benchmark of Nigerian operators’ SMS retail tariffs reveals huge differences between On-",
+   "text": "Net and Off-Net tariffs. The tariff plans of some Nigerian operators give Off-Net tariffs that are\nthree times as high as the On-Net tariffs. Such differences are usually used by operators to\npromote closed user groups, i.e. to force subscribers to follow friends or family to the network\noperator they use, since On-Net tariffs are much cheaper. This lock-in effect is intensified in\ncountries with low income levels since the affordability of services is an important issue for\nthe majority of the population."
+  },
+  {
+   "num": "5",
+   "heading": "International benchmarks show furthermore that the main users of SMS services are young",
+   "text": "subscribers between ages 12 and 24 years. This user group is characterised by much lower\nincome than the average levels, and therefore more attracted to the benefits related to the\nlock-in effect."
+  },
+  {
+   "num": "6",
+   "heading": "The Commission intends to foster accessible and affordable data services across Nigeria and",
+   "text": "SMS interconnectivity is, therefore, an important factor in this process."
+  },
+  {
+   "num": "7",
+   "heading": "The Commission engaged PricewaterhouseCoopers (PwC) and Detecon Consulting to",
+   "text": "undertake in-depth cost studies of the voice and SMS interconnection rates, respectively.\n\nLEGAL BASIS FOR THIS DETERMINATION\n\nBACKGROUND"
+  },
+  {
+   "num": "8",
+   "heading": "The Commission’s functions and duties are set out in the Nigerian Communications Act 2003",
+   "text": "(the “Act”). Section 4 of the Act lists the Commission’s functions, which include the facilitation\nof investments in and entry into the Nigerian market for the provision and supply of\ncommunications services, equipment and facilities (section 4(a)), the protection and\npromotion of the interests of consumers against unfair practices including but not limited to\nmatters relating to tariffs and charges and the availability and quality of communications\nservices, equipment and facilities (section 4(b)), and the promotion of fair competition in the\ncommunications industry and protection of communications services and facilities providers\nfrom the misuse of market power or anti-competitive and unfair practices by other service or\nfacilities providers (section 4(d))."
+  },
+  {
+   "num": "9",
+   "heading": "The Commission also has general responsibility for the economic and technical regulation of",
+   "text": "the communications industry (section 4(w))."
+  },
+  {
+   "num": "10",
+   "heading": "Section 4(2) of the Act requires the Commission to carry out its functions, meet its duties, and",
+   "text": "exercise its powers efficiently, effectively and in a non-discriminatory and transparent manner\nand in a way that is best calculated to ensure that throughout Nigeria, subject to the\nregulatory controls set out in the Act, all forms of communications services, facilities and\nequipment are provided on such terms and subject to such conditions specified by the\nCommission from time to time."
+  },
+  {
+   "num": "11",
+   "heading": "Network services providers and network facilities providers are required by section 96 of the",
+   "text": "Act to provide other licensed operators with interconnection to their communications systems\non request at any technically feasible location. Agreements for interconnection must,\naccording to section 97(1)(a), comply with the Act, the regulations and any guidelines\npublished intermittently. Although the terms and conditions of interconnection agreements are\nprimarily to be those agreed on by the parties, section 97(2) of the Act empowers the\nCommission to intervene on its own initiative or at the request of one or both negotiating\nparties where the Commission considers that an agreement or individual provisions of the\nagreement are inconsistent with the provisions of the Act or subsidiary legislation, where\nagreement cannot be reached, where there is a delay in reaching agreement, or if the\nCommission considers that it is in the public interest to do so."
+  },
+  {
+   "num": "12",
+   "heading": "Section 97(2) of the Act, therefore, provides significant discretion for the Commission to",
+   "text": "intervene in interconnection negotiations and in concluded agreements. Further, section 98(3)\nof the Act provides that the Commission can, following consideration of the terms and\nconditions and charges set out in an agreement; require that the parties revise the agreement\nif it is not consistent with the Act, the regulations, or interconnection guidelines."
+  },
+  {
+   "num": "13",
+   "heading": "The National Telecommunications Policy also empowers the Commission to publish clear and",
+   "text": "appropriate studies and standards for any cost analysis required to support the development\nof equitable interconnection charges. Rate methodologies can also be included in any\nregulations made by the Commission under section 99 of the Act."
+  },
+  {
+   "num": "14",
+   "heading": "The Interconnection Regulations 2007 oblige the Commission to encourage and secure",
+   "text": "adequate interconnection and interoperability of services; and to carry out its functions in a\nway that promotes efficiency, sustainable competition and gives the maximum benefit to\nusers (paragraph 2). The Interconnection Regulations 2007 further envisage interconnection\ncharges determined by the Commission (paragraph 6).\n\nBASIS FOR SETTING BINDING RULES"
+  },
+  {
+   "num": "15",
+   "heading": "Voice and data interconnection underpins the provision of a wide range of services to",
+   "text": "consumers and is essential in order to ensure the development of “modern, universal,\nefficient, reliable, affordable and easily accessible communications services” in Nigeria. This\nis one of the objectives of the Act itself and is reflected in the Commission’s functions, which\nare described in paragraph 8 of this section of the determination."
+  },
+  {
+   "num": "16",
+   "heading": "In line with economic efficiency principles and international best practice, interconnection",
+   "text": "rates should be based on the economic costs of providing the services in question. Cost\nbased interconnection rates were determined in Nigeria in 2006 and have now been updated\nin view of technological and market developments."
+  },
+  {
+   "num": "17",
+   "heading": "A benchmark of Nigerian operators’ SMS retail tariffs discloses huge differences between On-",
+   "text": "Net and Off-Net tariffs. Some Nigerian operators’ tariff plans give Off-Net tariffs which are\nthree times as high as the On-Net tariffs. Such differences are usually used by operators to\nform closed user groups, i.e. to force subscribers to follow friends or family to the network\noperator they use, since On-Net tariffs are much cheaper. This effect is usually intensified in\ncountries with low income levels such as Nigeria since the affordability of services is an issue\nfor the majority of the population."
+  },
+  {
+   "num": "18",
+   "heading": "International benchmarks show furthermore that the main user group of the SMS service is",
+   "text": "usually young subscribers aged between 12 and 24. This user group is usually characterised\n\nby an even lower income than the average. So, this user group is even more affected by the\nbenefits of the lock-in effect described above."
+  },
+  {
+   "num": "19",
+   "heading": "The Commission intends to foster accessible and affordable data services across Nigeria and",
+   "text": "SMS interconnectivity is an important factor in this process."
+  },
+  {
+   "num": "20",
+   "heading": "For the reasons summarised above, the Commission believes that it is in public interest to",
+   "text": "intervene at its own instance to determine voice and SMS interconnection rates to be applied\nby all fixed and mobile operators, both in concluded agreements and when negotiating\ninterconnection. In reliance on section 97(2)(c) of the Act, the Commission makes this\nDetermination.\n\nPROCESS ADOPTED"
+  },
+  {
+   "num": "21",
+   "heading": "In January 2009, the Commission appointed PricewaterhouseCoopers to undertake a cost",
+   "text": "study for voice interconnection and Detecon Consulting to undertake a cost study for data\ninterconnection."
+  },
+  {
+   "num": "22",
+   "heading": "PricewaterhouseCoopers (www.pwc.com) provides industry-focused assurance, tax and",
+   "text": "advisory services for public and private clients. More than 140,000 people in 144 countries\nconnect their thinking, experience and solutions to build public trust and enhance value for\nclients and their stakeholders."
+  },
+  {
+   "num": "23",
+   "heading": "PricewaterhouseCoopers offers a range of services designed to help governments, regulators",
+   "text": "and telecoms develop and maintain a comprehensive regulatory strategy, including scenario\nplanning, policy definition, strategic communications, and a well-organised regulatory function\nwith the processes and procedures needed to achieve objectives."
+  },
+  {
+   "num": "24",
+   "heading": "Formed more than 15 years ago, a core team of over 50 specialist telecoms consultants",
+   "text": "combine deep telecoms expertise with marketing, organisational, engineering, financial and\neconomic skills."
+  },
+  {
+   "num": "25",
+   "heading": "Detecon Consulting (www.detecon.com) is one of the World’s leading consulting companies",
+   "text": "for integrated management and technology consulting. Detecon was founded in 1977 with the\naim of offering consulting services to the telecommunications industry around the globe."
+  },
+  {
+   "num": "26",
+   "heading": "In view of the growing importance of ICT in areas far beyond the narrow confines of actual",
+   "text": "telecommunications, Detecon have taken this expertise as a starting point to offer consulting\nservices to clients from virtually all industries. Detecon’s services focus on consulting and\nimplementation solutions which are derived from the use of information and communications\ntechnology."
+  },
+  {
+   "num": "27",
+   "heading": "Detecon’s know-how is based on a comprehensive understanding of markets, technologies,",
+   "text": "and business processes which has been tried and tested and which bundles the knowledge\nof successfully completed management and ICT projects in over 100 countries."
+  },
+  {
+   "num": "28",
+   "heading": "In line with its commitment to a policy of openness, transparency, fairness, and participatory",
+   "text": "regulation, the Commission informed stakeholders in March 2009 of its engagement of PwC\nand Detecon Consulting to advise on the review of interconnection rates for mobile and fixed\ntelephony services and on the cost analysis of data and multi-media interconnection rates.\nRepresentatives of NCC, PwC, and Detecon Consulting subsequently met representatives of\nseveral fixed and mobile operators to discuss questionnaires to be adopted for the exercise."
+  },
+  {
+   "num": "29",
+   "heading": "Furthermore, a general stakeholder meeting took place on 26th March, 2009. At this meeting",
+   "text": "with the stakeholders the Commission explained the rationale for the appointment of PwC\nand Detecon Consulting, the work that would be undertaken by PwC and Detecon Consulting,\nand the level of cooperation required from operators. In the course of these meetings, PwC\nand Detecon Consulting met with operators representing different license groups to explain\nthe consultancy, discuss issues of voice and data interconnection, and to obtain the required\n\ninformation and documentation. Appendix B provides a summary of questions and critical\nissues addressed during the meetings on data interconnection."
+  },
+  {
+   "num": "30",
+   "heading": "Following these meetings, PwC provided the Commission with recommendations related to",
+   "text": "the regulation of voice interconnection and Detecon Consulting provided the Commission with\nrecommendations related to the regulation of data interconnection."
+  },
+  {
+   "num": "31",
+   "heading": "For the data interconnection cost modelling, the recommendations can be summarised as",
+   "text": "follows:\n\nTopic Recommendation\n\nCost modelling Bottom-up element-based costing models; Modelled networks are\napproach based on a scorched node approach; Modelled networks take the actual\nand planned coverage and the specific factors of Nigeria into account;\nCalculation of cost of efficient service provision\n\nCost modelling LRIC plus mark-up for joint and common costs; OPEX are calculated\nconcept bottom-up (direct OPEX) or with mark-ups (indirect OPEX), Allocation of\ncommon costs by using an equi-proportionate mark-up; Retail costs are\nexcluded from interconnection rates\n\nCost basis Forward-looking costs; The model reflects the year 2008 and three\nfuture years.\n\nDepreciation Tilted annuity is used as depreciation methodology\n\nCost of capital Based on given WACC from the 2009 Cost of Capital Study carried out\nby NCC.\n\nQuality of Service Model reflects the targeted quality of service"
+  },
+  {
+   "num": "32",
+   "heading": "Using these recommendations the voice cost model and the data cost model is in line. The",
+   "text": "harmonised approach prevents unequal treatment of voice and data services."
+  },
+  {
+   "num": "33",
+   "heading": "Using the table above, Detecon Consulting then built a model for GSM/UMTS networks and a",
+   "text": "model for CDMA networks. The underlying methodology of both models is based on the\ndimensioning of the network based on traffic demand and network design parameters. The\nNigerian operating environment was also taken into account."
+  },
+  {
+   "num": "34",
+   "heading": "After the stakeholder meeting, where both consultancies briefed the fixed and mobile",
+   "text": "operators on the scope of their assignment, a harmonised questionnaire was sent to the\nfollowing operators:\n\n• MTN Nigeria Communications Limited (MTN)\n• Glo Mobile Limited (Glo)\n• Celtel Nigeria Limited (Zain)\n• Emerging Market Telecommunication Service Limited (EMTS- Operating as Etisalat)\n• Multilinks Telecommunications Limited (Multilinks)\n• Starcomms Nigeria limited (Starcomms)\n• Intercellular Nigeria Limited (Intercellular)\n• MTS First Wireless Limited (MTS)"
+  },
+  {
+   "num": "35",
+   "heading": "These written requests were followed up with telephone and email discussions to elaborate",
+   "text": "and explain the nature of the data."
+  },
+  {
+   "num": "36",
+   "heading": "In response to the Commission’s requests, Data was received from the following operators:",
+   "text": "MTN, Glo, Zain, EMTS, Multilinks, Starcomms, Intercellular and MTS."
+  },
+  {
+   "num": "37",
+   "heading": "In April and May 2009, the consultants reviewed and analysed the data received from the",
+   "text": "operators. These reviews revealed certain inconsistencies with international standards and\nincongruence of data between similar operators."
+  },
+  {
+   "num": "38",
+   "heading": "Detecon Consulting contacted some operators in May 2009 to reconcile these inconsistencies",
+   "text": "and obtain additional information. Based on this updated information, additional benchmark\nvalues for equipment prices, and external analyst forecasts the set of input variables for both\nmodels (GSM/UMTS and CDMA) was defined and both cost models were populated with\nthem."
+  },
+  {
+   "num": "39",
+   "heading": "On November 30, 2009, the Commission held a consultative meeting with operators and",
+   "text": "other stakeholders. The consultants’ recommendations were discussed and the majority of\nthe operators found these recommendations acceptable. In addition, operators were provided\nwith the electronic version of the voice interconnection model and the data interconnection\nmodel and the respective manuals. In this model version commercially sensitive information\nhad been replaced with proxy data."
+  },
+  {
+   "num": "40",
+   "heading": "Operators were expected to study the model and provide comments to the Commission by 14",
+   "text": "December, 2009.\n\nCONSIDERATION OF SUBMISSIONS MADE BY OPERATORS"
+  },
+  {
+   "num": "41",
+   "heading": "The purpose of this section is to provide an overview of the comments received as well as the",
+   "text": "responses of the Commission to these comments. Comments not directly relevant to voice or\ndata interconnection, such as comments relating to retail tariff, price cap etc have not been\nincluded in this determination."
+  },
+  {
+   "num": "42",
+   "heading": "The comments received have been summarised and grouped by subject area. The names of",
+   "text": "the operators making the individual comments have not been included.\n\nI. Comments on the Regulation of Voice Termination\n\nComments on Asymmetry / Glide path for mobile termination"
+  },
+  {
+   "num": "43",
+   "heading": "Most operators expressed support for the arrangements proposed by the Commission and",
+   "text": "their underlying rationale. However, some operators expressed concerns which are\nsummarised below."
+  },
+  {
+   "num": "44",
+   "heading": "The extent to which the Commission’s proposed application of asymmetrical rates and glide-",
+   "text": "paths tends to disproportionately benefit certain segments of the industry over others."
+  },
+  {
+   "num": "45",
+   "heading": "Questions over the empirical case for the existence of material scale economies in the",
+   "text": "provision of interconnection services."
+  },
+  {
+   "num": "46",
+   "heading": "The appropriate duration of the glide-path: different operators argued for a shorter and longer",
+   "text": "duration."
+  },
+  {
+   "num": "47",
+   "heading": "Others argued that no glide path was necessary as all operators were aware of market",
+   "text": "conditions in Nigeria when they entered the market and that no differential mobile termination\nrates were available to previous entrants."
+  },
+  {
+   "num": "48",
+   "heading": "Most operators being protected would be CDMA operators who were already active in the",
+   "text": "market before they received UASL licences. Hence no protection required."
+  },
+  {
+   "num": "49",
+   "heading": "A concern that the glide-path and asymmetry could become an embedded feature and that",
+   "text": "the Commission may continue to offer glide paths to future new entrants.\n\nResponse:"
+  },
+  {
+   "num": "50",
+   "heading": "The Commission wishes to underline that the asymmetry proposal is not driven by differences",
+   "text": "in efficiency between operators. Unit costs in telecommunications tend to be larger for new\nentrants due to lower volumes (scale effects). The existence of high fixed costs in itself is\nsufficient evidence."
+  },
+  {
+   "num": "51",
+   "heading": "The Commission would emphasise that it does not propose to base termination rates on",
+   "text": "individual operators’ actual costs (in this case there would indeed be a danger to reward\ninefficiency). The glide path for new entrants, however, does not penalise efficient networks.\nEach operator can benefit from efficiency improvements as any cost reductions below the\nlevel of interconnection rates are retained by the operator."
+  },
+  {
+   "num": "52",
+   "heading": "The Commission would also reiterate that the asymmetry is a temporary measure based on",
+   "text": "transparent criteria designed to take account of the introduction of unified licensing and the\nrelative scales of fixed and mobile segments."
+  },
+  {
+   "num": "53",
+   "heading": "New entrants will require time to build up a subscriber base and gain scale. Given the limited",
+   "text": "duration of the glide path defined by the Commission new entrants will still need to operate\nefficiently in order to create a sustainable business."
+  },
+  {
+   "num": "54",
+   "heading": "The introduction of a glide path in 2009 is not indication that asymmetry will be implemented",
+   "text": "after rates have converged in 2012 when the market will be more mature. The Commission\nintends that from 2013 onwards there will be symmetrical rates but it will continue to monitor\nthe market in order to determine the most appropriate approach for the Nigerian sector."
+  },
+  {
+   "num": "55",
+   "heading": "In relation to other mechanisms available to operators such as collocation, infrastructure",
+   "text": "sharing, etc. are designed to encourage efficient use of infrastructure and non-discriminatory\nprovision of access to infrastructure. These measures do not address the issues that form\n\nthe rationale for the introduction of a glide path (differences in scale and hence unit cost\nbetween new entrants and established players)."
+  },
+  {
+   "num": "56",
+   "heading": "With regard to the case of previous entrants the Commission would note that the number of",
+   "text": "operators in the mobile market in Nigeria, and hence the intensity of competition, has\nchanged significantly since the last determination and the new measures are designed to\nbetter reflect the current circumstances in Nigeria. All the operators whether CDMA or GSM\nbeing offered the glide path are all new mobile licensees irrespective of whether they were\noffering fixed services earlier than 01/01/06.\n\nComments in favour of a more extended or more pronounced glide path"
+  },
+  {
+   "num": "57",
+   "heading": "Some operators expressed the need for a higher termination charges for new entrants:",
+   "text": "• The proposed asymmetric rates… will not provide the sort of incentive required to be\ngiven to the “new entrants” to continue to invest in extensive network expansion\nrequired…\n• The Commission should give serious consideration to increasing the initial variance\nbetween the asymmetric rate for voice by at least N4.00 with commensurate increment to\nthe variance along the glide path to enable new entrants in the mobile market […to]\nfurther expand and compete effectively with the incumbent mobile operators.\n• We would therefore […] urge a slower step to convergence of termination rates under the\nproposed Asymmetric charging regime\n• The Glide Path should be descended in five equal steps and not taken two at a time in the\nfirst year as this shortens the Glide Path. The glide path should start a year later than\nproposed, otherwise cost reductions will be, in effect, assumed to have occurred before\nthe services was even launched.\n• Mobile termination rates for established operators should be much lower (we believe their\nunit costs are in the region of around N 3.3. Our own costs, however, still remain above\nthe current N11.40, thus we have recommended a modified glide path that takes us to\nsymmetry in the beginning of 2013.\n\nResponse"
+  },
+  {
+   "num": "58",
+   "heading": "The Commission has specified a glide path leading to symmetric mobile termination rates by",
+   "text": "2013. The Commission believes that this time, and the rate differential implied by the glide\npath specified, should give new entrants sufficient opportunity to establish themselves and to\ncompete with other operators based on symmetric termination rates as of 2013. The\nCommission recognises that some operators may have lower costs (although N 3.3 appears\nfar too low in the light of the detailed cost modelling exercise conducted by the Commission).\nThe Commission also recognises that new entrants initially have very high unit costs (while\nvolumes are very low). However, this is the nature of almost every business plan: companies\ninvest in earlier years with a view to reaping benefits later. The Commission believes that no\nfull compensation on the basis of low volume based (high) unit costs should be expected by\nnew entrants.\n\nComments on which operators qualify as a ‘new entrant’"
+  },
+  {
+   "num": "59",
+   "heading": "The Commission’s consultants, Messrs PWC and Detecon have recommended asymmetric",
+   "text": "interconnect determination rates for voice and data that enables “new entrants” pay lower\ninterconnect rates to the other players. “New entrants” has been described by PWC in its\npresentation made to industry stakeholders on 30th November 2009 as “operators providing a\ntermination service provided under a licence allocated after 1st January 2006 AND less than\n4 years old”. Our understanding of those who qualify as new entrants” i.e. those who fully\n\ncommenced mobile service from 2006 upon being issued a licence that is less than 4 years\nold including a UASL is that all CDMA players including Multi-Links Telkom and Etisalat are\nfor this purpose “new entrants”. We would greatly appreciate the Commission’s express\nconfirmation that the above understanding is indeed reflective of its position on same.\n\nResponse"
+  },
+  {
+   "num": "60",
+   "heading": "Termination rates are defined with respect to two characteristics: (i) the services provided and",
+   "text": "(ii) the licensee providing the service. As set out in the presentation to stakeholders and also\nin this Determination, the glide path termination rates for mobile termination services apply\nwhere the following two conditions are met:\n\n• The termination service is provided under a licence that was allocated after 01/01/06 AND\nis less than 4 years old\nAND\n• The provider (nor a company bought by the provider) of this termination service did not\nprovide this service in Nigeria before 01/01/06 (under a different licence)."
+  },
+  {
+   "num": "61",
+   "heading": "A mobile termination service can be provided under a mobile licence or under a UASL. Some",
+   "text": "operators now have a UASL but provided mobile termination services under a mobile licence\nbefore 01/01/06 (under a mobile licence). Such operators would not qualify as ‘new entrants’.\nFor the avoidance of doubt, under the preceding criteria, the under-listed operators would\nreceive higher termination rates (as specified under the glide path) for mobile termination\nservices:\ni) Prest Cable & Satellite TV Systems Limited\nii) Starcomms Limited\niii) Danjay Telecomms Ltd\niv) Multi–Links Telecommunications Limited\nv) Gicell Wireless Limited\nvi) Intercellular Nigeria Plc\nvii) Siotel Nigeria Limited\nviii) Gamjitel Limited\nix) Emerging Markets Telecommunication Services Ltd (Operating as Etisalat)\nx) Alheri Engineering Company Limited\nxi) Visafone Communications Limited\nxii) Reliance Telecommunications Limited (Operating as Zoom Mobile)\nxiii) Smile Communications Nigeria Limited\nxiv) Any other company that may be licensed between now and 31st December 2012.\n\nComments on the glide path for fixed termination"
+  },
+  {
+   "num": "62",
+   "heading": "Some operators agree with the introduction of an asymmetric regime particularly for the new",
+   "text": "entrants. However, one operator does not consider that this should be applicable to the\nCDMA operators because they rolled out their networks prior to the GSM operators (2 years\nprior to some of the operators in Group 1). This operator considers that Group 1 operators\nwould be punished for the inability of the CDMA operators to roll-out networks beyond the\nmain cities (partly enabled by the lack of roll-out obligations). The same operator proposes\nthat CDMA operators should be included in Group 1 rather than Group 2 operators."
+  },
+  {
+   "num": "63",
+   "heading": "One operator disagrees with the proposal that the glide path for fixed termination rate should",
+   "text": "apply to all operators. It believes that a glide path for fixed termination rates should only apply\nto new entrants based on the same reasons provided for the imposition of a glide path for\nmobile termination to new operators.\n\nResponse"
+  },
+  {
+   "num": "64",
+   "heading": "The Commission would emphasise that no glide path or asymmetry has been implemented",
+   "text": "based on technologies used. Interconnection rates are defined in relation to the service\nprovided, not in relation to the technology used. The rationale for a glide path for fixed\ntermination for all operators is to encourage the development of fixed services in Nigeria -\nregardless of the providers and/or the technology used.\n\nComments on Clearing Houses"
+  },
+  {
+   "num": "65",
+   "heading": "No separate rate was set aside for the Clearinghouses. The multiple rates that have been",
+   "text": "propositioned will cause anticompetitive practices in the market without the involvement of a\nneutral third party to confirm connectivity availability and network performance plus billing and\nsettlement of the varied rates."
+  },
+  {
+   "num": "66",
+   "heading": "There is still no clear differentiation between Clearinghouses and regular operators despite",
+   "text": "our clearly different roles in the market and business mandates. We suggest that it should be\nchanged when implementing policies. We also request that NCC ensure that the policies they\nimplement take into consideration our unique position as aggregators and industry enablers.\nThe current regime is the same as the one implemented 4 years ago except that the rate is\nlower. This has caused the problems in the industry that we are currently experiencing."
+  },
+  {
+   "num": "67",
+   "heading": "Even though the Clearinghouses do not feel that we were properly represented in this",
+   "text": "presentation, the reduction in price we feel is one that will have a limited positive impact on\nthe industry. We feel that a clearer delineation of rates through clearinghouses would have\nhad a much more positive impact throughout the industry.\n\nResponse"
+  },
+  {
+   "num": "68",
+   "heading": "The Commission recognises the role clearing houses play in the communications sector",
+   "text": "including the acceleration of interconnection negotiations for new entrants, and the role of\nproviding additional (third party) billing records with a view to avoiding billing disputes. The\nCommission’s earlier direction on this issue stands.\n\nComment on near end vs. far end termination (fixed)"
+  },
+  {
+   "num": "69",
+   "heading": "PwC has proposed to remove the differentiation between the near end and far end pricing",
+   "text": "which we feel will cause a problem in the market as there is now no opportunity to recover\ntransmission costs and less of an incentive for larger operators with the network to carry that\ntraffic for others.\n\nResponse"
+  },
+  {
+   "num": "70",
+   "heading": "The Commission recognises the argument in principle. This was the reason for the",
+   "text": "introduction of the near end / far end rate differential in 2006. However, meanwhile, additional\nbackbone infrastructure has been built out and the costs of transmission have decreased. As\na result the new cost based differential would be small. The Commission therefore believes\nthat it would be advantageous to simplify the regime and use a single termination rate for\nfixed termination.\n\nComments regarding a Bill & Keep/Sender keeps all arrangement"
+  },
+  {
+   "num": "71",
+   "heading": "One operator suggested that an alternative to the asymmetric rate regime would be the",
+   "text": "implementation of the “Bill & Keep” (BAK) regime. A move away from cost based MTR to BAK\nwill help to eliminate these tariff induced barriers to entry. It also suggested that in terms of\ncomplexity, BAK is easier for any regulator to implement and enforce. BAK will also\nencourage the reduction and eventual disappearance of the “on-net”, “off net” dichotomy.\n\nResponse"
+  },
+  {
+   "num": "72",
+   "heading": "Despite its obvious simplicity, the BAK regime does not satisfy the rationale (and economic",
+   "text": "efficiency requirement) of cost based service provision. If operators are not compensated for\nterminating calls this may result in degrading service quality.\n\nComments relating to international incoming calls rates"
+  },
+  {
+   "num": "73",
+   "heading": "One operator expressed concern that the continued application of domestic termination rates",
+   "text": "to international incoming calls creates room for arbitrage, encourages the practice of dumping\nof cheap international traffic on Nigerian networks depriving such networks of substantial\ninterconnect revenue, and degrades the quality of service on these networks.\n\nResponse"
+  },
+  {
+   "num": "74",
+   "heading": "The Commission would clarify as follows: if termination rates for international incoming calls",
+   "text": "differed from domestic call termination charges, then this difference would give rise to re-filing\nincentives and arbitrage opportunities. The Commission recognises that problems arise in\nsituations where accounting rates agreed by Nigerian operators with their counterparts\nabroad do not cover the Nigerian termination rate. In this case, incentives to drop calls arise\nand the Commission agrees that this could lead to degraded QoS. However, the correct\nmeans to address this is QoS regulation which, in turn, will give operators incentives not to\nagree accounting rates that do not cover domestic termination charges. The Commission\nwould also point out that the proposed reductions in termination rates will alleviate this\nproblem.\n\nComments on the impact assessment conducted by the Commission"
+  },
+  {
+   "num": "75",
+   "heading": "One operator contended that the intervention in the interconnect regime in 2006 was not",
+   "text": "responsible for the growth in the subscriber numbers, the real reduction in the value of retail\ntariffs and the exponential market development.\n\nResponse"
+  },
+  {
+   "num": "76",
+   "heading": "The Commission explained that a number of different factors contributed to the favourable",
+   "text": "evolution of the Nigerian market, such as UASL, new entrants, price reductions due to other\nfactors. It is evident that the interconnection regime cannot be the sole direct driver of a\ncompetitive telecoms sector. However, a fair and functioning interconnection framework is\nrequired to allow competition to thrive. Therefore, although the different effects cannot be\nisolated with any degree of certainty the Commission maintains that the evolution of the\nNigerian market reflects positively on the interconnection regime 2006.\n\nComments on the cost standard to be used"
+  },
+  {
+   "num": "77",
+   "heading": "Whilst these [model] features conform to common practice, we would point out that the most",
+   "text": "recent Recommendation1 issued by the European Commission following an extensive review\nof cost modelling practice requires that a modified approach they term “pure incremental”\ncosts be adopted. In addition to seeking to ensure a consistent approach across the EU, the\nCommission’s view was that the current practice, as outlined above, would significantly over-\nestimate the applicable costs for the purpose of setting termination rates, particularly in\nmobile networks.The Commission’s Recommendation differs in three […] characteristics\nlisted […] below:\n\n• Bottom-up LRAIC with a narrow increment (termination only)\n• No mark-ups for fixed and common costs\n• Economic Depreciation.\n\nResponse"
+  },
+  {
+   "num": "78",
+   "heading": "The Commission is aware of the Pure Incremental Cost Determination by the European",
+   "text": "Commission. However, this is an entirely new approach that, to our knowledge, has not been\nimplemented anywhere, not even in Europe. The Commission believes that it would be\npremature to implement this approach in Nigeria at this stage.\n\nComments regarding the technologies to be used in the cost model"
+  },
+  {
+   "num": "79",
+   "heading": "One operator argues that there is a pressing need to provide unambiguous clarification on the",
+   "text": "distinction drawn between technologies i.e. GSM/CDMA (e.g. for the purposes of this\nintervention, is CDMA to be considered a fixed technology or not?)."
+  },
+  {
+   "num": "80",
+   "heading": "One operator notes that the recommendations exhibit strong technology partiality, pointing",
+   "text": "out that where there is a determination that both GSM and CDMA operators provide similar\nmobile services which are strong substitutes, the contention for different termination rates for\neach type of network is rather tenuous (there cannot be different efficient rates depending on\ntechnology choices for the same service market)"
+  },
+  {
+   "num": "81",
+   "heading": "We would expect the NCC model to incorporate a mix of the two technologies [2G/3G] that is",
+   "text": "in line with a reasonable roll-out timetable given the timing of licence awards to the relevant\noperators. Allowance should, of course, be made for the position of operators who do not\nhave 3G licences in setting appropriate rates for such operators.\n\nResponse"
+  },
+  {
+   "num": "82",
+   "heading": "The Commission draws attention to the definition of fixed and mobile termination services,",
+   "text": "respectively, as published in its Interconnection Rate Determination 2006. Both definitions are\ntechnology neutral and define fixed and mobile services in relation to the number block used:\n\n“Termination by the receiving operator of a call intended for a number within a range\nascribed to fixed services in the national numbering plan and allocated to the receiving\noperator which call has been delivered to that operator by an interconnected operator\n(which operator may be the originating operator or another operator, including an operator\nproviding transit of the call through its telecommunications network) at a point of\n\n1\n“Commission Recommendation of 7 May 2009 on the Regulatory Treatment of Fixed and Mobile\nTermination Rates in the EU”, (2009/396/EC). National regulatory Authorities in the EU are required to “take\nthe utmost note” of such Recommendations.\n\ninterconnection and routed by the terminating operator through its telecommunications\nnetwork.”\n“Termination by the receiving operator of a call intended for a number within a range\nascribed to mobile services in the national numbering plan and allocated to the receiving\noperator which call has been delivered to that operator by an interconnected operator\n(which may be the originating operator or another operator, including an operator\nproviding transit of the call through its telecommunications network) at a point of\ninterconnection and routed by the terminating operator through its telecommunications\nnetwork.”"
+  },
+  {
+   "num": "83",
+   "heading": "We have consulted with operators extensively on the matter of 3G technology and currently",
+   "text": "the percentage of traffic carried over 3G networks is less than 3%-5%. Moreover, 3G\nnetworks are in the early stage of development in Nigeria with most operators starting to\ncommercially explore new services and products. On this basis we have taken the approach\nof not including any 3G parameters in the model. However we have considered total traffic as\na basis for network dimensioning which includes a very small percentage of 3G traffic.\n\nComments relating to the core network configuration"
+  },
+  {
+   "num": "84",
+   "heading": "There is explicitly no packet-based MPLS core transmission and so we do not see why the",
+   "text": "MGW would be needed, particularly not for voice calls, as there is no need to translate the\ntime division multiplexed data into packets.\n\nResponse"
+  },
+  {
+   "num": "85",
+   "heading": "Although the model is able to dimension MPLS over SDH / fibre for the generic GSM operator",
+   "text": "the model deploys core transmission based on SDH rings. The media gateway was included\nas parts of MSCs in order to account for the MSC in pool architectures as some operators\nhave a MGW that performs the integrated functions of service distribution and circuit\nmanagement.\n\nComments relating to the dimensioning of the network for SMS, MMS, GPRS and other\ndata Services"
+  },
+  {
+   "num": "86",
+   "heading": "One operator commented that both SMS and Data traffic were taken into account in the",
+   "text": "dimensioning of the network but that MMS was ignored as volumes are immaterial for most\noperators.\n\nResponse"
+  },
+  {
+   "num": "87",
+   "heading": "Both SMS and Data traffic were taken into account in the dimensioning of the network;",
+   "text": "however MMS was not as it was insignificant for most operators.\n\nComments on Routing Factors"
+  },
+  {
+   "num": "88",
+   "heading": "One operator commented that the routing factors for MSCs appear to be rather high, with",
+   "text": "figures of over two for several services, including on-net and calls to and from fixed/CDMA\noperators. A figure of two indicates that a call would, on average, transit two MSCs. In cases\nwhere the called party (for on-net calls), or the point of interconnection (for off-net calls) is\nconnected to a different MSC than the calling party, one would expect an efficiently\nconstructed core network based on interconnected SDH rings to deliver the call from the\noriginating MSC to the terminating (or PoI-connected) one without needing an intervening\n\ntransit stage. In a proportion of cases – perhaps quite a significant proportion, given that\nmany calls are made to people in the same geographical vicinity – only one MSC would be\nrequired, thus bringing down the average routing factor.\n\nResponse:"
+  },
+  {
+   "num": "89",
+   "heading": "The routing factors for MSCs are based on data provided by operators describing the actual",
+   "text": "achieved routing of calls in their networks.\n\nComments on network design parameters"
+  },
+  {
+   "num": "90",
+   "heading": "One operator questioned the use of percentage spare capacity margins for certain equipment",
+   "text": "types such as MSCs and HLRs, suggesting instead that an integer quantity of spare\nequipment should be used.\n\nResponse"
+  },
+  {
+   "num": "91",
+   "heading": "The use of spare capacity margins denominated in percentage terms rather than actual",
+   "text": "quantities of equipment was used for modelling flexibility and to reflect the sub-modularity of\nspare provisioning decisions. For example, spare capacity is generally planned according to\nthe lead time and cost associated with augmenting capacity so that different sub-components\nof an MSC, for example, may have different spare capacity requirements and this is better\ndealt with using percentage margins.\n\nComments on unit investment and opex"
+  },
+  {
+   "num": "92",
+   "heading": "Various operators have noted that certain equipment costs used for the generic operator are",
+   "text": "different (higher and lower) than incurred by the operator in question.\n\nResponse"
+  },
+  {
+   "num": "93",
+   "heading": "Equipment prices used in the model have been based on data provided by operators as well",
+   "text": "as international benchmark information. Prices included in the generic operator should not be\nexpected to reflect any particular operator’s price information but should be seen as reflective\nof the costs faced by a reasonably efficient generic operator reflecting its scale and reach.\n\nComments relating to an obligation for roll out in rural areas"
+  },
+  {
+   "num": "94",
+   "heading": "One operator noted that the Digital Mobile License, unlike a UASL or CDMA license, carries",
+   "text": "with it roll-out obligations in rural areas. The operator urged for these costs to be taken into\naccount in setting the mobile termination rate.\n\nResponse"
+  },
+  {
+   "num": "95",
+   "heading": "The evolution of coverage reflecting current and future deployment is reflected in the generic",
+   "text": "operator model.\n\nComments on Interconnect indebtedness"
+  },
+  {
+   "num": "96",
+   "heading": "One operator suggests that the high level of defaults on settlement of interconnection",
+   "text": "obligations makes it difficult, if not impossible, for an operator to conform to the “generic\nefficient operator” model contemplated in the cost study. Another operator suggests that the\nfigure for bad debt appears to be rather high.\n\nResponse:\n\n97 The cost model takes into account levels of bad debt prevalent in Nigeria.\n\nComments on radio network dimensioning 2G"
+  },
+  {
+   "num": "98",
+   "heading": "One operator queried the prevalence of 3 sectored BTSs for fulfilling both coverage and",
+   "text": "capacity demands. The operator was concerned that coverage costs may be overstated since\nsectorisation is generally only needed for capacity reasons. The operator also questioned the\nnon inclusion of microcells and 6 sector cells in the modelled radio architecture.\n\nResponse:"
+  },
+  {
+   "num": "99",
+   "heading": "Representation from most operators was that most BTS were deployed with 3 sectors, both",
+   "text": "for coverage and capacity. While we concur that a pure coverage network would normally be\ndeployed using omnisector BTSs, this was not the common practice in Nigeria. Similarly, we\nnoted that operators do not tend to deploy significant numbers of 6 sector BTSs or microcells.\nWe have therefore developed the generic model to reflect Nigerian practice. We recognised that\na more optimised network may result in lower costs but we consider it important to reflect actual\npractice.\n\nComments on core network dimensioning"
+  },
+  {
+   "num": "100",
+   "heading": "In the context of MSC dimensioning it appears from the application of capacity constraints",
+   "text": "that the key constraint is taken by the model to be the number of subscribers covered. This leads,\nin effect, to an over-capacity in terms of the physical operating capacity of the modelled MSC\nnetwork. MSCs exist primarily to switch and handle calls. The constraints on the number of\nsubscribers per MSC most likely relate to software licences, which are often issued on this basis.\nIt is likely, therefore, that an efficient operator would negotiate software licence upgrades to deal\nwith the additional subscriber load and that this would be considerably cheaper than\nunnecessarily installing new hardware.\n\nResponse"
+  },
+  {
+   "num": "101",
+   "heading": "We have modelled 3 key constraints for MSCs: subscribers, BHE and BH call attempts and",
+   "text": "according to operator’s data, for most of them, the limiting constraint, having regard to the\nstructure of vendor pricing, is subscriber numbers.\n\nComments on transmission dimensioning"
+  },
+  {
+   "num": "102",
+   "heading": "One operator noted labelling, formulae and rounding checksum errors in the dimensioning of",
+   "text": "transmission links between and on nodes.\n\nResponse"
+  },
+  {
+   "num": "103",
+   "heading": "We have tested and amended the dimensioning algorithms. There is no material impact on",
+   "text": "the model results.\n\nComment"
+  },
+  {
+   "num": "104",
+   "heading": "One operator noted that the numbers of STM-64 ADMs appear to be fractional in some",
+   "text": "cases.\n\nResponse"
+  },
+  {
+   "num": "105",
+   "heading": "The equipment numbers are divided where they serve multiple rings. Total equipment",
+   "text": "numbers are not fractional.\n\nComments on annualised costs"
+  },
+  {
+   "num": "106",
+   "heading": "One operator commented that the allowances for indirect capital expenditure and for",
+   "text": "support and other opex appear rather high at 20% and 14% of the total book value of assets,\nrespectively.\n\nResponse"
+  },
+  {
+   "num": "107",
+   "heading": "These allowances were based on operators’ data submissions.",
+   "text": "Comment:"
+  },
+  {
+   "num": "108",
+   "heading": "One operator questioned whether interconnection costs should be included in the weights",
+   "text": "for the allocation of general regulatory costs (spectrum fees, numbering fees and other regulatory\nfees) between network and retail.\n\nResponse:"
+  },
+  {
+   "num": "109",
+   "heading": "The key purpose of the allocation was to ensure that a fair and reasonable split between",
+   "text": "network and retail activities is achieved. While we accept there is a range of possible allocations,\nthe inclusion of interconnection costs appears reasonable since it reflects the costs of network\nalbeit beyond boundaries of a single operator.\n\nData interconnection cost model description"
+  },
+  {
+   "num": "110",
+   "heading": "The data interconnection service costing models are based on international best practice",
+   "text": "cost modelling approaches. The developed costing models are bottom-up element based costing\nmodels, i.e. the considered network is modelled bottom-up and the corresponding costs of each\nnetwork element is allocated to services according to the usage of the network element by the\nservice. This approach guaranties that only those costs are allocated to specific services which\nare caused by the corresponding services. To reflect the costs of Nigerian network operators, a\nscorched node approach is used."
+  },
+  {
+   "num": "111",
+   "heading": "The calculated service costs are long run incremental costs (LRIC) plus mark-up for joint",
+   "text": "and common costs. LRIC is the costing standard for regulatory decisions all over the world.\nMarketing and sales costs are excluded for interconnection services. Services like\ninterconnection services have no marketing and sales costs. This also reflects international best\npractice regulatory cost modelling standards."
+  },
+  {
+   "num": "112",
+   "heading": "The cost basis of the costing models is a forward looking cost which is standard in most",
+   "text": "countries all over the world. Within the cost models the service costs of the year 2008 and\nthree future years are calculated."
+  },
+  {
+   "num": "113",
+   "heading": "The data interconnection costing models are in line with both international standards and",
+   "text": "the Nigerian legal framework. Furthermore, the data interconnection costing models conform\nto already existing costing models for voice interconnection in Nigeria. This ensures that for\nvoice and for data interconnection the same costing standards and principles are used and\nthat the results are consistent."
+  },
+  {
+   "num": "114",
+   "heading": "Three different kinds of data interconnection models were developed which reflects the",
+   "text": "operator landscape in Nigeria – one costing model for CDMA network, one costing model for\nGSM/GPRS network and one costing model for the, at present in Nigeria, emerging\nUMTS/HSDPA networks."
+  },
+  {
+   "num": "115",
+   "heading": "Within the data interconnection cost models the service costs of several services can be",
+   "text": "calculated. Nevertheless, the focus of the data interconnection costing models is SMS\ntermination services. Since classical voice services and data services use the same network\ninfrastructure, traffic data for both voice and data services are input data for the costing\nmodels."
+  },
+  {
+   "num": "116",
+   "heading": "Most important data transport services at present are SMS and MMS. Both are",
+   "text": "representatives of a bigger group of data services – non real-time data transport services. At\npresent, non real-time data services are of highest importance, since those contribute most to\nthe total amount of transported data. Further representatives of non real-time data transport\nservices are internet usage, ringtone and other download services, video on demand or voice\nmail services. The second group of services is the group of real-time data services, for\nexamples videoconferencing or video streaming."
+  },
+  {
+   "num": "117",
+   "heading": "The data interconnection costing models are bottom-up costing models. The service costs",
+   "text": "are calculated within six steps.\n\n Data and demand forecast\n\n Calculation of the required capacities\n\n Dimensioning of the networks and determination of the required network elements\n\n Network CAPEX and technical OPEX calculation\n\n Allocation of the corresponding infrastructure costs to the services\n\n Allocation of common and joint costs"
+  },
+  {
+   "num": "118",
+   "heading": "The heart of the data interconnection costing models is the technical cost modelling part",
+   "text": "which reflects the above steps two, three and four. Within the technical cost modelling part,\nthe network is dimensioned according to the determined demand and the costs of all relevant\nnetwork elements are calculated."
+  },
+  {
+   "num": "119",
+   "heading": "The basis of the data interconnection service costing model is the demand forecast.",
+   "text": "According to the subscriber development and the development of the data demand (for both\nnon real-time and real time data) as well as the development of the voice traffic a network\neither for the GSM/GPRS technology, UMTS/HSDPA technology or CDMA2000 1x\ntechnology is modelled which reflects the forecasted demand. Inputs of the demand forecast\nare data of network operators, benchmarks and studies of analysts."
+  },
+  {
+   "num": "120",
+   "heading": "According to the demand forecast the required capacity of all segments of the network",
+   "text": "(radio access network, backhaul, transport network, core network and value added service\nplatforms) is determined as a second step."
+  },
+  {
+   "num": "121",
+   "heading": "In a third step, the required network equipment and the amount of the required network",
+   "text": "elements of all network areas are determined. The corresponding calculation uses\ndimensioning parameters of Nigerian network operators to reflect the existing network\ninfrastructure."
+  },
+  {
+   "num": "122",
+   "heading": "The last step of the technical calculation is the determination of the corresponding CAPEX",
+   "text": "and OPEX. Hereby, the amount of network elements is multiplied either with the price of the\nnetwork element or with the technical OPEX of the network element. Prices of network\nelements and corresponding technical OPEX positions are input parameters and are set\naccording to the information given by Nigerian network operators. If corresponding\ninformation is not available benchmark values from countries which are similar to Nigeria can\nbe used."
+  },
+  {
+   "num": "123",
+   "heading": "The calculated CAPEX of network elements are transformed in a further calculation step",
+   "text": "into annual costs, e.g. depreciations and cost of capital are calculated. The annual\ninfrastructure costs are combined with the technical OPEX in order to form the total annual\ncosts of network elements. The cost of each network element is further divided by its total\nusage to calculate the cost per unit. Furthermore, the network element cost per unit is\nallocated to the services by means of routing factors."
+  },
+  {
+   "num": "124",
+   "heading": "In a last step further cost positions like marketing and sales costs and common costs are",
+   "text": "allocated to the services. Hereby, marketing and sales costs are not allocated to wholesale\nservices. Common costs are allocated by using equi-proportionate mark-up factors on top of\nthe calculated direct and joint network costs. This allocation method guarantees a fair and\nnon-discriminatory allocation of common costs."
+  },
+  {
+   "num": "125",
+   "heading": "Results of the data interconnection costing models are service costs for SMS and MMS",
+   "text": "termination and origination. Furthermore, the transport costs per megabyte for real-time and\nnon real-time services are calculated.\n\nData requirements"
+  },
+  {
+   "num": "126",
+   "heading": "For the data interconnection costing models five categories of data are required:",
+   "text": " Coverage and subscriber data\n Voice and data demand\n Revenues\n General data\n Technical and network element price data"
+  },
+  {
+   "num": "127",
+   "heading": "To ensure that the network infrastructure of Nigerian network operator is best possible",
+   "text": "modelled, Nigerian network operators were asked to provide these input data as listed in 126.\n\nII. Comments on the Regulation of SMS Termination\n\nComments on the rationale for regulation of SMS termination"
+  },
+  {
+   "num": "128",
+   "heading": "One operator expressed its explicit agreement with the rationale provided for the",
+   "text": "regulation of SMS termination."
+  },
+  {
+   "num": "129",
+   "heading": "The usage of SMS does not only depend on the price level. Other influencing factors",
+   "text": "determine the usage as well.\n\nResponse"
+  },
+  {
+   "num": "130",
+   "heading": "The Commission is well aware of other factors which influence the usage of SMS, such as",
+   "text": "literacy levels and cultural background. However, international experience shows an increase\nin SMS usage when prices are decreased. This has been observed in nearly all European\nand American countries as well as in Asia. Other influencing factors, like the literacy level,\nremained more or less constant in the observation period. So, the price for SMS can be seen\nto be the major factor influencing SMS usage.\n\nComment"
+  },
+  {
+   "num": "131",
+   "heading": "The usage of European countries as the benchmark for SMS usage is critical since,",
+   "text": "amongst others, the literacy level in Europe is much higher (approximately 100%) than in\nNigeria (approximately 57%).\n\nResponse:"
+  },
+  {
+   "num": "132",
+   "heading": "The socio-economic environments in Nigeria and in Western and Eastern Europe are",
+   "text": "undoubtedly different. However, even taking the different literacy levels of European countries\nand Nigeria into account and scaling the SMS usage of the European benchmark countries\ndown according to the different literacy levels, then the resulting SMS usage is still between\ntwo and Fourteen times higher. It remains to be mentioned that such downscaling of the SMS\nusage is not appropriate anyway since one can assume that the literacy level of the mobile\nuser in Nigeria is above average.\n\nComment"
+  },
+  {
+   "num": "133",
+   "heading": "Price decreases for SMS do not affect the SMS traffic in Nigeria. One operator’s price",
+   "text": "decreased between 2007 and 2009 has only marginally encouraged the usage of SMS.\n\nResponse"
+  },
+  {
+   "num": "134",
+   "heading": "The Commission doubts that this statement is correct for several reasons. First of all, the",
+   "text": "massive price drop for this operator’s SMS retail tariffs only applied to one tariff plan; the SMS\nprices for all other tariff plans did not decrease so heavily. Furthermore, the operator in\nquestion only presented data concerning the total SMS traffic for all tariff plans; the SMS\ntraffic for the specific tariff plan with the lowest SMS tariffs was not presented individually.\nOnly statistics showing the SMS usage development of this tariff plan would be relevant for\nan assessment of the influence of SMS prices on SMS usage. Moreover, the operator\ndoesn’t take the learning curves for the usage of services like SMS for new customers into\naccount. The SMS usage of new customers is usually lower then that of experienced\ncustomers. Taking this into account one can assume that although the SMS traffic of the\ncorresponding operator only increased proportionately to the growth in the customer base,\nthe experienced customers’ use of SMS did increase when the SMS retail tariffs were\ndecreased.\n\nComment"
+  },
+  {
+   "num": "135",
+   "heading": "One operator mentioned that an international benchmark of SMS termination rates of",
+   "text": "several African, European and South American countries shows that the proposed rates are\nnot competitive in comparison with other countries.\n\nResponse"
+  },
+  {
+   "num": "136",
+   "heading": "The SMS termination rates are not regulated based on cost levels in any of the provided",
+   "text": "countries. So, the result of the provided benchmark can not be taken as the basis of a rates\ndecision for SMS termination in Nigeria.\n\nComment"
+  },
+  {
+   "num": "137",
+   "heading": "One operator mentioned that there is no need for regulation of the SMS termination",
+   "text": "market since the retail market in Nigeria is highly competitive.\n\nResponse"
+  },
+  {
+   "num": "138",
+   "heading": "The Commission does not share the opinion of this operator. At present there are no",
+   "text": "adequate wholesale supply or demand side substitutes for termination of SMS for\nsubscribers. Current technology does not allow the termination of an SMS to a mobile phone\nother than via the network of the receiving party. This appears unlikely to change in the near\nfuture. At the retail level there are no effective alternatives for the SMS sender that could act\nas a constraint on termination charges or on the charges for bulk SMS. So, the SMS\ntermination market is not highly competitive; its structures are more monopolistic.\n\nComments on data interconnection costing models"
+  },
+  {
+   "num": "139",
+   "heading": "One operator stated that Detecon has apparently employed a mix of a cost study and",
+   "text": "benchmarking data. However, international best practice would dictate that wholesale tariffs\n(including SMS) should be indicative of the cost of providing such services in comparative\nand competitive market settings in accordance with international benchmarks.\n\nResponse:"
+  },
+  {
+   "num": "140",
+   "heading": "Detecon Consulting built cost models for data interconnection services. Benchmark data",
+   "text": "was only used for equipment prices and this only to validate the data provided by the Nigerian\noperators. The recommended rates for SMS termination are the result of the cost models and\nare not based on benchmarks.\n\nComment"
+  },
+  {
+   "num": "141",
+   "heading": "Another operator suggested that technology-specific cost models should be used and that",
+   "text": "SMS termination rates should be technology-specific.\n\nResponse"
+  },
+  {
+   "num": "142",
+   "heading": "The Commission does not accept this suggestion for a number of reasons: The",
+   "text": "interconnection rates should reflect the costs of an efficient operator independent of the\nunderlying technology. The Commission concedes that there may be cost differences\nbetween operators due to differences in subscriber density, terrain, etc. These have been\ntaken into account by the proposal of asymmetric SMS termination rates. However, a uniform\n(technology neutral) termination rate encourages investment, supports efficient operators,\nand provides correct investment incentives.\n\nComment"
+  },
+  {
+   "num": "143",
+   "heading": "Two operators stated that the proposed SMS termination rates are below cost according",
+   "text": "to the results these operators calculated based on their cost models.\n\nResponse"
+  },
+  {
+   "num": "144",
+   "heading": "The Commission does not know the costing models of these operators or their underlying",
+   "text": "assumptions. So the Commission cannot assess whether the calculation of these operators is\ncorrect. However, generally speaking, SMS termination rates should not reflect the SMS\ntermination costs of one single operator; they should always reflect the SMS termination costs\nof efficient operators.\n\nComment"
+  },
+  {
+   "num": "145",
+   "heading": "One operator stated that the costing methodology for data interconnection does not reflect",
+   "text": "current recommendations of the EU Commission regarding “Regulatory Treatment of Fixed\nand Mobile Termination Rates in Europe” (Recommendation 2009/396/EC of the EU\nCommission).\n\nResponse"
+  },
+  {
+   "num": "146",
+   "heading": "The regulation of the European telecommunication markets started in the last decade of",
+   "text": "last century following the liberalisation of the telecommunications sector. European operators\nhave a nearly 15 year history of regulation. The history of regulation of the Nigerian\ntelecommunications market is much shorter. The EU Commission’s recommendation\n2009/396/EC in which the Commission proposed a change in its costing recommendations\ntook effect in May 2009. This change in costing methodologies was recommended because\nof the maturity of the mobile markets in Europe. Previously the costing methodologies\nrecommended were in line with those proposed by Detecon Consulting here. An adjustment\nof the costing methodology for the Nigeria data interconnection market in line with the EU\nCommission’s new recommendations is not appropriate since the Nigerian\ntelecommunications market is not as mature as the European telecommunication markets.\nThe proposed costing methodology is appropriate for Nigeria.\n\nComments on asymmetric SMS termination rates"
+  },
+  {
+   "num": "147",
+   "heading": "The majority of the operators supported the idea of asymmetric SMS termination rates.",
+   "text": ""
+  },
+  {
+   "num": "148",
+   "heading": "One operator stated that the variance between the SMS termination rates of established",
+   "text": "operators and new entrants should be higher.\n\nResponse"
+  },
+  {
+   "num": "149",
+   "heading": "The Commission does not agree with the suggestion. The proposed SMS termination",
+   "text": "rates are based on the cost levels for efficient established operators and those for efficient\nnew entrants. Greater variance would not reflect these cost levels and is therefore not\nappropriate.\n\nComment"
+  },
+  {
+   "num": "150",
+   "heading": "One operator suggested that asymmetric SMS termination rates based on different",
+   "text": "technologies should not be justified.\n\nResponse"
+  },
+  {
+   "num": "151",
+   "heading": "The Commission agrees with this position. This is reflected in the definition of the two",
+   "text": "groups of operators – established operators and new entrants, i.e. operators providing a\ntermination service under a licence allocated after 1st January, 2006. The latter group\nconsists of both CDMA and GSM operators.\n\nComments on the glide path for SMS termination rates"
+  },
+  {
+   "num": "152",
+   "heading": "One operator supported the glide path for SMS termination rates, but demanded that the",
+   "text": "glide path should be applied to all operators.\n\nResponse"
+  },
+  {
+   "num": "153",
+   "heading": "The proposed SMS termination rates are based on cost levels for efficient established",
+   "text": "operators and efficient new entrants. A glide path for both operator groups would not reflect\nthe underlying costs.\n\nComment"
+  },
+  {
+   "num": "154",
+   "heading": "Some operators stated that the glide path for SMS termination rates is not appropriate",
+   "text": "since the corresponding operators have a competitive disadvantage against the established\noperators.\n\nResponse"
+  },
+  {
+   "num": "155",
+   "heading": "The Nigerian Communication Act 2003 requires that the Commission supports efficient",
+   "text": "competition in Nigeria and not the protection of specific groups of operators. Therefore the\nbasis for rates approval should always be an efficient operator. However, to establish\neffective competition in the Nigerian telecommunication market, new entrants which have\nrecently been awarded a license do have to be protected for a short period of time.\n\nComments on the definition of the two groups of operators with different SMS termination\nrates"
+  },
+  {
+   "num": "156",
+   "heading": "One operator expressed that a clear definition of the two groups with different SMS",
+   "text": "termination rates is missing.\n\nResponse"
+  },
+  {
+   "num": "157",
+   "heading": "The same operator classification is applicable for SMS termination rates as for voice",
+   "text": "termination rates.\n\nComment"
+  },
+  {
+   "num": "158",
+   "heading": "One operator stated that the two distinctive operator groups for voice and SMS",
+   "text": "termination should be defined identically.\n\nResponse"
+  },
+  {
+   "num": "159",
+   "heading": "Although PwC and Detecon Consulting have used different terminology for their",
+   "text": "definitions of the operator classification, the resulting classifications are identical.\n\nComments on the consequences of the proposed SMS termination rates"
+  },
+  {
+   "num": "160",
+   "heading": "Two operators expressed a belief that the proposed regulation of SMS termination rates",
+   "text": "will affect investments in telecommunication infrastructure and the further extension of the\ncoverage in Nigeria.\n\nResponse"
+  },
+  {
+   "num": "161",
+   "heading": "The Commission does not agree with these statements. The SMS termination rates are",
+   "text": "based on the corresponding costs of the SMS termination service. Part of the SMS\ntermination cost is a reasonable return on investment, more than 25%, which provides a high\nincentive for further investments. Furthermore, possible losses resulting from decreased\nSMS termination rates could be compensated for by the related increase in usage of SMS\nservices.\n\nComment"
+  },
+  {
+   "num": "162",
+   "heading": "One operator mentioned that as a result of the decrease in SMS termination rates data",
+   "text": "traffic will increase and QoS decrease.\n\nResponse"
+  },
+  {
+   "num": "163",
+   "heading": "One of the Commission’s intentions in regulating the SMS termination rates is to support",
+   "text": "the higher usage of the SMS service by Nigerian citizens. So, an increase in SMS traffic\nwould be welcome. Furthermore, more SMS traffic will result in higher data revenues for the\nNigerian operator. Last but not least, total SMS traffic is so minimal in relation to total voice\ntraffic that even an increase of 100% will not have a major impact on the network operators’\nquality of service.\n\nComment"
+  },
+  {
+   "num": "164",
+   "heading": "The same operator stated that lower SMS termination rates will result in an increase in",
+   "text": "SPAM SMS.\n\nResponse"
+  },
+  {
+   "num": "165",
+   "heading": "SPAM messages usually occur for services which are free of charge. The most prominent",
+   "text": "example is the email service. Experience from other countries shows that, as long as the\nSMS termination charges are not reduced to zero, SPAM SMS are not a major problem - the\nspamming companies still have to pay for the SMS termination. However, should SPAM SMS\nincrease significantly; the Commission will consider the introduction of further regulations\nconcerning SPAM SMS.\n\nConclusions"
+  },
+  {
+   "num": "166",
+   "heading": "The Commission would like to thank all operators who have submitted information relating",
+   "text": "to the regulation of interconnection rates, the costing models, and the regulation of retail\nprices."
+  },
+  {
+   "num": "167",
+   "heading": "The Commission has carefully considered the information provided by stakeholders and",
+   "text": "has taken a view on parameters and regulatory measures in the light of this and other\ninformation – such as international experience and publicly available information. The process\nof arriving at a new regulatory regime for the interconnection of operators and for retail pricing\nin Nigeria has been conducted in a climate of openness and with a view to providing\nmaximum transparency to all parties without compromising the confidentiality of commercially\nsensitive information."
+  },
+  {
+   "num": "168",
+   "heading": "The Commission is confident that the results will make a significant contribution to the",
+   "text": "development of a thriving telecoms sector in Nigeria and hence benefit both consumers and\nthe industry.\n\nDETERMINATION\n\n1. The Commission hereby determines that:\n\na. The interconnection rate for mobile (voice) termination provided by new entrants in\nNigeria irrespective of the originating network shall be:\n\ni. N 10.12 (Ten Naira Twelve Kobo) from 31.12.2009;\n\nii. N 9.48 (Nine Naira Forty Eight Kobo) from 31.12.2010;\n\niii. N 8.84 (Eight Naira Eighty Four Kobo) from 31.12.2011; and\n\niv. N8.20 (Eight Naira Twenty Kobo) from the 31.12.2012.\n\nb. The interconnection rate for mobile (voice) termination provided by other operators in\nNigeria irrespective of the originating network shall be:\n\ni. N8.20 (Eight Naira Twenty Kobo) from the 31.12.2009.\n\nc. The interconnection rate for fixed (voice) termination in Nigeria irrespective of the\noriginating network shall be:\n\ni. N 10.12 (Ten Naira Twelve Kobo) from 31.12.2009;\n\nii. N 9.48 (Nine Naira Forty Eight Kobo) from 31.12.2010;\n\niii. N 8.84 (Eight Naira Eighty Four Kobo) from 31.12.2011; and\n\niv. N8.20 (Eight Naira Twenty Kobo) from the 31.12.2012.\n\nd. The interconnection rate for SMS termination provided by new entrants in Nigeria\nirrespective of the originating network shall be:\n\ni. N1.94 (One Naira Ninety Four Kobo) from the 31.12.2009;\n\nii. N1.63 (One Naira Sixty Three Kobo) from the 31.12.2010;\n\niii. N1.32 (One Naira Thirty Two Kobo) from the 31.12.2011; and\n\niv. N.1.02 (One Naira Two Kobo) from the 31.12.2012.\n\ne. The interconnection rate for SMS termination provided by other operators in Nigeria\nirrespective of the originating network shall be:\n\ni. N1.02 (One Naira two kobo) from the 31st of December 2009.\n\n2. The interconnection rates determined in 1 above shall be applied by and payable\n(including by way of internal transfer pricing) to all licensees who have been allocated\nnumbers by the Commission.\n\n3. Operators will be entitled to charge for mobile (voice) termination service at the rates\ndescribed at 1a. and 1d where the following two conditions are met:\n\n• The termination service is provided under a licence that was allocated after\n01/01/06 AND is less than 4 years old\n\nAND\n\n• The provider (or a company bought by the provider) of this termination service did\nnot provide this service in Nigeria before 01/01/06 (under a different licence).\n\n4. The operators satisfying this test will be defined by the Commission and currently\ncomprise:\n\n• Prest Cable & Satellite TV Systems Limited,\n• Starcomms Limited\n• Danjay Telecomms Ltd\n• Multi–Links Telecommunications Limited\n• Gicell Wireless Limited\n• Intercellular Nigeria Plc\n• Siotel Nigeria Limited\n• Gamjitel Limited\n• Emerging Markets Telecommunication Services Ltd (Operating as Etisalat)\n• Alheri Engineering Company Limited\n• Visafone Communications Limited\n• Reliance Telecommunications Limited (Operating as Zoom Mobile)\n• Smile Communications Nigeria Limited.\n\n5. In the event that new operators are licensed and offer mobile (voice and SMS) termination\nservices, they will be assessed by the Commission using the two test criteria described\nabove for eligibility to join the glide-path for mobile voice and SMS termination as set out\nat 1a and 1d at the rate prevailing at that date.\n\n6. The Commission further determines that after 31st December 2012, all termination rates\nshall henceforth be symmetric.\n\n7. In this Determination, unless the context requires otherwise, the following expressions\nshall have the meanings set out below:\n\nTermination by the receiving operator of a voice\ncall intended for a number within a range ascribed\n“Mobile voice call termination” to mobile services in the national numbering plan\nand allocated to the receiving operator which call\noriginating operator or another operator, including\nan operator providing transit of the call through its\ninterconnection and routed by the terminating\noperator through its telecommunications network.\n\nTermination by the receiving operator of a call\nintended for a number within a range ascribed to\n“Fixed voice call termination” fixed services in the national numbering plan and\nallocated to the receiving operator which call has\ninterconnected operator (which operator may be\nthe originating operator or another operator,\nincluding an operator providing transit of the call\nterminating operator through\n\nTermination of an SMS (Short Message Service)\nby the receiving operator irrespective of its\n“SMS Termination” origination (i.e. the SMS has been delivered to\nthat operator by an interconnected operator,\nwhich may be the originating operator or another\noperator, including an operator providing transit of\nSMS through its telecommunications or data\nnetwork) at a point of interconnection and routed\nby the terminating operator through its\ntelecommunications network.\n\nThis Determination shall take effect from 31st December, 2009 and remain valid and binding on\nLicensees for the services specified in paragraphs 1(a) to (e) of this Section, until further\nreviewed by the Commission.\n\nDated this 21st day of December, 2009.\n\nEngr. Ernest C.A. Ndukwe\nExecutive Vice-Chairman\nNigerian Communications Commission\nAbuja – Nigeria.\n\nAPPENDIX A\n\nDuring an initial stakeholder workshop held in Lagos on 22 May 2009 PwC presented an\noverview of their work programme which included an analysis of a range of wider policy issues\nrelated to the matter of interconnection. The discussions included the following issues:\n\n1. Assessment of the impact of the subsisting interconnection regime on the development\nof the telecoms sector in Nigeria.\n\n• Impact on retail prices\n• Fixed termination (near-end / far-end)\n• Quality of Service (QoS)\n• Overall success\n\n2. To review the interconnection regime for fixed, mobile and Unified Access Services and\nLeased Lines\n\n• Impact of UASL\n• Single tariff for mobile/fixed termination?\n• Services evolution\n• Need for regulatory intervention from trunk transmission links?\n• Any other changes?\n\n3. Analysis of the current International access market and development of suitable\nRegulatory Policy guidelines on international in-bound and out-bound traffic, where\nneeded.\n\n• Incoming international calls\na. Should the termination rate depend on the country of origin?\nb. Impact of current regime?\n\n• Outgoing international calls\na. Is regulatory intervention needed in international access?\nb. Issues / problems?\n\n4. To analyse a number of options in relation to the role of transit and/or clearing house\noperators and to come to a view of the costs and benefits of these options.\n\n• Are transit services provided?\n• Are switching services provided?\n• What are the benefits of clearing houses?\n• Is regulation in transit and clearing house arrangements required?\n• Current charging mechanism?\n\nAPPENDIX B\nFurther discussed topics\n\nBeside the design of data interconnection models and data requirements some more\ngeneral topics were discussed in the stakeholder meetings:\n\ni. Is it appropriate to regulate the SMS termination fees?\n\nii. In case, the SMS termination fees are regulated, how should they be regulated?\n\niii. Is it appropriate to regulate the MMS termination fees?\n\niv. In case, the MMS termination fees are regulated, how should they be regulated?"
+  }
+ ],
+ "parser": 2
+}

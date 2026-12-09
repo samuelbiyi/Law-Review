@@ -1,0 +1,26 @@
+{
+ "id": "ncc-spectrum-900mhz-assignments",
+ "title": "Spectrum 900MHz Assignments (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/Spectrum-900MHz_Assignments.pdf"
+  }
+ ],
+ "text_hash": "b8aef9c3da026557",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "900MHz BAND OPERATOR AIRTEL 9mobile ntel GLOBACOM Tx 925-935 935-940 940-945 945-950 Rx 88…",
+   "text": "900MHz BAND OPERATOR AIRTEL 9mobile ntel GLOBACOM Tx 925-935 935-940 940-945 945-950 Rx 880 -890 890-895 895-900 900-905 STATES STATES LAGOS LAGOS OGUN OGUN ONDO ONDO OSUN OSUN EKITI EKITI OYO OYO KWARA KWARA EDO EDO DELTA DELTA RIVERS RIVERS BAYELSA BAYELSA AKWA IBOM AKWA IBOM CROSS RIVER CROSS RIVER EBONYI EBONYI ABIA ABIA IMO IMO ANAMBRA ANAMBRA AIRTEL 9mobile AIRTEL ENUGU ENUGU ntel MTN BENUE BENUE KOGI KOGI NIGER NIGER ABUJA ABUJA NASSARAWA NASSARAWA TARABA TARABA PLATEAU PLATEAU BAUCHI BAUCHI GOMBE GOMBE ADAMAWA ADAMAWA BORNO BORNO YOBE YOBE JIGAWA JIGAWA KANO KANO KADUNA KADUNA KATSINA KATSINA ZAMFARA ZAMFARA KEBBI KEBBI SOKOTO SOKOTO"
+  }
+ ],
+ "parser": 2
+}

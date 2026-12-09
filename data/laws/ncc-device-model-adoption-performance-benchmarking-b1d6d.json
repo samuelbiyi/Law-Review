@@ -1,0 +1,46 @@
+{
+ "id": "ncc-device-model-adoption-performance-benchmarking-b1d6d",
+ "title": "Device Model Adoption & Performance Benchmarking (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2025,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2025-10/Device-Model-Adoption-%26-Performance-Benchmarking.pdf"
+  }
+ ],
+ "text_hash": "e153a10052afd525",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "The Big Picture: A Market in Transition",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "The Device Landscape: Understanding Consumer Choices",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "The Performance Paradox: Where the Speed is found",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "The Digital Divide: A Persistent Challenge",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "Key Takeaways for Sector Improvement",
+   "text": "2 Proprietary & Confidential\nThe Big Picture: A Market in Transition\nOur recent analysis of nearly one million speed tests reveals major shifts in how\nNigerians connect, highlighting the powerful influence of new technology and\ndevice choices on mobile network performance:\n\n• 5G is a Game Changer: The rollout of 5G is delivering massive speed boosts. On the\nfastest networks, we observed an incredible 620% jump in performance when\nmoving from older 4G (LTE) technology to 5G. This shows 5G's massive potential to\ndramatically enhance user speed.\n\n• The Dominance of Giants: Established players Samsung and Apple firmly control\nthe market, accounting for 64% of all user-initiated speed tests in Nigeria.\n\n• Mid-Range Phones Close the Gap: You no longer need a premium flagship phone\nfor top performance. Recent data shows that mid-range devices are now directly\nchallenging their premium counterparts in terms of overall network speed and\nexperience.\n\n3 Proprietary & Confidential\nThe Device Landscape: Understanding Consumer Choices\n\n• Samsung dominates overall market share\n\n• Samsung and Apple account for over two-\nthirds of all analyzed speed tests conducted,\nindicating their strong popularity among Nigerian *based on user initiated speed tests\n\nconsumers.\n\n• Tecno represents significant consumer choice\noutside the top two brands.\n\n4 Proprietary & Confidential\nThe Performance Paradox: Where the speed is found\nData analysis reveals a crucial point about real-world\nnetwork performance: it is not exclusively tied to the Surprising Top Performer: The Samsung\nmost expensive devices. Performance is determined Galaxy A26, a mid-range model, recorded\nalso by the synergy between the device and the network the highest median download speed in our\n\n5 Proprietary & Confidential\nServices Offerings\nThe Digital Divide: A Persistent Challenge\n\nWhile performance has increased overall, a significant\ngap persists between urban and rural areas, which\nslows national progress toward digital equity.\n\n• Speed Disparity: Urban areas currently offer\nservice that is 1.3x faster than rural areas (20.1\nMbps median download speed vs. 15.0 Mbps).\n\n• Responsiveness Gap (Latency): Rural areas\nexperience 4.0 ms higher latency. This is critical\nbecause higher latency negatively impacts time-\nsensitive applications like video conferencing, online\ngaming, and financial transactions.\n\n6 Proprietary & Confidential\nServices Offerings\nThe Digital Divide: A Persistent Challenge\nRegional Unevenness: Performance is not consistent across the country. This pattern points to the need for\nmore uniform infrastructure investment to ensure all regions benefit equally.\n\n7 Proprietary & Confidential\nServices Offerings for Sector Improvement\nKey Takeaways\nFocusing on Rural Service Quality: A clear\nopportunity exists to raise the baseline quality of service\nin rural areas by establishing and meeting minimum\nperformance standards for speed and responsiveness\n\nDriving Investment in Lagging Regions: Encouraging\nnetwork build-out in underserved regions is essential to\nclose the regional performance gaps and ensure truly\n\nEnhancing Performance Transparency: Standardized,\npublic performance reporting from all operators can\nempower consumers to make better choices and foster\na competitive environment where operators are\nmotivated to step up their performance\n\n8 Proprietary & Confidential\nThank You\n\n9 Proprietary & Confidential"
+  }
+ ],
+ "parser": 2
+}

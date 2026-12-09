@@ -1,0 +1,41 @@
+{
+ "id": "sec-sec-statement-on-digital-assets-and-their-classification-and-treatment-of-september-11-2020",
+ "title": "SEC Statement on Digital Assets and their Classification and Treatment of September 11, 2020",
+ "cap": null,
+ "collection": "Circular (SEC)",
+ "jurisdiction": "Federal",
+ "year": 2020,
+ "status": "Issued by the Securities and Exchange Commission",
+ "regulator": "SEC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Securities and Exchange Commission website",
+   "url": "https://sec.gov.ng/documents/38/SEC-STATEMENT-ON-DIGITAL-ASSETS-AND-THEIR-CLASSIFICATION-AND-TREATMENT_11920.pdf"
+  }
+ ],
+ "text_hash": "884732a84d06126e",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Any person, (individual or corporate) whose activities involve any aspect of",
+   "text": "Blockchain-related and virtual digital asset services, must be registered by the\nCommission and as such, will be subject to the regulatory guidelines. Such\nservices include, but are not limited to reception, transmission and execution of\norders on behalf of other persons, dealers on own account, portfolio\nmanagement, investment advice, custodian or nominee services."
+  },
+  {
+   "num": "2",
+   "heading": "Issuers or sponsors (start-ups or existing corporations) of virtual digital assets",
+   "text": "shall be guided by the Commission’s regulation. The Commission may require\nForeign or non-residential issuers or sponsors to establish a branch office within\nNigeria. However foreign issuers or sponsors will be recognized by the\nCommission where a reciprocal agreement exists between Nigeria and the\ncountry of the foreign issuer or sponsor."
+  },
+  {
+   "num": "3",
+   "heading": "A recognition status will also be accorded, where the country of the foreign",
+   "text": "issuer or sponsor is a member of the International Organization of Securities\nCommissions (IOSCO).\n\nFor these purposes, the Commission has adopted the following with respect to virtual\ncrypto assets:\n\n“Crypto Asset” means a digital representation of value that can be digitally traded and\nfunctions as (1) a medium of exchange; and/or (2) a unit of account; and/or (3) a store\nof value, but does not have legal tender status in any jurisdiction. A Crypto Asset is –\n\na. neither issued nor guaranteed by any jurisdiction, and fulfils the above functions\nonly by agreement within the community of users of the Crypto Asset; and\nb. Distinguished from Fiat Currency and E-money.”\n\nThe SEC hereby categorizes the following virtual assets/instruments as follows:\n\nS/N VIRTUAL DIGITAL ASSET TREATMENT\n1. Crypto Asset- e.g non fiat Treated as commodities if traded on a\nvirtual currency. Recognized Investment Exchange and/or\nissued as an investment, and is subject\nto Part E of SEC Rules and Regulations\nand any other relevant sections and\nsubsequent Rules which will be enacted in\nfuture\n2. Utility Tokens or “Non- Treated as commodities. However, spot\nSecurity Tokens” (e.g., trading and transactions in Utility Tokens\nvirtual tokens. These do not fall under SEC purview unless\ntokens simply provide users conducted on a Recognized Investment\nwith a product and/or Exchange and therefore subject to Part E\nservice. of SEC Rules and Regulations and any\nother relevant sections and subsequent\nRules which will be enacted in future\n3. Security Tokens” (e.g., Deemed to be Securities pursuant to\nvirtual tokens that have the PART XVIII (315) of ISA, “definition of\nfeatures and characteristics Securities’’. All financial services activities\nof a security. Represent in relation to Security Tokens, such as\nassets such as operating primary / secondary markets,\nparticipations in real dealing / trading / managing investments\nphysical underlyings, in or advising on Security Tokens, will be\ncompanies, or earnings subject to the relevant regulatory\nstreams, or an entitlement requirements. Market intermediaries and\nto dividends or interest market operators dealing or managing\npayments. In terms of their investments in Security Tokens need to\neconomic function, the be registered / approved by SEC as\ntokens are analogous to CMOs, Recognized Investment Exchanges\nequities, bonds, etc. or Recognized Clearing Houses, as\napplicable."
+  },
+  {
+   "num": "4",
+   "heading": "Derivatives and Collective Regulated as Specified Investments",
+   "text": "Investment Funds of Crypto under the ISA & SEC Rules and\nAssets, Security Tokens Regulations. Market intermediaries and\nand Utility Tokens market operators dealing in such\nDerivatives and Collective Investment\nFunds will need to be registered /\napproved by SEC.\n\nSigned\nManagement\n11th September, 2020\n\n5"
+  }
+ ],
+ "parser": 2
+}

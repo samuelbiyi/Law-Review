@@ -1,0 +1,26 @@
+{
+ "id": "ncc-connectivity-report-geospatial-urban-rural-performance",
+ "title": "Connectivity Report Geospatial Urban Rural Performance (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-11/Connectivity-Report---Geospatial-Urban-Rural-Performance.pdf"
+  }
+ ],
+ "text_hash": "2ec4a249222c36f3",
+ "sections": [
+  {
+   "num": "19",
+   "heading": "7 Mbps 634 vs 1.4",
+   "text": "urban median download speed, about 11% tests per km² in urban vs. rural areas\nahead of rural\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nFor every operator, rural speeds are close to\n04 urban speeds\nURBAN VS. RURAL\nMedian download speed (Mbps)\n\nDifferences between\noperators are often larger 23.8 24.2\nthan the urban–rural gap\nwithin one operator. 17.8\n\nMTN Airtel\n\n■ MTN's rural speed (23.8 Mbps) is faster than the urban speed of every other operator.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nRural download speeds improved for every\n05 operator\nRURAL PROGRESS\nRural median download speed (Mbps)\n\nGlo and Airtel recorded the\nbiggest rural gains since the\nlast report (+1.5 Mbps 23.3\n\neach).\n\nMTN Airtel\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nEach operator has a distinct performance\n06 profile\nOPERATOR PROFILES\n\nOperator Upload (Mbps) urban / rural\nMTN offers the best balance.\nT2 pairs competitive MTN 24.2 / 23.8 13.1 / 12.1 29 / 32\ndownloads with very low\nupload speeds and higher Airtel 19.4 / 15.2 8.1 / 7.0 30 / 34\nlatency.\nT2 19.3 / 17.8 1.1 / 1.0 59 / 69\n\nGlo 11.1 / 10.3 4.3–4.4 32 / 34\n\nMedians, January 2025 – August 2026.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nTechnology still sets the ceiling\n07\nTECHNOLOGY\n\n■ 5G. Peaked above 200 Mbps in several months of 2025 in both urban and rural areas.\nSpeeds eased from around March 2026 but stay far above LTE.\nLTE carries most\nconnectivity nationwide; 5G ■ LTE (4G). The national workhorse: roughly 14–18 Mbps in urban areas and 10–17 Mbps in\nis much faster where it is rural areas, with latency close to 30 ms.\navailable.\n■ 3G. Single-digit download speeds and higher latency, which limits modern apps such as\nvideo calls.\n\n■ What it means. Faster rural speeds help small businesses, mobile payments and online\nlearning; wider 4G/5G access will help most.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nHow we classify urban and rural areas\n08\nMETHODOLOGY\n\nClassification follows where 1\nNigeria is split into map tiles; a tile divides into four when it holds more than 200 tests.\npeople actually use their\nphones, not administrative\n\n2\nboundaries. Classify\nTiles that reach a fine level (about 1–2 km² or smaller) are urban; larger tiles are rural.\n\n3 Compare\nMedian download, upload and latency are compared by area, operator, technology and\n\nTiles with fewer than 10 tests are excluded. White areas on maps mean no tests were recorded, not necessarily no coverage.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nAbout this report\n\nThis summary is based on the NCC Advanced Analytics report “Geospatial precision to\ndistinguish urban and rural network performance” (Q3 2026), prepared by Ookla\nAdvanced Analytics Services under the Network Improvement Programme.\n\nResults come from crowdsourced, user-initiated Speedtest® measurements (January 2025\n– August 2026). They indicate typical user experience and are not a measure of total\nnetwork capacity or coverage.\n\nAreas, operators or devices with too few valid tests are excluded or flagged. Comparisons\nrefer to the previous public report (Q1 2026).\n\nNigerian Communications Commission · Q3 2026 · Powered by Ookla Advanced Analytics"
+  }
+ ],
+ "parser": 2
+}

@@ -1,0 +1,26 @@
+{
+ "id": "ncc-2-3ghz-assignments-202306",
+ "title": "2.3GHz Assignments 202306 (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/2.3GHz%20Assignments_202306.pdf"
+  }
+ ],
+ "text_hash": "85b99dcefca2cdce",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "STATES Guard BLOCK A1 BLOCK B1 BLOCK C1",
+   "text": "STATES Guard BLOCK A1 BLOCK B1 BLOCK C1\n2300-2320 2320-2340 2340-2360 2360-2390 2390-2400\nLAGOS CYBERSPACE SKY BROADBAND OGUN OGUN ONDO ONDO OSUN OSUN EKITI EKITI OYO OYO KWARA KWARA EDO EDO DELTA CYBERSPACE TIZETI RIVERS TIZETI SKY BROADBAND BAYELSA BAYELSA AKWA IBOM TIZETI CROSS RIVER TIZETI EBONYI EBONYI TIZETI ABIA ABIA IMO TIZETI ANAMBRA TIZETI ENUGU TIZETI BENUE BENUE KOGI KOGI NIGER NIGER ABUJA ABUJA CYBERSPACE SKY BROADBAND NASSARAWA NASSARAWA TARABA TARABA PLATEAU PLATEAU BAUCHI BAUCHI GOMBE GOMBE ADAMAWA ADAMAWA BORNO BORNO YOBE YOBE JIGAWA JIGAWA KANO TIZETI KADUNA TIZETI KATSINA KATSINA ZAMFARA ZAMFARA KEBBI KEBBI SOKOTO SOKOTO"
+  }
+ ],
+ "parser": 2
+}

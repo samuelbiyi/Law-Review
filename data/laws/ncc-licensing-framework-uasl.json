@@ -1,0 +1,46 @@
+{
+ "id": "ncc-licensing-framework-uasl",
+ "title": "Licensing Framework UASL (NCC)",
+ "cap": null,
+ "collection": "Framework (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Framework",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-12/Licensing-Licensing-_Framework_UASL.pdf"
+  }
+ ],
+ "text_hash": "13cb8ede8821f559",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "33,000,000",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "20,000,000",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "16,000,000",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "14,000,000",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "9,000,000",
+   "text": "See Tier Structure in Appendix.\n\nB. The following fee schedule is proposed for any Fixed telephony operator wishing to migrate to\nunified License;\n\nOperating License Fee For Mobile Service As Appropriate\nOperating license fee for International Data Access (Gateway) 25,000,000\nOperating License fee for National long Distance 20,000,000\nOperating license fee for regional long Distance (within a state) 1,000,000\n\nLicensing Framework for\n\nNote: Any PTO wishing to migrate to Unified Licensing should surrender its existing licence and\nwould be credited the unexpired portion of its licence fees and issued a unified license of 10 years\ntenure.\n\nC. Fees to be paid by existing mobile operators wishing to migrate to Unified Licence\n\nOperating licence fee for Fixed Telephony 44,600,000\nOperating Licence fee for International Gateway 50,000,000\nOperating Licence fee for National Long Distance 20,000,000\n\nIssued by the Nigerian Communications Commission\n\nLicensing Framework for\nUnified Access Service\n\nAPPENDIX\nTier Structure\n\nS/NO. STATE TIER\n1 Lagos 1\n2 Kaduna\n3 Abuja (FCT)\n4 Kano 2\n5 Delta\n6 Rivers\n7 Anambra\n8 Abia\n9 Edo 3\n10 Ogun\n11 Oyo\n12 Akwa Ibom\n13 Bauchi\n14 Bayelsa\n15 Benue\n16 Borno\n17 Cross River\n18 Enugu 4\n19 Imo\n20 Kogi\n21 Kwara\n22 Niger\n23 Ondo\n24 Osun\n25 Plateau\n26 Ebonyi\n27 Dkiti\n28 Gombe\n29 Jigawa\n30 Katsina\n31 Kebbi 5\n32 Sokoto\n33 Taraba\n34 Yobe\n35 Adamawa\n36 Nassarawa\n37 Zamfara"
+  }
+ ],
+ "parser": 2
+}

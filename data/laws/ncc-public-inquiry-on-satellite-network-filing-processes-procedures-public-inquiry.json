@@ -1,0 +1,31 @@
+{
+ "id": "ncc-public-inquiry-on-satellite-network-filing-processes-procedures-public-inquiry",
+ "title": "Public Inquiry on Satellite Network Filing Processes & Procedures Public Inquiry (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2025,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2025-02/Legal-Reports_Public_Inquiry_Satellite_Network_Filing_Processes.pdf"
+  }
+ ],
+ "text_hash": "d297ada5fd0692bb",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Comment:",
+   "text": "Did Nigcomsat process the Nigcomsat 1 satellite filing through NCC?\n\nResponse:\nNigcomsat did not file through NCC for the failed satellite. However NCC is\nassisting Nigcomsat in the coordination of the satellite that is to be re-launched."
+  },
+  {
+   "num": "2",
+   "heading": "Comment:",
+   "text": "Can another country take the orbital slot reserved for a named country in the planned\nband? Is there a fee to be paid by the country that has a reserved orbital slot? For the\nnon-planned band, is there a limitation on filling time period? Does the regulation cover\nall the orbits? Is there a regulation on GMPCS?\n\nResponse:\nThe orbital slot in the planned band remains the property of the country it was\noriginally reserved for. The issue of fees and timing are well covered in the draft\nProcedures. The Procedures covers all orbits for satellite communication and\nsuch other orbits that may be developed in future. The ‘Commercial Satellite\nRegulations’ covers the issue of GMPCS.\n\nCLOSING\nThe Executive Commissioner (Engineering and Standards) thanked the participants and\nstakeholders for attending the Public Inquiry. He assured that the Commission will continue in\nits practice of consulting widely with the industry, the consumers as well as other stakeholders\nfor effective rule-making process and administration. The Inquiry came to a close at 12.30pm.\n\nDated the ---------------- day of ---------------------, 2009\n\nLegal Services Directorate\nNigerian Communications Commission"
+  }
+ ],
+ "parser": 2
+}

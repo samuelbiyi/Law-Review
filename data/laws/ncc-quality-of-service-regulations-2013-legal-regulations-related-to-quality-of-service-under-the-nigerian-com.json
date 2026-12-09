@@ -1,0 +1,276 @@
+{
+ "id": "ncc-quality-of-service-regulations-2013-legal-regulations-related-to-quality-of-service-under-the-nigerian-com",
+ "title": "Quality of Service Regulations, 2013 Legal regulations related to quality of service under the Nigerian Communications Act of 2003. Legal Regulations Quality of Service Nigeria Communications Act (NCC)",
+ "cap": null,
+ "collection": "Regulations (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2013,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Regulations",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/Legal-Regulations_Quality_of_Service_Regulation_2013.pdf"
+  }
+ ],
+ "text_hash": "c6d3745e730f8ee0",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Primary Reference Clock (PRC)",
+   "text": "\"\nI\n\n/\nB 155\n...,\n\"-· Synchronization Supply Unit (SSU)\n3. I SOH Equipment Clock (SEC)\nI I MTTE = 250 ns\n4. PDH Synchronization Interface\nI. Circuit Switched Dat<l Sc;vi.-;cs (CDS)"
+  },
+  {
+   "num": "2",
+   "heading": "Packet Switched Data Services (PDS)",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "GPRS Attach Success Rate",
+   "text": "PDP Context Activation Success Rate\nData Service Login success/Availability\nLatency GPRS < 500ms, EDGE <\n! Uplink/Downlink Throughput for\nVarious evolution of Mobile Technology\nI Standards International Mobile Tete-\n4. Meeting Advertisement Commitments\n5. Compensation for hours of data services\nnot rendered supply time\n6. Contention Ratio Committed Rate\nMaximum Data Rate Must be specified in the\n\nf\\\nI\n\n/ r\nB 156\n\n7. End-to-End Throughput Must be specified in the\n8. Data Rate of each link from end-to-end\n9. Data rate of slowest link (bottleneck)\n10. Permissible Download data-size per\nbilling period without additional charge\non the plan\nII. Response time in case of Major Faults\n12. Customer details including address\nand log files verification if required\n\nAdditional Thresholds for 3G Network\n13. RRC CSSR 2:98%\n14. RAB SR 2:98%\n15. RTWP :S -IOOdBm\n16. RSCP 2: -85dBm\n17. Ec/ To 2: -9dBm\n18. Tub Congestion ::;2%\n19. CS IRAT HHO Failure ::;2%\n20. PS !RAT HHO Failure ::;2%\n\nDefinitions of these parameters can be found in Schedule 2 to these Regulations.\n\n\"\nf\n\n/ r\nB 157\nDEFINITION OF TERMS AND PARAMETERS\nThe following terms shall convey the meanings ascribed to them hereunder\nin the context of these Regulations. Formula-based definitions can be implemented\nusing the formula specified hereunder or formula with similar effect (should the\ncounters specified not be directly available). All KP!s must be achieved by pre-\nand post-paid services.\nI. Call: A generic term related to the establishment, utilization and release\nof connection.\n2. Call Attempt: An attempt to achieve a connection to one or more devices\nattached to a telecommunication network.\n3. Successful Call : A call that has reached the desired number and allows\nconversation to proceed."
+  },
+  {
+   "num": "4",
+   "heading": "Busy Hour (BH) :The continuous !-hour period lying wholly in the time",
+   "text": "interval concerned (usually 24hrs) for which the traffic or number of call\nattempts is greatest."
+  },
+  {
+   "num": "5",
+   "heading": "Call Setup Success Rate (CSSR) =((I - (SDCCH Congestion)) * (I -",
+   "text": "(SDCCH Drop Rate) * (TCH Assignment Success Rate))\nOR\n100*((1 - ( (CCONGS+CCONGSSUB) I (CCALLS+CCALLSSUB)))\n* ( I - ( ( CNDROP- (CNRELCONG+ CNRELCONGSUB)) I CMSESTAB\n) ) *((TFCASSALL+TFCASSALLSUB+THCASSALL+THCASSALLSUB)\nI TASSALL )) [%)"
+  },
+  {
+   "num": "6",
+   "heading": "Call Completion Rate= CSSR *(I - TCH Drop Rate)",
+   "text": "Where TCH Drop Rate = (TFNDROP + TTFNDROP +THNDROP +\n~ THNDROPSUB)I (TFCASSALL + TFCASSALLSUB + THCASSALL +\nTHCASSALLSUB + (SUMIHOSUCC-SUMIAWSUCC-SUMIABSUCC)-\n(SUMOHOSUCC-SUMOA WSUCC-SUMOABSUCC)) * I 00 [%]"
+  },
+  {
+   "num": "7",
+   "heading": "Handover Success Rate = Successful internal and External Outgoing",
+   "text": "Handovers of Total Number of Internal and External Handover Attempts\nOR\n(SUMOHOSUCC + SUMEOHOSUCC)\nSUMEOHATT) *I 00 [%]"
+  },
+  {
+   "num": "8",
+   "heading": "Location Update Success Rate (Registered and non-registered subscribers)",
+   "text": "= (NLOCNRGSUCC + NLOCOLDSUCC + NLOCNRG2SUCC +\nNLOCOLD2SUCC) I (NLOCNRGTOT + NLOCOLDTOT +\nNLOCNRG2TOT + NLOCOLD2TOT)* 100 [%]"
+  },
+  {
+   "num": "9",
+   "heading": "Paging Success Rate = (NPAG 1 RESUC + NPAG2RESUC)I",
+   "text": "(NPAGILATOT + NPAGIGLTOT) *100 [%]\n\n\"\nI\n\n1 r\n/\nB 158\nI0. SDCCH Drop Rate= Dropped SDCCH Connections of the Total Number\nof SDCCH Connections without TCH Congestion\nOR\n\n(CNDROP - (CNRELCONG+ CNRELCONGSUB)/ CMSESTAB) *I 00\n[%]\nII. SDCCH Congestion= SDCCH Congestion 0fTotal Numl\\er ofSDCCH\nSeizure Attempts OR (CCONGS+CCONGSSUB)/ ( CCALLS+CCALLSSUB)\n*100 [%]\n12. TCH Assignment Success Rate = Successful TCH Assignments of Total\nNumber of Assignment Attempts\nOR\n\n((TFCASSALL + TFCASSALLSUB +\nTHCASSALLSUB) I TASSALL) * 100 [%]\n13. Call Setup Time (Post Dialing Delay): Time interval between the end\nof dialing by the user and the reception by him of the appropriate ring-back\ntone or recorded announcement, ·or the abandonment of the call without a\ntone.\n14. Call Drop Rate :The Call Drop Rate is the number of dropped calls\ndivided by the total number of call attempts at busy hour ex pre~ sed as a%.\nNote :A dropped call is a call that is prematurely terminated )efore being\nreleased normally by either the caller or called party.\nNumber of dropped calls x 100\nNumber of Successfully Completed Call Setups\nOR ((TFNDROP + TFNDROPSUB + THNDROP + THNDROPSUB I\n(TFCASSALL + TFCASSALLSUB + THCASSALL + THCASSALLSUB 1\n* 100\n15. Traffic Channel Congestion (TCH Cong) : This is the percentage\ncongestion of the traffic channel measured at busy hour.\nNumber of unavailable (blocked) TCH requests at all stages x I 00\nTotal Number ofTCH Requests\n16. Handover : In a mobile systems, a system-driven change of the current\nassociation between an established connection and a channel (mobile to base\nstation and/or base station to mobile channel) in the radio segment spanned by\none cell. The change may result in an association between the connection and\na new channel either in the same cell or in a different cell. The handover\nrequest may be issued due to deteriorated transmission quality of the channel\nas determined on the basis of a quality criterion (signal strength, carrier to\ninterference ratio, etc.).\n17. Interconnect Circuit (Pol) Congestion: This is the percentage congestion\nof the Interconnect Circuits measured at busy hour.\nTotal Number of unavailable Pol circuit requests x I 00\nTotal Number of available Pol circuits\n\nr>\n!\n\n/\"\nB 158"
+  },
+  {
+   "num": "10",
+   "heading": "SDCCH Drop Rate= Dropped SDCCH Connections of the Total Number",
+   "text": "ofSDCCH Connections without TCH Congestion\nOR\n\n(CNDROP - (CNRELCONG+ CNRELCONGSUB)/ CMSESTAB) *100\n[%]"
+  },
+  {
+   "num": "11",
+   "heading": "SDCCH Congestion =SDCCH Congestion 0fTotal Numb,e r ofSDCCH",
+   "text": "Seizure Attempts OR (CCONGS+CCONGSSUB)/ t CCALLS+CCALLSSVB)\n*100 [%]"
+  },
+  {
+   "num": "12",
+   "heading": "TCH Assignment Success Rate= Successful TCH Assignments ofTotal",
+   "text": "Number of Assignment Attempts\nOR\n\n((TFCASSALL + TFCASSALLSUB +\nTHCASSALLSUB) I TASSALL) * 100 [%]"
+  },
+  {
+   "num": "13",
+   "heading": "Call Setup Time (Post Dialing Delay): Time inteiVal between the end",
+   "text": "of dialing by the user and the reception by him of the approop riate ring-back\ntone or recorded announcement, 'or the abandonment of the call without a\ntone."
+  },
+  {
+   "num": "14",
+   "heading": "Call Drop Rate :The Call Drop Rate is the number of dropped calls",
+   "text": "divided by the total number of call attempts at busy hour ex pre~ sed as a%.\nNote : A dropped call is a call that is prematurely terminated 'x;fore being\nreleased normally by either the caller or called party.\nNumber of dropped calls x 100\nNumber of Successfully Completed Call Setups\nOR ((TFNDROP + TFNDROPSVB + THNDROP + THNDROPSU B I\n(TFCASSALL + TFCASSALLSUB + THCASSALL + THCASSALLSUB/\n* 100"
+  },
+  {
+   "num": "15",
+   "heading": "Traffic Channel Congestion (TCH Cong) : This is the percentage",
+   "text": "congestion of the traffic channel measured at busy hour.\nNumber of unavailable (blocked) TCH requests at all stages x l 00\nTotal Number ofTCH Requests"
+  },
+  {
+   "num": "16",
+   "heading": "Handover : In a mobile systems, a system-driven change of the current",
+   "text": "association between an established connection and a channel (mobile to base\nstation and/or base station to mobile channel) in the radio segment spanned by\none cell. The change may result in an association between the connection and\na new channel either in the same cell or in a different cell. The handover\nrequest may be issued due to deteriorated transmission quality of the channel\nas detennined on the basis of a quality criterion (signal strength, carrier to\ninterference ratio, etc.)."
+  },
+  {
+   "num": "17",
+   "heading": "Interconnect Circuit (Pol) Congestion: This is the percentage congestion",
+   "text": "of the Interconnect Circuits measured at busy hour.\nTotal Number of unavailable Pol circuit requests x I 00\nTotal Number of available Pol circuits\n\n(I\n\nI\n\n/ ('\nB 159"
+  },
+  {
+   "num": "18",
+   "heading": "Processor Load : This is the percentage of MSC Processor Workload",
+   "text": "measured at busy hour.\nI. BH Hr .R. VLR; MSC Uti!izution :%Capacity Utilizr.tion ofHLR. VLR\nand MSC ut busy hour.\nH. Trausceiver Unit (TKX) Utilization :%Capacity Utilization ofTRX\nat busy hour."
+  },
+  {
+   "num": "19",
+   "heading": "No. of Interconnect points per zone: Is the existence of at least one",
+   "text": "interconnection point per zone."
+  },
+  {
+   "num": "20",
+   "heading": "Interference Protection Ratio : !s the interference protection due to Co-",
+   "text": "Channel and Adjacent Channels."
+  },
+  {
+   "num": "21",
+   "heading": "Resolution Time of CIC mismatch : ls the time taken to resolve a ere",
+   "text": "mismatch."
+  },
+  {
+   "num": "22",
+   "heading": "Resolution time of BTS faults impacting on traffic : This is the time",
+   "text": "taken to resolve faults that hinder traffic How in the BTS."
+  },
+  {
+   "num": "23",
+   "heading": "Resolution time of BSC faults impacting on traffic : This is the time",
+   "text": "; taken to resolve faults that hinder traffic flow in the BSC."
+  },
+  {
+   "num": "24",
+   "heading": "Resolution lime of MSC faults impacting on traffic : This is the time",
+   "text": "taken to resolve faults that hinder traffic flow in the MSC."
+  },
+  {
+   "num": "25",
+   "heading": "Time to repair other failures that affect traffic :Time take!\" to repair",
+   "text": "other failures (not specifically captured in other parts of this document) that\naffect traffic. ·"
+  },
+  {
+   "num": "26",
+   "heading": "Maximum time for TransmTssioniPhysicai link outages: is the Maximum",
+   "text": "time allowed for transmission/Physical link to remain in a failed state or state\nof operation that negatively affects services to consumers."
+  },
+  {
+   "num": "27",
+   "heading": "Service Coverage in cities/towns : Is the measured Radio Signal Level",
+   "text": "in urban and sub-urban areas, in~door and out-door and in moving vehicles in\n'dBm). ·"
+  },
+  {
+   "num": "28",
+   "heading": "Percentage ofRadio Links with Space and Frequency Diversity : Is the",
+   "text": "percentage ofMicrowave Transmission Links employing Space and Frequency\ndiversity in the entire transmission network."
+  },
+  {
+   "num": "29",
+   "heading": "Conversational Voice Quality : Is the Mean Opinion Score (MOS) of",
+   "text": "the speech quality perceived by Caller or Called party in accordance with\nITU- T P.862."
+  },
+  {
+   "num": "30",
+   "heading": "Compression Ratio : Is the compression ratio on the transmission",
+   "text": "network."
+  },
+  {
+   "num": "31",
+   "heading": "Vo zce Encoding : Is the type of voice encoding that is used on the radio",
+   "text": "network."
+  },
+  {
+   "num": "32",
+   "heading": "SMS Delivery Success Rate :Is the ratio of the failed SMS to the total",
+   "text": "number of delivered SMS at busy hour if the recipient is active and in coverage\narea.\nNumber ofSMS received by recipient X 100\nTotal Number of SMS sent to the recipient\n\nII\nr\n\n/~\nB 160"
+  },
+  {
+   "num": "33",
+   "heading": "SMS End-to-End Delivery time: Is the maximum End-to-End delivery",
+   "text": "time of SMS if the recipient is active and in the coverage area."
+  },
+  {
+   "num": "34",
+   "heading": "Number of Complaints per day related to :",
+   "text": "(i) One way or both way loss ofaudio :A situation whereby either caller\nor called party cannot hear the audio message or both could not hear each\nother.\n(ii) Cross-Talk: A situation whereby unintended conversatiu r. interferes\nwith that of caller or called party or both.\n(iii) Call Misdirection to unintended number : A situation whereby a\ncall is terminated at unintended destination.\n(iv) Voice Quantity: Conversation with bad speech qual ity"
+  },
+  {
+   "num": "35",
+   "heading": "Number of complaints per day in respect of Network blocking of",
+   "text": "incoming calls: Number of complaints received per day in respect of blocking\nof incoming calls in the network."
+  },
+  {
+   "num": "36",
+   "heading": "Number of complaints per day related to inability to meet SMSIMMS",
+   "text": "End-to-End Delivery Time Threshold : Complaints per day received on the\nnetwork related to inability to meet SMS/MMS delivery time."
+  },
+  {
+   "num": "37",
+   "heading": "SMS Delivery Failure Rate : This is the ratio of SMS undelivered to",
+   "text": "recipient to the total number of SMS received at the Service Center for the\nrecipient.\nNumber of SMS to recipient undelivered x I 00\nTotal Number of SMS received at Service Center"
+  },
+  {
+   "num": "38",
+   "heading": "Voice Mail related complaints per day: The complaints related to voice-",
+   "text": "mail received per day."
+  },
+  {
+   "num": "39",
+   "heading": "Acknowledgement of delivery of SMSIMMSIIMS messages sent :",
+   "text": "Successful delivery acknowledgement ofSMS/MMS!lMS messages sent must\nbe received by the sender for all messages delivered."
+  },
+  {
+   "num": "40",
+   "heading": "Cost information for all completed calls or Revenue Generative Events",
+   "text": "(RGE) via text to consumer : Charging information must be communicated to\nthe consumer for all calls and ROEs on the network."
+  },
+  {
+   "num": "41",
+   "heading": "Circuit Switched Data Services (CDS) : Upstream/Downstream",
+   "text": "throughput of Circuit Switched Data Services. Greater or equal to 95% of the\nagreed data rate must be delivered to customer at busy hour."
+  },
+  {
+   "num": "42",
+   "heading": "Packet Switched Data Services (PDS) : Upstream/Downstream",
+   "text": "throughput of Packet Switched Data Services. Greater or equal to 95% of the\nagreed data rate must be delivered to customer at busy hour."
+  },
+  {
+   "num": "43",
+   "heading": "CIC: Circuit Identification Code.",
+   "text": ""
+  },
+  {
+   "num": "44",
+   "heading": "RGE : Revenue Generating Event (ROE) is any action by one or more",
+   "text": "subscribers that leads to Revenue being derived directly or indirectly by one\nor more operators. Examples include but not limited to Sending or Receiving\nCalls I Sf\\jSI MMS/ data Down-load/ Line rental Payment, etc.\n\n\"\nI\n\n/ \"\nB 161"
+  },
+  {
+   "num": "45",
+   "heading": "MSCIVLR, MSS System Availability/Down Time: Amount of time the",
+   "text": "MSC and MSC-S were in/out of service during a given period excluding planned\noutage. Obtainable from system logs."
+  },
+  {
+   "num": "46",
+   "heading": "Signaling (SS7) Linir.Avuilubility : Avail::.bi!it-; for ETSI SS7 signaling",
+   "text": "netv.:ork, cv4i1uatcd 0.3 :\n(ASLDUR I (ASLDUR+UNAVAILDUR)) * 100"
+  },
+  {
+   "num": "47",
+   "heading": "Signaling (SS7) LinkSet Unavailability : Duration of unavailabi hty of",
+   "text": "signaling link se in seconds, evaluated from : STUNADURAT"
+  },
+  {
+   "num": "48",
+   "heading": "Answer Seizurr> Ratio {ASR): ,A.nsv;cr/Seizurt: ratio (ASR) is the number",
+   "text": "of successfully answered calls divided by the total number of calls attempted\n(seizures) multiplied by 100. Jt is evaluated as foiiows:\nNumber of B answers in the Incoming route\nASR_IN = (NANSWERSIJNCALLSl)*lOO\nNumber of B answers in the Outgoing route\nASR_OUT= (NANSWERSO/NCALLSO)* I 00\nNumber of calls answereu (B-answer) for both outgoing and lnco'll ing calls\nASR_TOT = ((NANSWERSI+ NANSWERSO) /(NCALLSI+\nNCALLSO))*tOO"
+  },
+  {
+   "num": "49",
+   "heading": "Background Block Error Ratio (BBER) ·The ratio ofBackf,round Block",
+   "text": "Errors (BBE) to total blocks in available time during a fixed measurement\ninterval. The count of total biOC!o..S t:x~.-iuue::. aii ulu~.-ks during Severely Error\nSeconds (SESs). It is expressed as :\nBBER = BBE/(TI-UAS-SES)\nTI =Total Measurement Time\nUAS = Unavailable Second"
+  },
+  {
+   "num": "50",
+   "heading": "Error Second Ratio (ESR) : The ratio of Error Second (ES) to total",
+   "text": "seconds in available time during a fixed measurement interval. It is expressed\nas:\nESR = [ES/(TI-UAS)]"
+  },
+  {
+   "num": "51",
+   "heading": "Severely Error Seconds (SESR) : SESR is a one-second period that",
+   "text": "contains over 30 percent error blocks or at least one defect. SES is a subset of\nES. It is expressed as :\nSESR = [SES/(TI-UAS)]\nWHERE:\nCCONGS - Congestion counter for underlaid subcell. Stepped per\ncongested allocation attempt. The counter for overlaid subcell is CCONGSSUB\nCCALLS- Channel allocation attempt counter (on SDCCH). The Counter\nfor overlaid subcell is CCALLSSUB\nCNDROP- The total number of dropped SDCCH channels in a cell\nB 162\nCNRELCONG- Number of released connection on SDCCH due to TCH-\nand transcoder congestion in underlaid and overlaid subcell The subset for\noverlaid subcells is CNRELCONGSUB. Note That CNDROP l: stepped at the\nsame time.\nCMSESTAB - Successful MS channel establishments bn SDCCH. This .\ncounter is a sum of both overlaid and underlaid subcells.\nTFNDROP - The total number of dropped full-rate TCH in l•nderlaid\nsubcell. The identical counter for overlaid subcells, TFNDR0PSUB. The\ncorresponding counters for half-rate, THNDROP and THNDROPSUB,\nrespectively.\n\nTFCASSALL - Number of assignment complete messages for all MS\npower classes in underlaid subcell, full-rate. The identical counter for overlaid\nsubcells, TFCASSALLSUB. The corresponding counters for half-rate,\nTHCASSALL and THCASSALLSUB, respectively.\nTCASSALL- Successful assignment attempts ·\nTASSALL- Assignment attempts for all MS power classes.\nSUMOHOSUCC - Sum of Successful Internal Handovers (Outgoing\nHand over)\nSVMOABSUCC- Sum of Successful Internal Assignment Handovers to\nBetter Cell (Outgoing Handover)\nSUMOAWSUCC- Sum of Successful Internal Assignment Handovers to\nWorse Cell (Outgoing Handover)\nSUMIHOSUCC - Sum of Successful Internal Handove'rs (Incoming\nHand over)\nSUMIABSUCC- Sum of Successful Internal Assignment Handovers to\nBetter Cell (Incoming Handover)\nSUM fA WSUCC - Sum of Successful Internal Assignment Hand overs to\nWorse Cell (Incoming Handover)\nSUMOHOATT- Sum of Internal Handover Attempts (Outgoing\nHan dover)\nSUMEOHOATT- Sum of External handover Attempts (Outgoing\nHandover)\nNPAGlLOTOT- No. of first global page attempts over A-Interface\nNPAG2LOTOT- No. of repeated page attempts to a location area over A-\nInterface\nNPAG2GLTOT- No. of repeated global page attempts over A-Interface\nNPAG I RESUCC- No. of page responses to first page over A- interface\nNPAG2RESUCC- No. of page responses to repeated page over A- interface\nNLOCOLDTOT- Total no. of location updating attempts for already\nregistered subscribers over A-interface and lu-interface\n\n\"\nf\n\n/ r\nB 163\nNLOCNRGTOT- Total no. of location updating attempts from non-\nregistered subscribers (IMSI attach, normal LU or periodic LU) over A-interface\nand Ju-interface\nNLOCOLDSUCC - No. of successful location updating for already\nregistered subscribers over A-interface and Iu-interface\nNLOCNRGSUCC- No. of successful location updating for non-registered\nsubscribers over A-interface and Ju-interface\nNLOCNRG2TOT - Number of location updating attempts from non-\nregistered subscribers (JMSI attach, normal location updating, or periodic\nupdating) over Gs-Interface\nNLOCNRG2SUCC - Number of successful location updates for non-\nregistered subscribers over Gs-lnterface\nNLOCOLD2TOT - Number of location updating attempts for already\nregistered subscribers over Gs-lnterface\nNLOCOLD2SUCC - Number of successful location updates for already\nregistered subscribers over Gs-lnterface.\nASLDUR- Accumulated duration in seconds the link is in in-service state\nincremented by the duration in seconds the link is in in-service state.\nUNAVAlLDUR - Accumulated duration in seconds a link is unavailable\nbecause of any reason incremented by the duration in seconds a link is\nunavailable because of any reason.\nSTUNADURAT- Duration of unavailability of signaling link set, in\nseconds.\nNANSWERSl - Number ofB-answers in the incoming route.\nNANSWERSO - Number of B-answers in the outgoing route.\nNCALLSI - Number of detected seizures, (incoming route). The counter\nis stepped up when an accepted seizure is received.\nNCALLSO - Number of seizure attempts (bids), outgoing route.\nGPRS_AITACH_SUC- The number of successfully performed GPRS\nAttach procedures within this SGSN of total number of attempts of attach\nprocedures.\nSUCC- PDP- CONTEXT- ACT - Successful GPRS attaches is considered\nto be successful when 'PDP activation accept' is send from SGSN to MS.\nTDEV - Time Deviation.\nMTIE - Maximum Time Interval Error.\nRRC_CSSR- Radio Resource Call Setup Success Rate which depends\non CE(Channel Element) or Transmission Resources\nRAB_SR- Radio Access Bearer Success Rate which depends on CE\n(Channel Element) or Transmission Resources\nRTWP - Received Total Wideband Power\n\nfl\nI\n\n/\nB 164\nRSCP- Received Signal Code Power\nlub- Transmission Interface\n\nEc/I.o - Chip Energy per Interferencrc; Spect~l Density\nCS_ IRAT HHO Failure- Circuit Switch lnter Radio Access Technology\nHard Handover Failure\nPS_ IRAT HHO Failure- Packet Switch Inter Radio Access Technology\nHard Handover Failure\nCell - Emission coverage area ot a cell site\nA CELL SITE is a term used to describe a site where antennas ancl elet;tronic\ncommunications equipment are placed, usually on a radio mast, towe& or other\nhigh place, to create a cell in a cellular network\nBASE TRANSCEIVER STATION (BTS) also referred to as the radio base\nstation (RBS), node B (in 3G Networks), eNB (in LTE Standard) or, simply,\nthe base station (BS) is a piece of equipment that f~.ci1itates wireless\ncommunication between user equipment (UE) and a networ'«.\nBASE STATION CONTROLLER (BSC) is equipment thal provides the\nintelligence behind the BTSs. It has tens or even hundreds oiBT3.s under its\ncontrol. The BSC handles allocation of radio channels, receives ,,...eas:.~rements\nfrom the mobile phones, and controls handovers from BTS to BTS.\nThe Mobile Switching Center (MSC) is the primary service de 1ivery node\nfor GSM/CDMA, responsible for routing voice calls and SMS as Wi~l1 as other\nservices. It has a number of BSCs under its control. The MSC sets up anJ\nreleases the end-to-end connection, handles mobility and hand-Gver\nrequirements during the call and takes care of charging and real time pre-pa;1\naccount monitoring.\n3G refers to Third Generation\nLTE refers to Long Term Evolution\nPol : Point of Interconnect\nGeneral packet radio service (GPRS) : ·is a packet oriented mobile data\nservice on the 2G and 3G cellular communication systems.\nEnhanced Data rates for GSM Evolution (EDGE) (also known as Enhanced\nGPRS (EGPRS) : is a digital mobile phone technology that allows improved\ndata transmission rates as a backward-compatible extension of(Giobal System\nfor Mobile Communications (GSM).\nNetwork Segment: is an identifiable part of a Telecommunications Network\nsuch as BTS, BSC, MSC, Interfaces, etc.\nHigh Speed Packet Access ·(HSPA) is an amalgamation of two mobile\ntelephony protocols, High Speed Downlink Packet Access (HSDPA) and High\nSpeed Uplink Packet Access (HSUPA) that extends and improves the\nperformance of existing Wideband COMA (WCDMA) protocols.\n\n-------------------------\n\"\nI\nB 165\nSCHEDULE3\nFINES FOR CONTRAVENTION\nFines will be calculated on the basis of the provisions of regulation 13 hereof\nfor each Parameter and Key performance indicator for a service, for each Reporting\nArea, for each identified network segment or node and for each Reporting Period a\nLicensee shall have contravened these Regulations as follows :\nOffence Maximum fine per Contravention\n(I) Failure by a Licensee to perform\nm ea sure me nt, reporting and contravention and N-2,500,000 for\nrecord keep ing tasks set out in\nregulation I0. continues to occur.\n\n(2) Failure by a Licensee to meet and --. N-15,000,000 for each act of\nmaint ai n a Target for the contravention and N-2,500,000 for\nParameter and the Service. each day that the contravention\n\n(3) Failure by a Licensee to submit, --. N-15,000,000 for each act of\nduring a time period specified by contravention and N-2,500,000 for\nthe Commission, information each day that the contravention\nrequested by the Commission continues to occur.\npursuant to regulation 10 (c) or\nregulation 15.\n\n(4) Submission or publication of false __. N-15,000 ,000 for each act of\nor misleading information about\nquality of service by Licensee.\n-~\n\n(5) Obstructing or preventing an --. N-15,000,000 for each act of\ninvestigation by the Commission\nin respect of the quality of service each day that the contravention\nmeasurement, reporting, data persists.\ncollection, and record keeping\nprocedures by a Licensee, its\nofficers, agents, servants, privies\netc.\nIn imposing a fine for each Contravention, pursuant to the applicable\nprovisions of the Nigerian Communications Commission (Enforcement Processes,\netc.) Regulations, 2005 or any amendment thereof, or in accordance with the\nprovisions of these Regulations, where there is any difference or conflict between\nthe fines specified in the Nigerian Communications (Enforcement Processes etc)\nRegulations 2005 or any other Regulation and those specified in these Regulations,\nthe fines specified in the most recent of the Regulations shall prevail.\n\n\"\nI\nB 166\nMADE atAbuja this 22nd day of March, 2013.\n\n(This note does not form part of these Regulations bul is\nThese Regulations revokes the Quality of Service Reg!Jiaiions, 2012 and\nseeks to ensure the protection and promotion of the interests of cons timers against\nunfair practices including matters relating to tariffs and charges, •he availability\nand quality of communications services, equipment and facilities. It also stipulates\nthe minimum quality and standards of service, associated measuremen,:;, reporting\nand record keeping tasks.\n\n\"\nI\n\n/ 0"
+  }
+ ],
+ "parser": 2
+}

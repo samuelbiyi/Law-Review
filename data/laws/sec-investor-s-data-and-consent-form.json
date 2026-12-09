@@ -1,0 +1,36 @@
+{
+ "id": "sec-investor-s-data-and-consent-form",
+ "title": "Investor’s Data and Consent Form (SEC)",
+ "cap": null,
+ "collection": "Circular (SEC)",
+ "jurisdiction": "Federal",
+ "year": null,
+ "status": "Issued by the Securities and Exchange Commission",
+ "regulator": "SEC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Securities and Exchange Commission website",
+   "url": "https://sec.gov.ng/documents/44/Investors-Data-and-Consent-Form.pdf"
+  }
+ ],
+ "text_hash": "63d08d1345f9ee9f",
+ "sections": [
+  {
+   "num": "4",
+   "heading": "Source of Funds:",
+   "text": "Source of Funds:\n\nDirectors/ Partners\nS/N Name Address BVN NIN\n1.\n\n2.\n\n3.\n\n4."
+  },
+  {
+   "num": "8",
+   "heading": "S/N Name Address",
+   "text": "S/N Name Address"
+  },
+  {
+   "num": "10",
+   "heading": "SECTION D – CAPITAL MARKET OPERATOR (CMO) DETAILS",
+   "text": "SECTION D – CAPITAL MARKET OPERATOR (CMO) DETAILS\n\nName of CMO:\nFunction(s):\nStockbroker’s Code (If any): Registrars’ ID No (If any):\n\nCONSENT CLAUSE\n\nI/We ___________________________ hereby give consent that my/our data may be processed by\nauthorized entities such as Broker/Dealers, Fund/Portfolio Managers, Clearing Houses, Depositories,\nRegistrars, Banks, Custodians, Nominees, Exchanges, Securities & Exchange Commission(SEC) and other\nauthorized entities approved by SEC for the purpose of my/ our transactions in securities and other\npurposes directly related to it. I/ we further consent that my/our data can be shared between these\nentities for the purpose of performing the service. The proceeds of sale of my/ our investments and\nreturn on investments including dividend, interest, lease rentals and any other form of return on\ninvestments should be paid to the bank account disclosed in this form.\n\nAuthorised Signatory/ Thumbprint (1) Authorised Signatory/ Thumbprint (2)\n\nCompany Seal Signature/Stamp of CMO"
+  }
+ ],
+ "parser": 2
+}

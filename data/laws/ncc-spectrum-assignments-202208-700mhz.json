@@ -1,0 +1,26 @@
+{
+ "id": "ncc-spectrum-assignments-202208-700mhz",
+ "title": "Spectrum Assignments 202208 700MHz (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/Spectrum-Assignments_202208_700MHz.pdf"
+  }
+ ],
+ "text_hash": "eecb3e7354ab6daf",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "700MHz BAND CHANNEL BLOCK A B 10 MHz 10MHz STATES Tx MHz 713 - 723 Rx MHz 768 - 778 778 - …",
+   "text": "700MHz BAND CHANNEL BLOCK A B 10 MHz 10MHz STATES Tx MHz 713 - 723 Rx MHz 768 - 778 778 - 788 LAGOS LAGOS OGUN OGUN ONDO ONDO OSUN OSUN EKITI EKITI OYO OYO KWARA KWARA EDO EDO DELTA DELTA RIVERS RIVERS BAYELSA BAYELSA MTN NIGERIA AKWA IBOM AKWA IBOM CROSS RIVER CROSS RIVER EBONYI EBONYI ABIA ABIA IMO IMO ANAMBRA ANAMBRA ENUGU ENUGU BENUE BENUE KOGI KOGI NIGER NIGER ABUJA ABUJA NASSARAWA NASSARAWA TARABA TARABA PLATEAU PLATEAU BAUCHI BAUCHI GOMBE GOMBE ADAMAWA ADAMAWA BORNO BORNO YOBE YOBE JIGAWA JIGAWA KANO KANO KADUNA KADUNA KATSINA KATSINA ZAMFARA ZAMFARA KEBBI KEBBI SOKOTO SOKOTO"
+  }
+ ],
+ "parser": 2
+}

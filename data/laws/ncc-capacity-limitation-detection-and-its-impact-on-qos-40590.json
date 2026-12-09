@@ -1,0 +1,26 @@
+{
+ "id": "ncc-capacity-limitation-detection-and-its-impact-on-qos-40590",
+ "title": "Capacity Limitation Detection and its Impact on QoS (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-11/Capacity-Limitation-Detection-and-its-Impact-on-QoS.pdf"
+  }
+ ],
+ "text_hash": "0741905f44daa688",
+ "sections": [
+  {
+   "num": "0",
+   "heading": "2% 0 km²",
+   "text": "of rural area is affected, for every operator of T2's urban footprint shows download\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nUrban download congestion rose for three of\n04 the four operators\nTREND\nShare of urban area with download congestion (%)\n\nUrban footprints grew 17–\n32%, yet the congested 7.5%\nshare still rose for MTN, 6.7%\nAirtel and Glo. Demand in\nbusy areas is growing faster 4.4%\nthan capacity.\n\nMTN Airtel Glo T2\n\n■ Airtel saw the largest rise from 2.6% to 4.4%, after being the least-affected major operator in February.\n■ T2 stays clear its smaller, localised user base keeps it free of download congestion.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nEvery operator expanded its urban footprint\n05 again\nFOOTPRINT\n\nUrban area Feb 2026 Urban area Aug 2026\nOperator Growth\nT2 grew fastest in relative\nterms (+32.2%), while MTN MTN 23,376 27,417 +17.3% 2,068\nstill has the largest urban\nfootprint at 27,417 km². Airtel 19,899 24,451 +22.9% 1,080\n\nGlo 15,496 18,972 +22.4% 746\n\nT2 1,951 2,579 +32.2% 0\n\nRural footprints: Airtel 129,241 km² and MTN 118,118 km² remain the largest.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nDownloads are far more affected than\n06 uploads\nDOWNLOADS VS. UPLOADS\nShare of urban area with congestion, August 2026 (%)\n\nCongestion is driven mainly\nby consumption-heavy use 7.5%\nsuch as video streaming and\nlarge downloads, not by\nuploads. 4.4%\n\n0.8% 1.0%\n\nMTN Airtel Glo T2\n\n■ Upload congestion affects 1% or less of urban area for every operator.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nCongestion is local and mostly urban\n07\nWHERE CONGESTION APPEARS\n\n■ Cities. Maps of Abuja, Kano, Ibadan, Lagos and Benin show congestion concentrated in the\ndensest, highest-activity zones of each city.\nMost rural areas show no\ncapacity problems, but ■ Rural areas. 0.2% or less of rural area shows download congestion for any operator.\nmany have too few tests for\na firm assessment. ■ Network reach. MTN and Airtel have the widest coverage; T2's presence remains limited\nto specific markets.\n\n■ What it means. Because congestion sits where transport infrastructure already exists,\nexpanding 5G in busy urban areas is the most effective response.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nHow we detect congestion: the night vs. day\n08 test\nMETHODOLOGY\n\nEach area's daytime speed is 1\nSpeeds measured 00:00–06:00, when networks are quiet.\ncompared with its own\nquiet-hours speed.\n\n2 Daytime check\nSpeeds measured 06:00–23:59, during normal and peak use.\n\n3 Flag congestion\nAn area is congested if daytime speed falls below 50% of its night speed.\n\nNigeria is divided into grid squares from ~5,660 km² down to 5 km². An area needs more than 10 tests by day and by night to be\nassessed.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nAbout this report\n\nThis summary is based on the NCC Advanced Analytics report “Capacity limitation\ndetection and its impact on QoS” (Q3 2026), prepared by Ookla Advanced Analytics\nServices under the Network Improvement Programme.\n\nResults come from crowdsourced, user-initiated Speedtest® measurements (up to August\n2026). They indicate typical user experience and are not a measure of total network\ncapacity or coverage.\n\nAreas, operators or devices with too few valid tests are excluded or flagged. Comparisons\nrefer to the previous public report (Q1 2026).\n\nNigerian Communications Commission · Q3 2026 · Powered by Ookla Advanced Analytics"
+  }
+ ],
+ "parser": 2
+}

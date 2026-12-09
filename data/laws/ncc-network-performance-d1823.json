@@ -1,0 +1,26 @@
+{
+ "id": "ncc-network-performance-d1823",
+ "title": "Network Performance (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-11/Network-Performance.pdf"
+  }
+ ],
+ "text_hash": "3f29ee3ba3c6beec",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Nigerian Communications Commission",
+   "text": "Nigerian Communications Commission\nNetwork Improvement Programme\n\nNetwork Performance\nQ3 2026 Public Report | Data: January 2025 – August 2026\n\nPublic report · Powered by Ookla Advanced Analytics\nWhat this report covers\n02\nCONTENTS\n\n03 Key findings at a glance\nThis report links measured\nnetwork quality with the 04\nexperience and views of\nusers. 05\n\n06 5G use in Lagos and Abuja\n\n07 5G use by operator\n\n08 What it means\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\n5G use has grown in Lagos and Abuja, but\n03 customer sentiment remains negative.\nAT A GLANCE\n\n52% 44%\nMTN keeps the strongest\noverall profile, but no\noperator leads on every\nmeasure or in every state. of 5G-capable device activity in Abuja now of 5G-capable device activity in Lagos now\nruns on 5G (31% in February) runs on 5G (28% in February)\n\n1,031 4 of 4\nLagos areas rated high or critical priority for operators still hold a negative Net Promoter\n5G improvement Score\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nEach operator has clear strengths and\n04 weaknesses\nOPERATOR COMPARISON\n\nOperator Trend since Feb 2026\nLeadership depends on the\nmeasure: MTN leads on MTN Sustained leadership\nspeed and stability, T2 on\nreal-time readiness. Airtel Steady\n\nT2 Mixed but competitive\n\nGlo Persistent bottlenecks\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nCustomer sentiment slipped for every\n05 operator\nCUSTOMER SENTIMENT\n\nOperator NPS Feb 2026 NPS Aug 2026 Rank Aug 2026\nDissatisfaction is linked\nmore to network availability MTN -0.26 -0.28 1\nand access to 5G than to\npeak download speed. Glo -0.22 -0.30 2\n\nT2* -0.22 -0.38 3\n\nAirtel -0.36 -0.40 4\n\nNet Promoter Score = % promoters minus % detractors. *T2 result based on only 13 responses.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nMore 5G-capable devices are now connecting\n06 on 5G\n5G IN MAJOR CITIES\nShare of 5G-capable device activity on 5G (%)\n\nAbout half of capable-device\nactivity still happens 52.3%\nwithout 5G, so the gap 43.6%\nremains large.\n\nAbuja (FCT) Lagos\n\n■ Priority areas include civic and cultural centres, busy mixed residential–business districts, and transport and\nairport corridors.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nMTN leads 5G use in both cities; Glo shows\n07 almost none\n5G BY OPERATOR\nShare of 5G-capable device activity on 5G, August 2026 (%)\n\nAll operators have room to\nconvert more device 51.3%\nreadiness into actual 5G use.\n\nMTN Airtel\n\n■ T2 results are based on a small number of measurements.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nQuality is more than speed\n08\nWHAT IT MEANS\n\n■ Beyond speed. Latency, jitter, browsing, streaming and real-time readiness all shape how\nusers experience the network.\nTargeted upgrades where\nseveral weaknesses overlap ■ Critical clusters. 1,031 areas in Lagos and 287 in Abuja are rated high or critical priority for\nwill do the most for users. 5G, where device demand and coverage gaps overlap.\n\n■ Mixed urban–rural picture. Urban areas lead on download speed (19.7 vs. 17.8 Mbps),\nbut real-time readiness is higher in rural areas.\n\n■ Technology upgrades. LTE enhancement and selective 5G expansion remain the main path\nto a more consistent experience.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nAbout this report\n\nThis summary is based on the NCC Advanced Analytics report “Network performance”\n(Q3 2026), prepared by Ookla Advanced Analytics Services under the Network\nImprovement Programme.\n\nResults come from crowdsourced, user-initiated Speedtest® measurements (January 2025\n– August 2026). They indicate typical user experience and are not a measure of total\nnetwork capacity or coverage.\n\nAreas, operators or devices with too few valid tests are excluded or flagged. Comparisons\nrefer to the previous public report (Q1 2026).\n\nNigerian Communications Commission · Q3 2026 · Powered by Ookla Advanced Analytics"
+  }
+ ],
+ "parser": 2
+}

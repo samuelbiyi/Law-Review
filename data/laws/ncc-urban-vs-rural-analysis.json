@@ -1,0 +1,51 @@
+{
+ "id": "ncc-urban-vs-rural-analysis",
+ "title": "Urban vs Rural Analysis (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-07/Urban-vs-Rural-Analysis.pdf"
+  }
+ ],
+ "text_hash": "21a780624dbb0665",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Executive Overview",
+   "text": "Mapping the Nation's Real Network Footprint\n\nA New Way to Measure: This final assessment moves away from rigid administrative state\nborders. Instead, it uses actual human activity across 739,294 real-world network tests to\nmap out where infrastructure is actively being used.\n\nThe Core Takeaway: Your digital experience is strongly influenced by your geographical\nenvironment, but the performance gap between urban centers and rural corridors is gradually\nshifting due to modernization.\n\nOur Journey Together: This concluding deck ties together everything we found: The\nGeographic Split ➔ How Technology Generations Behave ➔ What it Means for Consumer\nChoices ➔ Our Roadmap for a Balanced Digital Space.\n\n3 Proprietary & Confidential\nServices"
+  },
+  {
+   "num": "2",
+   "heading": "UrbanOfferings",
+   "text": "Hubs vs. Rural Plain Environments\nThe Daily Experience: Understanding Environmental\nDifferences\n\nUrban Center Behavior: Highly concentrated pockets of\nsmartphone usage focused around major economic corridors\n(Lagos, Abuja, Port Harcourt, and the Kano-Kaduna line).\nHigh density supports balanced, symmetrical connections.\n\nRural Plain Behavior: Spans large geographic spaces\nacross interior agricultural regions and northern transit\npathways. Sparser measurements reveal a persistent digital\ndivide, with connection response times running slightly\nhigher.\n\nThe Progress Meter: Rural network speeds improved\nmodestly by roughly 0.2 Mbps per month over the 17-month\nstudy—showing a steady, positive trajectory, though\nhighlighting the need for sustained long-term attention.\n\n4 Proprietary & Confidential\nServices Offerings"
+  },
+  {
+   "num": "3",
+   "heading": "The Technology Generation Rollout",
+   "text": "Modern lanes vs. Legacy Lanes: Tracking 5G, LTE, and 3G\n\n5G (The High-Capacity Urban Layer): Delivers premium, high-bandwidth capability with\nresponsive low-20ms lag. However, deployments remain tightly bound to specific metropolitan\nneighborhoods.\n\nLTE (The Nationwide Network Backbone): Functions as the primary access layer across\nNigeria. It provides highly consistent behavior between city centers and country towns, making it the\nmost impactful tool for digital inclusion.\n\n3G (The Legacy Support Path): Operates purely as older system infrastructure. It is steadily\napproaching phase-out as lanes open up for modern, high-speed 4G expansion.\nTechnology Typical Download Typical Upload Typical Latency National Scale\nClass Speed (Mbps) Speed (Mbps)\n5G Layer 181.5 15.6\nLTE Baseline 15.7 9.5\n3G Legacy 5.8 2\n5 Proprietary & Confidential"
+  },
+  {
+   "num": "4",
+   "heading": "Consumer Choice Profiles",
+   "text": "The Investment Effect: How Provider Strategy Impacts Daily Use\n\nInfrastructure Over Geography: A key finding reveals that a provider’s network architecture and\nbackhaul depth have a stronger impact on daily performance than a user's physical location.\n\nThe Rural Paradox: Strategic deployment can yield highly optimized rural connections. For instance, a\nrobust rural setup from an infrastructure-heavy provider can deliver a faster experience than a crowded,\ncapacity-constrained urban network.\n\nThe Level Playing Field: Network performance variations become highly pronounced in rural corridors,\nmeaning smart provider selection is crucial for remote or agricultural workers.\nProvider Urban Rural Urban\nProfile Download Download Upload Upload\nGroup (Mbps) (Mbps) (Mbps)\nMTN 25.2 17 12.9 8.4 28 38\nAirtel 17.4 10.1 7.8 5.4 31 41\nGlo 10.1 9.8 4.6 4.8 33 38\nT2 18.9 10.1 1 1.3 63 92\n6 Proprietary & Confidential"
+  },
+  {
+   "num": "5",
+   "heading": "Strategic Structural Profiles",
+   "text": "A Scannable View of the Provider Landscape\n\nBalanced Strategy: Providers must balance high peak capability in city centers with\nbaseline consistency across country roads to truly serve modern consumers.\nOperational Characteristics Observed:\n• MTN: Focuses heavily on nationwide depth, maintaining high throughput\nconsistency across both urban and rural environments.\n\n• Airtel: Focuses on a highly reliable, stable middle baseline with very low overall\nperformance volatility.\n\n• Glo: Experiences regional constraints, where data lanes appear focused on\nmaintaining base responsiveness over raw speed.\n\n• T2: Demonstrates highly localized urban peaks combined with elevated latency and\nconnection fluctuations across remote testing hubs\n\n7 Proprietary & Confidential\nServices Offerings"
+  },
+  {
+   "num": "6",
+   "heading": "The Long-Term Connectivity Roadmap",
+   "text": "Steps Toward Digital Equity\n\nTargeted Rural Densification: Actively driving spectrum modernization and tower placement\ninto remote corridors to lift baseline country connections closer to urban standards.\n\nSustained LTE Investment: Recognizing that while 5G expands in major cities, updating and\nstrengthening 4G LTE is the most immediate tool to connect rural businesses and students.\n\nIncentivized Infrastructure Sharing: Creating universal service framework adjustments that\nencourage network operators to share baseline physical structures across large, low-density\nregions.\n\nGeospatial Public Dashboards: Continuing to publish localized consumer quality indices to\nkeep communities informed and foster healthy infrastructure upgrades\n\n8 Proprietary & Confidential\nThank You\n\n9 Proprietary & Confidential"
+  }
+ ],
+ "parser": 2
+}

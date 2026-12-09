@@ -1,0 +1,81 @@
+{
+ "id": "ncc-framework-for-zero-rated-access-to-educational-platforms-and-content-in-nigeria",
+ "title": "Framework for Zero Rated Access to Educational Platforms and Content in Nigeria (NCC)",
+ "cap": null,
+ "collection": "Framework (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Framework",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-10/Framework-for-Zero-Rated-Access-to-Educational-Platforms-and-Content-in-Nigeria.pdf"
+  }
+ ],
+ "text_hash": "b669c316a1be9de1",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Detection of tunnelling, anomalous traffic and attempts to circumvent zero-rating",
+   "text": "controls."
+  },
+  {
+   "num": "2",
+   "heading": "Timely reporting of significant cybersecurity incidents to the Commission's CSIRT.",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "Appropriate identity, access management and data-security controls for zero-rated",
+   "text": "sessions.\n\nAccredited educational platforms shall likewise implement proportionate cybersecurity\nmeasures, including compliance with the Nigeria Data Protection Act 2023, and the\nCybercrime (Prohibition, Prevention, etc.) Act (as amended). They shall also implement secure\nhosting arrangements, acceptable use policies and minimum incident response procedures.\nThese measures collectively preserve trust, protect learners and maintain the integrity of the\napproved-platforms ecosystem."
+  },
+  {
+   "num": "4",
+   "heading": "5. Per-Line Daily Data Allowance",
+   "text": "A daily fair-usage threshold shall apply to zero-rated traffic on each eligible learner’s line. The\npurpose of the threshold is to balance two legitimate objectives: providing beneficiaries with\na meaningful volume of educational access and protecting participating networks from\nexcessive or uncontrolled traffic exposure. The allowance shall be distinct from the learner's\nregular data or bonus balance and shall apply uniformly across participating Operators. The\nproposed daily allowance for the rollout phase is 100 MB per line, per day.\n4.5.1. Application of the Threshold\nThe zero-rated allowance shall be applied through the participating Operator's Online\nCharging System (OCS). During an active session, the OCS shall monitor cumulative usage\nagainst the approved threshold. When the threshold is reached, the applicable policy and\ncharging controls shall immediately terminate the zero-rated treatment for the session, thereby\npreventing leakage into unapproved or unpaid traffic. In this regard,\na) The allowance shall be measured per learner line and reset at the agreed daily renewal time.\nb) The allowance shall apply only to traffic associated with platforms and IP ranges contained\nin the AEPR.\nc) Consumption of the zero-rated allowance shall not reduce the subscriber's regular data or\nbonus balance).\n\nd) Once the zero-rated threshold is exhausted, continued access shall be subject to the\nlearner's existing data plan, switch to text-only mode or other applicable charging\narrangements.\ne) Operators shall maintain auditable usage records sufficient to support monitoring,\nreconciliation and regulatory review."
+  },
+  {
+   "num": "5",
+   "heading": "0. Learner Eligibility and Accreditation",
+   "text": "A simple accreditation process leveraging whitelisted websites accredited by the FME and the\nNCC will be adopted. To access these services, users are required to sign up and create user\nprofiles on the respective platforms. The Framework will support the use of alternative User\nAuthentication Pathways for all students and teachers. The list of Alternative User\nAuthentication Pathways and their main identity credentials shall be published and updated\nfrom time to time as experience with the Zero-Rated Initiative evolves. Eventually, the\nFramework aims for the establishment of a Central Education Database for the management\nof user authentication systems.\n5.1 Support and Appeals\n\n• Learners who encounter verification issues can contact a dedicated helpdesk via toll-\nfree number or email.\n\n• Appeals will be reviewed jointly by NCC and FME to resolve discrepancies.\n\nThis process is designed to ensure transparency, data integrity, and equitable access while\nleveraging existing national education databases and significantly reducing implementation\ncosts to assure sustainability."
+  },
+  {
+   "num": "6",
+   "heading": "0. Funding Model",
+   "text": "The Initiative will commence with the Operator-Sponsored Model, under which\nparticipating Mobile Network Operators (MNOs) sponsor the provision of zero-rated access\nto approved educational platforms for eligible learners.\nThe operational and commercial performance of this funding structure will undergo periodic\njoint reviews to safeguard network integrity and ensure the Initiative remains sustainable.\n\n7.0. Regulatory Approval\nImplementation of the Initiative shall proceed based on this Framework. This is to ensure that\nthe Initiative advances legitimate public-interest objectives while remaining consistent with the\n\nInternet Code of Practice 2026, competition principles, data regulation and consumer-\nprotection obligations."
+  },
+  {
+   "num": "7",
+   "heading": "1. Public Interest Exception and Net Neutrality",
+   "text": "Zero-rated educational access shall operate under the Public Interest Exception provided by\nthe Internet Code of Practice 2026. The Initiative remains content-neutral within the\neducational category and shall not permit exclusive commercial arrangements, discriminatory\ntreatment or preferential network performance for participating platforms. In this regard,\nthere shall be\na) No blocking of lawful non-zero-rated content.\n\nb) No throttling or degradation of equivalent traffic.\nc) No prioritization of zero-rated traffic over paid traffic.\nd) Transparent and non-exclusive platform accreditation.\ne) Traffic-management measures only where expressly permitted by applicable regulation.\n7.2. Fair Usage Requirements\nA daily allowance of 100 MB per line per day per approved learner shall apply uniformly across\nall participating Operators. The allowance supports transparency, predictable implementation\nand effective regulatory oversight while ensuring equitable treatment of beneficiaries\nirrespective of network provider.\n7.3. Consumer Protection\nConsumer-protection responsibilities are allocated according to institutional competence. The\nFederal Ministry of Education and the Commission shall oversee platform approval,\nOperators shall remain responsible for network-related implementation issues, while the\nCommission shall coordinate complaint resolution and overall regulatory supervision.\n\nBecause the Initiative caters to learners at secondary school level, participating Operators and\naccredited platforms shall implement child online protection measures consistent with the\nInternet Code of Practice 2026.\n\nThese measures include age-appropriate terms and parental-control information; URL-level\nblocking of Child Sexual Abuse Material (CSAM) within the zero-rated service environment;\nand child-safety and age-appropriate content controls maintained by each accredited platform.\nFailure to maintain these controls may constitute grounds for suspension or removal from the\napproved-platforms list.\n\n7.4. Competition Safeguards\nThe Initiative shall preserve a fair, transparent and non-discriminatory competitive\nenvironment. Eligibility for participation shall remain open to all platforms that satisfy the\napproved accreditation criteria, and which are listed on the AEPR, while Operators shall apply\nconsistent on-boarding procedures and technical implementation standards. This shall ensure\nthat there is\na) No exclusive zero-rating arrangements.\nb) Uniform accreditation and on-boarding requirements.\nc) Technology-neutral implementation.\nd) Consistent application of fair-usage controls.\ne) Regulatory monitoring of market impacts.\n7.5. Transparency and Public Awareness\nEffective implementation depends upon clear communication with beneficiaries and\nstakeholders. Participating Operators, the Commission, and the Federal Ministry of Education\nare expected to publish the AEPR, explain eligibility conditions, describe complaint\nmechanisms and periodically update stakeholders on programme performance. Public\nawareness measures in this regard will include:\na) Publication of approved educational platforms.\nb) Frequently asked questions and user guidance.\nc) Periodic public awareness campaigns.\nd) Accessible complaint and redress channels.\ne) Regular review of published information.\nFollowing regulatory approval, implementation will proceed only after participating Operators\ndemonstrate technical readiness, reporting capability and compliance with all conditions\nattached to approval."
+  },
+  {
+   "num": "8",
+   "heading": "0. Initial Roll-Out Phase",
+   "text": "Pending the implementation of alternative authentication pathways referred to in Paragraph 5\nabove, the Initial Rollout phase will be open to subscribers on participating networks granting\nlearner access to accredited whitelisted educational websites and platforms approved by FME\nand the Commission. Data from the Initial Rollout will be applied to evaluate process,\ntechnical, resource and other requirements for scaling up the programme to primarily facilitate\n\naccess for a target audience of learners from Government/Public Senior Secondary and\nGovernment/Public Tertiary Institutions in the long run.\n\n8.1. Initial Roll-Out Platform Selection\nInitial Roll-out platforms will be those that satisfy every mandatory eligibility requirement\nlisted in 3.1 above, while also demonstrating sufficient demand, operational maturity and\ntechnical readiness. These would include\na) Government education portals.\nb) Learning Management Systems of selected tertiary institutions.\nc) Digital libraries and repositories.\nd) National examination preparation platforms.\ne) Teacher professional development platforms.\n9.0. Kick-Off\nThe Initiative will officially lick off in accordance with the regulatory approvals, platform\naccreditation, funding confirmation, and Operator readiness criteria detailed in this\nFramework. A coordinated national kick-off/launch will ensure consistency of\nimplementation across participating Operators while reinforcing the Initiative's public-interest\nprinciple and character.\n9.1. Network Activation Sequence\na) Complete accreditation and onboarding of approved educational platforms.\nb) Configure charging, policy and zero-rating rules using the approved platforms list.\nc) Implement fair-usage thresholds, quality-of-service parameters, and security controls.\nd) Simultaneously activate zero-rated access across participating Operators."
+  },
+  {
+   "num": "9",
+   "heading": "2. Programme Identity and Public Awareness",
+   "text": "A single programme identity will be adopted to reinforce that the Initiative is a national\neducation programme rather than a commercial product. Public awareness activities should\nexplain the approved platforms, eligibility conditions, fair-usage limits and complaint channels\nthrough coordinated communication by the Commission, the Federal Ministry of Education\nand participating Operators.\n\n9.3. Stakeholder Engagement\nContinuous engagement with educational institutions, state authorities, Operators and\nbeneficiaries will accompany launch activities to promote adoption, improve awareness and\nensure effective implementation across all participating locations."
+  },
+  {
+   "num": "10",
+   "heading": "0. Performance Monitoring",
+   "text": "Monitoring shall provide evidence of implementation effectiveness and reporting should focus\non network performance, utilization, educational reach and regulatory compliance. Key\nmetrics to be monitored include\na) Zero-rated traffic volume\nb) Active subscriber lines accessing approved platforms\nc) Platform utilization and request success rates\nd) Institutional and geographic reach\ne) Network performance, uptime and whitelist integrity"
+  },
+  {
+   "num": "11",
+   "heading": "0. Impact Assessment and Refinement",
+   "text": "During the Rollout Phase, periodic structured evaluations will be conducted to determine\nwhether the Initiative is achieving its educational, technical, financial and regulatory objectives.\nLessons learned should inform revisions for continuous rollout for sustainability of the\ninitiative. Metrics to be monitored and reported upon in this regard include\na) Improved educational access\nb) Digital inclusion outcomes\nc) Participation in underserved communities\nd) Estimated savings to beneficiaries\ne) Operator sustainability and funding adequacy\nEvaluation findings will be used to refine accreditation standards, technical architecture,\ngovernance arrangements, monitoring indicators and abuse-prevention mechanisms before\nthe full rollout."
+  },
+  {
+   "num": "12",
+   "heading": "0. Scale-Up/Expansion",
+   "text": "The Initiative will be expanded on such terms as to ensure that its implementation remains\ntechnically feasible, financially sustainable and operationally effective. Additional categories of\nlearners, educational platforms and educational institutions may be considered during the\nexpansion period, while maintaining transparency, technology neutrality and regulatory\n\nconsistency. Additional Operators and network service providers who wish to support the\nInitiative may join during the Initial Roll-Out period.\n12.1. Readiness Conditions\nReadiness for expansion will be measured by successful completion of the roll-out against\nagreed success criteria. Such criteria include\na) Demonstrated integrity of the approved-platforms list and security controls.\nb) Compliance with quality-of-service obligations.\nc) Availability of a sustainable long-term funding arrangement.\nd) Effective implementation of data-protection and child-online-protection safeguards.\ne) Operational governance, monitoring and complaint-resolution mechanisms.\nExpansion should be undertaken progressively, with readiness assessed to ensure that the\nquality and sustainability of the Initiative are preserved."
+  }
+ ],
+ "parser": 2
+}

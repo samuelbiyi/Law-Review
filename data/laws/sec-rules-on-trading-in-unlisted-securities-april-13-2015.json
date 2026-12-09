@@ -1,0 +1,26 @@
+{
+ "id": "sec-rules-on-trading-in-unlisted-securities-april-13-2015",
+ "title": "Rules on Trading in Unlisted Securities - April 13, 2015",
+ "cap": null,
+ "collection": "Rules (SEC)",
+ "jurisdiction": "Federal",
+ "year": 2015,
+ "status": "Issued by the Securities and Exchange Commission",
+ "regulator": "SEC",
+ "instrument": "Rules",
+ "sources": [
+  {
+   "name": "Securities and Exchange Commission website",
+   "url": "https://sec.gov.ng/documents/26/RULES_ON_TRADING_IN_UNLISTED_SECURITIES_17415.pdf"
+  }
+ ],
+ "text_hash": "366368c49ae9fe75",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "RULES ON TRADING IN UNLISTED SECURITIES",
+   "text": "RULES ON TRADING IN UNLISTED SECURITIES\n\na. All Securities of unlisted public companies shall be bought, sold or\ntransferred only by means of a system approved by the Commission\nand under such terms and conditions as the Commission may\nprescribe from time to time.\n\nb. No person shall buy, sell or otherwise transfer securities of an\nunlisted public company except through the platform of a registered\nsecurities exchange established for the purpose of facilitating over-\nthe-counter trading of securities.\n\nc. Any unlisted public company, director, company secretary, registrar,\nbroker/dealer or such other persons who facilitate the buying, selling\nor transfers of the securities of an unlisted public company otherwise\nthan through the platform of a duly registered securities exchange,\nshall be liable to a penalty of not less than N100, 000 in the first\ninstance and not more than N5, 000 for every day of default."
+  }
+ ],
+ "parser": 2
+}

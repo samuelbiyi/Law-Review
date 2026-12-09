@@ -1,0 +1,51 @@
+{
+ "id": "ncc-capacity-limitation-detection-and-its-impact-on-qos-performance-report-77885",
+ "title": "Capacity limitation detection and its impact on QoS Performance Report (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-05/Capacity-limitation-detection-and-its-impact-on-QoS.pdf"
+  }
+ ],
+ "text_hash": "4a3dcec69b223a18",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "State of Mobile Data Capacity in Nigeria (Q1 2026)",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "How We Detect Network Congestion",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "Are the Networks Growing?",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "Performance vs. Network Size",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "Is Urban Congestion Growing Faster than the Network?",
+   "text": ""
+  },
+  {
+   "num": "6",
+   "heading": "Geographic Distribution of Network Capacity",
+   "text": "2 Pro prietary\nServices\nState ofOfferings\nMobile Data Capacity in Nigeria (Q1 2026)\n\nUnderstanding how your network handles the digital demand.\n\n• This report reveals the \"hidden\" side of your mobile experience: Network Capacity.\n\n• We analyze whether networks have enough \"room\" to handle everyone using data at the same time,\nespecially during peak hours.\n\n• Most coverage and capacity are currently provided by MTN, Airtel, and Glo, as T2 remains limited to\nspecific markets.\n\n3 Pro prietary\nServices\nHow We Offerings\nDetect Network Congestion\nThe \"Night vs. Day\" Test (Methodology)\n\n• Baseline (Night): We measure speeds between 00:00 and 06:00 when the network is\n\"resting\".\n\n• Stress Test (Day): We measure speeds between 06:00 and 23:59 during peak usage.\nThe Constraint: A zone is \"constrained\" if day speed is less than 50% of the night speed.\n\n• Reliability: To ensure accuracy, we only count areas with more than 10 measurements.\n\n• Data Gaps: In some rural areas, a lack of tests means we cannot definitively confirm\ncapacity issues.\n\n4 Pro prietary\nAre the Networks Growing?*\n\nBefore judging performance, we must look at how much the operators have expanded their\nurban reach.\n\nUrban Surface Urban Surface\nOperator Sept 2025 (Km2) Feb 2026 (Km2)\nMTN 15,936\nAirtel 12,730\nGlo 9,246\nT2 953\n\n5 Pro prietary\nPerformance vs. Network Size\nNational Footprint vs. Limitations (Feb 2026) *\n\nA larger urban network footprint, such as MTN’s (23376 Km2), naturally encounters more potential\ncongestion points as it serves a high density of users. Similarly, Airtel and Glo have seen significant\nurban expansion (reaching 19899 Km2 and 15496 Km2 respectively), with Airtel currently maintaining\nthe lowest overall capacity restrictions despite its broad reach. While Glo has also expanded its urban\npresence by over 60% since last year, all major operators are seeing the most capacity pressure within\nthese high-growth city environments.\n\nTotal Urban Limitations Impacted\nOperator Surface (Km2) (Km2)\nMTN 23,376\nAirtel 19,899\nGlo 15,496\nT2 1,951\n\n6 Proprietary\nIs Urban Congestion Growing Faster than the Network?\n• Rapid Urbanization: All major operators have significantly expanded their urban footprints since\nSeptember 2025, with Glo leading in growth rate (+67.6%). However, the rise in capacity limitations\nsuggests that user demand in these new and existing areas is growing even faster than the infrastructure\ncan be optimized.\n\n• The \"Asymmetric\" Load: Analysis shows that Download (DL) capacity is significantly more impacted\nthan Upload (UL).MTN's urban DL constraints rose to 6.7%, while its UL constraints remain at a low\n1.1%.This indicates that the congestion is primarily driven by \"consumption-heavy\" activities like high-\ndefinition video streaming and large file downloads rather than simple messaging or voice calls.\n\n• Operator Resilience: Despite a 56.3% increase in its urban surface area, Airtel has managed the most\nstable transition, with its capacity limitations only increasing by 0.6 percentage points. This suggests a\nhighly efficient allocation of resources during their expansion phase.\n\n• The T2 Factor: While T2 doubled its urban footprint (+104.7%), it remains at 0% congestion. This is\nlargely due to its smaller, more localized user base compared to the others, allowing it to maintain high\nperformance in its specific markets.\n\n7 Pro prietary\nIs Urban Congestion Growing Faster than the Network? (II)\n\nSept 2025 Urban Feb 2026 Urban\nOperator Impact (%) Impact (%)\nMTN 4.00%\nAirtel 2.00%\nGlo 1.30%\nT2 0.00%\n\n8 Pro prietary\nGeographic Distribution of Network Capacity\nHigh-Density Hubs (Lagos & Abuja):\n\n• Lagos: Capacity limitations are identified in dense areas like Ikeja and the central city corridor.\n• Abuja: Constraints are visible in sectors such as Gwarinpa and the city center.\n\nSurface Presence\n\n• Urban: MTN (23376 km2), Airtel (19899 km2),\nGlo (15496 km2).\n• Rural: MTN (72910 km2) and Airtel (71305\nkm2) maintain the largest footprints\n\n9 Proprietary\nThank You\n\n10 Proprietary"
+  }
+ ],
+ "parser": 2
+}

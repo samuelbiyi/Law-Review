@@ -1,0 +1,36 @@
+{
+ "id": "ncc-the-5g-reality-check-closing-the-gap-between-coverage-and-usage",
+ "title": "The 5G Reality Check Closing the Gap Between Coverage and Usage (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-01/The-5G-Reality-Check-Closing-the-Gap-Between-Coverage-and-Usage.pdf"
+  }
+ ],
+ "text_hash": "9e7aa8c8080a2217",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Optimize Existing Towers: Fix the \"gap\" so users feel the speed they were promised.",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "Target Investment: Don't just build anywhere—build in the LGAs (like the ones listed",
+   "text": "above) where people are waiting for better service."
+  },
+  {
+   "num": "3",
+   "heading": "Improve Devices: Ensure that users in these areas actually have phones capable of",
+   "text": "using the network\n\n7 Proprietary & Confidential\nThank You\n\n8 Proprietary & Confidential"
+  }
+ ],
+ "parser": 2
+}

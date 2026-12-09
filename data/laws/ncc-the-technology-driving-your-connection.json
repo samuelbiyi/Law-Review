@@ -1,0 +1,51 @@
+{
+ "id": "ncc-the-technology-driving-your-connection",
+ "title": "The Technology Driving Your Connection (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2025,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2025-10/The-Technology-Driving-Your-Connection.pdf"
+  }
+ ],
+ "text_hash": "a72f9eae86985087",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "The National Connection Mix: 4G Dominates User Activity",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "Why Technology Matters: Fast Speeds Are Linked to 4G and 5G Access",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "Performance Disparity: High-Tech Cities vs. Underserved Regions",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "The Cost of Legacy: Over-reliance on 3G is Slowing Down Progress",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "The Foundation: How Spectrum Bands Deliver Your Connection",
+   "text": ""
+  },
+  {
+   "num": "6",
+   "heading": "Key Takeaways and Guiding Nigeria's Digital Future",
+   "text": "2 Proprietary & Confidential\nServices Offerings\nThe National Connection Mix: 4G Dominates User Activity\n\n• 4G is the core network for most Nigerians.\n• 5G shows promising performance but its limited deployment results in a significantly lower\nnumber of user tests.\n• 3G remains prevalent in rural and underserved areas, accounting for a substantial portion of\nactivity, yet consistently underperforms. This highlights a persistent reliance on legacy infrastructure\nthat constrains overall network quality.\n\n3 Proprietary & Confidential\nServices Offerings Matters: Fast Speeds Are Linked to 4G and\nWhy Technology\n5G Access\n\n4G Insight: 4G provides the balance of speed and stability experienced by the majority of\nusers.\n\n5G Insight: While tests are low, 5G offers promising performance with multi-Gigabit\ndownload potential, leading to better video, gaming, and business performance.\n\n3G Warning: 3G consistently underperforms, with slower Download Throughput (Mbps)\nand Upload Throughput (Mbps), severely constraining overall network quality.\n\nKey Consumer Takeaway: Consumers relying on 3G are\ncurrently experiencing the most significant compromise in quality\nof experience (QoE).\n\n4 Proprietary & Confidential\nPerformance Disparity: High-Tech Cities vs. Underserved\nRegions\nHigh Performance Hubs: States like FCT and Lagos high number of tests and generally\nlead in performance metrics.\n\nUnderserved Areas: Some regions show reduced throughput, recording speeds up to 40-\n50% below top-performing areas.\n\nHuman Impact: This divide means a student in a top-performing state may get fast e-\nlearning access, while a professional in an underserved area struggles with basic payments\nor video calls.\n\nT2 had limited market presence and no recorded DL limitations in this analysis\n\n5 Proprietary & Confidential\nThe Cost of Legacy: Over-reliance on 3G is Slowing Down\nProgress\nNationally, Glo and MTN show a percentage of 3G tests of 8.7% and 5.8% respectively.\n\nRegional Examples: Some states showing a particularly high 3G dependency. A clear picture of this is\nshown in Kano State, where the reliance on 3G is indicating a major segment of users face significantly\ncompromised quality of experience (QoE).\n\n6 Proprietary & Confidential\nThe Foundation: How Spectrum Bands Deliver Your\nConnection\nThe analysis covers segmentation by 3G, 4G, and 5G to track how operators use frequency bands to deliver\nservice. Different bands offer different capabilities (e.g., some travel farther for rural coverage; others offer\nhigher capacity in cities). NCC monitors this to ensure fairness.\n\n7 Proprietary & Confidential\nKey Takeaways and Guiding Nigeria's Digital Future\n\n4G is the Standard: 4G is the foundation of the current experience, demanding continued\ncoverage expansion.\n\n5G Rollout is Critical: Accelerating the deployment of 5G is necessary to improve speed and\noverall capacity in cities.\n\nEnd the 3G Era: Reducing consumer reliance on older, underperforming 3G networks is a\npriority to ensure equitable quality of experience (QoE) nationwide\n\n“ NCC Commitment\nThe NCC is committed to ensuring that infrastructure investments are\nequitably distributed and that operators transition to modern technology\n\nto support sustainable, high-quality connectivity nationwide\n\n8 Proprietary & Confidential\nThank You\n\n9 Proprietary & Confidential"
+  }
+ ],
+ "parser": 2
+}

@@ -1,0 +1,91 @@
+{
+ "id": "ncc-checklist-of-disaster-recovery-plan-a-checklist-outlining-provisions-and-items-to-be-covered-in-a-disaster",
+ "title": "CHECKLIST OF DISASTER RECOVERY PLAN A checklist outlining provisions and items to be covered in a disaster recovery plan Disaster Recovery Checklist Business Continuity (NCC)",
+ "cap": null,
+ "collection": "Guidelines (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Guidelines",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/Legal-Guidelines_Disaster_Recovery_Annexure_Checklist.pdf"
+  }
+ ],
+ "text_hash": "de8dedddf7fbb73a",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Purpose of the recovery plan;",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "Issues addressed and those not",
+   "text": "addressed in the plan"
+  },
+  {
+   "num": "3",
+   "heading": "Organizations business",
+   "text": "functions and managerial\norganogram"
+  },
+  {
+   "num": "4",
+   "heading": "Application recovery plan",
+   "text": "addressing the failure of any\nspecific hardware"
+  },
+  {
+   "num": "5",
+   "heading": "Facilities in the recovery plan",
+   "text": "addressing the failure of any\nfacilities and infrastructure that\nsupports the Network facilities\nand service provider’s corporate\nsystems. This plan will include\nevacuation plans for the\nbuildings"
+  },
+  {
+   "num": "6",
+   "heading": "Network operation plan",
+   "text": "addressing failures in the\nNetwork itself or the facilities\nunderpinning it such as mobile\nswitching centres or base\nstation controllers."
+  },
+  {
+   "num": "7",
+   "heading": "Business unit recovery plan",
+   "text": "designed to allow each business\nunit to recover from disasters\nthat may vary in magnitude from\nthe major disasters that impact\nthe whole corporate entity"
+  },
+  {
+   "num": "8",
+   "heading": "Location recovery plan designed",
+   "text": "for critical locations that may\nhave multiple business units.\nThis plan would allow\ncoordination of the restoration\nof business activities across the\nvarious Business Units and\nfacilities at the critical location\nwith minimum confusion,\ndisruption and cost."
+  },
+  {
+   "num": "9",
+   "heading": "Organizational recovery plan",
+   "text": "addressing the unavailability or\nlimited availability of staff or\nfunctions as a result of any disaster\nprevention and mitigation\nprocedures"
+  },
+  {
+   "num": "10",
+   "heading": "Work area recovery plan",
+   "text": "addressing situations where an\nindividual work area may be\nrendered unavailable."
+  },
+  {
+   "num": "11",
+   "heading": "Stakeholder notification plan",
+   "text": "setting out actions to be taken\nonce a system disruption or\nemergency has been detected or\nappears to be imminent"
+  },
+  {
+   "num": "12",
+   "heading": "Sequence of recovery activities",
+   "text": "and the estimated time to restore\nservices"
+  },
+  {
+   "num": "13",
+   "heading": "Reconstruction, recovery",
+   "text": "strategy and procedures\nsetting out the following:\n\ni. Obtaining\nauthorization to\naccess damaged\nfacilities and/or\ngeographical area\nii. Obtaining necessary\noffice supplies and\nwork space\niii. Obtaining and\ninstalling necessary\nhardware\ncomponents\niv. Obtaining and\nloading backup\nmedia\nv. Restoring critical\noperating system\nand application\nsoftware\nvi. Restoring system\ndata\nvii. Testing system\nfunctionality\nincluding security\ncontrols\nviii. Connecting system\nto Network or other\nexternal systems\nix. Operating alternate\nequipment\nsuccessfully"
+  },
+  {
+   "num": "14",
+   "heading": "Any other vital information for",
+   "text": "effective disaster recovery"
+  }
+ ],
+ "parser": 2
+}

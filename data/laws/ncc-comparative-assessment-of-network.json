@@ -1,0 +1,56 @@
+{
+ "id": "ncc-comparative-assessment-of-network",
+ "title": "Comparative assessment of network (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-07/Comparative-assessment-of-network.pdf"
+  }
+ ],
+ "text_hash": "245a134705068fa3",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Executive Overview",
+   "text": "The Quality of Experience (QoE) Landscape across Nigeria\n\nThe Core Focus: This section shifts the focus from theoretical network speeds to the actual\nquality of experience (QoE) felt by users—measuring tasks like web browsing, video\nstreaming, and online gaming.\n\nThe Main Insight: Performance is not uniform across Nigeria. A user's experience is heavily\ndictated by their geopolitical zone and whether they live in a major city or a rural community.\n\nThe Core Data: While the national average provides a baseline, a deep dive into the 6\ngeopolitical zones reveals significant variations in connection consistency.\n\n3 Proprietary & Confidential\nServices Offerings at a Glance: National Consistency Score"
+  },
+  {
+   "num": "2",
+   "heading": "Performance",
+   "text": "Geopolitical\nZone Consistency Score (0-1 Scale) Typical Consumer Impact\nSmoother web browsing and reliable video playback\nSouth-West 0.78\nGood overall stability with occasional buffering in high-\nSouth-South 0.72\nModerate consistency; standard applications perform\nNorth-Central 0.68\nNoticeable performance drops during periods of heavy\nSouth-East 0.64\nHigher connection volatility; interactive tasks\nNorth-West 0.55\nFrequent drops in consistency; challenges maintaining\nNorth-East 0.48\n\n4 Proprietary & Confidential\nServices Offerings"
+  },
+  {
+   "num": "3",
+   "heading": "The Urban-Rural Digital Divide",
+   "text": "Two Realities: The Infrastructure Gap Between Town and Country\n\nWhat the Data Shows: A clear digital divide persists between urban economic hubs and rural\nagricultural or residential communities.\n\nThe Technical Explanation: Urban areas benefit from high-density infrastructure investments,\nwhile rural regions rely on sparse, distant towers, resulting in weaker signal quality.\n\nThe Human Impact: A rural student trying to access distance learning modules or a farmer utilizing\nmobile banking applications faces significantly longer wait times and higher failure rates compared\nto a city dweller.\n\nMetric Evaluated Urban Performance Rural Performance Real-World Consumer Effect\nRural users wait more than double the time for pages to\nWeb Page Load Time (Seconds) 2.1\nNearly 1 in 3 videos fail to load or buffer heavily in rural\nVideo Streaming Success Rate 91.50%\nTransaction timeouts are significantly more frequent in rural\nMobile Payment Success Rate 94.00%\n\nAverage Download Index 0.76 0.41 Overall infrastructure capacity favors urban centers heavily.\n5 Proprietary & Confidential"
+  },
+  {
+   "num": "4",
+   "heading": "Regional Standouts",
+   "text": "What the Data Shows: Evaluating individual states reveals that geographical\nlocation strongly defines service quality.\n\nThe Extremes: High-performing states like Lagos benefit from hyper-dense\ncommercial fiber backbones. On the other side, remote or underserved states\nstruggle with long-distance signal routing.\n\nWhat it means for you: If you travel across state lines, your network\nresponsiveness can shift, impacting video calls or remote work setups.\nState Performance Index (0 to 1) Infrastructure Context\nLagos State 0.84 Dense commercial infrastructure and strong fiber connectivity.\nRivers State 0.79 Robust regional hub coverage with high-capacity urban sites.\nFCT Abuja 0.77 High institutional network priority and strong deployment density.\nTaraba State 0.39 Long-distance transmission lines and low site density.\nYobe State 0.35 Severe deployment constraints leading to high network strain.\nZamfara State 0.31 Limited high-capacity backhaul infrastructure.\n6 Proprietary & Confidential"
+  },
+  {
+   "num": "5",
+   "heading": "Real-Time Applications under Stress (Gaming & Voice)",
+   "text": "The Lag Factor: Why Peak Speeds Don't Tell the Whole Story\nWhat the Data Shows: High download speeds are great for big file downloads, but interactive, real-time\napplications depend entirely on low network response times (delay/lag).\n\nThe Real-World Test: When networks become crowded during evening hours, \"Loaded Latency\" (the\ndelay your connection experiences when trying to do multiple things at once) spikes dramatically.\n\nThe Human Impact: High lag directly causes choppy voice calls, freezing on Zoom or Microsoft Teams,\nand unplayable online gaming.\n\nIdle Latency (ms) - Quiet Loaded Latency (ms) - Peak\nGeopolitical Zone Hours Traffic\n\nSouth-West 42 88Slightly noticeable delay during peak video or call usage.\nSouth-South 48 105Voice calls may experience minor stuttering or overlaps.\nVideo conferencing apps dynamically drop quality to maintain\nNorth-Central 55\nFrequent \"connecting...\" messages during high-volume\nSouth-East 61\nNorth-West 74 185Significant voice lag; interactive mobile applications struggle.\nNorth-East 89 210Severe interruptions; high rate of application disconnects.\n\n7 Proprietary & Confidential"
+  },
+  {
+   "num": "6",
+   "heading": "The Video Streaming Experience Breakdown",
+   "text": "Buffering vs. Smooth Playback: Tracking Content Delivery\nWhat the Data Shows: Video traffic makes up the vast majority of mobile data consumption. This slide\nbreaks down how well the networks handle continuous streaming requirements.\n\nThe Metrics Explained: We look at Start-up Time (how long you stare at a black screen waiting for a\nvideo to begin) and Buffering Frequency (how often a loading wheel interrupts your movie).\n\nWhat it means for you: Higher-tier zones allow for instant HD streaming, while lower-tier zones often\nforce apps to downgrade to lower resolutions to prevent constant stops.\nVideo Start-up Time Buffering Interruption\nGeopolitical Zone (Seconds) Rate (%)\nSouth-West 1.8 3.20%Full HD (1080p) - Smooth playback.\nSouth-South 2.3 4.80%High Definition (720p) - Stable.\n\nNorth-Central 2.9 6.50%High Definition (720p) - Occasional drops.\n\nSouth-East 3.6 8.10%Standard Definition (480p) - Frequent adjustments.\n\nNorth-West 4.8 12.40% Standard Definition (480p) - Regular buffering.\n\nNorth-East 5.9 17.10% Low Definition (360p) - Heavy loading wheels.\n\n8 Proprietary & Confidential"
+  },
+  {
+   "num": "7",
+   "heading": "Action Plan for Regional Equity",
+   "text": "Bridges Over the Digital Divide: Balanced Policy Objectives\n\nStrategic Initiative Recommended Resource Focus Target Outcome for Consumers\n\nRural 4G Expansion 35% Eliminate the 30%+ QoE gap in rural communities.\n\nFiber Backhaul Routing 25% Reduce loaded latency and lag across northern zones.\n\nUrban Capacity Refarming 20% Prevent evening traffic congestion in major city hubs.\n\nLocal Transmission Links 20% Stabilize video streaming and payment success rates.\n\n9 Proprietary & Confidential\nThank You\n\n10 Proprietary & Confidential"
+  }
+ ],
+ "parser": 2
+}

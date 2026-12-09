@@ -1,0 +1,141 @@
+{
+ "id": "ncc-2025-yearend-annual-questionnaire-isps",
+ "title": "2025 Yearend Annual Questionnaire ISPs (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2025,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2025-12/2025-Yearend-Annual-Questionnaire---ISPs.pdf"
+  }
+ ],
+ "text_hash": "48880dc5c5c97d82",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Company Details:",
+   "text": "Legal Name:\n\nOperating Or Trade Name:\n\nAddress:\n\nCity: State:\n\nTelephone(s):\n\nEmail: Website:\n\nList corporate branches below (if any)"
+  },
+  {
+   "num": "2",
+   "heading": "Contact Person/Focal Point (for operating statistics):",
+   "text": "(a) Name: ……………………………………………………………………….\n(b) Designation: . …………………………………………………………….....\n(c) Telephone(s): Fixed:……… ………Mobile:………………………………\n(d) E-mail Address: …………………………………………………………...."
+  },
+  {
+   "num": "3",
+   "heading": "Date of Commencement of Service: …………………………………………….",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "Operational Status: ………………………………………………………………..",
+   "text": "SECTION B: NETWORK DATA"
+  },
+  {
+   "num": "5",
+   "heading": "Network Details As At December 2025",
+   "text": "(a) Name of Access Provider\n(b) Location of Access Provider\n(c) Installed Bandwidth Capacity\n(d) Average Speed(s) being offered\n(e) Number of Points of Presence\n(f) Locations of Points of Presence\nLocation of PoP/ Footprints\nState City\\Town\n\n please use additional paper if required\n\nSECTION C: SUBSCRIBER & SERVICES DATA"
+  },
+  {
+   "num": "6",
+   "heading": "Type and Number of Subscribers:",
+   "text": "S/N Subscriber Category\n6a. Total Connected Internet Subscriptions (Sum\nof All Active & Inactive Subscriptions on the\nnetwork)\n6b. Total Active Internet Subscriptions (i.e. within\n90 days window). Kindly note that\ninformation/data provided within section 6c.\nto ed. should sum up to 6b.\n6c. Wired Subscriptions/(FTTX) – (Fibre)\ni. Number of “Wired” Corporate (Government,\nOffices, Business Connections) Active\nInternet Subscriptions\nii. Number of “Wired” Retail (Households &\nIndividuals) Active Internet Subscriptions\n6d. Wireless Subscriptions\ni. Number of “Wireless” Corporate\n(Government, Offices, Business\nConnections) Active Internet Subscriptions\nii. Number of “Wireless” Retail (Households &\nIndividuals) Active Internet Subscriptions\n6e. Satellite Internet Subscriptions (If applicable)\ni. Number of “Satellite” Corporate\n(Government, Offices, Business Connections)\nActive Internet Subscriptions\nii. Number of “Satellite” Retail (Households &\nIndividuals) Active Internet Subscriptions\n6f. No. of Prepaid subscribers\n6g. No. Postpaid subscribers\n6h. Data Usage / Consumption in Terabyte (TB)\n(sum of upload & download)\n6i. Number of Internet Users Per State\n(Please use appendix I on pg. 16 to fill in the\nsubscription per State)\n\n6j. Number of Internet Users Per Region:\n• South South\n• South West\n• South East\n• North West\n• North East\n• North Central\n\n6k. Number of Subscribers by Internet Speed\n(The total of the breakdown should tally with Active Internet Subscription)\nas at December 2025\nSpeed Tiers Wired\ni. 256kbps < 2mbps\nii. 2mbps -10mbps\niii. 10mbps & above\nTotal\n\n*Please note that the disaggregation by speed tiers should agree with the total Active Internet subscriptions earlier\nsubmitted as at December 2025.\n\n*The disaggregation by the type of technology deployed (FTTH, Satellite, WIMAX, etc) should agree with the\nTotal Active Internet subscriptions earlier submitted as at December 2025.\n\n*Please ignore 6c if you do not deploy services through Wired technology\n\n*Please ignore 6d if you do not deploy services through Wireless technology\n\n*Fill out 6a and 6b where you offer services for both wired and wireless subscriptions accordingly which should\nagree with the Total Active Internet subscriptions earlier submitted as at December 2025.\n\n6l. Subscriber Matrix- (as seen in (c) & (d) 2024 2025\nabove\na. CORPORATE:\n Government\n NGOs\n Multinationals\n Schools & Research Institutions\n Cybercafés\n Hospitals & Medical Research\n Public Libraries\n Military\n Public Security Services\n Others [Please Specify]\nTOTAL\nb. RETAIL:\n Residential\\Households\\Individual\n\nTOTAL\n\n The sum of the subscriber matrix must tally with the sum of the Total active subscriptions as at\nDecember 2024"
+  },
+  {
+   "num": "9",
+   "heading": "SECTION D: CONSUMER PRACTICE REGULATIONS",
+   "text": "Customer Care Centre’s\\Agents As At December 2025\nTOTAL Number of Customers Care Centers\nacross Nigeria\nTOTAL Number of Customer Care Agents in All\nCustomer Care Centers\nNumber of Distributors Providing Customer Care\nServices\nLocation and Contact Information of Customer\nCare Centers across Nigeria\nLocation Address and Phone Numbers\nTown\\City State\n\n**Please use additional paper if required\n\nSECTION E: FINANCIAL DATA\n\nPlease ensure all sections are duly completed. Where exact figures are not available,\nplease provide estimates rather than leave blank."
+  },
+  {
+   "num": "10",
+   "heading": "Revenue: (=N= million)",
+   "text": "S/N Revenue Source Amount (N million as at 31st December)\n\n(a) Initial Connection Charges\n\n(b) Monthly Subscription\n\n(c) Data Services\n\n(d) Wireless Broadband Services\n\n(e) Fixed Broadband Services\n\n(f) Other Services\n\nTotal\n\n Revenues from all data services such as data communications [e.g. packet switching, Internet access,\nmobile Broadband]\n Revenues from the provision of High-speed [at least 256kbps] data connectivity and related services over\nwireless infrastructure.\n Revenues from the provision of High-speed [at least 256kbps] data connectivity and related services over\nwireless infrastructure."
+  },
+  {
+   "num": "11",
+   "heading": "Operating Costs: (=N= Million)",
+   "text": "S/N Cost Centre Amount (N million as at 31st December)\n\n2024 2025\n\n1. Personnel\n\n2. Interconnection\n\na) Local\nb) International\n3. Energy (electricity, etc)\n\n4. Recharge cards cost\n\n5. International Bandwidth cost\na) Satellite\nb) Undersea Cable\nc) Others\n6. Spares\n\n7. Others\n\nTotal"
+  },
+  {
+   "num": "12",
+   "heading": "Assets: (=N= million)",
+   "text": "Item 2024 2025\na. Fixed Assets(less depreciation)\nNetwork Equipment\nTransmission Equipment/Facilities\nMotor Vehicles\nLand & Building\nIT Equipment\nElectricity Generators\nOther Fixed Assets\nNet Fixed Assets\nb. Current Assets\na. Value of Stock\nb. Account Receivable from:\ni. Local Sources\nii. Abroad\nc. Bank and Cash Balances\nd. Prepaid Expenses\ne. Other Current Assets\nc. Other Assets\nConsultancy, Insurance and Pension\nFunds\nMiscellaneous\nTOTAL"
+  },
+  {
+   "num": "13",
+   "heading": "Liabilities: (=N= million)",
+   "text": "Item 2024 2025\n\nAccount repayable to:\n\na. Nigerian Creditors\n\n- Short-term within 1 year\n\n- Medium term within 2-5 years\n\n- Long term over 5 years\n\nb. Banks and other Financial institutions\n\nCommercial Papers\n\nBankers Acceptances\n\nOverseas Creditors\n\nEquity\n\n-Paid up Capital\n\n-Reserves\n\n-Others\n\nc. Other Liabilities\n\nTOTAL\n\n Please use additional paper if required"
+  },
+  {
+   "num": "14",
+   "heading": "Investments: (=N= million)",
+   "text": "Item 2024 2025\n\nTOTAL\n\n Annual Investments in telecommunication services refers to the investment during the financial year\nmade by licensees providing telecommunications network and / or service for acquiring or upgrading\ntelecommunication assets (CAPEX)\n\nSECTION F: STAFF PROFILE"
+  },
+  {
+   "num": "15",
+   "heading": "Category and Number of Staff:",
+   "text": "S/N Category of Number of Staff (2025)\nStaff Nigerian\nMale Female Male\n(a) Managerial\n(b) Senior Technical\n(c) Junior Technical\n(d) Others\nTotal\n\nSECTION G: BUSINESS OUTLOOK QUESTIONS\n\n18. State the problems encountered by your company during the period.\n\n(i) Give reasons (use additional papers if required):\n______________________________________________________________________________\n______________________________________________________________________________\n---------------------------------------------------------------------------------------------------------------------\n---------------------------------------------------------------------------------------------------------------------\n\nSECTION k: CHALLENGES\n19. Please indicate the major challenges facing your Organization, Please Select\nApplicable Options (0 for low and 5 for high)\nItem\n1. Achieving adequate bandwidth 0 1 2 3 4 5\n2. Insufficient trunks (E1s/leased lines, etc) 0 1 2 3 4 5\n3. Quality of service 0 1 2 3 4 5\n4. Logistics and network operations 0 1 2 3 4 5\n5. Interconnectivity 0 1 2 3 4 5\n6. Security (Hackers and network abuse) 0 1 2 3 4 5\n7. Access to capital and funding 0 1 2 3 4 5\n8. High cost of funds 0 1 2 3 4 5\n9. Staff loyalty and retention 0 1 2 3 4 5\n10. Inadequate skilled manpower 0 1 2 3 4 5\n11. Unfair competition 0 1 2 3 4 5\n12. Inadequate industry regulation 0 1 2 3 4 5\n13. Low level of patronage 0 1 2 3 4 5\n14. Customer churn (migration of users to\nother networks)\n15. Knowing what Subscribers want 0 1 2 3 4 5"
+  },
+  {
+   "num": "16",
+   "heading": "Appropriate pricing of services 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "17",
+   "heading": "User or subscriber ignorance 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "18",
+   "heading": "Poor national infrastructure (utilities) 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "19",
+   "heading": "Physical security (staff and equipment) 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "20",
+   "heading": "High duty and tariffs on imports 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "21",
+   "heading": "Multiple taxation 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "22",
+   "heading": "Deregulation and privatization 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "23",
+   "heading": "Multiple regulation 0 1 2 3 4 5",
+   "text": ""
+  },
+  {
+   "num": "24",
+   "heading": "Disruptive Telecom Services e.g.",
+   "text": "Whatsapp, Facebook"
+  },
+  {
+   "num": "25",
+   "heading": "Downtime rectification time",
+   "text": ""
+  },
+  {
+   "num": "26",
+   "heading": "Others (Please specify)",
+   "text": "SECTION K: REMARKS\n\n20. Please indicate constraints and suggestions for improving Operator-Regulator\nrelationships (use additional papers if required):\n\n---------------------------------------------------------------------------------------------------------------------\n\n---------------------------------------------------------------------------------------------------------------------\n\n---------------------------------------------------------------------------------------------------------------------\n\n---------------------------------------------------------------------------------------------------------------------\n\n---------------------------------------------------------------------------------------------------------------------\n\n---------------------------------------------------------------------------------------------------------------------\n\nAppendix I\n\nS/N STATE SUBSCRIPTIONS COUNT\n1 ABIA\n2 ADAMAWA\n3 AKWA IBOM\n4 ANAMBRA\n5 BAUCHI\n6 BAYELSA\n7 BENUE\n8 BORNO\n9 CROSS RIVER\n10 DELTA\n11 EBONYI\n12 EDO\n13 EKITI\n14 ENUGU\n15 FCT\n16 GOMBE\n17 IMO\n18 JIGAWA\n19 KADUNA\n20 KANO\n21 KATSINA\n22 KEBBI\n23 KOGI\n24 KWARA\n25 LAGOS\n26 NASSARAWA\n27 NIGER\n28 OGUN\n29 ONDO\n30 OSUN\n31 OYO\n32 PLATEAU\n33 RIVERS\n34 SOKOTO\n35 TARABA\n36 YOBE\n37 ZAMFARA\nTOTAL\n\nPage 17 of 17"
+  }
+ ],
+ "parser": 2
+}

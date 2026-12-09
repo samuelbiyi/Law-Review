@@ -1,0 +1,81 @@
+{
+ "id": "ncc-standards-application-short-code-202210",
+ "title": "Standards Application Short Code 202210 (NCC)",
+ "cap": null,
+ "collection": "Code (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Code",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/Standards-Application-Short_Code_202210.pdf"
+  }
+ ],
+ "text_hash": "54c95c28212ae614",
+ "sections": [
+  {
+   "num": "1A",
+   "heading": "Applicant Name",
+   "text": ""
+  },
+  {
+   "num": "1B",
+   "heading": "Address:",
+   "text": "Telephone No.\nEmail\n\n1B1. Correspondence (If different from above)\n\nMailing\n\nTelephone No.\nEmail"
+  },
+  {
+   "num": "1C",
+   "heading": "Name of Company’s Representative (in full):",
+   "text": "Title\nSurname\nFirst Name\nMiddle\nName"
+  },
+  {
+   "num": "1D",
+   "heading": "Operating License No:",
+   "text": ""
+  },
+  {
+   "num": "1E",
+   "heading": "Do you presently hold any Short Code Allocation in respect of the license(s) stated in 1D above?",
+   "text": "Yes No\n\nIf yes please give details.\nS/N Short Codes Date of Purpose/Services (Usage)\nAllocation USSD, etc.)\n1\n\n2\n\n3\n\n4\n\n5"
+  },
+  {
+   "num": "1F",
+   "heading": "List all the telecoms companies already interconnected (MNO, Aggregator etc.) with or",
+   "text": "providing value added services on their networks indicating the type of connection, and dates.\n\nS/N Name of Company Type of Interconnection\n1\n2\n3\n\nPlease attach the interconnectivity agreements.\n\nSECTION 2: EQUIPMENT/NETWORK INFORMATION"
+  },
+  {
+   "num": "2A",
+   "heading": "List proposed Short Code (S) in the following format:",
+   "text": "S/N Short Codes Purpose/Services (Usage)\n1\n\n2\n\n3\n\nNB: Provide short description about the service, You can provide detailed description of the service as an\nattachment."
+  },
+  {
+   "num": "2B",
+   "heading": "How many existing telecommunications companies do you intend to get interconnected with",
+   "text": "for the new services (give names where applicable)."
+  },
+  {
+   "num": "2C",
+   "heading": "Have you reached an agreement on interconnectivity with any of these companies?",
+   "text": "Yes No\n\nIf yes, attach the agreement document(s)."
+  },
+  {
+   "num": "2D",
+   "heading": "List proposed Equipment in the following format:",
+   "text": "SN Type Model\n\n1\n\n2\n\n3\n\n4\n\nNB. You will be required to Type Approve all non-Type Approve proposed Telecom Equipment.\n\nSECTION 4: UNDERTAKING\n\nI/We hereby certify\nthat the information supplied in this Application Form is true in all respects and I/We hereby give\nundertaking that upon assignment of number, I/We shall abide by the terms, conditions and\nguidelines upon which the Short Code Authorization/Allocation is granted. I/We agreed by this\nundertaking not to partake in the use of the short code for unsolicited SMS telemarketing. I/We\naccept that my/our Short Code Authorization may be revoked and appropriate penalty applied if it\nis found that I/We have been granted Short Code Authorization/Allocation based on incorrect\ninformation furnished to the Commission in this form or during implementation.\n\nAttach two passport sized photograph each of the two authorized representatives of the company\nand company seal\n\nName……………………………………. Name…………………………………….\n\nDesignation……………………………. Designation……………………………..\n\nSignature……………………………….. Signature………………………………..\n\nDate……………………………………… Date………………………………………\n\nNB: This Application Form is Subject to Change from Time to Time.\n\nFOR OFFICIAL USE ONLY\n\n1. Date Application Submitted Day\n\n2. Eligibility for Short Code Allocation"
+  },
+  {
+   "num": "3",
+   "heading": "Short Code Range Allocated",
+   "text": "S/N Short Codes Services (purpose/usage)\n\n1\n\n2\n\n3\n\n4\n\n5"
+  },
+  {
+   "num": "4",
+   "heading": "Operating Licence",
+   "text": "Validity period(s)\n\nAmount Paid\n\nTreated by: ………………………………………...Date…………….\n\nEndorsed by (HFNCS) ……………………………..…….….. Date ……………\n\nApproved by (DTS) ……………………….…………..….. Date ………..…"
+  }
+ ],
+ "parser": 2
+}

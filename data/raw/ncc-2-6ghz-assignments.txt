@@ -1,0 +1,86 @@
+                                       2.6GHz SPECTRUM BAND
+                                          FDD                                                                TDD
+    CHANNEL BLOCK            A1            B1              A2                        C                        D
+                           AIRTEL
+                                          MTN        OPENSKY              AIRTEL            GB            MEGATECH      GB
+
+                                                                                            5MHz          40MHz(TDD)    5MHz
+                                                                                            (TDD)                       (TDD)
+
+
+
+                           20 MHz       30 MHz        10MHz                    10 MHz
+
+STATES        Tx MHz      2500 -2520   2520 - 2550   2550 -2560               2560 -2570                                              STATES
+
+
+                                                                                            2570 to                     2615 to
+              Rx MHz      2620 -2640   2640 - 2670   2670 -2680              2680 - 2690     2575         2575 - 2615    2620
+LAGOS                                                                                                                                 LAGOS
+OGUN                                                                                                                                  OGUN
+ONDO                                                                                                                                  ONDO
+OSUN                                                                                                                                  OSUN
+EKITI                                                                                                                                 EKITI
+OYO                                                                                                                                   OYO
+KWARA                                                                                                                                 KWARA
+
+
+
+
+                                                       OPENSKYS LIMITED
+EDO                                                                                                                                   EDO
+DELTA                                                                                                                                 DELTA
+RIVERS                                                                                                                                RIVERS
+
+
+
+
+                                                                                             GUARD BAND                  GUARD BAND
+BAYELSA                                                                                                                               BAYELSA
+
+
+
+
+                                                                                                            MEGATECH
+AKWA IBOM                                                                                                                             AKWA IBOM
+
+
+
+
+                       AIRTEL
+                                        M
+                                                                                   AIRTEL
+CROSS RIVER                                                                                                                           CROSS RIVER
+
+EBONYI                                                                                                                                EBONYI
+ABIA                                                                                                                                  ABIA
+IMO
+ANAMBRA
+ENUGU
+                                        T                                                                                             IMO
+                                                                                                                                      ANAMBRA
+                                                                                                                                      ENUGU
+BENUE
+KOGI
+NIGER
+ABUJA
+                                        N                                                                                             BENUE
+                                                                                                                                      KOGI
+                                                                                                                                      NIGER
+                                                                                                                                      ABUJA
+NASSARAWA                                                                                                                             NASSARAWA
+TARABA                                                                                                                                TARABA
+PLATEAU                                                                                                                               PLATEAU
+BAUCHI                                                                                                                                BAUCHI
+GOMBE                                                                                                                                 GOMBE
+ADAMAWA                                                                                                                               ADAMAWA
+BORNO                                                                                                                                 BORNO
+YOBE                                                                                                                                  YOBE
+JIGAWA                                                                                                                                JIGAWA
+KANO                                                                                                                                  KANO
+KADUNA                                                                                                                                KADUNA
+KATSINA                                                                                                                               KATSINA
+ZAMFARA                                                                                                                               ZAMFARA
+KEBBI                                                                                                                                 KEBBI
+SOKOTO                                                                                                                                SOKOTO
+

@@ -1,0 +1,26 @@
+{
+ "id": "ncc-notification-to-itu-of-new-itu-t-e-164-numbers-in-national-numbering-plan-nnp-notification-to-itu-of-new-i",
+ "title": "NOTIFICATION TO ITU OF NEW ITU-T E.164 NUMBERS IN NATIONAL NUMBERING PLAN (NNP) Notification to ITU of new ITU-T E.164 numbers in Nigeria's National Numbering Plan (NNP) including details of new numbe (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/NOTIFICATION-TO-ITU-OF-NEW-ITU-T-E.164-NUMBERS-IN-NATIONAL-NUMBERING-PLAN-%28NNP%29.pdf"
+  }
+ ],
+ "text_hash": "691f72b3ba2b6c6b",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "NOTIFICATION TO ITU OF NEW ITU-T E.164 NUMBERS IN NATIONAL NUMBERING PLAN (NNP).",
+   "text": "NOTIFICATION TO ITU OF NEW ITU-T E.164 NUMBERS IN NATIONAL NUMBERING PLAN (NNP).\nIn line with ITU-T Recommendation E.129, please find the introduction of new numbering resource in\nNigeria’s National Numbering Plan (NNP).\n(A) Description of new numbering resource in Nigeria’s national numbering plan for country code_+234\n\n(1) (2)\nNational Destination (N(S)N) number length\nCode (NDC) or leading Maximum Minimum length\ndigits of national length\n(significant) number\n(N(S)N)\n71X 10 10\n72X 10 10\n\n(B) Contact information about individual or department in charge of NNP.\nAddress: Plot 423, Aguiyi Ironsi Street, Maitama District, Abuja, Nigeria.\nWeb address: www.ncc.gov.ng\nContact names: Engr. Anthony Ikemefuna and Engr. Kings Adeyemi\nTelephone numbers: +234 9 461 7000\nE-mail addresses: aikemefuna@ncc.gov.ng and"
+  }
+ ],
+ "parser": 2
+}

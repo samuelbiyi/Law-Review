@@ -1,0 +1,96 @@
+{
+ "id": "ncc-spectrum-application-private-mobile-radio",
+ "title": "Spectrum Application Private Mobile Radio (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-11/Spectrum-Application_Private_Mobile_Radio.pdf"
+  }
+ ],
+ "text_hash": "c095ac614cf53227",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "A copy of the Certificate of incorporation of the company from",
+   "text": "Corporate Affairs Commission (CAC)."
+  },
+  {
+   "num": "2",
+   "heading": "Two (2) passport sized photographs each of Two (2) authorized",
+   "text": "representatives of the company.\n\n3. The technical details of proposed equipment(s) as well as channel\nplan(s).\n\n4. The EMC Certificate for the proposed equipment(s) or Type\nApproval(s) Certificate from country(ies) of origin.\n\n5. A copy of the receipt for processing fee.\n\n2\nSection A: Applicant (Company) Details\nA1. Applicant Name: ………………………….………………………………………\n\nA2. Address: …………………………………………………………………………..\n\n………………………………………………………………………………………\n\n………………………………………………………………………………………\n\nA3 Address for correspondence (if different from above): ………………………\n\n………………………………………………………………………………………\n\n………………………………………………………………………………………\n\nA4. Contact Person:\n\nName: ……………….…………………………………………………….\n\nTelephone: ..………………………………………………………………\n\nFax: ………………………………………………………………………..\n\nE-mail:- …………………………………………………………………….\n\nA5. Nature of the applicant’s business: …………...………………………………..\n\nA6. Type of Operational License(s) held: …………………………………………..\n\n………………………………………………………………………………………\n\nA7. License No(s): ……………………………………………………………………\n\n………………………………………………………………………………………\n\n3\nSection B: Equipment/System/Site Information\n(You may need to consult your suppliers to assist in completing this part of the\nform).\n\nB1. Is this frequency assignment required for;\n\nTemporary Use (Less than 3 months)\n\nOR\n\nLong-Term Use (3 months and above)\n\nB2. Do you presently hold any frequency license/assignment in respect of\nPrivate Mobile Radio, Trunk Radio and Paging Systems?\n\nYes No\n\nIf yes, please indicate the frequencies, utilization and coverage area. (Use\nadditional sheets if required).\n\nFrequency In use If Yes, state area(s)/location(s) where\nYes/No) utilized/served\n\nB3. What service do you plan to provide?\n\nPMR Trunk radio\n\n4\nFor each Operational Site/Service Coverage Area completed by this application,\nplease provide the following information (use additional sheets if required);\n\nB4. Identity (name) of Operational Site: …………………………………………...\n………………………………………………………………………………………\n\nB5. Intended service coverage area for the Operational Site (please be as precise\nas possible): ………………………………………………………………………………………..\n\n………………………………………………………………………………………\n………………………………………………………………………………………\n\nB6. Number of radios to be deployed:\n\nPortable/Handheld Transportable/vehicle\n\nB7. Proposed Channel Spacing:\n\n6.25 8 12.5\n\nB8. Furnish in order of preference, 3 frequency Bands proposed by you for the\nprovision of the service.\n\n1. …………………………………………………………………………………..\n\n2. …………………………………………………………………………………..."
+  },
+  {
+   "num": "3",
+   "heading": "…………………………………………………………………………………...",
+   "text": "B9. Number of Channels required: ………………………………………………….\n\nB10. Your preferred Squelch Code: ………………………………………………….\n\nB11. Will you deploy a Base Station at this operational Site?\n\nYes No\n\n5\nB12. What type pf Antenna do you intend to use?\n\nOmni-directional antenna\n\nOR\n\nDirectional antenna\n\n(Please indicate the direction of the antenna in degrees East or North).\n\nB13. Intended EIRP: …………………………………………………………………\n\nB14. Indicate the Transmission Line Characteristics, LOSS (in dB/m):\n………………………………………………………………………………………\n\nB15. Intended Height of the Antenna (AGL and ASL):\n\n- Height above ground (AGL): …..…………………………\n- Height above sea level (ASL): ...…………………………\n\nB16. Is the Antenna to be mounted on\n\nAn existing Tower/Structure\n\nOR\n\nNew Tower/Structure you are constructing\n\nB17. Please give the identity (Name) of the Tower/Structure: …………………….\n………………………………………………………………………………………\n\nB18. Indicate; the latitude of the Base Station(s) Antenna(s). Use additional\nsheet if necessary.\n\nDeg Min Sec\n\n6\nSection C: Site Information\nFor each Operational Site please furnish the following information:\n\nC1. Identity (Name and full location address):\n1. Name: …………………………………………………………………………..\n2. Address: ..………………………………………………………………………\n………………………………………………………………………………………\n\nC2. Contacts at this Location:\n\n1. Name: …………………………………………………………………………..\n2. Telephone: …………..………………………………………………………..\n3. Fax: ..……………………………………………………………………………\n4. E-mail: ..………………………………………………………………………..\n\nC4. Administrative Contact:\n\n1. Name: …………………………………………………………………………..\n\n2. Telephone: ..……………………………………………………………………\n\n3. Fax: ..……………………………………………………………………………\n\n4. E-Mail: .…………………………………………………………………………\n\n7\nSection D: Suppliers/Vendor Information\nD1. Administrative Contact:\n\n1. Name: …………………………………………………………………………..\n\n2. Telephone: ..……………………………………………………………………\n\n3. Fax: ..……………………………………………………………………………\n\n4. E-Mail: .…………………………………………………………………………\n\nD2. Technical Contact:\n\n1. Name: …………………………………………………………………………..\n\n2. Telephone: ..……………………………………………………………………\n\n3. Fax: ..……………………………………………………………………………"
+  },
+  {
+   "num": "4",
+   "heading": "E-Mail: .…………………………………………………………………………",
+   "text": "8\nSection E: Declaration\nWe, whose photographs and signatures appear below, hereby declare that the\ninformation supplied in this Application Form is true in all respects and we hereby\nsign undertakings that upon assignment of frequency, we shall abide by the\nterms and conditions upon which the Frequency Authorization/License is\ngranted. We accept that our Frequency Authorization/License may be revoked\nand appropriate penalty applied if it is found that we have been granted\nFrequency Authorization/License based on incorrect information furnished to the\nCommission\n\nAttach two passport sized photograph each of the two authorized representative\nof the company and company seal.\n\nName: ………………………………………. Name: ……………………………..\n\nDesignation:…………………………………. Designation: ………………………\n\nSignature: ………………………………….. Signature: …………………………\n\n9\nSection F: Checklist\nF1. Please mark X in the appropriate box\n\nHas all applicable sections of this form been completed?\n\nHas the declaration been signed?\n\nHas all the documents requested for been enclosed?\n\n10\nSection G: Where to return the application form\nF1. Please address the completed form and any attachments to:\n\nThe Executive Vice Chairman/ CEO,\nNigerian Communications Commission,\nPlot 432 Aguiyi Ironsi Street,\nMaitama, P.M.B. 326, Abuja.\nFederal Capital Territory\nNigeria.\nTelephone: 234-9-4617000\nFacsimile: 234-9-4617514\nWebsite: www.ncc.gov.ng\n\nAnd return directly to the above address or through any of the\nCommission’s Zonal Offices listed in the table below;\n\nEnugu Office Ibadan Office\nNo 7, Egerton Street, G.R.A No 19, Oshuntokun Avenue\nBehind Police Headquarter Old Bodija, Ibadan,\nAdjacent to High-court, Oyo State.\nEnugu State. Tel: 234-2-8104303\nTel: 234-42-250435, 257776 Fax: 234-2-8103997\n251538, 257629\nFax: 234-42-250435\n\nKano Office Lagos Office\nNo. 1, Sokoto Road, 9A Bankole Oki Street,\nBy Audu Bako Secretariat, Behind Ikoyi Club, Ikoyi,\nNasarawa GRA, Lagos.\nP.M.B 3212, Tel: 234-1-72093224, 2690603,\nKano State. 2690712\nTel:234-64-947822, 319999 Fax: 234-1-2690750\nFax:234-64-328855\n\nPort Harcourt Office\nNo. 23A, Igbodo Street,\nBehind First Bank Aba Road,\nOld GRA, Port Harcourt,\nRivers State.\nTel: 234-84-233055, 573006\nFax: 234-84-239942\n\n11\nFOR OFFICIAL USE ONLY\n1. Date Application submitted: ………………………………………………\n\n2. Frequency Co-ordination Result: ………………………………………….\n\n3. Frequency Reservation: …………………………………………………….\n\n4. Date of Notification of Offer: ……………………………………………….."
+  },
+  {
+   "num": "5",
+   "heading": "Status of Security Clearance: ………………………………………………",
+   "text": ""
+  },
+  {
+   "num": "6",
+   "heading": "Payment for License: ………………………………………………………..",
+   "text": ""
+  },
+  {
+   "num": "7",
+   "heading": "Receipt No: …………………………………………………………………...",
+   "text": ""
+  },
+  {
+   "num": "8",
+   "heading": "Date: …………………………………………………………………………..",
+   "text": ""
+  },
+  {
+   "num": "9",
+   "heading": "License No: …………………………………………………………………...",
+   "text": ""
+  },
+  {
+   "num": "10",
+   "heading": "Call Sign Allocated: ………………………………………………………….",
+   "text": ""
+  },
+  {
+   "num": "11",
+   "heading": "Expiry Date: …………………………………………………………………..",
+   "text": ""
+  },
+  {
+   "num": "12",
+   "heading": "1st Renewal: ………………………………………………………………….",
+   "text": ""
+  },
+  {
+   "num": "13",
+   "heading": "2nd Renewal: ………………………………………………………………….",
+   "text": ""
+  },
+  {
+   "num": "14",
+   "heading": "3rd Renewal: …………………………………………………………………..",
+   "text": ""
+  },
+  {
+   "num": "15",
+   "heading": "4th Renewal: …………………………………………………………………..",
+   "text": "12"
+  }
+ ],
+ "parser": 2
+}

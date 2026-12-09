@@ -1,0 +1,51 @@
+{
+ "id": "ncc-connectivity-report-geospatial-urban-rural-performance-performance-report",
+ "title": "Connectivity Report Geospatial Urban Rural Performance Performance Report (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-05/Connectivity-Report--Geospatial-Urban-Rural-Performance.pdf"
+  }
+ ],
+ "text_hash": "ab98457ba2e09587",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Executive Summary",
+   "text": ""
+  },
+  {
+   "num": "2",
+   "heading": "The Airwaves: Frequency Band Utilization",
+   "text": ""
+  },
+  {
+   "num": "3",
+   "heading": "Regional Spectrum Performance",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "Human Impact – What it Means for You",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "The Spectrum Evolution – Clearing the High-Speed Lanes",
+   "text": "2 Pro prietary\nServices Offerings\nExecutive Summary\n• A Growing Network: Total network tests surged from 266,970 to 543,123 over six months.\n\n• Narrowing the Divide: The performance gap is closing; rural median download speeds grew from"
+  },
+  {
+   "num": "15",
+   "heading": "0 Mbps to 16.4 Mbps.",
+   "text": "• Infrastructure Impact: Operator investment is the primary driver of quality; top rural speeds now\nexceed some competitors' urban speeds.\n\n• Urban Activity: Metropolitan zones account for 63.4% of all tests despite being only 42.1% of\nclassified tiles\n\n3 Pro prietary\nServices\nNationalOfferings\nPerformance Trends (Urban vs. Rural)\nMeasuring Progress Across the Digital Divide\n\n• The Velocity Delta: While urban speeds remain stable, rural regions saw a significant\n+47.5% increase in median upload speeds (from 6.1 to 9.0 Mbps).\n\n• Latency Improvement: Rural latency improved by ~8%, dropping from 37ms to 34ms,\nreducing lag for video calls and payments\n\nMetric (Median) Sept 2025\n\nRural Download 15.0 Mbps\n\nRural Upload 6.1 Mbps\n\nRural Latency 37 ms 34 ms\n\n4 Pro prietary\nCarrier Benchmarking\n\nHow Infrastructure Choices Overcome Geography\n\n• Consistency: MTN maintains rural speeds (23.3 Mbps) that are faster than several urban\ncompetitors.\n\n• Mid-Tier Stability: Airtel provides reliable service with median urban speeds of 18.4 Mbps\n\nSept 2025 Rural Mar 2026 Rural\nCarrier Growth (Mbps)\n(Mbps) (Mbps)\n\nMTN 15.2 23.3 +8.1\n\nAirtel 10.4 13.7 +3.3\n\nT2 - 16.4\n\nGlo 8.8 8.8\n\n5 Proprietary\nTechnology Roles\nThe Roles of 5G & LTE\n\n• LTE (4G) Standard: Continues to anchor connectivity with speeds of 10–16 Mbps in rural\nareas.\n\n• 5G Growth: Delivers high peak speeds of ~200 Mbps in urban clusters.\n\nTechnology Download Download\n5G 200 ~150.0\nLTE (4G) 14.0 - 18.0 10.0 - 16.0\n3G Single-Digit Single-Digit\n\n6 Pro prietary\nHuman Impact: Real-World Connectivity\nBenefits of Narrowing the Divide\n\n• Empowering Rural Businesses: The surge in rural upload speeds (+47.5%) allows farmers and small\ntraders to use high-quality video for \"social commerce\" and real-time inventory management.\n\n• Education Without Borders: With rural download speeds now reaching 16.4 Mbps, students in\npreviously underserved areas can stream educational content with the same reliability as those in\nmajor cities.\n\n• Responsive Financial Inclusion: The narrowing latency gap (now just 5ms between urban and rural)\nmakes mobile money transactions faster and more reliable, reducing \"failed payments\" in agricultural\ninterior regions in rural towns as in cities\nService Capability 3G Era (Legacy) Current Rural (LTE 2026) User Impact\n\nVideo Calls Frequent Buffering Smooth / HD\n\nMobile Payments 10+ Sec Wait Instant Response\n\nLarge File Uploads Failures Common Successful / Fast\n\nE-Government Desktop Only Mobile Optimized\n\n7 Pro prietary\nThank You\n\n8 Proprietary"
+  }
+ ],
+ "parser": 2
+}

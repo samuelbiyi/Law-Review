@@ -1,0 +1,76 @@
+{
+ "id": "ncc-licence-framework-for-value-added-services-licensing-framework",
+ "title": "Licence Framework For Value Added Services Licensing Framework (NCC)",
+ "cap": null,
+ "collection": "Framework (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2024,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Framework",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-12/Licensing-License_Framework_For_Value_Added_Services.pdf"
+  }
+ ],
+ "text_hash": "a2d005501651eb51",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Service Subscription- subscribers have a right to privacy; therefore on no",
+   "text": "circumstance should a provider send an unsolicited message to a non\nsubscriber. Approval must be obtained prior to sending commercial SMS\nmessages and other Value Added Services. Subscriber approval pertains only to\nthe specific programme to which the consumer subscribed."
+  },
+  {
+   "num": "2",
+   "heading": "Service providers must not send or have others send on their behalf, unsolicited,",
+   "text": "random or untargeted telecommunications messages (SPAM)."
+  },
+  {
+   "num": "3",
+   "heading": "Advertising and Promotion- All advertising and promotions must clearly indicate",
+   "text": "whether a service is a subscription; terms and conditions of programme clearly\nstated; Service pricing information is clearly and conspicuously indicated."
+  },
+  {
+   "num": "4",
+   "heading": "The consumer must have the right to ‘opt-in’ or ‘opt-out’ of any promotion or",
+   "text": "program/service, whether subscription based or otherwise."
+  },
+  {
+   "num": "5",
+   "heading": "No Value Added Service may be promoted as being “free” if it involves any",
+   "text": "charge whatsoever to the consumer. No product or service may be described as\n“free” if it is obtainable only by the use of a premium rate service involving a\ncharge to the customer."
+  },
+  {
+   "num": "6",
+   "heading": "Text messages sent and received by consumer must be stored by the service",
+   "text": "provider for a period of six months or any period determined to be reasonable by\nthe service provider. There should be no hidden charges. Any associated\ncharges for services rendered should be disclosed."
+  },
+  {
+   "num": "7",
+   "heading": "Service providers must build safeguard measures to the satisfaction of the",
+   "text": "regulator to ensure that no sexually suggestive or explicit material is transmitted\nin the course of the service."
+  },
+  {
+   "num": "8",
+   "heading": "Messages that must not be premium- for SMS containing help and error",
+   "text": "messages or other general information or for messages requesting for\ninformation or stopping a service, the Value Added Service provider must not\ncharge the end user."
+  },
+  {
+   "num": "9",
+   "heading": "Customer support- The Value Added Service provider is obliged to maintain",
+   "text": "customer support on all services. Complaints shall be dealt with within a\nreasonable time frame. Where a complaint is not being approved, reasons and\ndecision must be conveyed to the complainant within a reasonable time."
+  },
+  {
+   "num": "10",
+   "heading": "Value Added Service providers shall implement appropriate mechanisms to",
+   "text": "ensure and make available by appropriate means at least two methods of directly\ncontacting the service provider. In this regard, all advertisement must include the\nname, telephone numbers and contact details of the relevant Value Added\nService provider."
+  },
+  {
+   "num": "11",
+   "heading": "Value Added Service Provider shall adhere to the Quality of Service Regulations",
+   "text": "and other regulations issued by the Commission.\n\nIn addition to the above guidelines, we believe that there is the need for the industry to\ndevelop a Code of Practice for all forms of Value Added Service Provisioning. The code\nof practice will also be binding on Network Operators if they choose to provide the Value\nAdded Service services directly. The Commission may request stakeholders to develop\nthis Code of Practice for use in the Nigerian market, which must be approved/ratified by\nthe Commission. This is in line with global practice and the Commission’s objective of\npromoting self regulation in the industry.\n\nSERVICES ENVISAGE UNDER VALUE ADDED SERVICES\nSome of the services that fall under this license category include the following;\n\n1. Text messages, Picture messages, Ring tones, Graphics, Games, Mobile\nInternet Sites, Videos, Multimedia etc.\n2. All Services using or needing Short Codes\n3. Call Center Services\n4. Call Directory Services\n5. Prepaid Calling Card\n6. Special Numbering Services\n\nADDITIONAL GUIDELINES FOR APPLICABLE TO CALL CENTRE SERVICE\nPROVIDER\n\n1. A Call Centre service provider must be registered by the Corporate Affairs\nCommission.\n2. A Call Centre service provider can take resources from any authorized provider.\n3. The Service Provider for the resources to be used by a Call Centre, as well as\nthe Call Centre is liable to any violation of the terms and conditions of the\nlicenses.\n4. Interconnectivity of two call centers of the same organizations but at different\nlocations is permissible to create redundancy subject to further approval from the\nCommission.\n5. Equipment in use must be type approved by the Commission.\n\nMETHOD OF APPLICATION FOR VALUE\nThe application process for a vas should be treated in line with the established process\nand procedure for all individual licenses by filling the applicable license application form.\n\nLICENSE FEE\nThe License Fee will be as determined for the various services covered by this license.\n\nTENURE\n\nThe license is for a period of five years in the first instance, renewable on equal terms\n\nupon fulfillment of the requirements for renewal which includes but not limited to the\n\nlicense terms and conditions/obligations."
+  }
+ ],
+ "parser": 2
+}

@@ -2126,10 +2126,10 @@
    "title": "Investments and Securities Act 2007",
    "jurisdiction": "Federal",
    "sources": {
-    "corpus": "investments-and-securities-act-2007-2007",
+    "corpus": "investments-and-securities-act-2025",
     "plac_lfn": "laws/I24.pdf"
    },
-   "acquired": "investments-and-securities-act-2007-2007"
+   "acquired": "investments-and-securities-act-2025"
   },
   "irruaspecialistteachinghospital": {
    "title": "Irrua Specialist Teaching Hospital Act",
@@ -4300,10 +4300,10 @@
    "title": "Pension Reform Act",
    "jurisdiction": "Federal",
    "sources": {
-    "corpus": "pension-reform-act-2004",
+    "corpus": "pension-reform-act-2014",
     "plac_lfn": "laws/P4.pdf"
    },
-   "acquired": "pension-reform-act-2004"
+   "acquired": "pension-reform-act-2014"
   },
   "pensionrightsjudges": {
    "title": "Pension Rights of Judges Act",
@@ -5604,9 +5604,10 @@
    "title": "ECONOMIC AND FINANCIAL CRIMES COMMISSION (ESTABLISHMENT,ETC.) ACT",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_lfn": "laws/E1.pdf"
+    "plac_lfn": "laws/E1.pdf",
+    "corpus": "economic-and-financial-crimes-commission-establishment-act-2004"
    },
-   "acquired": null,
+   "acquired": "economic-and-financial-crimes-commission-establishment-act-2004",
    "failed": "GET failed laws/E1.pdf: Invalid URL 'laws/E1.pdf': No scheme supplied. Perhaps you meant https://laws/E1.pdf?"
   },
   "electionsregistrationvoters": {
@@ -5799,9 +5800,10 @@
    "title": "NATIONAL AGENCY FOR FOOD AND DRUG ADMINISTRATION AND CONTROL ACT",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_lfn": "laws/N1.pdf"
+    "plac_lfn": "laws/N1.pdf",
+    "corpus": "national-agency-for-food-and-drug-administration-and-control-act-cap-n-1-lfn-2004"
    },
-   "acquired": null,
+   "acquired": "national-agency-for-food-and-drug-administration-and-control-act-cap-n-1-lfn-2004",
    "failed": "GET failed laws/N1.pdf: Invalid URL 'laws/N1.pdf': No scheme supplied. Perhaps you meant https://laws/N1.pdf?"
   },
   "nationaldepositinsurancecorporation": {
@@ -8019,6 +8021,886 @@
     "corpus": "national-environmental-chemicals-and-pesticides-regulations-statutory-instrument-no-92-of-2023"
    },
    "acquired": "national-environmental-chemicals-and-pesticides-regulations-statutory-instrument-no-92-of-2023"
+  },
+  "agenderresponsiveassessmentreviewauditprocurementlawspoliciesregulationsinstitutionsinkadunastatenigeria": {
+   "title": "A Gender Responsive Assessment, Review and Audit of Procurement Laws, Policies, Regulations, and Institutions in Kaduna State, Nigeria",
+   "jurisdiction": "Kaduna",
+   "sources": {
+    "corpus": "a-gender-responsive-assessment-review-and-audit-of-procurement-laws-policies-regulations-and-institutions-in-kaduna-stat"
+   },
+   "acquired": "a-gender-responsive-assessment-review-and-audit-of-procurement-laws-policies-regulations-and-institutions-in-kaduna-stat"
+  },
+  "atoestablishkebbistateinvestmentpromotionagencychargedwithresponsibilityamongotherthingstopromotefacilitatecoordinateinvestmentsinstateotherrelatedmatters": {
+   "title": "A Law to Establish the Kebbi State Investment Promotion Agency Charged with the Responsibility Among Other Things to Promote, Facilitate and Coordinate Investments in the State and Other Related Matters.",
+   "jurisdiction": "Kebbi",
+   "sources": {
+    "corpus": "a-law-to-establish-the-kebbi-state-investment-promotion-agency-charged-with-the-responsibility-among-other-things-to-pro"
+   },
+   "acquired": "a-law-to-establish-the-kebbi-state-investment-promotion-agency-charged-with-the-responsibility-among-other-things-to-pro"
+  },
+  "atoestablishkwarastatepublicprivatepartnershipbureautoenhanceinfrastructuredevelopmentservicedeliveryinkwarastateforconnectedpurposes": {
+   "title": "A Law to Establish the Kwara State Public-Private Partnership Bureau to Enhance Infrastructure Development and Service Delivery in Kwara State and for Connected Purposes.",
+   "jurisdiction": "Kwara",
+   "sources": {
+    "corpus": "a-law-to-establish-the-kwara-state-public-private-partnership-bureau-to-enhance-infrastructure-development-and-service-d"
+   },
+   "acquired": "a-law-to-establish-the-kwara-state-public-private-partnership-bureau-to-enhance-infrastructure-development-and-service-d"
+  },
+  "atoestablishnasarawastateinvestmentdevelopmentagency": {
+   "title": "A Law to Establish the Nasarawa State Investment and Development Agency",
+   "jurisdiction": "Nasarawa",
+   "sources": {
+    "corpus": "a-law-to-establish-the-nasarawa-state-investment-and-development-agency"
+   },
+   "acquired": "a-law-to-establish-the-nasarawa-state-investment-and-development-agency"
+  },
+  "atoprovideforpublicprivatepartnershipforplateaustate": {
+   "title": "A Law to Provide for Public Private Partnership for Plateau State",
+   "jurisdiction": "Plateau",
+   "sources": {
+    "corpus": "a-law-to-provide-for-public-private-partnership-for-plateau-state"
+   },
+   "acquired": "a-law-to-provide-for-public-private-partnership-for-plateau-state"
+  },
+  "atoprovideforpublicprivatepartnershipinenugustateestablishofficepublicprivatepartnershipenhanceinfrastructureservicedevelopmentforotherconnectedpurposes": {
+   "title": "A Law to Provide for Public Private Partnership in Enugu State, Establish the Office of the Public Private Partnership, Enhance Infrastructure and Service Development and for Other Connected Purposes.",
+   "jurisdiction": "Enugu",
+   "sources": {
+    "corpus": "a-law-to-provide-for-public-private-partnership-in-enugu-state-establish-the-office-of-the-public-private-partnership-en"
+   },
+   "acquired": "a-law-to-provide-for-public-private-partnership-in-enugu-state-establish-the-office-of-the-public-private-partnership-en"
+  },
+  "atoprovideforestablishmentnigerstatepublicprivatepartnershipagencyothermattersconnectedtherewith": {
+   "title": "A Law to Provide for the Establishment of the Niger State Public Private Partnership Agency and Other Matters Connected Therewith",
+   "jurisdiction": "Niger",
+   "sources": {
+    "corpus": "a-law-to-provide-for-the-establishment-of-the-niger-state-public-private-partnership-agency-and-other-matters-connected-"
+   },
+   "acquired": "a-law-to-provide-for-the-establishment-of-the-niger-state-public-private-partnership-agency-and-other-matters-connected-"
+  },
+  "atoprovideforestablishmentzamfarainvestmentpromotionagencyzipa": {
+   "title": "A Law to Provide for the Establishment of Zamfara Investment Promotion Agency (ZIPA)",
+   "jurisdiction": "State (not identified)",
+   "sources": {
+    "corpus": "a-law-to-provide-for-the-establishment-of-zamfara-investment-promotion-agency-zipa"
+   },
+   "acquired": "a-law-to-provide-for-the-establishment-of-zamfara-investment-promotion-agency-zipa"
+  },
+  "atoprovideforissueappropriationfromconsolidatedrevenuefundzamfarastatesumfivehundredfortysixbillionfourteenmillionfivehundredseventyfivenairaah": {
+   "title": "A Law to Provide for the Issue and Appropriation from the Consolidated Revenue Fund of Zamfara State, the Sum of Five Hundred and Forty-Six Billion, Fourteen Million, Five Hundred and Seventy-Five Naira (546,014,575,000.00), 2025 (1446 A.H.)",
+   "jurisdiction": "Zamfara",
+   "sources": {
+    "corpus": "a-law-to-provide-for-the-issue-and-appropriation-from-the-consolidated-revenue-fund-of-zamfara-state-the-sum-of-five-hun"
+   },
+   "acquired": "a-law-to-provide-for-the-issue-and-appropriation-from-the-consolidated-revenue-fund-of-zamfara-state-the-sum-of-five-hun"
+  },
+  "atoprovideforissueappropriationfromconsolidatedrevenuefundzamfarastatesumfourhundredtwentysixbillionfivehundredtwentythreemillionsixhundredthirtythousandnaira": {
+   "title": "A Law to Provide for the Issue and Appropriation from the Consolidated Revenue Fund of Zamfara State, the Sum of Four Hundred and Twenty-Six Billion, Five Hundred and Twenty-Three Million, Six Hundred and Thirty Thousand Naira (426,563,671,000.00), 2024",
+   "jurisdiction": "Zamfara",
+   "sources": {
+    "corpus": "a-law-to-provide-for-the-issue-and-appropriation-from-the-consolidated-revenue-fund-of-zamfara-state-the-sum-of-four-hun"
+   },
+   "acquired": "a-law-to-provide-for-the-issue-and-appropriation-from-the-consolidated-revenue-fund-of-zamfara-state-the-sum-of-four-hun"
+  },
+  "atoprovideforissueappropriationfromconsolidatedrevenuefundzamfarastatesumonehundredeightyfourbillioneighthundredseventytwomilliononehundrednineteenthousandnairaonly": {
+   "title": "A Law to Provide for the Issue and Appropriation from the Consolidated Revenue Fund of Zamfara State, the Sum of One Hundred and Eighty-Four Billion, Eight Hundred and Seventy-Two Million, One Hundred and Nineteen Thousand Naira (184,872,119,000.00), Only, 2023",
+   "jurisdiction": "Zamfara",
+   "sources": {
+    "corpus": "a-law-to-provide-for-the-issue-and-appropriation-from-the-consolidated-revenue-fund-of-zamfara-state-the-sum-of-one-hund"
+   },
+   "acquired": "a-law-to-provide-for-the-issue-and-appropriation-from-the-consolidated-revenue-fund-of-zamfara-state-the-sum-of-one-hund"
+  },
+  "atorepealkogistatepublicprivatepartnershiptoenactaestablishingkogistateinvestmentpromotionpublicprivatepartnershipagencyothermattersconnectedtherewith": {
+   "title": "A Law to Repeal the Kogi State Public Private Partnership Law 2014 and to Enact a Law Establishing the Kogi State Investment Promotion and Public Private Partnership Agency and Other Matters Connected Therewith, 2022",
+   "jurisdiction": "Kogi",
+   "sources": {
+    "corpus": "a-law-to-repeal-the-kogi-state-public-private-partnership-law-2014-and-to-enact-a-law-establishing-the-kogi-state-invest"
+   },
+   "acquired": "a-law-to-repeal-the-kogi-state-public-private-partnership-law-2014-and-to-enact-a-law-establishing-the-kogi-state-invest"
+  },
+  "apaperdeliveredatretreatformembersmanagementstaffrevenuemobilizationallocationfiscalcommissionrmafcontopicappraisalpetroleumindustrypiaprogresschallengeswayforwardatuyoontuesdaythaprilbychineduobienu": {
+   "title": "A Paper Delivered at the Retreat for Members and Management Staff of the Revenue Mobilization Allocation and Fiscal Commission (RMAFC) on the Topic: 'Appraisal of the Petroleum Industry Act (PIA) 2021, Progress, Challenges and Way Forward' at Uyo on Tuesday 29th April 2025 by Chinedu Obienu",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "a-paper-delivered-at-the-retreat-for-members-and-management-staff-of-the-revenue-mobilization-allocation-and-fiscal-comm"
+   },
+   "acquired": "a-paper-delivered-at-the-retreat-for-members-and-management-staff-of-the-revenue-mobilization-allocation-and-fiscal-comm"
+  },
+  "areviewenforcementpolicinginnigeria": {
+   "title": "A review of law enforcement and policing in Nigeria",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "a-review-of-law-enforcement-and-policing-in-nigeria"
+   },
+   "acquired": "a-review-of-law-enforcement-and-policing-in-nigeria"
+  },
+  "akwaibomstateappropriation": {
+   "title": "AKWA-IBOM-STATE-2024-APPROPRIATION-LAW",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "akwa-ibom-state-2024-appropriation-law"
+   },
+   "acquired": "akwa-ibom-state-2024-appropriation-law"
+  },
+  "anambrastatenigeriaundpnutsboltsanambrastatefiscalresponsibilityatoolkitmanual": {
+   "title": "Anambra State Of Nigeria And UNDP - The Nuts And Bolts Of Anambra State Fiscal Responsibility Law- A Toolkit/ Manual",
+   "jurisdiction": "Anambra",
+   "sources": {
+    "corpus": "anambra-state-of-nigeria-and-undp-the-nuts-and-bolts-of-anambra-state-fiscal-responsibility-law-a-toolkit-manual"
+   },
+   "acquired": "anambra-state-of-nigeria-and-undp-the-nuts-and-bolts-of-anambra-state-fiscal-responsibility-law-a-toolkit-manual"
+  },
+  "anambrastatenigeriacivilservicerules": {
+   "title": "Anambra state of Nigeria civil service rules:",
+   "jurisdiction": "Anambra",
+   "sources": {
+    "corpus": "anambra-state-of-nigeria-civil-service-rules"
+   },
+   "acquired": "anambra-state-of-nigeria-civil-service-rules"
+  },
+  "annualvolumeeasternregionnigeria": {
+   "title": "Annual volume of the law of the eastern region of Nigeria 1958:",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "annual-volume-of-the-law-of-the-eastern-region-of-nigeria-1958"
+   },
+   "acquired": "annual-volume-of-the-law-of-the-eastern-region-of-nigeria-1958"
+  },
+  "bauchistatetaxcollectionharmonizationconsolidation": {
+   "title": "BAUCHI STATE TAX COLLECTION HARMONIZATION AND CONSOLIDATION LAW 2020",
+   "jurisdiction": "Bauchi",
+   "sources": {
+    "corpus": "bauchi-state-tax-collection-harmonization-and-consolidation-law-2020"
+   },
+   "acquired": "bauchi-state-tax-collection-harmonization-and-consolidation-law-2020"
+  },
+  "bestpracticecasestudyaccreditationregulationscompliancepublicprivatehealthfacilities": {
+   "title": "Best Practice Case Study: Accreditation, Regulations & Compliance of Public & Private Health Facilities",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "best-practice-case-study-accreditation-regulations-compliance-of-public-private-health-facilities"
+   },
+   "acquired": "best-practice-case-study-accreditation-regulations-compliance-of-public-private-health-facilities"
+  },
+  "constitutioncommitteestatescommissionerseducationinnigeriacoscen": {
+   "title": "Constitution of Committee of States' Commissioners of Education in Nigeria (COSCEN)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "constitution-of-committee-of-states-commissioners-of-education-in-nigeria-coscen"
+   },
+   "acquired": "constitution-of-committee-of-states-commissioners-of-education-in-nigeria-coscen"
+  },
+  "constitutionfederalrepublicnigeriafirstalteration": {
+   "title": "Constitution of the federal republic of Nigeria ( first alteration) act 2010",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "constitution-of-the-federal-republic-of-nigeria-first-alteration-act-2010"
+   },
+   "acquired": "constitution-of-the-federal-republic-of-nigeria-first-alteration-act-2010"
+  },
+  "constitutionfederalrepublicnigeriasecondalteration": {
+   "title": "Constitution of the Federal Republic of Nigeria ( Second alteration) act 2010",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "constitution-of-the-federal-republic-of-nigeria-second-alteration-act-2010"
+   },
+   "acquired": "constitution-of-the-federal-republic-of-nigeria-second-alteration-act-2010"
+  },
+  "criminalmanual": {
+   "title": "Criminal law manual",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "criminal-law-manual"
+   },
+   "acquired": "criminal-law-manual"
+  },
+  "crossriverstateappropriation": {
+   "title": "CROSS-RIVER-STATE-2024-APPROPRIATION-LAW",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "cross-river-state-2024-appropriation-law"
+   },
+   "acquired": "cross-river-state-2024-appropriation-law"
+  },
+  "currentthemesinconstitutionatributetohonourablejusticesmabelgoregconfnials": {
+   "title": "CURRENT Themes in the 1999 Constitution: A tribute to Honourable Justice S.M.A Belgore, GCON, FNIALS",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "current-themes-in-the-1999-constitution-a-tribute-to-honourable-justice-s-m-a-belgore-gcon-fnials"
+   },
+   "acquired": "current-themes-in-the-1999-constitution-a-tribute-to-honourable-justice-s-m-a-belgore-gcon-fnials"
+  },
+  "cybercrimesprohibitionprevention": {
+   "title": "Cybercrimes (Prohibition, Prevention, Etc.) Act, 2015",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "cybercrimes-prohibition-prevention-etc-act-2015"
+   },
+   "acquired": "cybercrimes-prohibition-prevention-etc-act-2015"
+  },
+  "defenceregulationsnigeriageneraldefenceregulationssecondedition": {
+   "title": "Defence regulations: the Nigeria general defence regulations, second edition 1941",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "defence-regulations-the-nigeria-general-defence-regulations-second-edition-1941"
+   },
+   "acquired": "defence-regulations-the-nigeria-general-defence-regulations-second-edition-1941"
+  },
+  "ebonyistateappropriation": {
+   "title": "EBONYI-STATE-2024-APPROPRIATION-LAW",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "ebonyi-state-2024-appropriation-law"
+   },
+   "acquired": "ebonyi-state-2024-appropriation-law"
+  },
+  "ekitiatoprohibitfemalecircumcision": {
+   "title": "EKITI A LAW TO PROHIBIT FEMALE CIRCUMCISION",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "ekiti-a-law-to-prohibit-female-circumcision"
+   },
+   "acquired": "ekiti-a-law-to-prohibit-female-circumcision"
+  },
+  "electoralexplanatorymemorandum": {
+   "title": "ELECTORAL ACT 2010, EXPLANATORY MEMORANDUM",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "electoral-act-2010-explanatory-memorandum"
+   },
+   "acquired": "electoral-act-2010-explanatory-memorandum"
+  },
+  "essaysinconstitutionalnigeria": {
+   "title": "Essays in constitutional law of Nigeria",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "essays-in-constitutional-law-of-nigeria"
+   },
+   "acquired": "essays-in-constitutional-law-of-nigeria"
+  },
+  "faac": {
+   "title": "FAAC ACT",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "faac-act"
+   },
+   "acquired": "faac-act"
+  },
+  "familyinnigeria": {
+   "title": "Family law In Nigeria",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "family-law-in-nigeria"
+   },
+   "acquired": "family-law-in-nigeria"
+  },
+  "federalroadsmaintenanceagencyfederalroadsmaintenanceagency": {
+   "title": "FEDERAL ROADS MAINTENANCE AGENCY ACT 2002 AND FEDERAL ROADS MAINTENANCE AGENCY ACT 2007",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "federal-roads-maintenance-agency-act-2002-and-federal-roads-maintenance-agency-act-2007"
+   },
+   "acquired": "federal-roads-maintenance-agency-act-2002-and-federal-roads-maintenance-agency-act-2007"
+  },
+  "financeofficialgazette": {
+   "title": "FINANCE ACT 2019: OFFICIAL GAZETTE",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "finance-act-2020-official-gazette"
+   },
+   "acquired": "finance-act-2020-official-gazette"
+  },
+  "governmentriversstatenigeriapublicprivateparticipationininfrastructuredevelopment": {
+   "title": "Government Of Rivers State Of Nigeria Public-Private Participation In Infrastructure Development Law 2009",
+   "jurisdiction": "Rivers",
+   "sources": {
+    "corpus": "government-of-rivers-state-of-nigeria-public-private-participation-in-infrastructure-development-law-2009"
+   },
+   "acquired": "government-of-rivers-state-of-nigeria-public-private-participation-in-infrastructure-development-law-2009"
+  },
+  "guidelinesonimplementationfreedominformationrevisededition": {
+   "title": "Guidelines on the implementation of the freedom of information act 2011 revised edition 2013",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "guidelines-on-the-implementation-of-the-freedom-of-information-act-2011-revised-edition-2013"
+   },
+   "acquired": "guidelines-on-the-implementation-of-the-freedom-of-information-act-2011-revised-edition-2013"
+  },
+  "imostatestatistical": {
+   "title": "Imo State Statistical Law, 2010",
+   "jurisdiction": "Imo",
+   "sources": {
+    "corpus": "imo-state-statistical-law-2010"
+   },
+   "acquired": "imo-state-statistical-law-2010"
+  },
+  "indexproclamationordersrulescircularsnoticesinforceonauguststaffectingpowersdutiesdistrictcommissioners": {
+   "title": "Index of proclamation, orders, rules, circulars and notices in force on august 1st 1902, and affecting the powers and duties of district commissioners.",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "index-of-proclamation-orders-rules-circulars-and-notices-in-force-on-august-1st-1902-and-affecting-the-powers-and-duties"
+   },
+   "acquired": "index-of-proclamation-orders-rules-circulars-and-notices-in-force-on-august-1st-1902-and-affecting-the-powers-and-duties"
+  },
+  "indextonigeria": {
+   "title": "INDEX to the Law of Nigeria 1966-1988",
+   "jurisdiction": "State (not identified)",
+   "sources": {
+    "corpus": "index-to-the-law-of-nigeria-1966-1988"
+   },
+   "acquired": "index-to-the-law-of-nigeria-1966-1988"
+  },
+  "introductiontocitizenshandbookonnigerianconstitution": {
+   "title": "Introduction to citizens' handbook On 1999 Nigerian constitution",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "introduction-to-citizens-handbook-on-1999-nigerian-constitution"
+   },
+   "acquired": "introduction-to-citizens-handbook-on-1999-nigerian-constitution"
+  },
+  "issuesonconstitutional": {
+   "title": "Issues on constitutional law.",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "issues-on-constitutional-law"
+   },
+   "acquired": "issues-on-constitutional-law"
+  },
+  "jigawastatelocalcontributorypensionscheme": {
+   "title": "JIGAWA STATE AND LOCAL CONTRIBUTORY PENSION SCHEME LAW 2004",
+   "jurisdiction": "Jigawa",
+   "sources": {
+    "corpus": "jigawa-state-and-local-contributory-pension-scheme-law-2004"
+   },
+   "acquired": "jigawa-state-and-local-contributory-pension-scheme-law-2004"
+  },
+  "jointrevenueboardnigeriaestablishment": {
+   "title": "Joint Revenue Board of Nigeria (Establishment) Act, 2025",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "joint-revenue-board-of-nigeria-establishment-act-2025"
+   },
+   "acquired": "joint-revenue-board-of-nigeria-establishment-act-2025"
+  },
+  "kanostateinvestmentpromotionagency": {
+   "title": "Kano State Investment promotion Agency Law 2015",
+   "jurisdiction": "Kano",
+   "sources": {
+    "corpus": "kano-state-investment-promotion-agency-law-2015"
+   },
+   "acquired": "kano-state-investment-promotion-agency-law-2015"
+  },
+  "kwarastateappropriation": {
+   "title": "KWARA-STATE-2024-APPROPRIATION-LAW",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "kwara-state-2024-appropriation-law"
+   },
+   "acquired": "kwara-state-2024-appropriation-law"
+  },
+  "lagosstateappropriation": {
+   "title": "LAGOS-STATE-2024-APPROPRIATION-LAW",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "lagos-state-2024-appropriation-law"
+   },
+   "acquired": "lagos-state-2024-appropriation-law"
+  },
+  "reportseasternnigeria": {
+   "title": "Law reports of eastern Nigeria 1966 - 67:",
+   "jurisdiction": "State (not identified)",
+   "sources": {
+    "corpus": "law-reports-of-eastern-nigeria-1966-67"
+   },
+   "acquired": "law-reports-of-eastern-nigeria-1966-67"
+  },
+  "reportshighcourtlagos": {
+   "title": "Law Reports of the High Court of Lagos 1966",
+   "jurisdiction": "State (not identified)",
+   "sources": {
+    "corpus": "law-reports-of-the-high-court-of-lagos-1966"
+   },
+   "acquired": "law-reports-of-the-high-court-of-lagos-1966"
+  },
+  "reportshighcourtfederalterritorylagos": {
+   "title": "Law Reports of the High Court of the Federal Territory of Lagos 1960",
+   "jurisdiction": "State (not identified)",
+   "sources": {
+    "corpus": "law-reports-of-the-high-court-of-the-federal-territory-of-lagos-1960"
+   },
+   "acquired": "law-reports-of-the-high-court-of-the-federal-territory-of-lagos-1960"
+  },
+  "reportsnorthernregionfederationnigeria": {
+   "title": "LAW reports of the northern region of the Federation of Nigeria 1956-1958",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "law-reports-of-the-northern-region-of-the-federation-of-nigeria-1956-1958"
+   },
+   "acquired": "law-reports-of-the-northern-region-of-the-federation-of-nigeria-1956-1958"
+  },
+  "licensingregulationtemplate": {
+   "title": "Licensing Regulation Template",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "licensing-regulation-template"
+   },
+   "acquired": "licensing-regulation-template"
+  },
+  "moneylaunderingprohibitionexplanatorymemorandum": {
+   "title": "MONEY LAUNDERING (PROHIBITION) ACT, 2011 EXPLANATORY MEMORANDUM",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "money-laundering-prohibition-act-2011-explanatory-memorandum"
+   },
+   "acquired": "money-laundering-prohibition-act-2011-explanatory-memorandum"
+  },
+  "moneylaunderingprohibitionamended": {
+   "title": "MONEY LAUNDERING PROHIBITION ACT (AMENDED) 2012",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "money-laundering-prohibition-act-amended-2012"
+   },
+   "acquired": "money-laundering-prohibition-act-amended-2012"
+  },
+  "nasarawastategovernmentregulationforstrengtheningnasarawastateinvestmentdevelopmentagencynasidatoimproveframeworkforpublicprivatepartnershipinnasarawastate": {
+   "title": "Nasarawa State Government Regulation for Strengthening the Nasarawa State Investment and Development Agency (NASIDA) Law 2020 and to Improve the Framework for Public Private Partnership in Nasarawa State",
+   "jurisdiction": "Nasarawa",
+   "sources": {
+    "corpus": "nasarawa-state-government-regulation-for-strengthening-the-nasarawa-state-investment-and-development-agency-nasida-law-2"
+   },
+   "acquired": "nasarawa-state-government-regulation-for-strengthening-the-nasarawa-state-investment-and-development-agency-nasida-law-2"
+  },
+  "nationalcommissionforalmajirioutschoolchildreneducation": {
+   "title": "National commission for almajiri and out of school children education act, 2023",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "national-commission-for-almajiri-and-out-of-school-children-education-act-2023"
+   },
+   "acquired": "national-commission-for-almajiri-and-out-of-school-children-education-act-2023"
+  },
+  "nationalconferenceonconstitutionreformprocessinnigeria": {
+   "title": "National Conference on the Constitution Reform Process in Nigeria",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "national-conference-on-the-constitution-reform-process-in-nigeria"
+   },
+   "acquired": "national-conference-on-the-constitution-reform-process-in-nigeria"
+  },
+  "nationalidentitymanagementcommissiona": {
+   "title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT 2007 A587",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "national-identity-management-commission-act-2007-a587"
+   },
+   "acquired": "national-identity-management-commission-act-2007-a587"
+  },
+  "nationalidentitymanagementcommissionaccesstoregisteredinformationinnationalidentitydatabaseregulations": {
+   "title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 ACCESS TO REGISTERED INFORMATION IN THE NATIONAL IDENTITY DATABASE REGULATIONS, 2017",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "national-identity-management-commission-act-2007-access-to-registered-information-in-the-national-identity-database-regu"
+   },
+   "acquired": "national-identity-management-commission-act-2007-access-to-registered-information-in-the-national-identity-database-regu"
+  },
+  "nationalidentitymanagementcommissionlicencingfrontendservicesnationalidentitymanagementcommissionregulations": {
+   "title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 LICENCING OF THE FRONTEND SERVICES OF THE NATIONAL IDENTITY MANAGEMENT COMMISSION, REGULATIONS, 2017",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "national-identity-management-commission-act-2007-licencing-of-the-frontend-services-of-the-national-identity-management-"
+   },
+   "acquired": "national-identity-management-commission-act-2007-licencing-of-the-frontend-services-of-the-national-identity-management-"
+  },
+  "nationalidentitymanagementcommissionmandatoryusenationalidentificationnumberregulations": {
+   "title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 MANDATORY USE OF THE NATIONAL IDENTIFICATION NUMBER, REGULATIONS, 2017",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "national-identity-management-commission-act-2007-mandatory-use-of-the-national-identification-number-regulations-2017"
+   },
+   "acquired": "national-identity-management-commission-act-2007-mandatory-use-of-the-national-identification-number-regulations-2017"
+  },
+  "nationalidentitymanagementcommissionnigeriabiometricsstandardsregulations": {
+   "title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 NIGERIA BIOMETRICS STANDARDS REGULATIONS, 2017",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "national-identity-management-commission-act-2007-nigeria-biometrics-standards-regulations-2017"
+   },
+   "acquired": "national-identity-management-commission-act-2007-nigeria-biometrics-standards-regulations-2017"
+  },
+  "nationalidentitymanagementcommissionregistrationpersonscontentsnationalidentitydatabaseregulations": {
+   "title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 REGISTRATION OF PERSONS AND CONTENTS OF THE NATIONAL IDENTITY DATABASE REGULATIONS, 2017",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "national-identity-management-commission-act-2007-registration-of-persons-and-contents-of-the-national-identity-database-"
+   },
+   "acquired": "national-identity-management-commission-act-2007-registration-of-persons-and-contents-of-the-national-identity-database-"
+  },
+  "nationallibrarysupplementtoofficialgazettevolthmayparta": {
+   "title": "National Library Decree 1970 : Supplement to Official Gazette No. 27, Vol. 57, 14th May, 1970 Part A",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "national-library-decree-1970-supplement-to-official-gazette-no-27-vol-57-14th-may-1970-part-a-7d009"
+   },
+   "acquired": "national-library-decree-1970-supplement-to-official-gazette-no-27-vol-57-14th-may-1970-part-a-7d009"
+  },
+  "nationalmathematicalcentreproposedamendment": {
+   "title": "National mathematical centre act 2004 - proposed amendment",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "national-mathematical-centre-act-2004-proposed-amendment"
+   },
+   "acquired": "national-mathematical-centre-act-2004-proposed-amendment"
+  },
+  "ndicquarterlyvolarticlemediatingrolecentralbanknigeriasregulationsonagentbankingmobilepaymentsustainabilitystrategiesinnigeria": {
+   "title": "NDIC Quarterly Vol. 35 No. 12 2020 Article Mediating Role of Central Bank of Nigeria’s Regulations on the Agent Banking and Mobile Payment Sustainability Strategies in Nigeria",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "ndic-quarterly-vol-35-no-12-2020-article-mediating-role-of-central-bank-of-nigeria-s-regulations-on-the-agent-banking-an"
+   },
+   "acquired": "ndic-quarterly-vol-35-no-12-2020-article-mediating-role-of-central-bank-of-nigeria-s-regulations-on-the-agent-banking-an"
+  },
+  "neiti": {
+   "title": "NEITI ACT 2007",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "neiti-act-2007"
+   },
+   "acquired": "neiti-act-2007"
+  },
+  "ngflibraryrulesregulations": {
+   "title": "NGF LIBRARY RULES AND REGULATIONS",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "ngf-library-rules-and-regulations"
+   },
+   "acquired": "ngf-library-rules-and-regulations"
+  },
+  "nigerstatefiscalresponbility": {
+   "title": "Niger State Fiscal Responbility Law",
+   "jurisdiction": "Niger",
+   "sources": {
+    "corpus": "niger-state-fiscal-responbility-law"
+   },
+   "acquired": "niger-state-fiscal-responbility-law"
+  },
+  "nigeriachildrights": {
+   "title": "Nigeria - Child Rights Act No. 26 of 2003",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "nigeria-child-rights-act-no-26-of-2003"
+   },
+   "acquired": "nigeria-child-rights-act-no-26-of-2003"
+  },
+  "nigeriaissuesinconstitution": {
+   "title": "NIGERIA issues in the 1999 constitution.",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "nigeria-issues-in-the-1999-constitution"
+   },
+   "acquired": "nigeria-issues-in-the-1999-constitution"
+  },
+  "nigeriarevenueserviceestablishment": {
+   "title": "Nigeria Revenue Service (Establishment) Act, 2025",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "nigeria-revenue-service-establishment-act-2025"
+   },
+   "acquired": "nigeria-revenue-service-establishment-act-2025"
+  },
+  "nigeriasconstitutionwithamendmentsthrough": {
+   "title": "Nigeria's constitution of 1999 with amendments through 2011:",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "nigeria-s-constitution-of-1999-with-amendments-through-2011"
+   },
+   "acquired": "nigeria-s-constitution-of-1999-with-amendments-through-2011"
+  },
+  "nigeriatax": {
+   "title": "Nigeria Tax Act, 2025",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "nigeria-tax-act-2025"
+   },
+   "acquired": "nigeria-tax-act-2025"
+  },
+  "nigeriataxadministration": {
+   "title": "Nigeria Tax Administration Act, 2025",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "nigeria-tax-administration-act-2025"
+   },
+   "acquired": "nigeria-tax-administration-act-2025"
+  },
+  "nigerianfinancialintelligentunit": {
+   "title": "NIGERIAN FINANCIAL INTELLIGENT UNIT ACT, 2018",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "nigerian-financial-intelligent-unit-act-2018"
+   },
+   "acquired": "nigerian-financial-intelligent-unit-act-2018"
+  },
+  "nigerianreformcommissionreportonreformicpc": {
+   "title": "Nigerian Law Reform Commission Report On Reform Of The ICPC ACT, 2000",
+   "jurisdiction": "State (not identified)",
+   "sources": {
+    "corpus": "nigerian-law-reform-commission-report-on-reform-of-the-icpc-act-2000"
+   },
+   "acquired": "nigerian-law-reform-commission-report-on-reform-of-the-icpc-act-2000"
+  },
+  "nigerianpoliticsmilitaryrules": {
+   "title": "Nigerian politics and military rules:",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "nigerian-politics-and-military-rules"
+   },
+   "acquired": "nigerian-politics-and-military-rules"
+  },
+  "officialgazetteondesignationprotectioncriticalnationalinformationinfrastructureordervol": {
+   "title": "Official gazette on designation and protection of critical national information infrastructure order, 2024. No. 107 vol. 111",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "official-gazette-on-designation-and-protection-of-critical-national-information-infrastructure-order-2024-no-107-vol-111"
+   },
+   "acquired": "official-gazette-on-designation-and-protection-of-critical-national-information-infrastructure-order-2024-no-107-vol-111"
+  },
+  "ondostateappropriation": {
+   "title": "ONDO-STATE-2024-APPROPRIATION-LAW",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "ondo-state-2024-appropriation-law"
+   },
+   "acquired": "ondo-state-2024-appropriation-law"
+  },
+  "ondostateantikidnappingantiabduction": {
+   "title": "ONDO STATE ANTI-KIDNAPPING AND ANTI-ABDUCTION LAW 2010",
+   "jurisdiction": "Ondo",
+   "sources": {
+    "corpus": "ondo-state-anti-kidnapping-and-anti-abduction-law-2010"
+   },
+   "acquired": "ondo-state-anti-kidnapping-and-anti-abduction-law-2010"
+  },
+  "osunstatebureaupublicprocurement": {
+   "title": "Osun State Bureau Of Public Procurement Law 2008",
+   "jurisdiction": "Osun",
+   "sources": {
+    "corpus": "osun-state-bureau-of-public-procurement-law-2008"
+   },
+   "acquired": "osun-state-bureau-of-public-procurement-law-2008"
+  },
+  "papersthirdannualconferencenigeriansocietyinternational": {
+   "title": "Papers of the third annual conference of the Nigerian society of international law.",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "papers-of-the-third-annual-conference-of-the-nigerian-society-of-international-law"
+   },
+   "acquired": "papers-of-the-third-annual-conference-of-the-nigerian-society-of-international-law"
+  },
+  "partpresumptivetaxregulationsimplementation": {
+   "title": "PART 2 - PRESUMPTIVE TAX REGULATIONS IMPLEMENTATION",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "part-2-presumptive-tax-regulations-implementation"
+   },
+   "acquired": "part-2-presumptive-tax-regulations-implementation"
+  },
+  "plateauatoprovideforpublicprivatepartnership": {
+   "title": "PLATEAU A LAW TO PROVIDE FOR PUBLIC PRIVATE PARTNERSHIP",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "plateau-a-law-to-provide-for-public-private-partnership"
+   },
+   "acquired": "plateau-a-law-to-provide-for-public-private-partnership"
+  },
+  "proposedeconomicfinancialcrimesamendment": {
+   "title": "Proposed Economic And Financial Crimes Amendment Act 2017",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "proposed-economic-and-financial-crimes-amendment-act-2017"
+   },
+   "acquired": "proposed-economic-and-financial-crimes-amendment-act-2017"
+  },
+  "publicservicerulesedition": {
+   "title": "Public service rules (2008 edition):",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "public-service-rules-2008-edition"
+   },
+   "acquired": "public-service-rules-2008-edition"
+  },
+  "regulationsadministrativerulesstaffhealthinsurancefund": {
+   "title": "Regulations and Administrative Rules of the Staff Health Insurance Fund",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "regulations-and-administrative-rules-of-the-staff-health-insurance-fund"
+   },
+   "acquired": "regulations-and-administrative-rules-of-the-staff-health-insurance-fund"
+  },
+  "reportsenatecommitteeonreviewconstitution": {
+   "title": "Report Of The Senate Committee On The Review Of The 1999 Constitution",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "report-of-the-senate-committee-on-the-review-of-the-1999-constitution"
+   },
+   "acquired": "report-of-the-senate-committee-on-the-review-of-the-1999-constitution"
+  },
+  "reportonroundtableonelectricity": {
+   "title": "REPORT ON THE ROUNDTABLE ON THE ELECTRICITY ACT 2023",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "report-on-the-roundtable-on-the-electricity-act-2023"
+   },
+   "acquired": "report-on-the-roundtable-on-the-electricity-act-2023"
+  },
+  "riverspublicprocurement": {
+   "title": "RIVERS PUBLIC PROCUREMENT LAW",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "rivers-public-procurement-law"
+   },
+   "acquired": "rivers-public-procurement-law"
+  },
+  "riversstateappropriation": {
+   "title": "Rivers State Appropriation Law",
+   "jurisdiction": "Rivers",
+   "sources": {
+    "corpus": "rivers-state-appropriation-law"
+   },
+   "acquired": "rivers-state-appropriation-law"
+  },
+  "riversstaterevisedappropriation": {
+   "title": "Rivers State Revised Appropriation Law",
+   "jurisdiction": "Rivers",
+   "sources": {
+    "corpus": "rivers-state-revised-appropriation-law"
+   },
+   "acquired": "rivers-state-revised-appropriation-law"
+  },
+  "ruralelectrification": {
+   "title": "Rural Electrification Act",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "rural-electrification-act"
+   },
+   "acquired": "rural-electrification-act"
+  },
+  "senateorderpaperjuly": {
+   "title": "Senate Order Paper 23 July 2013",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "senate-order-paper-23-july-2013"
+   },
+   "acquired": "senate-order-paper-23-july-2013"
+  },
+  "standardisedoperationalframeworkforstateelectricityregulationcommissionserctemplate": {
+   "title": "Standardised Operational Framework for State Electricity Regulation Commission (SERC) Template",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "standardised-operational-framework-for-state-electricity-regulation-commission-serc-template"
+   },
+   "acquired": "standardised-operational-framework-for-state-electricity-regulation-commission-serc-template"
+  },
+  "stateelectricitytemplate": {
+   "title": "State Electricity Law Template",
+   "jurisdiction": "State (not identified)",
+   "sources": {
+    "corpus": "state-electricity-law-template"
+   },
+   "acquired": "state-electricity-law-template"
+  },
+  "stateosunpublicprocurement": {
+   "title": "STATE OF OSUN PUBLIC PROCUREMENT LAW, 2015",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "state-of-osun-public-procurement-law-2015"
+   },
+   "acquired": "state-of-osun-public-procurement-law-2015"
+  },
+  "taxplanningpossibilitiesinnewpersonalincometaxamendment": {
+   "title": "Tax Planning Possibilities In The New Personal Income Tax (Amendment) ACT, 2011",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "tax-planning-possibilities-in-the-new-personal-income-tax-amendment-act-2011"
+   },
+   "acquired": "tax-planning-possibilities-in-the-new-personal-income-tax-amendment-act-2011"
+  },
+  "taxationfiscalregulationsinnigeria": {
+   "title": "Taxation And Fiscal Regulations In Nigeria",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "taxation-and-fiscal-regulations-in-nigeria"
+   },
+   "acquired": "taxation-and-fiscal-regulations-in-nigeria"
+  },
+  "taxesleviesapprovedlistforcollectionarrangementsection": {
+   "title": "Taxes And Levies (Approved List For Collection) Act Arrangement Of Section",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "taxes-and-levies-approved-list-for-collection-act-arrangement-of-section"
+   },
+   "acquired": "taxes-and-levies-approved-list-for-collection-act-arrangement-of-section"
+  },
+  "terrorismpreventionasamended": {
+   "title": "TERRORISM (PREVENTION) ACT 2011 (AS AMENDED)",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "terrorism-prevention-act-2011-as-amended"
+   },
+   "acquired": "terrorism-prevention-act-2011-as-amended"
+  },
+  "customarymanual": {
+   "title": "The CUSTOMARY law manual:",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "the-customary-law-manual"
+   },
+   "acquired": "the-customary-law-manual"
+  },
+  "electricityimperativesopportunitiesforstates": {
+   "title": "The Electricity Act, 2023: Imperatives and Opportunities for the States",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "the-electricity-act-2023-imperatives-and-opportunities-for-the-states"
+   },
+   "acquired": "the-electricity-act-2023-imperatives-and-opportunities-for-the-states"
+  },
+  "iboproperty": {
+   "title": "The Ibo law of Property",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "the-ibo-law-of-property"
+   },
+   "acquired": "the-ibo-law-of-property"
+  },
+  "evidenceinnigeria": {
+   "title": "The Law of Evidence in Nigeria",
+   "jurisdiction": "State (not identified)",
+   "sources": {
+    "corpus": "the-law-of-evidence-in-nigeria"
+   },
+   "acquired": "the-law-of-evidence-in-nigeria"
+  },
+  "thirdannualreporteasternregionalmarketingboardestablishedundereasternregionalmarketingboard": {
+   "title": "Third Annual Report of the Eastern Regional Marketing Board (Established under the eastern regional marketing board law, 1954 (No. 5 of 1954)):",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "third-annual-report-of-the-eastern-regional-marketing-board-established-under-the-eastern-regional-marketing-board-law-1"
+   },
+   "acquired": "third-annual-report-of-the-eastern-regional-marketing-board-established-under-the-eastern-regional-marketing-board-law-1"
+  },
+  "utilizingapprovedtaxesleviescollectionforeffectiverevenuegenerationatstateslevel": {
+   "title": "Utilizing Approved Taxes And Levies Collection Act 2004 For Effective Revenue Generation At States Level",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "utilizing-approved-taxes-and-levies-collection-act-2004-for-effective-revenue-generation-at-states-level"
+   },
+   "acquired": "utilizing-approved-taxes-and-levies-collection-act-2004-for-effective-revenue-generation-at-states-level"
+  },
+  "zamfarastateappropriation": {
+   "title": "ZAMFARA-STATE-2024-APPROPRIATION-LAW",
+   "jurisdiction": "Federal",
+   "sources": {
+    "corpus": "zamfara-state-2024-appropriation-law"
+   },
+   "acquired": "zamfara-state-2024-appropriation-law"
   }
  },
  "remaining": 0

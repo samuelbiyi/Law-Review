@@ -1,0 +1,46 @@
+{
+ "id": "ncc-determination-of-mobile-voice-termination-rate-for-special-numbering-services-segment-this-document-issued",
+ "title": "DETERMINATION OF MOBILE (VOICE) TERMINATION RATE FOR SPECIAL NUMBERING SERVICES SEGMENT This document issued by the Nigerian Communications Commission on September 24th, 2022, discusses the determinat (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2022,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2024-10/Legal-Determination_Mobile_Voice_Termination_Rate_for_Special_Numbering_Services.pdf"
+  }
+ ],
+ "text_hash": "8d5bc032860f8c8b",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "That the tariff to be charged for the Non Toll-Free Number is N12.00.",
+   "text": "This is broken down as follows:\nTotal Price/Minute = Floor Price + MNO Margin + VAS Charge + VAT\n= ₦6.40 + ₦2.77+ ₦2.00 + ₦0.83 = ₦12.00"
+  },
+  {
+   "num": "2",
+   "heading": "That the tariff to be charged for the Toll-Free Number is N10.75.",
+   "text": "This is broken down as follows:\nTotal Price/ Minute= Floor Price + MNO Margin + VAS Charge + VAT\n= ₦6.40+ ₦1.40 + ₦2.00 + ₦0.75 = ₦10.75"
+  },
+  {
+   "num": "3",
+   "heading": "That all operators must ensure strict compliance and seek approval of the Commission in line",
+   "text": "with this Determination."
+  },
+  {
+   "num": "4",
+   "heading": "This Determination shall take effect from November 1, 2022 and shall remain in force until",
+   "text": "reviewed/amended by the Commission."
+  },
+  {
+   "num": "5",
+   "heading": "The Commission reserves the right to amend this Determination at any time especially where",
+   "text": "there are significant changes to the input parameters.\n\nDated this 24th day of September, 2022\n\nProf. U.G Danbatta, FNSE, FRAES, FAEng, FREAS, FNIEEE\nExecutive Vice Chairman/CEO"
+  }
+ ],
+ "parser": 2
+}

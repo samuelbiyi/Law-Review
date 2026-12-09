@@ -1,0 +1,36 @@
+{
+ "id": "ncc-device-model-adoption-performance-benchmarking",
+ "title": "Device Model Adoption & Performance Benchmarking (NCC)",
+ "cap": null,
+ "collection": "Circular (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-11/Device-Model-Adoption-%26-Performance-Benchmarking.pdf"
+  }
+ ],
+ "text_hash": "12370f0a6da4bf66",
+ "sections": [
+  {
+   "num": "9",
+   "heading": "0%.",
+   "text": "Samsung Apple Tecno\n\n■ Most-used model. The Huawei Mate 40 Pro 5G remains the single most observed device, followed by the Redmi"
+  },
+  {
+   "num": "14C",
+   "heading": "Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Servi…",
+   "text": "Source: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nTop download speeds come from a mix of\n05 brands\nFASTEST DEVICES\n\nDevice model Download (Mbps)\nThe fastest download device\nis not always the most Honor 90 Lite 292.1 45.6 37.4\nresponsive: speed and\nlatency rankings differ. iPad 11th Gen 238.5 34.2 30.2\n\nNothing Phone (2) 231.1 36.8 56.8\n\nMate 60 Pro 162.7 59.6 30.2\n\nModels with at least 500 tests. The Mate 60 Pro has the highest upload speed among the top\nperformers.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\n5G multiplies download speeds on most\n06 networks\nTHE 5G ADVANTAGE\nMedian download speed (Mbps)\n\nConnecting on 5G is the\nsingle biggest factor for a 164.6\nfaster download experience."
+  },
+  {
+   "num": "17",
+   "heading": "7 17.5 15.1 11.8",
+   "text": "MTN T2\n\n■ Device tier. High-end phones reach 28.31 Mbps median download vs. 15.69 (mid-range) and 14.88 (low-end);\nupload and latency are similar.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nThe South West leads on speed and latency\n07\nREGIONAL PERFORMANCE\n\nGeopolitical zone Download (Mbps)\nNo zone leads on every\nSouth West 21.78 11.83 25\nmeasure: the North West\nhas the fastest uploads, the North Central 20.30 12.07 37\nNorth East trails on\ndownload and latency. South South 20.13 10.76 35\n\nNorth West 17.69 13.82 45\n\nSouth East 16.76 12.95 38\n\nNorth East 13.54 11.63 51\n\nUrban 20.24 Mbps vs. rural 13.87 Mbps median download; rural latency is 8 ms higher.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nEach operator has a signature device mix\n08\nOPERATOR PROFILES\n\nOperator Most adopted model\nThe Huawei Mate 40 Pro 5G\ntops three networks; T2's MTN Huawei Mate 40 Pro 5G\nusers favour Samsung.\nAirtel Huawei Mate 40 Pro 5G\n\nGlo Huawei Mate 40 Pro 5G\n\nT2 Galaxy Z Fold7 Galaxy S8\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nBetter devices help, but the network sets the\n09 ceiling\nWHAT IT MEANS\n\n■ Look beyond download speed. The fastest devices for downloads are not always the best\nfor upload or latency.\nDevice, network and\ntechnology together decide ■ 5G readiness. With 5G delivering up to ~9x LTE download speeds, expanding 5G where\nthe experience users get. capable devices are concentrated offers the biggest gains.\n\n■ Rural focus. The 1.46x urban–rural gap persists; affordable 4G/5G devices and rural\nnetwork upgrades remain key.\n\nSource: Speedtest® by Ookla® crowdsourced data, analysed by Ookla Advanced Analytics Services for the NCC.\nAbout this report\n\nThis summary is based on the NCC Advanced Analytics report “Device model adoption &\nperformance benchmarking” (Q3 2026), prepared by Ookla Advanced Analytics Services\nunder the Network Improvement Programme.\n\nResults come from crowdsourced, user-initiated Speedtest® measurements (January 2025\n– August 2026). They indicate typical user experience and are not a measure of total\nnetwork capacity or coverage.\n\nAreas, operators or devices with too few valid tests are excluded or flagged. Comparisons\nrefer to the previous public report (Q1 2026).\n\nNigerian Communications Commission · Q3 2026 · Powered by Ookla Advanced Analytics"
+  }
+ ],
+ "parser": 2
+}

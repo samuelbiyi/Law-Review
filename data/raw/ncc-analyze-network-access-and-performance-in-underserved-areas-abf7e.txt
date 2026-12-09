@@ -1,0 +1,125 @@
+Network access and performance in underserved areas
+                                                        June 2026
+
+
+
+
+                           Proprietary & Confidential               Powered by Ookla AAS
+    Agenda
+
+       1. Executive Summary: Coverage vs. Connection
+       2. Strength vs. Quality: Coverage Gaps vs. Network Congestion
+       3. The Functional Performance Penalty
+       4. Mapping the Gaps: Priority Infrastructure Corridors
+       5. Action Roadmap for Balanced Access
+
+
+
+
+2    Proprietary & Confidential
+Services Offerings
+ Executive   Summary: Coverage vs. Connection
+
+           Real-World Access: Moving Beyond the Coverage Map
+
+           The Core Problem: Traditional coverage maps often suggest a network is fully available, yet
+           real-world signal conditions expose massive hidden performance gaps.
+
+           The Study Framework: This nationwide evaluation tracked 3,113 geographic zones between
+           June 2025 and May 2026 to categorize communities into Good Signal Zones and
+           Underserved Zones based on actual hardware reception.
+
+           The Big Takeaway: Nearly 41.1% of monitored areas qualify as underserved, showing a
+           severe baseline drop in internet responsiveness and data transfer speeds.
+
+
+
+
+3   Proprietary & Confidential
+Services
+ StrengthOfferings
+            vs. Quality: Coverage Gaps vs. Network Congestion
+    Understanding the Metrics: The study uses two distinct data lenses to diagnose network issues:
+
+      Signal Strength (RSRP): Measures the physical power of the cell signal reaching your phone. Low levels
+    mean you are too far from a tower.
+
+       Signal Quality (RSRQ): Measures the signal purity against background noise and network traffic jam
+    levels.
+
+    The Diagnosis: Physical coverage gaps (low strength) are a massive nationwide challenge. Conversely,
+    congestion (low quality) is highly localized to specific urban hot zones.
+
+    We classified every area into two groups for comparison:
+
+             Good Signal Zones: Areas with strong, clear connections (RSRP ≥ -100 dBm and RSRQ ≥ - 15 dB).
+             Underserved Zones: Areas with weak or noisy signals (RSRP < -100 dBm or RSRQ < -15 dB).
+     Underlying Issue Type               Share of National Grid (%)      Primary Driver for Regulators
+                                                                         Widespread baseline tower shortages in rural
+     Weak Physical Signal Strength                        40.90%         corridors.
+                                                                         Localized cell overloading in dense urban
+     Degraded Signal Traffic Quality                       1.90%         spaces.
+4    Proprietary & Confidential
+    The Functional Performance Penalty
+     What the Data Shows: When a community falls into an underserved signal zone, the technical penalty
+     translates directly into severe functional limitations for daily applications.
+
+     The Real-World Test: Standard web pages take longer to display, mobile app store downloads stall, and
+     remote video streams frequently buffer.
+
+     The Hidden Power Strain: Devices forced to operate in weak signal areas must automatically crank up
+     internal transmission power, causing rapid battery drain and processor overheating.
+
+
+
+
+5    Proprietary & Confidential
+    Mapping the Gaps: Priority Infrastructure Corridors
+     What the Data Shows: Network deficiencies are heavily clustered into predictable geographical patterns
+     across the country.
+
+     The Structural Divide:
+
+         Northern Rural Corridors: A severe, continuous structural coverage gap stretches from Sokoto through
+     the Borno corridor.
+
+         Southern Logistics & Delta Segments: Notable signal gaps persist across the Niger Delta and within
+     peripheral sectors around Kwara and Oyo.
+
+        Urban Congestion Rings: Quality constraints are tightly bound to high-density suburbs surrounding
+     Lagos and Ibadan.
+                          Target Geographic Corridor Primary Signal Profile       Dominant Root Cause        Recommended Technical Fix
+                                                                                                             Deploy targeted rural macro
+                          Sokoto through Borno Corridor     Low Strength (RSRP)   Widespread Tower Deficit   towers.
+                                                                                                             Apply sector splitting & traffic
+                          Lagos and Ibadan Suburbs          Low Quality (RSRQ)    Localized Overloading      balancing.
+                                                                                                             Expand regional transmission
+                          Niger Delta Infrastructure Ring   Low Strength (RSRP)   Geographic Isolation       backhaul paths.
+
+6    Proprietary & Confidential
+    Action Roadmap for Balanced Access
+     Evidence-Based Networks: Target Outcomes for Consumers
+
+        Population-Weighted Expansion: Prioritizing new tower construction based on long-term regional
+     population density and commercial sustainability rather than geographic area alone.
+
+         Urban Traffic Refarming: Directing immediate capacity enhancements (spectrum optimization and
+     carrier aggregation) to the 59 congested urban-adjacent zones.
+
+        Signal-Driven Regulation: Transitioning from aggregate national throughput trackers to signal
+     power benchmarks to accurately isolate coverage gaps from traffic load.
+
+       Sustainable Connectivity: Eliminating the weak signal loop to automatically reduce consumer
+     smartphone power usage and hardware wear
+
+
+
+
+7    Proprietary & Confidential
+                                 Thank You
+
+
+
+
+8   Proprietary & Confidential
+

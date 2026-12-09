@@ -1,0 +1,1292 @@
+___________________________________________________________
+DRAFT Spectrum Roadmap for the Communications Sector
+                       (2026 – 2030)
+ Regulatory Clarification
+
+
+This Spectrum Roadmap is issued by the Nigerian Communications Commission as a
+frequency plan that outlines short, medium and long term plans for the assignment and
+utilization of spectrum in the Nigerian Communications Sector. It is also in line with the
+powers vested in the Commission by Section 121 of The Nigerian Communications Act
+2003 to administer and manage spectrum for the Nigerian Communications Sector.
+
+
+
+
+                                                                                        ii
+Table of Contents
+EXECUTIVE SUMMARY .......................................................................................................................................... 1
+
+CHAPTER 1: INTRODUCTION ............................................................................................................................... 3
+
+    1.1.         RECAP OF THE NIGERIAN COMMUNICATIONS LANDSCAPE: A STORY OF TRANSFORMATION ................................. 4
+    1.2.         RATIONALE FOR A SPECTRUM ROADMAP .......................................................................................................................... 7
+    1.3.         LINKING SPECTRUM TO BROADER ECONOMIC TRANSFORMATION.............................................................................. 8
+    1.4.         GOAL AND OBJECTIVES OF THE SPECTRUM ROADMAP ................................................................................................. 11
+
+CHAPTER 2: STRATEGIC PILLARS (FOCUS AREAS) FOR SPECTRUM ROADMAP ..................................... 13
+
+    2.1. BRIDGING THE DIGITAL DIVIDE ............................................................................................................................................... 13
+    2.2. MARKET DRIVEN INVESTMENT ................................................................................................................................................. 15
+    2.3. ENHANCING QUALITY OF EXPERIENCE ................................................................................................................................... 16
+    2.4. PROMOTING INNOVATION ......................................................................................................................................................... 17
+
+CHAPTER 3: NIGERIA’S APPROACH TO SPECTRUM MANAGEMENT ........................................................ 19
+
+    3.1. CURRENT SPECTRUM ASSIGNMENTS IN NIGERIA.................................................................................................................... 20
+    3.2. IMPROVING EFFICIENCY IN SPECTRUM USE ............................................................................................................................ 23
+    3.3. THE COMMISSION’S PRACTICES & THE WAY FORWARD ........................................................................................................ 24
+
+CHAPTER 4: SPECTRUM OUTLOOK AND FUTURE OPPORTUNITIES ....................................................... 26
+
+    4.1. FACTORS THAT SHAPE THE FUTURE SPECTRUM OUTLOOK IN NIGERIA ............................................................................. 26
+    4.2. OUTLOOK FOR THE FUTURE OF BROADBAND CONNECTIVITY IN NIGERIA ...................................................................... 27
+    4.3 EXTENDING BROADBAND CONNECTIVITY WITH NON-TERRESTRIAL NETWORKS ........................................................... 28
+    4.4. DATA CONSUMPTION AND BROADBAND DEMAND................................................................................................................ 29
+    4.4 SPECTRUM OUTLOOK AND CAPACITY REQUIREMENTS .......................................................................................................... 30
+    4.5 THE 2030 VISION: A CONNECTED, RESILIENT NIGERIA ........................................................................................................ 32
+    4.6. STAKEHOLDER ENGAGEMENT .................................................................................................................................................. 32
+
+CHAPTER 5: SPECTRUM ROADMAP IMPLEMENTATION PLAN ................................................................. 35
+
+    5.1. ACTION PLAN FOR SPECTRUM MANAGEMENT ........................................................................................................................ 35
+    5.2. RISK MANAGEMENT AND CONTINGENCY PLANNING ........................................................................................................... 38
+    5.3. MONITORING AND EVALUATION (M&E) FRAMEWORK ........................................................................................................ 38
+    5.4. OTHER KEY M&E COMPONENTS ............................................................................................................................................. 40
+
+CONCLUSION ......................................................................................................................................................... 42
+
+
+
+
+                                                                                                                                                                                      iii
+Executive Summary
+Spectrum—the range of invisible radio frequencies (RF) that carry wireless signals—is the
+foundation of modern digital infrastructure. It enables everything from mobile voice and
+data services to broadband internet, satellite communications, television broadcasting, Wi-
+Fi, and emerging innovations like 5G, IoT, and smart city applications. As a finite national
+resource, spectrum must be managed strategically to maximize its value for public and
+economic good.
+Over the past two decades, Nigeria has made commendable strides in digital connectivity.
+As of Q2 2025, the Communications sector contribution to GDP after rebasing dropped
+to an average of 9.2% and recorded a growth rate of 7.60% in Q1, 2025. Teledensity
+exceeded 81.84% and broadband penetration stood at 50.58% as of November 2025—
+reflecting sustained growth even after the enforcement of the NIN-SIM linkage policy,
+which led to the disconnection of millions of lines not linked to the National Identification
+Number (NIN) in compliance with government directives. This outcome highlights the
+resilience of the sector and underscores spectrum’s centrality to economic growth, digital
+innovation, and national competitiveness.
+As digital demand accelerates and new technologies emerge, the current pace of progress
+must be matched with a modern, inclusive, and forward-looking spectrum management
+approach. The Nigeria Spectrum Roadmap 2026–2030 charts this course—ensuring that
+spectrum is allocated, assigned, and utilized to deliver broad national impact, in alignment
+with the National Broadband Plan (NBP) and the National Digital Economy Policy and
+Strategy (NDEPS).
+The strategy is structured around four core pillars that reflect Nigeria’s digital ambitions:
+bridging the digital divide, enabling market-driven investment, enhancing quality of
+experience, and promoting innovation and future readiness. These pillars serve as the
+backbone of the roadmap, guiding spectrum policy decisions to ensure that no community
+is left behind, private investment is encouraged, service quality is prioritized and Nigeria
+remains competitive in adopting future technologies.
+
+                                                                                           1
+To operationalize these pillars, the roadmap outlines a coordinated national approach to
+refarm and release critical spectrum bands, strengthen cross-sectoral collaboration, and
+institutionalize data-driven decision-making through improved planning, monitoring, and
+stakeholder engagement. Tools and frameworks to promote spectrum sharing, resilience,
+and regulatory agility are also embedded into the roadmap to enhance its responsiveness
+to evolving market needs and global best practices while ensuring spectrum delivers
+maximum socio-economic benefit to the entire country.
+By 2030, we envision a Nigeria where spectrum has:
+
+   • Enabled universal, high-speed broadband access across urban and rural areas;
+   • Powered inclusive digital innovation across health, education, agriculture, and
+      commerce;
+   • Strengthened national security, public safety, and emergency communications;
+   • Positioned Nigeria as a top-tier digital economy in Africa and a model for spectrum
+      governance globally.
+The roadmap is thus a national commitment to harness the power of spectrum for inclusive
+growth, digital empowerment, and long-term prosperity for all Nigerians.
+
+
+
+
+                                                                                      2
+Chapter 1: Introduction
+
+Maximizing the societal value of spectrum means ensuring that its allocation and utilization
+consistently delivers value in ways that promote innovation, investment, and inclusion. To
+achieve this feat, a governance framework must be in place that empowers the necessary
+regulatory entities to legally manage spectrum.
+In the case of Nigeria, the National Frequency Management Council (NFMC) is the apex
+entity responsible for RF spectrum administration and oversees ALL planning,
+coordination and bulk trans-sectoral allocation of radio spectrum to government entities,
+namely the Commission, the National Broadcasting Commission (NBC), the Ministry of
+Communications, Innovation and Digital Economy (MCI&DE), Aviation and Aerospace
+Development, Transport, Science, Technology and Innovation as well as Security Services.
+The NFMC is chaired by the Minister of Communications, Innovation and Digital
+Economy and consists of high-level representatives of the above listed ministries and
+agencies.
+The roles of the NFMC, the Commission, the FMCI&DE and NBC in the management
+of frequency spectrum in Nigeria are clearly delineated and specified. Broadly, the
+Commission oversees all frequency spectrum to all providers of communications services,
+users of Communications equipment and services; NBC oversees all frequency spectrum
+for public and private broadcasting organizations; and the Ministry (as Chair of the NFMC)
+oversees frequency spectrum allocation for Government bodies.
+The Nigerian Communications Act, 2003 (NCA 2003) confers on the Commission, the
+sole and exclusive powers to license and manage frequency spectrum for the
+Communications sector.
+In line with the Commission’s regulatory powers under the NCA 2003, the Commission
+can make and publish regulations, plans and standards that promotes and ensures the
+development of the communications industry and the provision of communications
+services in Nigeria. As such, the Commission has taken steps to develop a Spectrum
+
+
+
+                                                                                          3
+Roadmap 2026-2030 to guide the assignment and efficient management of radio
+frequency spectrum in Nigeria.
+
+
+
+
+                                                                                       .
+              Fig. 1.1. - The framework for regulating frequency Spectrum in Nigeria
+
+1.1.   Recap of the Nigerian Communications Landscape: A Story of
+       Transformation
+
+The early 2000s saw transformative policy shifts, notably the National Communications
+Policy developed in 2000, which set the stage for competitive telecom services.
+
+
+
+
+                          Fig 1.2: History of Nigerian Telecoms Sector
+
+                                                                                           4
+A new dawn in Communications was heralded in January 2001 when the sector was totally
+liberalized through licensing of private telecoms operators and Spectrum auctions to enable
+provision of Communications services.
+The key auctions that have taken place since 2001 are highlighted below:
+
+
+
+
+                    Fig 1.3: Spectrum Auctions conducted by the Commission
+
+The auctions that took place in 2001 (900/1800 MHz) and 2007 (2.1 GHz) were highly
+competitive, demonstrating strong investor confidence in a newly liberalised market that
+laid the foundation for the 2G/GSM and 3G network roll-outs that transformed
+connectivity and affordability nationwide.
+Subsequent auctions, particularly the ones that took place in 2014 (2.3 GHz) and 2016 (2.6
+GHz), marked a strategic inflection point rather than a slowdown in sector growth.
+Operator participation became more selective, driven by spectrum portfolio optimisation
+and capital efficiency considerations, where only single operators emerged as the winners
+in both cases—a reflection of increasing market maturity and disciplined investment
+behaviour. Furthermore, the 3.5 GHz auction (2021–2022) represented a pivotal step in
+Nigeria’s transition to next-generation/5G broadband services. The process also attracted
+
+                                                                                         5
+notable investor interest and has set a benchmark for future technology-neutral
+assignments.
+(Details of past auctions can be found on the Commission’s website via the URL: Spectrum Auctions |
+NCC)
+Beyond competitive auctions, the Commission has also leveraged administrative
+assignments, refarming, and strategic reallocations as depicted in Figure (Fig.) 1.4 to ensure
+continuity and efficiency in spectrum use across successive technology generations.
+
+
+
+
+                      Fig 1.4: Other Spectrum Assignments by the Commission
+These interventions—covering legacy CDMA bands, extended GSM (e-GSM) bands and
+digital dividend bands—played a critical role in sustaining service quality, enabling seamless
+migration from 2G/3G to 4G and setting the groundwork for future 5G expansion. It also
+ensured that operators are able to optimise their existing assets while fostering long-term
+investment stability and network resilience across the ecosystem.
+Overall, Nigeria’s evolving spectrum landscape demonstrates that long-term market leaders
+have built spectrum depth through sustained investment, early technology adoption, and
+consistent participation across multiple assignment cycles—ranging from refarmed GSM
+holdings to digital dividend and capacity bands.
+
+                                                                                                 6
+However, as illustrated in Fig. 1.5, these cumulative assignments have also resulted in
+uneven spectrum distribution among operators, leading to varying network capacities and
+underutilisation in some bands, underscoring the need for a more strategic, forward-
+looking spectrum management framework—one that optimises spectrum use, promotes
+equitable access, and aligns future assignments with Nigeria’s broadband expansion,
+competition and digital inclusion goals.
+
+
+
+
+                  Fig. 1.5: Terrestrial Spectrum assignments for the Major MNOs
+
+1.2. Rationale for a Spectrum Roadmap
+Since deregulation, Nigeria has allocated approximately 12.5 GHz of spectrum (across
+terrestrial and satellite bands), enabling over $75 billion in telecom infrastructure
+investment. These investments have spurred growth far beyond the sector—supporting
+financial inclusion, e-commerce, telemedicine, e-government services, and broader digital
+transformation.
+
+Despite these achievements, the absence of a cohesive national Spectrum Roadmap has
+left gaps in spectrum holdings and effective long-term planning. With digital technologies
+now central to every sector—agriculture, health, education, manufacturing, logistics, and
+trade—a forward-looking spectrum management plan is imperative. The Roadmap is
+developed to build on the current foundation while charting a course to meet future data
+and broadband demands in line with Nigeria’s 2030 ambition for universal connectivity,
+inclusive digital innovation, and a globally competitive digital economy.
+
+                                                                                        7
+1.3. Linking Spectrum to Broader Economic Transformation
+The transformative impact of spectrum extends far beyond Communications. These past
+investments—though made without a formal roadmap—have yielded substantial socio-
+economic returns across multiple sectors. With digital infrastructure now deeply embedded
+in how governments deliver services, how businesses operate and how citizens interact
+with the economy, the role of spectrum has become foundational to national development.
+Recent estimates from the GSMA Nigeria Digital Economy Report 2024 puts the telecom
+sector’s total contribution to GDP at over ₦33 trillion and projected to grow to ₦83 trillion
+by 2030, underpinned by rising broadband penetration, expanded network coverage, and
+increased digital inclusion. But the true impact of spectrum lies in its multiplier effect across
+the broader economy—enhancing productivity, access, and efficiency in sectors ranging
+from agriculture and manufacturing to trade, healthcare, and governance as seen in Fig 1.6
+above. Nigeria has already seen improved efficiencies in financial inclusion, use of digital
+technology for voter registrations etc.
+
+
+
+
+                       Fig 1.6: Spectrum enabling use of broadband services
+
+
+
+
+                                                                                               8
+    Furthermore, studies [1] have shown that digitization of other sectors through the use of
+    wireless services will have a similar positive impact on efficiency, effectiveness and reach
+    of public services as seen in Table 1.1 below:
+   Sector       Policy objectives             Outcomes from                 Impact areas               Predicted
+                                           spectrum availability                                      expectations
+ Agriculture   Agricultural               Precision        agriculture, Access               to Access to technology
+               development        and targeted            information, technology           by and              precision
+               agricultural               better access to markets         farmers    boosts agriculture        increase
+               productivity, access to
+                                                                           productivity and crop yields between
+               markets, increase and
+                                                                           profits              10.5% and 20%, and
+               diversify production
+                                                                                                profits up to 23%
+Manufacturing Diversify           and Expand          manufacturing Adoption of new Application                           of
+               develop                    capabilities,        diversify technologies by industrial Internet of
+               manufacturing,             production, increase FDI firms              boosts Things        (IoT)      and
+               attract FDI, increase and exports                           productivity,        Industry 4.0 increases
+               technology exports                                          GDP             and value-add between 15-
+                                                                           exports              25%
+  Transport    Improve trade links, Reduce transaction and Digital platforms Transport                          upgrades
+               infrastructure     for logistics       costs,        border and                  increase incomes by
+               transport          and delays and tax leaks. infrastructure                      10%. Digitising ports
+               logistics, strengthen Increases            productivity increases                reduces logistics costs
+               competitiveness        of and integration in GVCs           productivity,        by    15-25%.      Digital
+               ports                                                       port capacity and customs            increases
+                                                                           GDP                  revenue by 54% in 5ys
+   Trade       Economic                   Improves trade flows, Digital                 trade Potential to increase
+               diversification,           growth of E-commerce increased                        E-commerce value to
+               strengthen trade and and          exports       of     ICT integration        in 15% GDP and ICT
+               exports                    services    and       digitally AfCFTA,          E- exports value to 7%
+                                          delivered services               commerce        and GDP
+                                                                           service exports
+  MSME’s       Strengthening              Improves        profits      of Access to digital Technology adoption
+               competitiveness and MSMEs.                   Facilitates by           MSMEs is         associated     with
+                                          business        registration, increased
+
+                                                                                                                      9
+             formalisation        of access to finance, formal incomes             and labour productivity of
+             MSME’s                   contracts                    formalization        2-4% for small firm
+
+Healthcare   Increase access to Telemedicine,              digital Digital      health Digital         health
+             healthcare, improve health        records,    digital implies increased solutions         enable
+             well-being, increase payments for insurance access to health doctors to increase
+             productivity         of contributions        increase services        and visits by 30%
+             healthcare sector        access to health services productivity
+                                      and productivity
+Government   Strengthening            Increases tax revenue and Mobile        money, Mobile            money
+             domestic        revenue provides saving in public P2G,              G2P adoption       increases
+             mobilisation,            expenditure         through adoption              tax revenue by 12% on
+             prevent corruption, better               targeting, increases GDP, average. Digital ID
+             improve         services transparency            and tax         revenue, for social protection
+             delivery                 reduction of corruption      reduce leakage       decreases leakage by
+                                                                                        41.47%
+             Table 1.2: Mapping digitalization to policy objectives and estimating the impact [1]
+
+  Both Table 1.1 and Fig. 1.7 illustrate how spectrum availability directly supports Nigeria’s
+  strategic objectives across key sectors, using global and local evidence to highlight the
+  productivity, innovation and service delivery gains that spectrum unlocks. These cross-
+  sector benefits reinforce the urgent need for a cohesive, future-ready roadmap that
+  institutionalizes strategic spectrum planning as a pillar of Nigeria’s development
+  framework.
+
+
+
+
+                                                                                                        10
+       Fig 1.7: Direct, indirect and productivity impacts of mobile in Nigeria, billion NGN [1]
+
+
+
+1.4. Goal and objectives of the Spectrum Roadmap
+
+The goal of the Spectrum Roadmap is to develop a comprehensive, forward-looking plan
+that provides clear guidance and certainty for stakeholders, while optimizing the allocation
+and management of RF Spectrum to meet current and future demands. This Roadmap will
+ensure that Spectrum resources are efficiently utilized to support emerging technologies,
+drive innovation and enable sustainable growth in the telecoms and digital services sectors.
+The objectives include:
+   1. Provide regulatory clarity and reduce uncertainty to encourage long-term
+      investment.
+   2. Optimize spectrum efficiency for current and emerging technologies.
+   3. Accelerate connectivity across underserved and rural areas.
+   4. Support digital innovation and sustainable economic growth.
+
+
+
+
+                                                                                                  11
+The roadmap is anchored on four strategic pillars as depicted below:
+
+
+
+
+                  Fig 1.8: Goal, Pillars and Initiatives of the Spectrum Roadmap
+
+These four major focus areas—bridging the digital divide, market driven investment,
+enhancing quality of experience and promoting innovation—will serve as the pillars of the
+Commission’s strategy. Together, they will guide the Commission’s efforts to build an
+inclusive and resilient digital ecosystem, ensuring that all Nigerians have access to reliable
+and affordable broadband, regardless of their geographic location.
+
+
+
+
+                                                                                           12
+Chapter 2: Strategic Pillars (Focus Areas) for Spectrum Roadmap
+The four pillars (strategic focus areas) of the Spectrum Roadmap that will guide the
+Commission’s efforts to build an inclusive, resilient and digitally advanced Nigeria and are
+here presented in greater detail:
+
+
+
+
+               Fig. 2.1 – The Four Strategic Focus Areas of this Spectrum Roadmap
+
+2.1. Bridging the Digital Divide
+The digital divide remains a significant barrier to Nigeria’s inclusive growth. While urban
+centers continue to enjoy rapid digital transformation, rural areas remain largely
+underserved. According to data from the Universal Service Provision Fund (USPF), 87
+clusters of unserved and underserved areas have been identified, impacting
+approximately 23 million Nigerians. This disparity limits opportunities for economic
+participation and overall development.
+
+Expanding coverage to rural and underserved areas requires addressing both supply- and
+demand-side factors. This Spectrum Roadmap focuses primarily on supply-side
+interventions, particularly those related to Spectrum management and policy. By
+optimizing the Commission’s approach to Spectrum allocation and usage, we can lay a
+foundation for sustainable rural broadband expansion and help bridge Nigeria’s digital
+divide, with the goal of achieving widespread, equitable access to broadband connectivity
+
+
+                                                                                         13
+across the country. The following insights outline the guiding principles and specific
+outcomes we aim to achieve
+2.1.1. Optimizing Spectrum for Universal Access in Nigeria
+
+Our goal is to prioritize optimal Spectrum utilization that ensures widespread coverage in
+underserved and rural areas with minimal infrastructure requirements through maximizing
+already assigned low-Band Spectrum and making the unassigned bands available.
+
+The Commission will continue to promote flexible Spectrum licensing allowing for more
+efficient Spectrum utilization to support expansion in a cost-effective way. Several
+approaches may be considered to “incentivize Spectrum fees for deployment” to offset the
+high infrastructure cost and encourage operators to expand their services.
+
+2.1.2. Harnessing Satellite and Non-Terrestrial Networks
+
+Satellite communications is playing a crucial role in expanding coverage in remote areas of
+Nigeria that are challenging or uneconomical to reach with terrestrial networks.
+
+Our objectives will focus on enhancing the role of Low-Earth Orbit (LEO) satellites, to
+provide high-speed internet in the most remote locations, bridging the connectivity gap for
+millions of Nigerians who currently lack reliable broadband.
+
+In addition to expanding the use of LEO satellites, we will optimize the potential of
+Geostationary Satellites (GEO) and explore emerging high-altitude platforms, such as
+stratospheric balloons, to support mobile backhaul solutions and extend internet
+connectivity to rural regions.
+
+2.1.3. Enabling Alternative Backhaul Solutions
+
+The infrastructure costs for deploying broadband networks in rural Nigeria are significant,
+especially when it comes to backhaul connectivity. Our goal is to explore and adopt
+alternative technologies that will lower the total cost of ownership for rural broadband
+infrastructure.
+
+
+
+                                                                                        14
+2.1.4. New Business Models for Cost-Effective Rural Deployment
+
+To overcome the barriers associated with rural network deployment as seen in Fig. 2.2
+(survey on MNO’s barriers to infrastructure investment), will advocate for innovative
+business models that lower both capital and operating expenditures. The Commission will
+work with stakeholders to facilitate Infrastructure Sharing, Neutral Host Models, Co-
+Investment Ventures and Government Interventions and Policy Measures.
+
+2.2. Market Driven Investment
+The Commission recently conducted a survey to better understand the market demand for
+Spectrum and improve decision making for future directions of Spectrum Management.
+Two key areas the survey focused on included:
+   a. Demand for Spectrum
+This survey question inquired about what constituted the greatest consideration in terms
+of demand for Spectrum, with the results showing that consideration for newer
+technologies and collaboration with stakeholders as the two topmost considerations in
+terms of demand for Spectrum – as shown in Fig. 2.2.
+
+
+
+
+                      Fig. 2.2 – Consideration in terms of demand Spectrum
+
+   b. Priorities areas to be included in a Spectrum Roadmap
+
+Another survey question inquired about what Stakeholders saw as priority in a Spectrum
+Roadmap. The bulk of responses leaned towards enhanced efficiency of Spectrum
+utilization– as shown in Fig. 2.3
+
+
+
+
+                                                                                     15
+                            Fig. 2.3 – Stakeholders Spectrum priorities
+
+In view of the above results from stakeholders, the Commission will ensure specific
+Spectrum needs of industry players are being met by further implementing flexible policies
+and regulations to support market driven investment and enhance efficient utilization of
+Spectrum in the Communications sector.
+
+In terms of new technologies, the Commission will closely be monitoring the activities of
+the International Communications Union’s Radiocommunication (ITU-R) sector with
+specific focus on opening of Spectrum bands for newer technologies such as IoT services
+and Satellite Direct-to-Device connectivity in the bands 694MHz to 2600MHz.
+
+In so doing, the Commission will:
+
+   • Ensure early adoption of the ITU-R’s Recommendations and timely release of
+       globally harmonized Spectrum bands to foster investment in the Communications
+       sector.
+   •   Ensure continuous stakeholder consultation as a strategic instrument to support
+       collaboration in decision making in such a way that fosters investment in the
+       telecoms industry.
+   • Prioritize achieving the targets set in the Strategic Plan of the FMCI&DE to secure
+       between 300-500% increases in broadband investment.
+
+2.3. Enhancing Quality of Experience
+We are fully committed to enhancing the Quality of Experience (QoE) for all Nigerians,
+focusing on both urban and rural areas, including achieving a minimum threshold of data
+
+                                                                                       16
+download speed in urban and rural areas by the end of 2030, and remarkable improvement
+in Quality of Service (QoS). While meeting these targets remains a challenge, significant
+progress has been made, and we are working to ensure we meet global benchmarks.
+
+To achieve these goals, we will continue to focus on expanding coverage to meet national
+connectivity targets. Moving forward, the strategic consolidation of existing and future
+networks is a priority for us, with efforts aimed at improving both coverage and service
+quality. We have already implemented Spectrum trading guidelines and continue to refine
+them to ensure more flexibility and efficiency in network operations.
+
+Furthermore, we will support national efforts at deploying additional 90,000 Km of fiber
+as well as prioritizing fibre deployments to base stations in addressing infrastructure
+challenges. For resilience, and hard-to-reach areas, microwave deployments will be
+optimized to strengthen backhaul capacity (see Annex 1 for microwave frequency bands),
+ensure redundancy, and enhance overall network reliability and Quality of Service (QoS).
+
+In addition, we will work collaboratively with industry stakeholders to explore efforts
+aimed at providing greater operational flexibility, reducing costs and improving overall
+network efficiency while ensuring operators make the most of technology for better service
+delivery.
+
+The Commission shall remain committed to driving improvements in both QoS and QoE
+across the country. With sustained efforts and strategic focus, the Commission is confident
+that it will make progress towards achieving targets set out in our policies.
+
+2.4. Promoting Innovation
+The Commission will prioritize making Spectrum available for both licensed and unlicensed use
+in the near, medium and long term to enable entry of emerging technologies.
+In consultation with the industry, the Commission will review its Spectrum management
+processes in such a way that promotes innovation. It will secure sufficient Spectrum to
+support immediate and projected future needs to ensure support for next generation
+
+
+                                                                                          17
+technologies and various uses, including, but not limited to, terrestrial wireless broadband,
+innovative space services, IoT and autonomous vehicular operations.
+The Commission will regularly review its extant regulations, guidelines and business rules
+to support innovation. Consequently, the Commission is developing a General
+Authorization (GA) Framework that will incubate ideas and services designed to drive
+innovation and implement more flexible licensing regimes. The GA Framework will:
+   • Enable new services for which the licensing frameworks have not been developed
+   • Provide seamless avenues for Proof-of-Concept trials to be conducted.
+   • Provide Regulatory Sandboxes for testing of incubated ideas
+Such approach would also enable the Commission to issue an authorization for new
+services pending when a requisite licence will be developed.
+Some other approaches to promote innovation that the Commission will consider include
+   (i) Introducing a database approach to the management of Spectrum in Nigeria
+   (ii) Automate Spectrum licensing for efficiency and transparency.
+           Database approach to Spectrum                   Automating Spectrum
+                    Management                                   Licensing
+            Develop a database portal that                Fully automate Spectrum
+               cognitively determines                  licensing to enable Commission
+            availability of Spectrum in any               to respond to requests on
+              location, while protecting               Spectrum and more transparent
+                     incumbents
+
+                       Fig. 2.5 – Dynamic Spectrum sharing/online licensing
+
+
+
+
+                                                                                          18
+Chapter 3: Nigeria’s Approach to Spectrum Management
+For communications services, the NFMC bulk allocation typically aligns with globally
+harmonized Spectrum in the ITU-R’s Radio Regulations, except in rare extenuating
+circumstances where National interests supersede the provisions of the Radio regulations.
+As such, the Commission assigns Spectrum to licensed telecom operators with the
+following objectives:
+   1. Encouraging the use of Spectrum efficiently for driving national economic and
+      social development.
+   2. Encouraging competition in frequency assignment to maximize effective use of the
+      limited radio Spectrum.
+   3. Optimising the price of Spectrum to prevent waste or speculative purchase of a
+      scarce resource.
+   4. Ensuring technology neutrality in the utilization of Spectrum.
+   5. Generating moderate revenue for the government.
+   6. Ensuring equal and fair Spectrum distribution to benefit the nations citizens.
+
+Within the framework of these objectives, the Commission’s Spectrum management
+approach will prioritize five (5) cardinal principles as shown in Fig. 3.1.
+   1. Developing a Spectrum Roadmap: A forward-looking approach to spectrum
+       allocation that anticipates future demands and aligns with national and global
+       technological trends.
+   2. Efficient Spectrum Assignment & Utilization: Ensures that spectrum resources
+       are allocated fairly and utilized optimally to maximize societal and economic
+       benefits.
+   3. Fair Spectrum Pricing: Establishes pricing frameworks that balance affordability
+       with value, fostering healthy competition and investment in the telecom sector.
+   4. Technology Neutrality: Promotes innovation by allowing operators to deploy
+       technologies of their choice within allocated spectrums, encouraging dynamic
+       market solutions.
+
+                                                                                         19
+   5. Secondary Spectrum Market: Facilitates the trading and leasing of spectrum to
+      improve flexibility and efficiency, unlocking additional value from underutilized
+      spectrum.
+These principles underscore the Commission’s commitment to sustaining a robust and
+inclusive digital ecosystem that supports the pillars mentioned in Chapter 2 (bridging the
+digital divide, fostering investment through market demand, improving quality of
+experience and promoting innovation).
+
+                                             Developing
+                                             Spectrum
+                                             Roadmap
+
+
+
+
+                   Fig. 3.1- The Cardinal principles of Spectrum management
+
+3.1. Current Spectrum Assignments in Nigeria
+This section provides overview on the assignment and utilization of allocated Spectrum
+bands in the low, mid and high bands.
+3.1.1. Spectrum assignment in the low/sub 1 GHz band
+The sub-1 GHz bands generally offer better propagation characteristics, allowing signals
+to travel farther and are the most cost-effective to deploy due to their simpler hardware
+requirements and lower power consumption. This makes the bands ideal for accelerating
+the expansion of broadband access in low-density, hard-to-reach regions, ensuring more
+efficient and widespread connectivity across underserved areas. From Fig. 3.2, the 450
+MHz and 600 MHz band is yet to be assigned and the Commission will thus take steps
+
+
+
+                                                                                       20
+towards making both the 450 MHz and 600 MHz bands available for service delivery to
+Nigerians.
+
+
+
+
+                     Fig. 3.2 – Sub 1 GHz Spectrum assignment in Nigeria
+
+From Fig. 3.2, the 450 MHz and 600 MHz band is yet to be assigned and the Commission
+will thus take steps towards making both the 450 MHz and 600 MHz bands available for
+service delivery to Nigerians.
+3.1.2. Spectrum assignment in the mid – band (1 – 6) GHz
+This range offers a balance of speed, capacity, and coverage, making it ideal for addressing
+issues of quality of experience for users.
+
+
+
+
+                     Fig. 3.3 – Mid – band Spectrum assignment in Nigeria
+
+                                                                                         21
+It sits between the low-band and the higher millimeter wave frequencies and is arguably
+the most widely assigned, deployed and utilized in the country. Over 70% of the 1.07 GHz
+quantum of IMT Spectrum currently licensed by the Commission lies within this band,
+which in itself is significantly more than the 477 MHz generally accepted baseline for IMT
+Spectrum assignments as seen in Fig 3.4 below.
+
+
+
+
+                                                                      Mid-band Spectrum
+                                                                         assignments
+
+
+
+
+         Fig. 3.4 – Nigeria IMT Spectrum assignment compared to benchmarked countries
+
+The Commission will provide clear pathways that will optimize utilization of assigned
+bands and make unassigned bands (especially the upper and lower 6 GHz bands) available
+to expand coverage and foster greater investment.
+      3.1.3. Spectrum assignment in the high band (above 10 GHz)
+This range offers extremely high speeds and capacity for data transmission over short
+distances, making it ideal for users needing high-speed connections simultaneously for
+innovative applications such as connected devices, virtual reality etc. (see Fig 3.5 below).
+Such use-cases encourage innovation for wireless services. The range has also become
+the choice Spectrum for emerging Space-based communications, which could be the key
+to unlocking solutions for deploying high-speed internet in the most remote locations
+
+
+
+
+                                                                                          22
+               Fig. 3.5 innovative applications are likely to be most data-intensive
+The specific bands that are available but not widely assigned include the Q/V band and
+the mmWave band.
+
+
+
+
+                    Fig. 3.6 – High – band Spectrum assignment in Nigeria
+
+Important key analyses of the current Spectrum assignment reveals that it is critical for
+Nigeria to consider and always promptly migrate Spectrum to its highest value use and to
+its highest value users, who would make the best use of it for Nigerian consumers.
+
+3.2. Improving Efficiency in Spectrum Use
+The Commission administers Spectrum for the telecoms sector through the following
+Spectrum management functions depicted in Fig. 3.7. These functions will also be
+significant to this Spectrum Roadmap 2026 – 2030.
+
+
+
+
+                                                                                       23
+                 Fig. 3.7 – The Commission’s Spectrum Management Functions
+
+3.3. The Commission’s Practices & the Way Forward
+The Commission adopts and implements the above represented Spectrum management
+functions to drive efficient use of Spectrum in Nigeria, maximize benefits for end users,
+promote competition and foster market development. Furthermore, the Commission
+responds to changing user demands, market dynamics, and technological advancements by
+implementing regulatory tools for secondary spectrum transactions (Transfer, Leasing and
+Sharing), technology neutrality, spectrum re-farming, infrastructure sharing etc. that are
+adaptable, open and effective for the development of a stable and predictable Spectrum
+management ecosystem.
+The Commission will continue to work towards the following:
+   • Making sure that its regulatory tools, policies, and pricing frameworks are engaging
+      and dynamic such that they permit periodic review to stay up to date with the ever-
+      evolving telecom ecosystem.
+   • Adopting novel Spectrum management concepts to increase efficiency and
+      effectiveness.
+
+
+                                                                                       24
+• Prioritizing Spectrum audits to enhance Spectrum utilization. This will boost
+   confidence in data accuracy and aid in directing Spectrum management decisions.
+   We will also use the output of the Spectrum audit to identify strategies for optimizing
+   Spectrum utilization for greater advantages.
+
+
+
+
+                                                                                       25
+Chapter 4: Spectrum Outlook and Future Opportunities
+This chapter provides an outlook of the Spectrum landscape in Nigeria taking cognizance
+of the market demands, device availability and technological advancements amongst
+others. It features critical areas for development to stimulate opportunities in the ICT
+sector over the duration of the Spectrum Roadmap especially in order to expand coverage
+that will meet the growing demand for broadband services, taking note that that the sector
+will evolve significantly over time. A brief overview of the factors that shape the future
+Spectrum Outlook for Nigeria is discussed is discussed along with future projections and
+forecasts that would be taken into consideration in any new Spectrum assignments.
+
+4.1. Factors that shape the Future Spectrum Outlook in Nigeria
+One of factors that shape Spectrum outlook is the ability to repurpose it based on need to
+enhance its efficiency with the first digital dividend (that freed up broadcasting
+spectrum for Mobile services in the 700 MHz and 800 MHz bands) serving as evidence
+of the impact efficient Spectrum utilization can have on national development.
+The Commission will therefore continue making efforts towards implementing the second
+digital dividend i.e. repurposing a portion of the 600 MHz for IMT. The most recent
+World Radio Communications Conference in 2023 (WRC-23) proved that there is still
+significant demand to retain the entire 600 MHz for broadcasting, with the outcomes of
+the WRC-23 limiting mobile service allocation to secondary basis. This implies that the
+Commission will go ahead to repurpose on condition that cross-border coordination will
+be carried out to mitigate interference with neighboring states.
+We will also explore all allocated/assigned Spectrum resources with a view to repurposing
+them where necessary, for efficient, economic and equitable utilization to drive the nation’s
+growth, as seen with repurposing of a portion of Satellite Spectrum for 5G services that
+was done in 2021 to usher in 5G services in Nigeria in 2022.
+Some other key factors that could shape the Spectrum landscape in Nigeria include:
+   a. Increased Demand for Broadband Connectivity
+   b. 5G network deployment/consolidation
+                                                                                          26
+   c. Market based Licensing Mechanisms and advocacy for new allocations
+   d. Regulatory Framework and Policy Development
+   e. Focus on Rural Connectivity and Digital Inclusion
+   f. Innovation
+   g. International Collaboration and Standards
+
+4.2. Outlook for the Future of Broadband Connectivity in Nigeria
+Increasing demand for broadband connectivity remains the primary driver of spectrum
+planning in Nigeria. While exact future requirements vary with market and technology
+trends, current evidence allows an informed estimate of the spectrum quantum needed to
+support projected data growth to 2030.
+As at November 2025, Nigeria recorded 177.4 million active mobile subscriptions
+(teledensity 81.84%) and 144.8 million active internet subscriptions, out of an estimated
+population of 216.7 million. Total monthly mobile data usage stood at 1,236,544 TB (≈1.24
+exabytes), implying an average consumption of about 8.5 GB per internet subscription per
+month.
+Population projections from the National Bureau of Statistics (NBS) and the United
+Nations indicate an average annual growth rate of 2.4–2.6%, suggesting Nigeria’s
+population could reach approximately 245 million by 2030. Under this demographic
+trajectory, three market evolution scenarios are considered, as summarised in Table 4.1.
+
+
+               2030 Mobile                  2030 Internet
+                              Indicative
+  Scenario    Subscriptions                 Subscriptions             Key Assumptions
+                              Teledensity
+                (Million)                     (Million)
+                                                            Strong macro stability, improved power
+                                                                and fibre availability, sustained
+                                                               CAPEX, accelerated smartphone
+ Optimistic      235–245       95–100%        215–230        affordability, effective rural coverage
+                                                                      incentives, reduced
+                                                                vandalism/insecurity, efficient
+                                                             spectrum release (including low-band
+
+
+                                                                                                    27
+                                                                             and 6 GHz), and rapid 5G
+                                                                          densification in urban/industrial
+                                                                                      corridors.
+                                                                    Steady but uneven investments, gradual
+                                                                      smartphone growth, continued 4G
+  Average /                                                         densification, selective rural extension,
+                  215–230         85–95%            190–205
+  Base Case                                                         moderate progress on fibre-to-site and
+                                                                          backhaul, policy stability, and 5G
+                                                                    expansion mainly in major urban areas.
+                                                                     Economic headwinds, higher device
+                                                                           costs, slower rollout, persistent
+ Pessimistic      195–210         75–80%            170–180          insecurity/vandalism in some regions,
+                                                                          backhaul constraints, and weaker
+                                                                                 investment climate.
+
+                                 Table 4.1: Market Trajectories to 2030
+
+These projections reflect realistic pathways for Nigeria’s digital market, taking into account
+investment conditions, regulatory certainty, infrastructure costs, and consumer affordability.
+
+4.3 Extending Broadband Connectivity with Non-Terrestrial Networks
+In terms of new technologies, non-terrestrial networks, and specifically Direct-to-Device
+(D2D) satellite services are emerging as a vital complement to terrestrial mobile networks,
+providing seamless connectivity directly to standard mobile handsets in areas where
+traditional coverage is unavailable or unreliable.
+
+In Nigeria, D2D connectivity could play a transformative role by extending voice and data
+coverage to signal blackspots, vast rural, riverine, and border communities currently
+beyond the reach of mobile towers. It would also strengthen network resilience—serving
+as a fallback during fibre cuts, power outages, or emergencies that disrupt terrestrial
+networks.
+
+The adoption of D2D services can enhance universal access, improve public safety and
+disaster response, and support new IoT and smart-agriculture applications in underserved
+areas. It also opens investment opportunities for mobile network operators (MNOs) and
+                                                                                                               28
+satellite service providers to collaborate on shared spectrum use, enabling more efficient
+utilization of national spectrum resources.
+
+4.4. Data Consumption and Broadband Demand
+GSMA Intelligence projects average mobile data usage to rise from 5.8 GB per connection
+in 2025 to 12.0 GB by 2030. To align this global trend with Nigeria’s observed 2025
+baseline of 8.5 GB per internet subscription, the same growth trajectory is applied, resulting
+in an estimated 17.7 GB per internet subscription per month by 2030. This implies a
+compound annual growth rate (CAGR) of approximately 15.8% in per-user data
+consumption.
+This growth reflects structural changes in Nigeria’s digital ecosystem, including wider
+smartphone adoption, expanding video consumption, increasing use of cloud-based
+services, digital financial platforms, AI-enabled applications, and emerging IoT
+deployments. While 4G will remain the primary access technology nationwide, 5G is
+expected to play a growing role in high-traffic urban and enterprise environments,
+supporting latency-sensitive and data-intensive use cases.
+These trends will place sustained pressure on network capacity, backhaul infrastructure,
+and spectrum resources. Ensuring sufficient mid-band spectrum availability, improving
+fibre-to-site connectivity, and optimising spectrum utilisation will therefore be critical to
+maintaining service quality and supporting Nigeria’s digital economy ambitions.
+Figure 4.2 below illustrates Nigeria’s projected surge in monthly mobile data traffic across
+the three market scenarios from 2025 to 2030. Even under the pessimistic scenario, total
+monthly traffic more than doubles—from about 1,237 petabytes in 2025 to approximately
+3,093 petabytes by 2030 (CAGR~20) —highlighting Nigeria’s growing dependence on
+broadband connectivity.
+In the base-case scenario, traffic increases steadily from 1,237 petabytes in 2025 to around
+3,534 petabytes by 2030 (CAGR~23), driven by continued 4G densification, gradual 5G
+expansion in major urban centres, rising smartphone adoption, and improving device
+affordability.
+
+                                                                                           29
+         Fig 4.2: Projected National Mobile Data Traffic under 3 Growth Scenarios (2025-2030)
+Under the optimistic scenario, monthly traffic rises more sharply, reaching nearly 3,975
+petabytes by 2030 (CAGR~26). This reflects stronger investment conditions, faster 5G
+deployment, improved fibre-to-site integration, and the widespread adoption of data-
+intensive services such as video streaming, cloud platforms, AI-enabled applications,
+fintech, and emerging IoT use cases.
+Collectively, these trajectories underscore the urgency of expanding mid-band spectrum
+availability, strengthening national backhaul infrastructure, and ensuring efficient spectrum
+utilisation to sustain service quality in an increasingly data-driven digital economy.
+
+4.4 Spectrum Outlook and Capacity Requirements
+To sustain this growth, and based on established radio standards as well as the most recent
+Spectrum allocations in the ITU-R’s Radio Regulations, Nigeria must expand total
+assignable spectrum to IMT from the current 1.07 GHz to a total of about 3.8 GHz across
+low-, mid-, and high-band terrestrial ranges, plus ≈ 30.5 GHz for space services, by 2030
+as seen in Fig 4.3. below.
+
+
+
+                                                                                                30
+                  Fig 4.3: Projected Spectrum enabling use of broadband services
+
+
+Fig. 4.4 further illustrates Nigeria’s projected evolution across key IMT domains:
+
+
+
+
+          Fig 4.4: Potential Quantum of IMT Spectrum Required by Band – Current vs. 2030
+
+Low-Band (< 1 GHz): Currently ~170 MHz; a potential addition of 70–80 MHz in the
+           600 MHz band could strengthen rural and indoor coverage.
+                                                                                           31
+Mid-Band (1–7 GHz): Expanding from ~0.75 GHz to 1.25 GHz through greater 3.5
+GHz contiguity and upper-6 GHz adoption.
+High-Band (26 GHz): Rising from minimal use to ≈ 2.4 GHz by 2030 for mmWave
+Fixed Wireless Access and enterprise networks.
+Collectively, these measures will more than triple Nigeria’s terrestrial IMT spectrum supply,
+providing the foundation for broadband expansion, improved quality of experience, and
+the full realisation of 5G-enabled socio-economic benefits.
+
+4.5 The 2030 Vision: A Connected, Resilient Nigeria
+By 2030, Nigeria’s broadband ecosystem will exhibit measurable transformation:
+
+
+          Metric                       2025                           2030 (Target)
+      Active Internet
+                                     ~144.8M                              ~200M
+       subscriptions
+  Average Monthly Data
+                                      8.5 GB                             17.7 GB
+  Consumption per User
+    Total annual traffic              14.8 EB                            ~37 EB
+       4G coverage              ~85% population                     ≥96% population
+       5G coverage              ~13% population           ≥50% population, all state capitals
+  IMT Spectrum supply                ~1 GHz                             ~3.8 GHz
+     QoS benchmark            20–22 Mbps median                   65–80 Mbps median
+
+                 Table 4.2: Nigeria’s broadband ecosystem (current and projected)
+
+4.6. Stakeholder Engagement
+In developing this Spectrum Roadmap, a comprehensive survey was developed and
+circulated to relevant Government Agencies/ Departments, Original Equipment
+Manufacturers (OEM’s), IMT & Satellite Service Providers and Managed Service Providers
+amongst other stakeholders in the ICT Sector.
+
+
+                                                                                            32
+A total of 40 vertical and horizontal players in the sector were reached and feedback from
+60% of the stakeholders was received.
+
+Furthermore, a hybrid (virtual and physical) Stakeholder Consultative Forum (SCF) was
+convened to undertake further deliberation on the Spectrum Roadmap.
+
+Key findings from the Survey and Stakeholder engagements:
+
+The following is a summary of some of the key findings from the Stakeholder Survey and
+Consultative Forum to date.
+1. Reduced cost of Spectrum, particularly for low-frequency bands, to encourage service
+   deployment and coverage in rural and underserved areas. This aims to address the lack
+   of investment interest from operators and investors in bridging the national digital
+   divide.
+2. Addressing the perceived high cost of Spectrum acquisition.
+3. Encourage Spectrum re-arrangement to make efficient use of Spectrum.
+4. Focus on Spectrum availability, the efficiency of use, cross-border coordination
+   between neighbouring countries and engage stakeholders during the development of
+   the Spectrum Roadmap. The availability of Spectrum should also include satellite
+   services, especially for the emerging NGSO systems, to foster innovation and inclusivity
+   in the digital economy.
+5. Develop policies to support the development of subsea cables
+6. Improve Spectrum management policies, particularly around resource sharing,
+   promoting public-private partnerships and stakeholder collaboration.
+
+
+
+
+                                                                                        33
+7. Predict wireless technology advancements, rising mobile broadband demand, and
+   growing IoT adoption that will influence Spectrum usage and demand within the next
+   five years.
+8. Address the concerns raised by the operators regarding Spectrum-pricing models,
+   emphasizing the need for frameworks that reflect market demand and incentivize
+   adequate Spectrum.
+
+
+
+
+                                                                                  34
+Chapter 5: Spectrum Roadmap Implementation Plan
+This chapter outlines the Action Plan for this Spectrum Roadmap, Risk Management and
+how the Roadmap Plan will be monitored and evaluated (M&E).
+
+5.1. Action Plan for Spectrum Management
+The proposed Action Plan for this Roadmap covers the short-, medium- and long-term
+goals as follows:
+ SHORT – TERM 2026 – 2027
+The Commission will in the short-term complete the process of assigning the 600 MHz
+band, to support deployment of broadband in the rural areas (especially to support services
+like precision agriculture, improved healthcare delivery, facilitating MSME). The 600 MHz
+band will also provide the much-needed coverage spectrum to support 5G expansion. The
+Commission will also ensure timely assignment of the 1427 – 1518 MHz band, which
+supports a mix of coverage and capacity for enhanced mobile broadband.
+Furthermore, the Commission will carry out comprehensive audit of its assigned Spectrum
+to identify opportunities for optimization (in bands such as 700 MHz, 2.3 GHz etc.) and
+potentially repurposing/reassigning such Spectrum to highest value users.
+Internally, the Commission will focus on developing cutting-edge spectrum management
+capabilities (such as online licensing, data analytics for improved decision-making,
+enhanced Spectrum monitoring etc.) that will benefit all stakeholders.
+In terms of regulatory instruments, the Commission will complete the guidelines for use
+of the lower 6 GHz and 60 GHz for Wifi and also review its existing regulatory policies
+and pricing frameworks in a manner that makes them stay relevant in an ever changing and
+evolving environment.
+The Commission will continue actively engaging with the ITU-R’s studies on non-
+terrestrial networks (NTN)/Satellite D2D communications within the bands 694 – 2700
+MHz, as well as monitoring Proof-of-concept (PoC) trials with the view to be in the
+position to develop relevant frameworks for such services.
+
+
+
+                                                                                        35
+                  Fig 5.1. Short term implementation map of Spectrum Roadmap
+
+
+MEDIUM – TERM 2026 – 2028
+
+In the medium-term, the Commission will prepare for the upcoming WRC-27, with the
+aim of achieving clear regulatory directions best suited to the core pillars of this roadmap
+and enabling the Commission develop frameworks for emerging technologies.
+The Commission will be focusing on licensing the upper 6GHz as well as the mmWave
+bands to enhance IMT capacity to support innovations such as augmented reality, machine-
+to-machine communications etc., which will directly impact cross-sector productivity. The
+medium-term phase of implementation will provide the Commission with an opportunity
+to review the roadmap where necessary to ensure it remains relevant towards achieving the
+Commission’s vision for 2030.
+
+
+
+
+                                                                                         36
+                  Fig 5.2. Mid-term implementation map of Spectrum Roadmap
+In terms of Spectrum management policies, the Commission will be adopting a database
+driven and more dynamic approach to managing spectrum.
+ LONG – TERM 2026 – 2030
+
+The mid-term review of roadmap will inform the Commission of the impact the roadmap
+has had on industry and the challenges that may have been encountered. This information
+will provide a clear path forward in developing Spectrum outlook beyond 2030 and
+identifying mitigating actions to overcome challenges.
+
+
+
+
+                 Fig 5.3. Long term implementation map of Spectrum Roadmap
+                                                                                    37
+5.2. Risk Management and Contingency Planning
+In a bid to manage the economic and social risk associated with the non-implementation
+of this Spectrum Roadmap, the approach to risk mitigation and swift solution to potential
+issues and challenges is expected to be every 6 months and is documented below:
+   i.   Identify and rank risk factors
+           o   Tier 1: Capable of economic, social, and market risk that could result in
+               economic downturns, technological disruptions, or regulatory challenges.
+           o   Tier 2: Capable of a combination of economic, social, and market failure to
+               some degree
+           o   Tier 3: Capable of a combination of economic, social, and market failures but
+               without significant impact.
+  ii.   Contingency plans
+           o   Tier 1: Immediate escalation of Tier 1-risk scenarios and operators who
+               consistently fall short of established thresholds, including alternative
+               Spectrum allocation strategies or accelerated trading processes during
+               emergencies.
+           o   Tier 2: Engagement of Operators and stakeholders related to risk elements
+               with a view to establishing a regulatory solution.
+           o   Tier 3: Engage and monitor
+
+5.3. Monitoring and Evaluation (M&E) Framework
+This M&E framework provides a structured approach to assess the efficiency and
+effectiveness of the Spectrum Roadmap, and utilization within the Nigerian
+Communications industry. It ensures that the plan remains on course Spectrum is being
+used optimally, deviations from set targets are identified early, and corrective actions are
+implemented promptly.
+
+
+
+
+                                                                                          38
+Key M&E Reports
+Two key Spectrum status reports per annum, which will provide insights on the following
+aspects:
+   i.      Spectrum Utilization (Rollout Obligations) & Trading Potential
+This report will focus on identifying and escalating the underutilized Spectrum and provide
+recommendations for trading opportunities.
+Key Indicators       Activities                                      Corrective Action
+Underutilized        ▪ Identify frequency bands with ▪ Review                     Spectrum    trading
+Spectrum                 utilization rates at a predetermined          guidelines to allow for the
+                         threshold below the allocated                 flexible   and    manageable
+                         Spectrum.                                     process to trade underutilized
+                     ▪ Classify underutilized Spectrum by              Spectrum over a predetermined
+                         band and by region.                           period of time.
+                     ▪ Assess the cause of underutilization ▪ Identify key stakeholders for
+Spectrum             ▪   Assess the feasibility of Spectrum            engagement.
+Trading                  trading for identified underutilized
+                         bands.
+                     ▪   Review regulatory framework to
+                         ensure       it    supports     Spectrum
+                         trading.
+                     ▪   Propose a path for Spectrum
+                         trading
+Impact          on   ▪   Evaluate how the underutilization
+Industry     and         of   Spectrum         impacts      market
+
+Market                   competition,         innovation,     and
+                         service delivery.
+                     ▪   Estimate          potential     economic
+                         benefits if underutilized Spectrum
+                         is traded.
+                         Table 5.2 – Monitoring & Evaluation Components
+
+
+                                                                                                   39
+   ii.     Performance Against Targets & Corrective Actions
+This document will report deviations from established Spectrum Roadmap targets
+contained in Chapter 4 above, along with analysis and actionable recommendations for
+staying on track.
+Indicators          Activities                                 Corrective Action
+Deviation           ▪ Measure progress against pre- ▪ Provide                                specific
+from Targets            established    Spectrum     usage,         recommendations                for
+                        allocation, and trading targets            addressing             identified
+                    ▪ Quantify        any   shortfalls    in       performance gaps.
+                        meeting targets for Spectrum ▪ Suggest corrective measures
+                        utilization, or industry coverage.         such as policy adjustments,
+                                                                   capacity-building      initiatives,
+                                                                   increased regulatory support,
+                                                                   or incentivization of market
+                                                                   players.
+                                                               ▪ Set          timelines          and
+                                                                   accountability mechanisms for
+                                                                   implementing           corrective
+                                                                   actions.
+Root       Cause    ▪   Identify the underlying causes of      ▪
+
+Analysis      of        performance gaps
+Deviations          ▪   Categorize causes into internal
+                        vs. external factors
+                        Table 5.3 – Monitoring & Evaluation Components – 2
+
+5.4. Other Key M&E Components
+In addition to the two core reports, there are additional monitoring and evaluation
+components to ensure a comprehensive and responsive approach. These activities include:
+
+
+
+                                                                                                    40
+   ▪ Periodic Publication of Utilization Reports on the COMMISSION Website
+Conduct consultations with industry stakeholders annually to gather insights on current
+challenges and opportunities in the review period.
+   • Focus Groups:
+Host regular focus groups to review progress, discuss challenges, and align priorities.
+   • Data Collection and Real-Time Monitoring
+Effective Spectrum management requires accurate and real-time data. This includes the
+deployment of real-time monitoring systems to track Spectrum usage across different
+bands across the country by January 2026 and the implementation of a Spectrum
+dashboard to identify trends in Spectrum usage, including underutilization patterns. It is
+also expected that a model capable of integrating market data on consumer demand,
+economic factors, and technology adoption rates to is implemented to feed into the
+dashboard to improve forecasting and decision-making.
+   • Transparent Reporting and Public Accountability
+In addition to the two biannual reports, a comprehensive annual report that summarizes
+Spectrum allocation, utilization, and trading activities will be published annually.
+   • Review Cycles
+To keep the M&E framework current, it will be reviewed and adjusted by internal reviews
+every year to assess progress and make adjustments where necessary.
+
+
+
+
+                                                                                          41
+Conclusion
+This Spectrum Roadmap represents a commitment to a dynamic and adaptive framework
+for spectrum management. The strategy acknowledges the rapidly evolving nature of the
+Communications landscape, emphasizing the need for continuous reassessment and
+refinement of implementation efforts. By fostering close collaboration between the
+government, industry stakeholders, and other partners, we aim to address emerging
+challenges and leverage innovative solutions to maximize the efficient use of spectrum
+resources.
+Our approach is rooted in inclusivity, sustainability, and adaptability, ensuring that the
+roadmap remains responsive to Nigeria's unique challenges and opportunities. Through
+strategic deployment of spectrum, we aim to unlock the full potential of advanced wireless
+technologies, drive digital transformation, and bridge the digital divide, ultimately fostering
+socio-economic growth and improving the quality of life for all Nigerians.
+
+
+
+
+                                                                                            42
+                Annex 1 – Microwave frequency bands in Nigeria as of Q2 2025
+S/N   Band (GHz)     Frequency Range (GHz)            Ref. Channel Plan
+1     7                                      ITU-R 385-10 Annex 3
+                    7.110 – 7.750
+2     8                                      ITU-R 386-9 Annex 3
+                    8.275 – 8.500
+3     11                                     ITU-R F.387-12
+                    10.70 – 11.70
+4     13                                     ITU-R F.497-7
+                    12.75 – 13.25
+5     15            14.4 – 15 .35            ITU-R F.636-4 Annex 5
+6     18                                     ITU-R F.595-10 Annex 3
+                    18.1 – 19.7
+7     23                                     ITU-R F.637-4 Annex 1
+
+                    21.2 – 23.6              ITU-R F.749-3 Annex 1
+
+                                             ITU-R F.2005
+
+8     70/80         71 – 74                  ITU-R F.2006
+                    81 - 84
+           Microwave frequency bands in Nigeria as of November 2024
+
+
+
+
+                                                                               43
+                         Annex 2 – More detailed Action Plan of the Spectrum Roadmap
+                                           Short-Term (2026-2027)
+Actions                                   Stakeholder     Timeline       Measures              Targets
+Conduct overall Spectrum audit on Commission              2026 – 2027 Spectrum Audit           2027
+allocated Spectrum covered in this (NCC)
+Spectrum Roadmap
+Facilitate the update of Nigerian NFMC, NCC               2026           Updated NFAT          June 2026
+Frequency Allocation Table (NFAT)
+Monitoring the 4G/5G ecosystem NCC                        2026 – 2027 Coverage of 5G           2027
+development      to     ensure   timely
+assignment of the L-Band: 1427 –
+1518 MHz band;
+▪   Complete frameworks for lower NCC, MoCIDE             2026           ▪   Milestones        March 2026
+    6GHz for Wifi-6 and 60GHz for                                        ▪   Usage
+    multigigabit systems.                                                    Reports
+                                                                         ▪   Interference
+                                                                             Metrics
+Study of the bands for Satellite D2D NCC                  2026           Preliminary           2026
+connectivity                                                             Framework        on
+                                                                         Satellite D2D
+Fully        relocate       incumbent NFMC, NBC and 2026                 Clear band for 2026
+broadcasters from 600MHz                  NBC, NCC                   assignment
+Prepare for WRC 2027 (with D2D, MoCIDE, NCC               2026 – 2027 Studies/Country          Q4 2027
+6G etc in focus)                                                     positions
+Independent Spectrum utilization NCC                      2026           Audit Report          Dec 2026
+assessment
+immediate use of the 2300 – 2400
+MHz band for 4G or 5G
+Migrate incumbent users from the NCC, MoCIDE, 2026                       Migrated              Dec 2026
+band 3.3-3.4 GHz for the Spectrum Identified                         Operators from 3.3 –
+to be released for mobile use on a Operators                         3.4Ghz Band
+countrywide basis.
+
+
+
+                                                                                                         44
+Update          Spectrum        regulatory NCC            2026 – 2030 Updated               2030
+frameworks                                                           instruments
+                                         Medium-Term (2026 – 2028)
+Actions                                  Stakeholder      Timeline      Measures            Targets
+Licensing       the     millimetre   wave NCC             2026 – 2028 SWOT                  Dec 2028
+Spectrum in the 26 GHz band                                             26GHz Licensing
+SWOT        -         develop   Dynamic NCC               2026 – 2028 Dynamic               Dec. 2028
+Spectrum Sharing procedures                                             Spectrum sharing
+                                                                        portal
+3.5GHz (200MHz) TDD                      NCC              2026          To auction          Dec. 2027
+Independent Spectrum audit               NCC              2028          Spectrum      Audit Dec 2028
+                                                                        Report
+Revise new Spectrum bands for NCC                         2026 – 2028 Revised               Dec 2028
+NTN/Emerging technologies                                               NTN/Emerging
+                                                                        Technologies
+                                                                        Plan
+Monitoring the maturity of the NCC                        2026          Licensing           Dec 2027
+4G/5G ecosystem development to                                          instrument for U6
+ensure timely assignment of the
+6GHz (U6 6425MHz -7125MHz)
+Mid Term Review of Spectrum NCC                           2028          Updated             October
+Roadmap                                                                 Spectrum            2028
+                                                                        Roadmap
+Review of the 3.5 GHz band               NCC              2027          Contiguous          2027
+                                                                        Spectrum
+                                                                        utilization
+
+
+                                          Long-Term (2026 – 2030)
+Actions                                  Stakeholder      Timeline      Measures            Targets
+Update Spectrum regulatory                NCC             2029          Updated             January 2029
+frameworks                                                              Spectrum
+                                                                        regulatory tools
+
+
+
+
+                                                                                                      45
+Implement key Spectrum               NFMC,         NCC, 2026 – 2030 Cleared Spectrum 2030
+Clearances in Selected Bands         Identified                       bands
+                                     Operators
+Conduct any [New] Spectrum           MoCIDE, NCC         2026 – 2030 Feasibility Report   Dec 2029
+Auctions                                                              Auction IM
+Conduct detailed Spectrum Outlook NCC,            NFMC, 2026 – 2030 Needs assessment 2030
+for post 2030 for Nigeria - Future   ITU Study Group                  report
+Needs Beyond the 5-Year Horizon      4
+   ▪   4.9GHz (4800GHz –
+       4990GHz (190MHz))
+   ▪   38GHz (2500MHz)
+   ▪   42GHz (3000MHz)
+
+
+
+
+                                                                                                 46
+
