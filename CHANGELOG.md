@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-12-09 · Mobile
+- Dedicated mobile experience: app bar, bottom tab bar, More sheet, full-screen search, swipeable figure and tool rows, floating section navigation on provision pages.
+
 ## 2026-12-09 · Green
 - Palette and logo moved from navy to a deep Nigerian green (#0e4a33) with a matching green chart ramp.
 

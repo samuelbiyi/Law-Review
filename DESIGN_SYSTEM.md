@@ -9,3 +9,10 @@ Source of truth: `pipeline/design.py` (CSS3, sidebar, SHELL_JS). Owner direction
 - **Type**: Inter for the interface (tabular numbers), Source Serif only for statute wording.
 - **Components**: KPI tiles in plain panels, panels with titles and one-line subtitles, column and donut charts drawn as SVG from real data, thin solid bars, dense tables with right-aligned numbers, status pills with dots, priority tags, segmented tabs, dashed empty states.
 - **Rules**: every chart shows real counts from the corpus; nothing decorative or invented.
+
+## Mobile (own experience, not a squeezed desktop)
+- App bar: monogram seal and stacked wordmark, one search button.
+- Bottom tab bar within thumb reach: Overview, Laws, Findings, Ask, More. "More" opens a bottom sheet with every other section and the theme switch.
+- Search opens full screen with large results and a Cancel button.
+- Headline figures, tools and chips scroll sideways with snapping; panels go edge to edge with larger type.
+- Provision pages: full-width statute text in a larger serif, and a floating previous/next bar above the tab bar.

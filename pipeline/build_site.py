@@ -102,7 +102,8 @@ button.copy{font:13px var(--sans);border:1px solid var(--line2);background:var(-
 footer{border-top:1px solid var(--line);font-size:13px;color:var(--mut)}footer div{max-width:1160px;margin:auto;padding:26px 20px;display:flex;gap:30px;flex-wrap:wrap;justify-content:space-between}
 """
 
-from design import CSS3 as CSS, LOGO, ICON, SHELL_JS, sidebar  # design system v3 (dashboard)
+from design import CSS3, CSS_MOBILE, LOGO, ICON, SHELL_JS, MOBILE_JS, sidebar, tabbar  # design system v3 (dashboard) + mobile app
+CSS = CSS3 + CSS_MOBILE
 
 NAV = [("Explore Laws", "laws/index.html"), ("Findings", "findings/index.html"), ("Cases & Enforcement", "cases.html"),
        ("Intelligence", "intelligence.html"), ("Bills & Reform", "reform.html"), ("Coverage", "coverage.html")]
@@ -145,12 +146,16 @@ def page(title, body, depth=0, on=None, desc=""):
 <title>{e(title)} · {NAME}</title><meta name="description" content="{e(desc or 'Nigerian law, checked section by section.')}"><meta name="theme-color" content="#f7f6f3">
 <script>try{{if(localStorage.getItem('nlc_theme')==='dark')document.documentElement.classList.add('dark')}}catch(e){{}}</script>
 <link rel="preload" href="/fonts/logo.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/display.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{r}style.css"><link rel="icon" href="data:image/svg+xml,{fav}"></head>
-<body data-root="{r}"><a class="skip" href="#main">Skip to content</a><div class="app">
+<body data-root="{r}"><a class="skip" href="#main">Skip to content</a>
+<header class="mbar"><a href="{r}index.html" style="display:flex;align-items:center;gap:10px">{LOGO}<span class="mt">Nigeria<br>Law Check</span></a><button id="msearch" aria-label="Search">{ICON['search']}</button></header>
+<div class="app">
 <aside class="side"><a class="wm" href="{r}index.html" aria-label="{NAME}">{LOGO}<span class="wt">Nigeria<br>Law Check</span></a>{sidebar(r, on2)}<div class="foot">Independent analysis of Nigerian law. Not legal advice.</div></aside>
 <div><div class="top"><button class="iconbtn mtop" id="menu" aria-label="Menu">{ICON['grid']}</button>
 <label class="tsearch">{ICON['search']}<input id="tq" type="search" placeholder="Search laws, sections, findings, institutions" aria-label="Search"><span class="kbd">⌘K</span></label>
-<div id="tres" class="tres"></div><div class="tright"><button class="iconbtn" id="theme" aria-label="Switch theme">{ICON['sun']}</button><a class="btn" href="{r}ask.html">{ICON['search']}<span class="lbl">Ask the Law</span></a></div></div>
-<main id="main">{body}</main></div></div>{SEARCH_JS}{TM_JS}{SHELL_JS}</body></html>"""
+<button class="mclose" id="mclose">Cancel</button><div id="tres" class="tres"></div><div class="tright"><button class="iconbtn" id="theme" aria-label="Switch theme">{ICON['sun']}</button><a class="btn" href="{r}ask.html">{ICON['search']}<span class="lbl">Ask the Law</span></a></div></div>
+<main id="main">{body}</main></div></div>
+<nav class="tabbar" aria-label="Main">{tabbar(r, on2)}</nav>
+<div class="msheet" id="msheet"><div><div class="grab"></div>{sidebar(r, on2)}<a class="nl" id="mtheme" href="javascript:void 0">{ICON['sun']}Light or dark</a></div></div>{SEARCH_JS}{TM_JS}{SHELL_JS}{MOBILE_JS}</body></html>"""
 
 
 CODE_LAWS = set()  # Acts whose substance is a Code in the Schedule (Criminal Code, Penal Code)

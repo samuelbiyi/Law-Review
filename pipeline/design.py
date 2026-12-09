@@ -227,3 +227,70 @@ def sidebar(r, on):
         for n, u, i in items:
             out += f'<a class="nl{" on" if on == n else ""}" href="{r}{u}">{ICON[i]}{n}</a>'
     return out
+
+
+# ---------------- mobile app experience ----------------
+CSS_MOBILE = """
+.mbar,.tabbar,.msheet,.mclose{display:none}
+@media(max-width:980px){
+ body{background:var(--bg);padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+ .side,.mtop{display:none!important}
+ .mbar{display:flex;position:sticky;top:0;z-index:15;align-items:center;gap:10px;padding:12px 16px;padding-top:calc(12px + env(safe-area-inset-top));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+ .mbar .mark{width:30px;height:30px}.mbar .mt{font:600 12.5px/1.1 "NLC Logo",Georgia,serif;letter-spacing:.16em;text-transform:uppercase}
+ .mbar button{margin-left:auto;width:40px;height:40px;border-radius:12px;border:1px solid var(--line2);background:var(--panel);display:grid;place-items:center;color:var(--ink)}
+ .mbar button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9}
+ .top{display:none}
+ body.searching{overflow:hidden}
+ body.searching .top{display:flex;position:fixed;inset:0;z-index:40;flex-wrap:wrap;align-content:flex-start;gap:10px;padding:14px 16px;padding-top:calc(14px + env(safe-area-inset-top));background:var(--bg);border:0}
+ body.searching .tsearch{max-width:none;height:48px;border-radius:14px;flex:1}
+ body.searching .tsearch input{font-size:16px}
+ body.searching .tright{display:none}
+ body.searching .mclose{display:block;border:0;background:none;color:var(--acc);font:500 15px var(--sans);padding:0 2px}
+ body.searching .tres{display:block;position:static;flex-basis:100%;max-width:none;max-height:none;border:0;box-shadow:none;background:transparent;overflow:visible}
+ body.searching .tres a{padding:14px 2px;font-size:15px}
+ .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:color-mix(in srgb,var(--panel) 94%,transparent);backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+ .tabbar a,.tabbar button{display:flex;flex-direction:column;align-items:center;gap:3px;font:500 10.5px var(--sans);color:var(--mut);padding:6px 0;background:none;border:0}
+ .tabbar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+ .tabbar .on{color:var(--acc)}
+ .msheet{position:fixed;inset:0;z-index:30;background:rgba(10,12,14,.35);display:none}
+ .msheet.on{display:block}
+ .msheet>div{position:absolute;left:0;right:0;bottom:0;background:var(--panel);border-radius:20px 20px 0 0;padding:10px 16px calc(90px + env(safe-area-inset-bottom));max-height:82vh;overflow:auto;box-shadow:0 -10px 40px rgba(0,0,0,.15)}
+ .msheet .grab{width:40px;height:4px;border-radius:4px;background:var(--line2);margin:6px auto 14px}
+ .msheet .grp{padding:14px 4px 6px}.msheet .nl{padding:13px 6px;font-size:15.5px;border-radius:12px}.msheet .nl svg{width:20px;height:20px}
+ main{padding:20px 16px 40px}
+ h1{font-size:34px;line-height:1.05}
+ h2{font-size:24px;margin:30px 0 12px}
+ .lede{font-size:15px}
+ .phead{margin-bottom:16px}.phead .chips{display:none}
+ .kpis{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -16px;padding:2px 16px 6px;scrollbar-width:none}.kpis::-webkit-scrollbar{display:none}
+ .kpi{flex:0 0 46%;scroll-snap-align:start;padding:14px}.kpi .v{font-size:34px}
+ .panel{padding:16px;border-radius:16px}.g{gap:10px}
+ .grid3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -16px;padding:2px 16px 6px;scrollbar-width:none}.grid3::-webkit-scrollbar{display:none}
+ .grid3 .card{flex:0 0 72%;scroll-snap-align:start}
+ .item{padding:14px 0;gap:10px}.item h3{font-size:15px;line-height:1.35}
+ .item .meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+ .statute{font-size:18px;line-height:1.75;padding:20px 18px;border-radius:16px;margin:0 -4px}
+ .tabs{width:auto;margin-left:-16px;margin-right:-16px;border-radius:0;border-left:0;border-right:0;padding:6px 12px}
+ .pn{position:sticky;bottom:calc(70px + env(safe-area-inset-bottom));background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:0 6px 20px rgba(0,0,0,.08);margin-top:28px}
+ table{font-size:14px}td,th{padding:10px 8px}
+ .bars div{grid-template-columns:minmax(0,1fr) 70px 36px}
+ .chips{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:0 16px 4px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chip{white-space:nowrap}
+ .crumbs{display:none}
+ .search{border-radius:14px}.search input{font-size:16px}
+}
+"""
+
+MOBILE_JS = """<script>
+(function(){const b=document.body;const s=document.getElementById('msearch'),c=document.getElementById('mclose'),m=document.getElementById('mmore'),sh=document.getElementById('msheet');
+if(s)s.onclick=()=>{b.classList.add('searching');setTimeout(()=>document.getElementById('tq').focus(),50)};
+if(c)c.onclick=()=>{b.classList.remove('searching');document.getElementById('tres').classList.remove('on')};
+if(m)m.onclick=()=>sh.classList.toggle('on');if(sh)sh.onclick=e=>{if(e.target===sh)sh.classList.remove('on')};
+const t2=document.getElementById('mtheme');if(t2)t2.onclick=()=>{const d=document.documentElement.classList.toggle('dark');try{localStorage.setItem('nlc_theme',d?'dark':'light')}catch(e){}};})();
+</script>"""
+
+
+def tabbar(r, on):
+    tabs = [("Overview", "index.html", "grid"), ("Laws", "laws/index.html", "book"), ("Findings", "findings/index.html", "alert"), ("Ask", "ask.html", "search")]
+    active = {"Overview": "Overview", "Explore laws": "Laws", "Findings": "Findings", "Ask the Law": "Ask"}.get(on, "More")
+    out = "".join(f'<a href="{r}{u}" class="{"on" if active == n else ""}">{ICON[i]}{n}</a>' for n, u, i in tabs)
+    return out + f'<button id="mmore" class="{"on" if active == "More" else ""}" aria-label="More">{ICON["layers"]}More</button>'
