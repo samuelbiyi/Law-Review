@@ -8,7 +8,7 @@ bad = collections.Counter()
 pages = list(SITE.rglob("*.html"))
 for f in pages:
     for h in re.findall(r'href="([^"#?]+)', f.read_text()):
-        if h.startswith(("http", "mailto:", "data:")) or "${" in h:
+        if h.startswith(("http", "mailto:", "data:", "javascript:")) or "${" in h:
             continue
         t = (SITE / h.lstrip("/")) if h.startswith("/") else (f.parent / h)
         if not t.resolve().exists():
