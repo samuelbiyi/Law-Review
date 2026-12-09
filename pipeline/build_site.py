@@ -145,7 +145,7 @@ def page(title, body, depth=0, on=None, desc=""):
     return f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} · {NAME}</title><meta name="description" content="{e(desc or 'Nigerian law, checked section by section.')}"><meta name="theme-color" content="#0a0d0c">
 <script>(function(){{let t=null;try{{t=localStorage.getItem('nlc_theme')}}catch(e){{}}if(t!=='light')document.documentElement.classList.add('dark')}})()</script>
-<link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/display.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{r}style.css"><link rel="icon" href="data:image/svg+xml,{fav}"></head>
+<link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{r}style.css"><link rel="icon" href="data:image/svg+xml,{fav}"></head>
 <body data-root="{r}"><a class="skip" href="#main">Skip to content</a>
 <header class="mbar"><a href="{r}index.html" style="display:flex;align-items:center;gap:10px">{LOGO}<span class="mt">nigeria<b>law</b>check</span></a><button id="msearch" aria-label="Search">{ICON['search']}</button></header>
 <div class="app">

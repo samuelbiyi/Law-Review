@@ -30,3 +30,5 @@ Source of truth: `pipeline/design.py` (CSS3, sidebar, SHELL_JS). Owner direction
 - Motion: content fades up on load; bars, columns, donut segments and timelines draw in; KPI figures count up; everything is switched off under `prefers-reduced-motion`.
 - Charts are clickable: decade columns open the laws of that decade, donut segments open the matching list, issue bars open the issue page.
 - Timelines: a lifeline strip (commencement, consolidation, amendments, replacement, with news volume behind it) above a vertical event list.
+
+- Headline type is Geist (semibold, tight tracking) throughout; Instrument Serif is retired. Statute text stays in Newsreader.

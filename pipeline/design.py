@@ -429,6 +429,11 @@ tr.rowlink{cursor:pointer}tr:hover td{background:var(--acc2)}
 .seg2{display:inline-flex;gap:4px;padding:4px;border-radius:11px;background:var(--panel2);border:1px solid var(--edge);margin-bottom:12px}.seg2 button{border:0;background:none;color:var(--ink2);font:500 13px var(--sans);padding:6px 12px;border-radius:8px;cursor:pointer}.seg2 button.on{background:var(--acc2);color:var(--ink)}
 .simblk{background:var(--glass);border:1px solid var(--edge);border-radius:12px;padding:4px 16px 10px}.simblk h3.rule{margin-top:12px}
 @media(max-width:980px){.kpis.k3,.kpis.k4{display:flex}.vtl::before{left:71px}.vtl li{grid-template-columns:52px 40px 1fr}}
+/* headline type: Geist throughout (owner choice A, 9 Dec 2026) */
+:root,:root.dark{--display:Geist,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+h1{font-weight:620;letter-spacing:-.045em;line-height:1.02}h2{font-weight:600;letter-spacing:-.03em}
+.kpi .v,.fig,.inum b,.tl-y,svg.donut .dt{font-weight:500;letter-spacing:-.04em}
+.fsh h3,.repercussions h3{font-weight:600;letter-spacing:-.025em}.tm-h{font-weight:620}
 """
 
 SHELL_JS4 = """<script>
