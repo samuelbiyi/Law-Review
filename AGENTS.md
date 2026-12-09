@@ -15,7 +15,7 @@ Read in this order: `MASTER_PLAN.md` → `TASK_BOARD.md` → `BLOCKERS.md` → `
 ## Layout
 - `pipeline/` Python: fetch → parse → checks → review → build_site.
 - `data/` corpus (JSON per law), findings, registry, spend, run log. Committed by the Action.
-- `.github/workflows/audit.yml` daily run (02:17 UTC) and deploy to Netlify site `nigerialawcheck`.
+- `.github/workflows/audit.yml` weekly run (Monday 02:17 UTC); the first backfill chains runs back to back until judgments and known-law texts are exhausted (max 12 in a row) and deploy to Netlify site `nigerialawcheck`.
 - `site/` generated, never committed.
 
 ## Environment notes

@@ -77,8 +77,12 @@ def run():
     store = load_json(STORE, {"cases": {}})
     known = set(store["cases"])
     added = 0
+    store["more"] = False
     for court, cname in COURTS.items():
-        for href in list_links(court, known):
+        links = list_links(court, known)
+        if len(links) >= PER_RUN:
+            store["more"] = True
+        for href in links:
             try:
                 title, cit, dt, text = parse_case(href)
             except Exception as e:

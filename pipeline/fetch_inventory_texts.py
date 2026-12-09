@@ -40,6 +40,7 @@ def run():
         if got % 20 == 0:
             save_registry(reg); save_json(DATA / "inventory.json", inv)
         time.sleep(0.5)
+    inv["remaining"] = max(0, len(todo) - PER_RUN)
     save_registry(reg); save_json(DATA / "inventory.json", inv)
     print(f"inventory texts: +{got} acquired")
 

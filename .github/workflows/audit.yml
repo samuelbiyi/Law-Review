@@ -2,7 +2,7 @@ name: Audit
 
 on:
   schedule:
-    - cron: "17 2 * * *"   # daily 02:17 UTC: fetch new Acts, review the next batch, rebuild site
+    - cron: "17 2 * * 1"   # weekly, Monday 02:17 UTC; the initial backfill chains runs until sources are exhausted
   push:
     branches: [main]
     paths: [RUN_AUDIT]   # editing this file starts a run (lets runs be started without the Actions menu)
@@ -18,6 +18,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   audit:
@@ -94,6 +95,10 @@ jobs:
         continue-on-error: true
         run: set -o pipefail; python pipeline/review.py 2>&1 | tee -a data/run_log.txt
 
+      - name: Backfill status
+        id: backfill
+        run: python pipeline/backfill.py | tee -a data/run_log.txt
+
       - name: Save progress
         run: |
           git config user.name "audit-bot"
@@ -117,3 +122,9 @@ jobs:
           name: site
           path: site
           retention-days: 7
+
+      - name: Continue backfill with another run
+        if: steps.backfill.outputs.continue == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run audit.yml --ref main -f review_limit=100
