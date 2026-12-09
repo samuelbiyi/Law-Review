@@ -11,7 +11,7 @@ BASE = os.environ.get("SITE_URL", "https://nigerialawcheck.com").rstrip("/")
 NAME = "Nigeria Law Check"
 FONT = Path(__file__).resolve().parent.parent / "assets" / "fonts" / "geist-og.ttf"
 GREEN, BG, INK, MUT = (0, 115, 69), (10, 13, 12), (236, 239, 233), (140, 150, 144)
-TAGLINE = "What is broken, outdated or open to abuse in Nigerian law, and how to fix it."
+TAGLINE = "An analysis of all Nigerian laws."
 
 
 def font(size, weight=600):

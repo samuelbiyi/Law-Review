@@ -143,7 +143,7 @@ def page(title, body, depth=0, on=None, desc="", ld=None):
         on2 = {"Ask the Law": "Ask the Law", "News & alerts": "News & alerts", "Methodology": "Methodology"}[title]
     fav = ICON_APP.replace("#", "%23").replace('"', "'")
     return f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)} · {NAME}</title><meta name="description" content="{e((desc or 'What is broken, outdated or open to abuse in Nigerian law, and how to fix it.')[:300])}"><meta name="theme-color" content="#0a0d0c">
+<title>{e(title)} · {NAME}</title><meta name="description" content="{e((desc or 'An analysis of all Nigerian laws.')[:300])}"><meta name="theme-color" content="#0a0d0c">
 <script>(function(){{let t=null,l=null;try{{t=localStorage.getItem('nlc_theme');l=localStorage.getItem('nlc_lang')}}catch(e){{}}if(t!=='light')document.documentElement.classList.add('dark');document.documentElement.dataset.lang=l||'en'}})()</script>
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{r}style.css">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
@@ -1131,7 +1131,7 @@ if(p.get('q'))q.value=p.get('q');q.oninput=f;f();if(d||p.get('q'))document.getEl
     mxc = max((len(v) for _, v in cat_top), default=1)
     jur = Counter(v.get("jurisdiction", "Federal") for v in reg.values())
     news_top = Counter(a["law_id"] for a in NEWS if a["law_id"] in reg and (a.get("date") or "0")[:4] >= str(date.today().year - 6)).most_common(8)
-    home = f"""<div class="phead"><div><p class="kick">Overview</p><h1>The state of Nigerian law</h1><p class="lede">What is broken, outdated or open to abuse, and how to fix it.</p></div>
+    home = f"""<div class="phead"><div><p class="kick">Overview</p><h1>The state of Nigerian law</h1><p class="lede">An analysis of all Nigerian laws.</p></div>
 <div class="chips"><a class="chip" href="intelligence/time-machine.html">Set a research date</a><a class="chip" href="coverage.html">Coverage</a></div></div>
 <div class="kpis">
 <div class="kpi"><div class="l"><i></i>Laws</div><div class="v">{len(reg):,}</div><div class="d">{'of ' + format(known, ',') + ' known' if INVh else ', '.join(f'{n} {j}' for j, n in jur.most_common(2))}</div></div>
