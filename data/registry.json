@@ -1,18 +1,18 @@
 {
  "2018-budget-passed-by-the-national-assembly-and-assented-by-president-muhammadu-buhari": {
-  "title": "2018 Budget Passed by the National Assembly and Assented by President Muhammadu Buhari →",
+  "title": "2018 Budget Passed by the National Assembly and Assented by President Muhammadu Buhari",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
   "year": 2018,
   "status": "Status not verified",
   "text_hash": "cab6bfc8372bf4eb",
-  "sections": 211,
+  "sections": 129,
   "origin": "plac_acts",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/2018-Appropriation-Act.pdf"
  },
  "2026-appropriation-act": {
-  "title": "2026 Appropriation Act →",
+  "title": "2026 Appropriation Act",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
@@ -23,6 +23,18 @@
   "origin": "plac_acts",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/AppropriationAct20152.pdf"
  },
+ "a-gender-responsive-assessment-review-and-audit-of-procurement-laws-policies-regulations-and-institutions-in-kaduna-stat": {
+  "title": "A Gender Responsive Assessment, Review and Audit of Procurement Laws, Policies, Regulations, and Institutions in Kaduna State, Nigeria",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Kaduna",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "ee956bf89283498a",
+  "sections": 10,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/6627/1/Gender%20Audit%20of%20Procurement%20in%20Kaduna_2024_ENG.pdf"
+ },
  "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011": {
   "title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011)",
   "cap": null,
@@ -31,9 +43,165 @@
   "year": 2011,
   "status": "Status not verified",
   "text_hash": "efb15ad873e4e793",
-  "sections": 79,
+  "sections": 89,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig237146.pdf"
+ },
+ "a-law-to-establish-the-kebbi-state-investment-promotion-agency-charged-with-the-responsibility-among-other-things-to-pro": {
+  "title": "A Law to Establish the Kebbi State Investment Promotion Agency Charged with the Responsibility Among Other Things to Promote, Facilitate and Coordinate Investments in the State and Other Related Matters.",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Kebbi",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "495c8c2616e78b7e",
+  "sections": 45,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7304/1/Kebbi%20Investment%20Promotion%20Agency%20%28KIPA%29%20Establishment%20Law%2c%202023.pdf"
+ },
+ "a-law-to-establish-the-kwara-state-public-private-partnership-bureau-to-enhance-infrastructure-development-and-service-d": {
+  "title": "A Law to Establish the Kwara State Public-Private Partnership Bureau to Enhance Infrastructure Development and Service Delivery in Kwara State and for Connected Purposes.",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Kwara",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "84436b99c277a966",
+  "sections": 25,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7282/1/KWARA-STATE-PPP-LAW-2.pdf"
+ },
+ "a-law-to-establish-the-nasarawa-state-investment-and-development-agency": {
+  "title": "A Law to Establish the Nasarawa State Investment and Development Agency",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Nasarawa",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "e8633507afb9ef30",
+  "sections": 39,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7256/1/NASIDA%20LAW.pdf"
+ },
+ "a-law-to-provide-for-public-private-partnership-for-plateau-state": {
+  "title": "A Law to Provide for Public Private Partnership for Plateau State",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Plateau",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "83d64f955597b581",
+  "sections": 7,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7215/1/PLATEAU%20STATE-PUBLIC-PRIVATE-PARTNERSHIP-LAW-2017.pdf"
+ },
+ "a-law-to-provide-for-public-private-partnership-in-enugu-state-establish-the-office-of-the-public-private-partnership-en": {
+  "title": "A Law to Provide for Public Private Partnership in Enugu State, Establish the Office of the Public Private Partnership, Enhance Infrastructure and Service Development and for Other Connected Purposes.",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Enugu",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "1da9ac51bdbd4623",
+  "sections": 19,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7366/1/Enugu%20State%20Public%20Private%20Partnerships%20Law%202016%2c%20No.%205_022436.pdf"
+ },
+ "a-law-to-provide-for-the-establishment-of-the-niger-state-public-private-partnership-agency-and-other-matters-connected-": {
+  "title": "A Law to Provide for the Establishment of the Niger State Public Private Partnership Agency and Other Matters Connected Therewith",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Niger",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "3a0d0906304cb178",
+  "sections": 15,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7248/1/LAW%20TO%20PROVIDE%20FOR%20THE%20ESTABLISHMENT%20OF%20NIGER%20STATE%20PPPA%20AND%20OTHER%20MATTERS%20CONNECTED%20THEREWITH%2c%202023.pdf"
+ },
+ "a-law-to-provide-for-the-establishment-of-zamfara-investment-promotion-agency-zipa": {
+  "title": "A Law to Provide for the Establishment of Zamfara Investment Promotion Agency (ZIPA)",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "1ec2283b3cce2d23",
+  "sections": 14,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7156/1/DLI%203.1%20and%204.2%20-%20LAW%20ESTBLISHING%20ZIPA.pdf"
+ },
+ "a-law-to-provide-for-the-issue-and-appropriation-from-the-consolidated-revenue-fund-of-zamfara-state-the-sum-of-five-hun": {
+  "title": "A Law to Provide for the Issue and Appropriation from the Consolidated Revenue Fund of Zamfara State, the Sum of Five Hundred and Forty-Six Billion, Fourteen Million, Five Hundred and Seventy-Five Naira (546,014,575,000.00), 2025 (1446 A.H.)",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Zamfara",
+  "year": 2025,
+  "status": "Status not verified",
+  "text_hash": "380791aa706f15fd",
+  "sections": 6,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/6793/1/ZAMFARA%20State%202025-ORIGINAL-BUDGET-APPROPRIATION-LAW-.pdf"
+ },
+ "a-law-to-provide-for-the-issue-and-appropriation-from-the-consolidated-revenue-fund-of-zamfara-state-the-sum-of-four-hun": {
+  "title": "A Law to Provide for the Issue and Appropriation from the Consolidated Revenue Fund of Zamfara State, the Sum of Four Hundred and Twenty-Six Billion, Five Hundred and Twenty-Three Million, Six Hundred and Thirty Thousand Naira (426,563,671,000.00), 2024",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Zamfara",
+  "year": 2024,
+  "status": "Status not verified",
+  "text_hash": "3139b1fcdb6bccc7",
+  "sections": 6,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/6799/1/Zamfara%202024appropriationlaw.pdf"
+ },
+ "a-law-to-provide-for-the-issue-and-appropriation-from-the-consolidated-revenue-fund-of-zamfara-state-the-sum-of-one-hund": {
+  "title": "A Law to Provide for the Issue and Appropriation from the Consolidated Revenue Fund of Zamfara State, the Sum of One Hundred and Eighty-Four Billion, Eight Hundred and Seventy-Two Million, One Hundred and Nineteen Thousand Naira (184,872,119,000.00), Only, 2023",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Zamfara",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "9bc163be9ff7efb2",
+  "sections": 5,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/6866/1/2023originalbudget%20appropriation%20law.pdf"
+ },
+ "a-law-to-repeal-the-kogi-state-public-private-partnership-law-2014-and-to-enact-a-law-establishing-the-kogi-state-invest": {
+  "title": "A Law to Repeal the Kogi State Public Private Partnership Law 2014 and to Enact a Law Establishing the Kogi State Investment Promotion and Public Private Partnership Agency and Other Matters Connected Therewith, 2022",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Kogi",
+  "year": 2014,
+  "status": "Status not verified",
+  "text_hash": "272c498ddbc3926e",
+  "sections": 23,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7291/1/KOSIPA-LAW-as-signed-by-HE.pdf"
+ },
+ "a-paper-delivered-at-the-retreat-for-members-and-management-staff-of-the-revenue-mobilization-allocation-and-fiscal-comm": {
+  "title": "A Paper Delivered at the Retreat for Members and Management Staff of the Revenue Mobilization Allocation and Fiscal Commission (RMAFC) on the Topic: 'Appraisal of the Petroleum Industry Act (PIA) 2021, Progress, Challenges and Way Forward' at Uyo on Tuesday 29th April 2025 by Chinedu Obienu",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2021,
+  "status": "Status not verified",
+  "text_hash": "718a83f3abc80f57",
+  "sections": 9,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/6567/1/A%20Paper%20Delivered%20at%20the%20Retreat%20for%20Members%20and%20mgt%20staff%20of%20the%20RMAFC-%20Appraisal%20of%20the%20PIA_0001.pdf"
+ },
+ "a-review-of-law-enforcement-and-policing-in-nigeria": {
+  "title": "A review of law enforcement and policing in Nigeria",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2012,
+  "status": "Status not verified",
+  "text_hash": "ae4c4d7588c758e1",
+  "sections": 16,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/a6ad7e15-1acf-44a9-8570-048a89b0ad51/download"
  },
  "abia-state-environmental-protection-agency-law-chapter-11-1994": {
   "title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
@@ -43,7 +211,7 @@
   "year": 1994,
   "status": "Status not verified",
   "text_hash": "ca00e49456708fb6",
-  "sections": 27,
+  "sections": 36,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig236770.pdf"
  },
@@ -98,7 +266,7 @@
   "year": 2015,
   "status": "In force",
   "text_hash": "2990c654f44128ce",
-  "sections": 72,
+  "sections": 241,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Administration-of-Criminal-Justice-Act-2015-2.pdf"
  },
@@ -109,7 +277,7 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "6cc4ff97d0a44b8c",
-  "sections": 329,
+  "sections": 405,
   "origin": "seed"
  },
  "administrative-penalties-regulations-statutory-instrument-no-68-of-2020": {
@@ -120,7 +288,7 @@
   "year": 2020,
   "status": "Status not verified",
   "text_hash": "1af23518f80e84d7",
-  "sections": 64,
+  "sections": 3,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig233824.pdf"
  },
@@ -171,7 +339,7 @@
   "year": 2022,
   "status": "In force",
   "text_hash": "a73dd0dcabd76b01",
-  "sections": 43,
+  "sections": 30,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Advertising-Regulatory-Council-of-Nigeria-Act-2022.pdf"
  },
@@ -254,8 +422,20 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "2e969e3f240c31b9",
-  "sections": 63,
+  "sections": 25,
   "origin": "seed"
+ },
+ "akwa-ibom-state-2024-appropriation-law": {
+  "title": "AKWA-IBOM-STATE-2024-APPROPRIATION-LAW",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2024,
+  "status": "Status not verified",
+  "text_hash": "de4e5845fc8ad56b",
+  "sections": 5,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/5648/1/Akwa%20Ibom%20Appropriation_Law_2024.pdf"
  },
  "allocation-of-revenue-abolition-of-dichotomy-in-the-application-of-the-principle-of-derivation": {
   "title": "Allocation of Revenue (Abolition of Dichotomy In the Application of the Principle of Derivation)",
@@ -286,6 +466,30 @@
   "text_hash": "a89e55a7907ce01e",
   "sections": 11,
   "origin": "seed"
+ },
+ "anambra-state-of-nigeria-and-undp-the-nuts-and-bolts-of-anambra-state-fiscal-responsibility-law-a-toolkit-manual": {
+  "title": "Anambra State Of Nigeria And UNDP - The Nuts And Bolts Of Anambra State Fiscal Responsibility Law- A Toolkit/ Manual",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Anambra",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "ebc199683884788e",
+  "sections": 13,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/3391/1/ANAMBRA%20STATE%20OF%20NIGERIA%20AND%20UNITED%20NATIONS%20DEVELOPMENT%20PROGRAMME%20THE%20NUTS%20AND%20BOLTS%20OF%20ANAMBRA%20STATE%20FISCAL%20RESPONSIBILITY%20LAW%20A%20TOOLKIT%20MANUAL.pdf"
+ },
+ "anambra-state-of-nigeria-civil-service-rules": {
+  "title": "Anambra state of Nigeria civil service rules:",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Anambra",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "8fb7154fd30c0e5e",
+  "sections": 21,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/0a21351b-169c-4d58-ae1b-8296a0c66f8a/download"
  },
  "anambra-state-water-corporation-law-chapter-150-of-1976": {
   "title": "Anambra State Water Corporation Law, Chapter 150 of 1976",
@@ -319,6 +523,18 @@
   "sections": 129,
   "origin": "seed"
  },
+ "annual-volume-of-the-law-of-the-eastern-region-of-nigeria-1958": {
+  "title": "Annual volume of the law of the eastern region of Nigeria 1958:",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1958,
+  "status": "Status not verified",
+  "text_hash": "ed5fe7a4db4d4319",
+  "sections": 173,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/84f6e2a8-5c65-4f3b-bbf5-64e7882f2151/download"
+ },
  "anti-torture-act-2017": {
   "title": "Anti Torture Act 2017",
   "cap": null,
@@ -326,7 +542,7 @@
   "year": 2017,
   "status": "In force",
   "text_hash": "020fe239c8270f68",
-  "sections": 0,
+  "sections": 1,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Anti-Torture-Act-2017.pdf"
  },
@@ -421,7 +637,7 @@
   "origin": "seed"
  },
  "avoidance-of-double-taxation-agreement-between-the-federal-republic-of-nigeria-and-the-kingdom-of-spain-domestication-an": {
-  "title": "Avoidance of Double Taxation Agreement Between the Federal Republic of Nigeria and the Kingdom of Spain (Domestication and Enforcement) Act, 2017 →",
+  "title": "Avoidance of Double Taxation Agreement Between the Federal Republic of Nigeria and the Kingdom of Spain (Domestication and Enforcement) Act, 2017",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
@@ -430,17 +646,6 @@
   "text_hash": "af7f4a210c344537",
   "sections": 10,
   "origin": "plac_acts",
-  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Avoidance-of-double-taxation-agreement-between-the-Federal-Republic-of-Nigeria-dn-the-Kingdom-of-spain-Domestication-and-Enforcement-ACT-2017.pdf"
- },
- "avoidance-of-double-taxation-agreement-between-the-federal-republic-of-nigeria-dn-the-kingdom-of-spain-domestication-and": {
-  "title": "Avoidance of Double Taxation Agreement Between the Federal Republic of Nigeria Dn the Kingdom of Spain Domestication and Enforcement Act 2017",
-  "cap": null,
-  "collection": "Post-2002 Act (PLAC)",
-  "year": 2017,
-  "status": "In force",
-  "text_hash": "af7f4a210c344537",
-  "sections": 10,
-  "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Avoidance-of-double-taxation-agreement-between-the-Federal-Republic-of-Nigeria-dn-the-Kingdom-of-spain-Domestication-and-Enforcement-ACT-2017.pdf"
  },
  "bank-employees-etc-declaration-of-assets-act-cap-b1": {
@@ -483,6 +688,18 @@
   "sections": 5,
   "origin": "seed"
  },
+ "bauchi-state-tax-collection-harmonization-and-consolidation-law-2020": {
+  "title": "BAUCHI STATE TAX COLLECTION HARMONIZATION AND CONSOLIDATION LAW 2020",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Bauchi",
+  "year": 2020,
+  "status": "Status not verified",
+  "text_hash": "2deecb668c35389a",
+  "sections": 110,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/1132/1/BAUCHI-STATE-TAX-COLLECTION-HARMONIZATION-AND-CONSOLIDATION-LAW-2020.pdf"
+ },
  "bayero-university-act-cap-b5": {
   "title": "Bayero University Act",
   "cap": "B5",
@@ -503,15 +720,17 @@
   "sections": 4,
   "origin": "seed"
  },
- "bees-import-control-and-management-act-cap-b6": {
-  "title": "Bees Import Control and Management Act",
-  "cap": "B6",
-  "collection": "LFN 2004",
-  "year": 1970,
-  "status": "In force (LFN 2004 text)",
-  "text_hash": "f8fe017e649bcca1",
-  "sections": 4,
-  "origin": "seed"
+ "best-practice-case-study-accreditation-regulations-compliance-of-public-private-health-facilities": {
+  "title": "Best Practice Case Study: Accreditation, Regulations & Compliance of Public & Private Health Facilities",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "870729e7c1bfe9c7",
+  "sections": 13,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/6419/1/Final_HEFAMAA%20report.pdf"
  },
  "bills-of-exchange-act-cap-b8": {
   "title": "Bills of Exchange Act",
@@ -540,7 +759,7 @@
   "year": 2003,
   "status": "In force (LFN 2004 text)",
   "text_hash": "8b8326c96f99f219",
-  "sections": 50,
+  "sections": 11,
   "origin": "seed"
  },
  "border-communities-development-agency-act-amendment-act-2006-2006": {
@@ -560,7 +779,7 @@
   "year": 2003,
   "status": "In force (LFN 2004 text)",
   "text_hash": "1c9dd35a6ad67a3b",
-  "sections": 17,
+  "sections": 10,
   "origin": "plac_lfn"
  },
  "border-communities-development-agency-establishment-etc-amendment-act-2006": {
@@ -635,7 +854,7 @@
   "year": 1984,
   "status": "Status not verified",
   "text_hash": "e0da7fc72f8d50f2",
-  "sections": 5,
+  "sections": 4,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig237083.pdf"
  },
@@ -668,7 +887,7 @@
   "cap": "C1",
   "collection": "LFN 2004",
   "year": 1967,
-  "status": "In force (LFN 2004 text)",
+  "status": "Repealed by the Nigeria Tax Act 2025 (from 1 January 2026)",
   "text_hash": "10cc54ff032cfd0e",
   "sections": 48,
   "origin": "seed"
@@ -757,17 +976,6 @@
   "sections": 25,
   "origin": "seed"
  },
- "charterd-institute-of-local-government-and-public-administration-act-2017": {
-  "title": "Charterd Institute of Local Government and Public Administration Act 2017",
-  "cap": null,
-  "collection": "Post-2002 Act (PLAC)",
-  "year": 2017,
-  "status": "In force",
-  "text_hash": "9ba562d3b39f5ca6",
-  "sections": 3,
-  "origin": "plac",
-  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Charterd-Institute-of-Local-Government-and-Public-Administration-Act-2017.pdf"
- },
  "chartered-institute-of-administration-act-cap-c7": {
   "title": "Chartered Institute of Administration Act",
   "cap": "C7",
@@ -775,7 +983,7 @@
   "year": 1992,
   "status": "In force (LFN 2004 text)",
   "text_hash": "8fea93ca98325128",
-  "sections": 113,
+  "sections": 73,
   "origin": "seed"
  },
  "chartered-institute-of-bankers-of-nigeria-act-2007-cap-c8": {
@@ -795,19 +1003,19 @@
   "year": 2015,
   "status": "In force",
   "text_hash": "0bff5a447b3867d5",
-  "sections": 45,
+  "sections": 42,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Chartered-Institute-of-Certified-Secretaries-and-Reporters-of-Nigeria-est.-Act-2015.pdf"
  },
  "chartered-institute-of-local-government-and-public-administration-act-2017": {
-  "title": "Chartered Institute of Local Government and Public Administration Act, 2017 →",
+  "title": "Chartered Institute of Local Government and Public Administration Act, 2017",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
   "year": 2017,
   "status": "Status not verified",
   "text_hash": "9ba562d3b39f5ca6",
-  "sections": 3,
+  "sections": 9,
   "origin": "plac_acts",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Charterd-Institute-of-Local-Government-and-Public-Administration-Act-2017.pdf"
  },
@@ -828,23 +1036,12 @@
   "year": 2017,
   "status": "In force",
   "text_hash": "5a9a17507262731d",
-  "sections": 17,
+  "sections": 18,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Chartered-Institute-of-Project-Managers-of-Nigeria-Establishment-Act-2017.pdf"
  },
- "chartered-institute-of-social-work-practioners-establishment-act-2022": {
-  "title": "Chartered Institute of Social Work Practioners Establishment Act 2022",
-  "cap": null,
-  "collection": "Post-2002 Act (PLAC)",
-  "year": 2022,
-  "status": "In force",
-  "text_hash": "1221fe017e85f91b",
-  "sections": 21,
-  "origin": "plac",
-  "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Chartered-Institute-of-social-Work-Practioners-Establishment-Act-2022.pdf"
- },
  "chartered-institute-of-social-work-practitioners-establishment-act-2022": {
-  "title": "Chartered Institute of Social Work Practitioners Establishment Act, 2022 →",
+  "title": "Chartered Institute of Social Work Practitioners Establishment Act, 2022",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
@@ -892,7 +1089,7 @@
   "year": 2003,
   "status": "In force (LFN 2004 text)",
   "text_hash": "96ee982f24d14b45",
-  "sections": 498,
+  "sections": 277,
   "origin": "seed"
  },
  "citizenship-and-leadership-training-centre-act-cap-c12": {
@@ -912,7 +1109,7 @@
   "year": 2022,
   "status": "In force",
   "text_hash": "fc32daac91f89938",
-  "sections": 30,
+  "sections": 51,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Civil-Aviation-Act-2022.pdf"
  },
@@ -933,7 +1130,7 @@
   "year": 2006,
   "status": "In force (LFN 2004 text)",
   "text_hash": "78e7441ae4039399",
-  "sections": 606,
+  "sections": 223,
   "origin": "seed"
  },
  "climate-change-act-2021": {
@@ -1047,7 +1244,7 @@
   "cap": "C20",
   "collection": "LFN 2004",
   "year": null,
-  "status": "In force (LFN 2004 text)",
+  "status": "Repealed by the Companies and Allied Matters Act 2020",
   "text_hash": "e864ba6c19be083b",
   "sections": 539,
   "origin": "seed"
@@ -1057,7 +1254,7 @@
   "cap": "C21",
   "collection": "LFN 2004",
   "year": null,
-  "status": "In force (LFN 2004 text)",
+  "status": "Repealed by the Nigeria Tax Act 2025 (from 1 January 2026)",
   "text_hash": "37ae84bc176f53ce",
   "sections": 212,
   "origin": "seed"
@@ -1079,7 +1276,7 @@
   "year": 2017,
   "status": "In force",
   "text_hash": "b2b7a4e3b0433ef5",
-  "sections": 12,
+  "sections": 13,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Compulsory-Treatment-and-Care-for-Victims-of-Gunshots-Act-2017.pdf"
  },
@@ -1093,6 +1290,18 @@
   "sections": 46,
   "origin": "seed"
  },
+ "constitution-of-committee-of-states-commissioners-of-education-in-nigeria-coscen": {
+  "title": "Constitution of Committee of States' Commissioners of Education in Nigeria (COSCEN)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "523e268cd4d90d1f",
+  "sections": 29,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/5612/1/Constitution%20of%20Committee%20of%20States%20Commissioners%20of%20Education%20in%20Nigeria%20%28COSCEN%29_0001.pdf"
+ },
  "constitution-of-the-federal-republic-of-nigeria-1999": {
   "title": "Constitution of the Federal Republic of Nigeria 1999 (as altered to 2023)",
   "cap": null,
@@ -1101,7 +1310,7 @@
   "year": 1999,
   "status": "In force",
   "text_hash": "21326677610e7063",
-  "sections": 482,
+  "sections": 331,
   "origin": "extra",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/11/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Updated.pdf"
  },
@@ -1110,9 +1319,9 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 1999,
-  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration Act 2023 No. 9",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "65dc1db89f8e4f15",
-  "sections": 3,
+  "sections": 4,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-1-Act-2023.pdf"
  },
@@ -1121,9 +1330,9 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 1999,
-  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration Act 2023 No. 9",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "6d34f646e9160436",
-  "sections": 3,
+  "sections": 4,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-10-Act-2023.pdf"
  },
@@ -1132,9 +1341,9 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 1999,
-  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration Act 2023 No. 9",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "ca2d00ba787c1022",
-  "sections": 3,
+  "sections": 4,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-12-Act-2023.pdf"
  },
@@ -1143,9 +1352,9 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 1999,
-  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration Act 2023 No. 9",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "3036555791a5d730",
-  "sections": 3,
+  "sections": 4,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-15-Act-2023.pdf"
  },
@@ -1154,9 +1363,9 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 1999,
-  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration Act 2023 No. 9",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "8c402266dd27e94c",
-  "sections": 3,
+  "sections": 4,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-16-Act-2023.pdf"
  },
@@ -1165,9 +1374,9 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 1999,
-  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration Act 2023 No. 9",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "92091f5af2ab755d",
-  "sections": 3,
+  "sections": 4,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-17-Act-2023.pdf"
  },
@@ -1176,9 +1385,9 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 1999,
-  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration Act 2023 No. 9",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "6414ee189247c2c6",
-  "sections": 3,
+  "sections": 4,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-2-Act-2023.pdf"
  },
@@ -1187,9 +1396,9 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 1999,
-  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration Act 2023 No. 9",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "d98540ed2319366e",
-  "sections": 3,
+  "sections": 4,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-23-Act-2023.pdf"
  },
@@ -1198,9 +1407,9 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 1999,
-  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration Act 2023 No. 9",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "c478b2bbed798731",
-  "sections": 3,
+  "sections": 4,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-3-Act-2023.pdf"
  },
@@ -1209,9 +1418,9 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 1999,
-  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration Act 2023 No. 9",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "d47bbce713fd70ff",
-  "sections": 3,
+  "sections": 4,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-32-Act-2023.pdf"
  },
@@ -1220,9 +1429,9 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 1999,
-  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration Act 2023 No. 9",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "6a955181059ec587",
-  "sections": 3,
+  "sections": 4,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-4-Act-2023.pdf"
  },
@@ -1231,9 +1440,9 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 1999,
-  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration Act 2023 No. 9",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "54cc8a09ca2c65c1",
-  "sections": 3,
+  "sections": 4,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-5-Act-2023.pdf"
  },
@@ -1242,7 +1451,7 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 1999,
-  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration Act 2023 No. 9",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "edfc2aa5dcb7b01a",
   "sections": 4,
   "origin": "plac",
@@ -1253,9 +1462,9 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 1999,
-  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration Act 2023 No. 9",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "e6e7c17ba469a3c2",
-  "sections": 4,
+  "sections": 5,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-8-Act-2023.pdf"
  },
@@ -1264,19 +1473,19 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 1999,
-  "status": "In force",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "0a87a0ed0357084f",
   "sections": 3,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-9-Act-2023.pdf"
  },
  "constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-37-act-2023": {
-  "title": "Constitution of the Federal Republic of Nigeria, 1999 (Fifth Alteration) (No. 37) Act, 2023 →",
+  "title": "Constitution of the Federal Republic of Nigeria, 1999 (Fifth Alteration) (No. 37) Act, 2023",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
   "year": 1999,
-  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration Act 2023 No. 9",
+  "status": "superseded by Constitution of the Federal Republic of Nigeria 1999 Fifth Alteration No. Act 2023",
   "text_hash": "032732bc7c79d4be",
   "sections": 3,
   "origin": "plac_acts",
@@ -1292,6 +1501,30 @@
   "sections": 4,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/06/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-37-Act-2023-.pdf"
+ },
+ "constitution-of-the-federal-republic-of-nigeria-first-alteration-act-2010": {
+  "title": "Constitution of the federal republic of Nigeria ( first alteration) act 2010",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2010,
+  "status": "Status not verified",
+  "text_hash": "f87ac00ac61929b0",
+  "sections": 21,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/b0c9fab2-2c46-49aa-bf4a-e90584ec1caf/download"
+ },
+ "constitution-of-the-federal-republic-of-nigeria-second-alteration-act-2010": {
+  "title": "Constitution of the Federal Republic of Nigeria ( Second alteration) act 2010",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2010,
+  "status": "Status not verified",
+  "text_hash": "da3e1e13bead60c0",
+  "sections": 9,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/80f14ce4-fc2b-43c8-b926-966a356493d6/download"
  },
  "constitutive-act-of-the-african-union": {
   "title": "Constitutive Act of the African Union",
@@ -1354,7 +1587,7 @@
   "year": 2022,
   "status": "In force",
   "text_hash": "1aec21965de3ca7c",
-  "sections": 78,
+  "sections": 67,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/04/Copyright-Act-2022.pdf"
  },
@@ -1395,7 +1628,7 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "4a5cc52b7bacb302",
-  "sections": 56,
+  "sections": 55,
   "origin": "seed"
  },
  "council-for-the-regulation-of-freight-forwarding-in-nigeria-act-2007-2007": {
@@ -1498,7 +1731,7 @@
   "year": 2017,
   "status": "In force",
   "text_hash": "5bf1944e02f2e11c",
-  "sections": 9,
+  "sections": 15,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Credit-Reporting-Act-2017.pdf"
  },
@@ -1532,6 +1765,30 @@
   "sections": 2,
   "origin": "seed"
  },
+ "criminal-law-manual": {
+  "title": "Criminal law manual",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "6cbb8abeec350258",
+  "sections": 28,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/0a49336c-f472-49c7-b531-d69ab0a41665/download"
+ },
+ "cross-river-state-2024-appropriation-law": {
+  "title": "CROSS-RIVER-STATE-2024-APPROPRIATION-LAW",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2024,
+  "status": "Status not verified",
+  "text_hash": "12921bb4775f01ca",
+  "sections": 6,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/5673/1/CRSG-2024-Appropriation-Law.pdf"
+ },
  "currency-conversion-freezing-orders-act-cap-c41": {
   "title": "Currency Conversion Freezing Orders Act",
   "cap": "C41",
@@ -1562,6 +1819,18 @@
   "sections": 6,
   "origin": "seed"
  },
+ "current-themes-in-the-1999-constitution-a-tribute-to-honourable-justice-s-m-a-belgore-gcon-fnials": {
+  "title": "CURRENT Themes in the 1999 Constitution: A tribute to Honourable Justice S.M.A Belgore, GCON, FNIALS",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1999,
+  "status": "Status not verified",
+  "text_hash": "75b20110c28c5ad8",
+  "sections": 97,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/b4b82253-b8e9-4cdc-8523-575e2cd577a5/download"
+ },
  "custom-duties-dumped-and-subsidized-goods-act-cap-c48": {
   "title": "Custom Duties Dumped and Subsidized Goods Act",
   "cap": "C48",
@@ -1590,7 +1859,7 @@
   "year": 1959,
   "status": "In force (LFN 2004 text)",
   "text_hash": "445aa162f72c4eaf",
-  "sections": 431,
+  "sections": 14,
   "origin": "seed"
  },
  "customs-and-excise-management-disposal-of-goods-act": {
@@ -1630,11 +1899,11 @@
   "year": 1995,
   "status": "In force (LFN 2004 text)",
   "text_hash": "c9040443a94d5c38",
-  "sections": 253,
+  "sections": 174,
   "origin": "seed"
  },
  "cyber-crime-prohibition-prevention-etc-act-2015": {
-  "title": "Cyber Crime (Prohibition,Prevention,etc) Act, 2015 →",
+  "title": "Cyber Crime (Prohibition,Prevention,etc) Act, 2015",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
@@ -1645,16 +1914,17 @@
   "origin": "plac_acts",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/CyberCrime_ProhibitionPreventionetc_Act_2015.pdf"
  },
- "cyber-crime-prohibition-preventionetc-act-2015": {
-  "title": "Cyber Crime Prohibition Preventionetc Act 2015",
+ "cybercrimes-prohibition-prevention-etc-act-2015": {
+  "title": "Cybercrimes (Prohibition, Prevention, Etc.) Act, 2015",
   "cap": null,
-  "collection": "Post-2002 Act (PLAC)",
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
   "year": 2015,
-  "status": "In force",
-  "text_hash": "0e20edd76f727367",
-  "sections": 61,
-  "origin": "plac",
-  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/CyberCrime_ProhibitionPreventionetc_Act_2015.pdf"
+  "status": "Status not verified",
+  "text_hash": "c293a5f1ce9e0eb4",
+  "sections": 31,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7552/1/CyberCrime__Prohibition_Prevention_etc__Act__2024.pdf"
  },
  "cybercrimes-prohibition-prevention-etc-amendment-act-2024": {
   "title": "Cybercrimes Prohibition Prevention Etc Amendment Act 2024",
@@ -1684,7 +1954,7 @@
   "year": 2011,
   "status": "In force",
   "text_hash": "91f2b77df733fcec",
-  "sections": 35,
+  "sections": 26,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Debt-Management-Bureau-est.etc-Act-2011.pdf"
  },
@@ -1737,6 +2007,18 @@
   "text_hash": "73584a2c5de23b4f",
   "sections": 2,
   "origin": "seed"
+ },
+ "defence-regulations-the-nigeria-general-defence-regulations-second-edition-1941": {
+  "title": "Defence regulations: the Nigeria general defence regulations, second edition 1941",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1941,
+  "status": "Status not verified",
+  "text_hash": "73f4236cc01eac66",
+  "sections": 140,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/c28c222f-76af-42e4-b69e-ed74b8134648/download"
  },
  "defence-space-administration-act-2017-2017": {
   "title": "Defence Space Administration Act 2017",
@@ -1817,7 +2099,7 @@
   "year": null,
   "status": "Status not verified",
   "text_hash": "fbd6946ab3f84f4e",
-  "sections": 19,
+  "sections": 13,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig192816.pdf"
  },
@@ -1863,7 +2145,7 @@
   "year": 2021,
   "status": "Status not verified",
   "text_hash": "3fbaa52f3b0a601f",
-  "sections": 18,
+  "sections": 13,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig188314.pdf"
  },
@@ -1887,9 +2169,33 @@
   "year": 2021,
   "status": "Status not verified",
   "text_hash": "9d7d836b7c91f768",
-  "sections": 19,
+  "sections": 14,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig188313.pdf"
+ },
+ "ebonyi-state-2024-appropriation-law": {
+  "title": "EBONYI-STATE-2024-APPROPRIATION-LAW",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2024,
+  "status": "Status not verified",
+  "text_hash": "15c79a1b726f832a",
+  "sections": 5,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/5679/1/EBSG_2024_Appropriation_Law.pdf"
+ },
+ "economic-and-financial-crimes-commission-establishment-act-2004": {
+  "title": "ECONOMIC AND FINANCIAL CRIMES COMMISSION (ESTABLISHMENT) ACT 2004",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2004,
+  "status": "Status not verified",
+  "text_hash": "1671906e0c936727",
+  "sections": 29,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/3307/1/EFCC%20ACT%202004.pdf"
  },
  "education-national-minimum-standards-and-establishment-of-institutions-act-cap-e2": {
   "title": "Education National Minimum Standards and Establishment of Institutions Act",
@@ -1920,6 +2226,18 @@
   "text_hash": "f65e92ed4d062b74",
   "sections": 16,
   "origin": "plac_lfn"
+ },
+ "ekiti-a-law-to-prohibit-female-circumcision": {
+  "title": "EKITI A LAW TO PROHIBIT FEMALE CIRCUMCISION",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "ae098c24e43da68a",
+  "sections": 5,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/3822/1/EKITI%20%20a%20law%20to%20prohibit%20female%20circumcision.pdf"
  },
  "ekiti-state-development-and-investment-promotion-agency-ekdipa-law-no-8-of-2019": {
   "title": "Ekiti State Development and Investment Promotion Agency (EKDIPA) Law, no. 8 of 2019",
@@ -2001,7 +2319,7 @@
   "year": 2011,
   "status": "Status not verified",
   "text_hash": "c1325cf5ccf69193",
-  "sections": 90,
+  "sections": 87,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/NIG210937.pdf"
  },
@@ -2022,9 +2340,9 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 2010,
-  "status": "superseded by Electoral Act 2026",
+  "status": "Repealed by a later Electoral Act",
   "text_hash": "95e67be3794fee13",
-  "sections": 172,
+  "sections": 144,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2020/02/Electoral-Act-2010.pdf"
  },
@@ -2033,23 +2351,23 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 2010,
-  "status": "superseded by Electoral Act 2026",
+  "status": "Repealed by a later Electoral Act",
   "text_hash": "ecaf320a4b504f3f",
-  "sections": 48,
+  "sections": 56,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Electoral-Act-2010.pdf"
  },
- "electoral-act-2010-updated": {
-  "title": "Electoral Act 2010 (Updated) →",
+ "electoral-act-2010-explanatory-memorandum": {
+  "title": "ELECTORAL ACT 2010, EXPLANATORY MEMORANDUM",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
   "year": 2010,
-  "status": "Status not verified",
-  "text_hash": "95e67be3794fee13",
-  "sections": 172,
-  "origin": "plac_acts",
-  "source_url": "https://placng.org/i/wp-content/uploads/2020/02/Electoral-Act-2010.pdf"
+  "status": "Repealed by a later Electoral Act",
+  "text_hash": "5810766402ec3be0",
+  "sections": 130,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/4473/1/Electoral%20ACT%202010%2c%20Explanatory%20Memorandum.pdf"
  },
  "electoral-act-2022": {
   "title": "Electoral Act 2022",
@@ -2058,7 +2376,7 @@
   "year": 2022,
   "status": "superseded by Electoral Act 2026",
   "text_hash": "26928c6f36fa1b32",
-  "sections": 80,
+  "sections": 93,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2022/02/Electoral-Act-2022.pdf"
  },
@@ -2069,7 +2387,7 @@
   "year": 2026,
   "status": "superseded by Electoral Act 2026",
   "text_hash": "b69241793022fbf3",
-  "sections": 132,
+  "sections": 88,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2026/11/Official-Gazette-Electoral-Act-2026.pdf"
  },
@@ -2089,7 +2407,7 @@
   "cap": "E6",
   "collection": "LFN 2004",
   "year": null,
-  "status": "superseded by Electoral Act 2026",
+  "status": "Repealed by a later Electoral Act",
   "text_hash": "e9e4e1ee45ae7b4d",
   "sections": 211,
   "origin": "seed"
@@ -2101,20 +2419,9 @@
   "year": 2010,
   "status": "Amending Act",
   "text_hash": "eed7d64ed9c7737a",
-  "sections": 22,
+  "sections": 21,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Electoral-Amendment-Act-2010.pdf"
- },
- "electoral-amendment-act-2010-34075": {
-  "title": "Electoral Amendment Act 2010",
-  "cap": null,
-  "collection": "Post-2002 Act (PLAC)",
-  "year": 2010,
-  "status": "Amending Act",
-  "text_hash": "eed7d64ed9c7737a",
-  "sections": 22,
-  "origin": "plac",
-  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Electoral-Amendment-Act-2010-1.pdf"
  },
  "electoral-amendment-act-2015": {
   "title": "Electoral Amendment Act 2015",
@@ -2123,7 +2430,7 @@
   "year": 2015,
   "status": "Amending Act",
   "text_hash": "7c7f5173d137dcd6",
-  "sections": 10,
+  "sections": 14,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Electoral-Amendment-Act-2015.pdf"
  },
@@ -2134,7 +2441,7 @@
   "year": 2011,
   "status": "Amending Act",
   "text_hash": "5e75ef6c252c8c1d",
-  "sections": 1,
+  "sections": 3,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Electoral-Amendment-Act-No.2-2011.pdf"
  },
@@ -2145,7 +2452,7 @@
   "year": 2023,
   "status": "In force",
   "text_hash": "bb5d3304b454b33e",
-  "sections": 193,
+  "sections": 205,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/06/Electricity-Act-2023.pdf"
  },
@@ -2156,7 +2463,7 @@
   "year": 2010,
   "status": "superseded by Employees Compensation Act 2010",
   "text_hash": "7fd4663589c4dd66",
-  "sections": 70,
+  "sections": 69,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Employees-Compensation-Act-2010.pdf"
  },
@@ -2240,7 +2547,7 @@
   "year": null,
   "status": "Status not verified",
   "text_hash": "dad89bd384c9fb4a",
-  "sections": 20,
+  "sections": 15,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig192819.pdf"
  },
@@ -2252,7 +2559,7 @@
   "year": null,
   "status": "Status not verified",
   "text_hash": "841cc13d217253e8",
-  "sections": 22,
+  "sections": 12,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig192859.pdf"
  },
@@ -2264,7 +2571,7 @@
   "year": 1991,
   "status": "Status not verified",
   "text_hash": "3010abf1bbec9085",
-  "sections": 24,
+  "sections": 16,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig192860.pdf"
  },
@@ -2276,7 +2583,7 @@
   "year": null,
   "status": "Status not verified",
   "text_hash": "5beb3eb156b46473",
-  "sections": 26,
+  "sections": 12,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig192893.pdf"
  },
@@ -2288,7 +2595,7 @@
   "year": null,
   "status": "Status not verified",
   "text_hash": "c28cff03dbedaa9a",
-  "sections": 21,
+  "sections": 24,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig192919.pdf"
  },
@@ -2300,7 +2607,7 @@
   "year": 1991,
   "status": "Status not verified",
   "text_hash": "9d9a77ea4d7b8831",
-  "sections": 34,
+  "sections": 27,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig192922.pdf"
  },
@@ -2322,7 +2629,7 @@
   "year": 2021,
   "status": "Status not verified",
   "text_hash": "a26e90e9296c7d08",
-  "sections": 24,
+  "sections": 17,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig225817.pdf"
  },
@@ -2337,6 +2644,18 @@
   "sections": 10,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig236995.pdf"
+ },
+ "essays-in-constitutional-law-of-nigeria": {
+  "title": "Essays in constitutional law of Nigeria",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "730d2ccda9598307",
+  "sections": 80,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/2ee0a4da-2a8e-4325-989d-70240ecc3042/download"
  },
  "estate-surveyors-and-valuers-registration-etc-act-cap-e13": {
   "title": "Estate Surveyors and Valuers Registration etc. Act",
@@ -2355,7 +2674,7 @@
   "year": 2011,
   "status": "In force",
   "text_hash": "096100e49fe8d62a",
-  "sections": 204,
+  "sections": 208,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Evidence-Act-2011.pdf"
  },
@@ -2498,8 +2817,20 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "30b6e077cd59f5da",
-  "sections": 10,
+  "sections": 5,
   "origin": "plac_lfn"
+ },
+ "faac-act": {
+  "title": "FAAC ACT",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1981,
+  "status": "Status not verified",
+  "text_hash": "414219d956755eba",
+  "sections": 80,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/6300/1/ng-government-gazette-supplement-dated-1981-02-03-no-6-part-a.pdf"
  },
  "factories-act-cap-f1": {
   "title": "Factories Act",
@@ -2531,6 +2862,18 @@
   "sections": 45,
   "origin": "seed"
  },
+ "family-law-in-nigeria": {
+  "title": "Family law In Nigeria",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "8e8b245c49794d90",
+  "sections": 4,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/c73e88a7-ab00-4914-9fc9-b44ed3ba8875/download"
+ },
  "family-support-trust-fund-act-cap-f4": {
   "title": "Family Support Trust Fund Act",
   "cap": "F4",
@@ -2559,12 +2902,12 @@
   "year": 2019,
   "status": "Status not verified",
   "text_hash": "6c70e4fa060d4938",
-  "sections": 59,
+  "sections": 40,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig188376.pdf"
  },
  "fct-2017-statutory-appropriation-act": {
-  "title": "FCT 2017 Statutory Appropriation Act →",
+  "title": "FCT 2017 Statutory Appropriation Act",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
@@ -2622,7 +2965,7 @@
   "year": 2017,
   "status": "In force",
   "text_hash": "9b723dc08546dd5c",
-  "sections": 0,
+  "sections": 35,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Federal-Capital-Territory-Water-Board-Establishment-Act-2017.pdf"
  },
@@ -2663,7 +3006,7 @@
   "year": 2018,
   "status": "In force",
   "text_hash": "a447a5b06f756456",
-  "sections": 112,
+  "sections": 113,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Federal-Competition-and-Consumer-Protection-Act-2018.pdf"
  },
@@ -2754,8 +3097,20 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "6bab5db8113d7325",
-  "sections": 385,
+  "sections": 283,
   "origin": "seed"
+ },
+ "federal-roads-maintenance-agency-act-2002-and-federal-roads-maintenance-agency-act-2007": {
+  "title": "FEDERAL ROADS MAINTENANCE AGENCY ACT 2002 AND FEDERAL ROADS MAINTENANCE AGENCY ACT 2007",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2002,
+  "status": "Status not verified",
+  "text_hash": "3474dbcf87a35160",
+  "sections": 22,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/937/1/FEDERAL%20ROADS%20MAINTENANCE%20AGENCY%20ACT%202002%20AND%20FEDERAL%20ROADS%20MAINTENANCE%20AGENCY%20ACT%202007.pdf"
  },
  "federal-roads-maintenance-agency-establishment-etc-act": {
   "title": "Federal Roads Maintenance Agency (Establishment, Etc) Act",
@@ -2764,7 +3119,7 @@
   "year": 2002,
   "status": "In force (LFN 2004 text)",
   "text_hash": "995a88c1e3ee7474",
-  "sections": 29,
+  "sections": 33,
   "origin": "plac_lfn"
  },
  "federal-savings-bank-act-cap-f20": {
@@ -2834,9 +3189,33 @@
   "year": 2019,
   "status": "In force",
   "text_hash": "fca24261c0f7e001",
-  "sections": 22,
+  "sections": 36,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2020/02/Finance-Act-2019.pdf"
+ },
+ "finance-act-2019-official-gazette": {
+  "title": "FINANCE ACT 2019: OFFICIAL GAZETTE",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2019,
+  "status": "Status not verified",
+  "text_hash": "e42ecca02973527b",
+  "sections": 32,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/958/1/finance-act-2019-official-gazette.pdf"
+ },
+ "finance-act-2020-official-gazette": {
+  "title": "FINANCE ACT 2020: OFFICIAL GAZETTE",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2020,
+  "status": "Status not verified",
+  "text_hash": "67ea67690412e58d",
+  "sections": 46,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/3067/1/FINANCE%20ACT%202020.pdf"
  },
  "finance-control-and-management-act-cap-f26": {
   "title": "Finance Control and Management Act",
@@ -2925,7 +3304,7 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "01216c8dc502dc94",
-  "sections": 4,
+  "sections": 7,
   "origin": "plac_lfn"
  },
  "flags-of-nigerian-ships-act-cap-f31": {
@@ -2978,7 +3357,7 @@
   "year": 2021,
   "status": "Status not verified",
   "text_hash": "8186231a38b3c157",
-  "sections": 25,
+  "sections": 50,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig188325.pdf"
  },
@@ -3002,7 +3381,7 @@
   "year": 2021,
   "status": "Status not verified",
   "text_hash": "f740ad0d7cbffc40",
-  "sections": 11,
+  "sections": 13,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig188327.pdf"
  },
@@ -3080,7 +3459,7 @@
   "year": null,
   "status": "Status not verified",
   "text_hash": "d573c3db7917fa12",
-  "sections": 39,
+  "sections": 20,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig194011.pdf"
  },
@@ -3092,7 +3471,7 @@
   "year": 1998,
   "status": "Status not verified",
   "text_hash": "646b057dc2303601",
-  "sections": 60,
+  "sections": 15,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig203191.pdf"
  },
@@ -3115,7 +3494,7 @@
   "year": 2021,
   "status": "Status not verified",
   "text_hash": "77017a75e7b90d65",
-  "sections": 31,
+  "sections": 16,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig188322.pdf"
  },
@@ -3127,7 +3506,7 @@
   "year": null,
   "status": "Status not verified",
   "text_hash": "fa3e2bbbb7daf0f7",
-  "sections": 57,
+  "sections": 62,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig193354.pdf"
  },
@@ -3161,7 +3540,7 @@
   "year": 2023,
   "status": "Status not verified",
   "text_hash": "96c500285db6249e",
-  "sections": 20,
+  "sections": 10,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig219162.pdf"
  },
@@ -3173,7 +3552,7 @@
   "year": 2023,
   "status": "Status not verified",
   "text_hash": "5d783b549d3c7d82",
-  "sections": 90,
+  "sections": 17,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig218889.pdf"
  },
@@ -3221,6 +3600,18 @@
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig214118.pdf"
  },
+ "government-of-rivers-state-of-nigeria-public-private-participation-in-infrastructure-development-law-2009": {
+  "title": "Government Of Rivers State Of Nigeria Public-Private Participation In Infrastructure Development Law 2009",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Rivers",
+  "year": 2009,
+  "status": "Status not verified",
+  "text_hash": "2531e1a62fe1813e",
+  "sections": 70,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/3509/1/GOVERNMENT%20OF%20RIVERS%20STATE%20OF%20NIGERIA%20PUBLIC-PRIVATE%20PARTICIPATION%20IN%20INFRASTRUCTURE%20DEVELOPMENT%20LAW%202009.pdf"
+ },
  "government-promissory-notes-act-cap-g4": {
   "title": "Government Promissory Notes Act",
   "cap": "G4",
@@ -3230,6 +3621,18 @@
   "text_hash": "4492def844105b89",
   "sections": 23,
   "origin": "seed"
+ },
+ "guidelines-on-the-implementation-of-the-freedom-of-information-act-2011-revised-edition-2013": {
+  "title": "Guidelines on the implementation of the freedom of information act 2011 revised edition 2013",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2011,
+  "status": "Status not verified",
+  "text_hash": "59a96caac3960c4f",
+  "sections": 14,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/e96e7d28-f3dc-4e51-9e76-57baf8e98eab/download"
  },
  "health-records-officers-registration-etc-act-cap-h2": {
   "title": "Health Records Officers Registration etc. Act",
@@ -3324,22 +3727,11 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 2015,
-  "status": "superseded by Immigration Act 2015",
+  "status": "superseded by Immigration Act",
   "text_hash": "ce6570189879f11f",
-  "sections": 69,
+  "sections": 58,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/ImmigrationAct2015.pdf"
- },
- "immigration-act-2015-a3b53": {
-  "title": "Immigration Act 2015",
-  "cap": null,
-  "collection": "Post-2002 Act (PLAC)",
-  "year": 2015,
-  "status": "In force",
-  "text_hash": "ce6570189879f11f",
-  "sections": 69,
-  "origin": "plac",
-  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/ImmigrationAct2015-1.pdf"
  },
  "immigration-act-cap-i1": {
   "title": "Immigration Act",
@@ -3358,20 +3750,20 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "bb44336841fe97db",
-  "sections": 6,
+  "sections": 8,
   "origin": "plac_lfn"
  },
- "immigtation-act-2015": {
-  "title": "Immigtation Act 2015 →",
+ "imo-state-statistical-law-2010": {
+  "title": "Imo State Statistical Law, 2010",
   "cap": null,
-  "collection": "Federal Act",
-  "jurisdiction": "Federal",
-  "year": 2015,
+  "collection": "State law",
+  "jurisdiction": "Imo",
+  "year": 2010,
   "status": "Status not verified",
-  "text_hash": "ce6570189879f11f",
-  "sections": 69,
-  "origin": "plac_acts",
-  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/ImmigrationAct2015.pdf"
+  "text_hash": "7c57b7d6e6205688",
+  "sections": 19,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/3409/1/IMO%20STATE%20STATISTICAL%20LAW%2c%202010.pdf"
  },
  "import-prohibition-act-cap-i3": {
   "title": "Import Prohibition Act",
@@ -3392,6 +3784,30 @@
   "text_hash": "86fc444c916a84b4",
   "sections": 6,
   "origin": "seed"
+ },
+ "index-of-proclamation-orders-rules-circulars-and-notices-in-force-on-august-1st-1902-and-affecting-the-powers-and-duties": {
+  "title": "Index of proclamation, orders, rules, circulars and notices in force on august 1st 1902, and affecting the powers and duties of district commissioners.",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1902,
+  "status": "Status not verified",
+  "text_hash": "b61117e73d746b76",
+  "sections": 6,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/51249bb5-1eec-4aec-a8a4-b48ed6dc49be/download"
+ },
+ "index-to-the-law-of-nigeria-1966-1988": {
+  "title": "INDEX to the Law of Nigeria 1966-1988",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1966,
+  "status": "Status not verified",
+  "text_hash": "fb890347501c17ad",
+  "sections": 9,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/196a5185-17dd-49e5-9e7c-d712c92304f4/download"
  },
  "indian-hemp-act-cap-i6": {
   "title": "Indian Hemp Act",
@@ -3522,7 +3938,7 @@
   "year": 1992,
   "status": "In force (LFN 2004 text)",
   "text_hash": "1661e4be5d0aec31",
-  "sections": 29,
+  "sections": 35,
   "origin": "plac_lfn"
  },
  "institute-of-public-analysts-of-nigeria-act-cap-i16": {
@@ -3592,7 +4008,7 @@
   "year": 1971,
   "status": "In force (LFN 2004 text)",
   "text_hash": "106d8435dac49b11",
-  "sections": 14,
+  "sections": 11,
   "origin": "seed"
  },
  "international-financial-organisations-act-cap-i21": {
@@ -3625,6 +4041,18 @@
   "sections": 39,
   "origin": "seed"
  },
+ "introduction-to-citizens-handbook-on-1999-nigerian-constitution": {
+  "title": "Introduction to citizens' handbook On 1999 Nigerian constitution",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1999,
+  "status": "Status not verified",
+  "text_hash": "6137acdac7a155e3",
+  "sections": 24,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/45a31c2a-b327-4f2c-b551-d78bab323212/download"
+ },
  "investments-and-securities-act-2007-2007": {
   "title": "Investments and Securities Act 2007",
   "cap": null,
@@ -3634,6 +4062,18 @@
   "text_hash": "dbb03d6f162b43aa",
   "sections": 29,
   "origin": "seed"
+ },
+ "investments-and-securities-act-2025": {
+  "title": "Investments and Securities Act, 2025",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2025,
+  "status": "Status not verified",
+  "text_hash": "f5afd79e763de10d",
+  "sections": 181,
+  "origin": "Official text (public copy)",
+  "source_url": "https://home.sec.gov.ng/documents/1319/Investments_and_Securities_Act_2025_x9rSXtI.pdf"
  },
  "irrua-specialist-teaching-hospital-act-cap-i25": {
   "title": "Irrua Specialist Teaching Hospital Act",
@@ -3645,6 +4085,42 @@
   "sections": 5,
   "origin": "seed"
  },
+ "issues-on-constitutional-law": {
+  "title": "Issues on constitutional law.",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "ecc7e1c2a3789f7e",
+  "sections": 8,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/4b17a1da-c4fd-48f1-8708-b2347beb16c2/download"
+ },
+ "jigawa-state-and-local-contributory-pension-scheme-law-2004": {
+  "title": "JIGAWA STATE AND LOCAL CONTRIBUTORY PENSION SCHEME LAW 2004",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Jigawa",
+  "year": 2004,
+  "status": "Status not verified",
+  "text_hash": "7b82831cf6109555",
+  "sections": 7,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/3889/1/JIGAWA%20state%20and%20local%20contributory%20pension%20scheme%20law%202004.pdf"
+ },
+ "joint-admissions-and-matriculation-board-act-1989-no-33": {
+  "title": "Joint admissions and matriculation board act, 1989 No. 33.",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1989,
+  "status": "Status not verified",
+  "text_hash": "58fdfd847f36aa6b",
+  "sections": 18,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/22bf7f3e-a56a-47d8-a9da-6900df976b98/download"
+ },
  "joint-admissions-and-matriculation-board-act-cap-j1": {
   "title": "Joint Admissions and Matriculation Board Act",
   "cap": "J1",
@@ -3654,6 +4130,18 @@
   "text_hash": "d41dea8a9719b83d",
   "sections": 28,
   "origin": "seed"
+ },
+ "joint-revenue-board-of-nigeria-establishment-act-2025": {
+  "title": "Joint Revenue Board of Nigeria (Establishment) Act, 2025",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2025,
+  "status": "Status not verified",
+  "text_hash": "82b18ba249b6f9ec",
+  "sections": 37,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/f5e7b7f4-2c6a-47cd-b598-c41a1d85e7fc/download"
  },
  "kaduna-investment-promotion-agency-law-2015": {
   "title": "Kaduna Investment Promotion Agency Law, 2015",
@@ -3687,7 +4175,7 @@
   "year": 2020,
   "status": "Status not verified",
   "text_hash": "440d972c26408938",
-  "sections": 23,
+  "sections": 16,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig200526.pdf"
  },
@@ -3699,7 +4187,7 @@
   "year": 2019,
   "status": "Status not verified",
   "text_hash": "6aecc0c894f192c0",
-  "sections": 16,
+  "sections": 20,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig200525.pdf"
  },
@@ -3715,6 +4203,18 @@
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig200512.pdf"
  },
+ "kano-state-investment-promotion-agency-law-2015": {
+  "title": "Kano State Investment promotion Agency Law 2015",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Kano",
+  "year": 2015,
+  "status": "Status not verified",
+  "text_hash": "4330d3f5a8799923",
+  "sections": 20,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7325/1/KANINVEST%20LAW.pdf"
+ },
  "karu-local-government-council-bye-law-2018-l-n-no-7-of-2018": {
   "title": "Karu Local Government Council Bye-Law 2018 (L.N. No. 7 of 2018)",
   "cap": null,
@@ -3723,7 +4223,7 @@
   "year": 2018,
   "status": "Status not verified",
   "text_hash": "8f87a4a94249d342",
-  "sections": 299,
+  "sections": 41,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig188383.pdf"
  },
@@ -3735,9 +4235,21 @@
   "year": null,
   "status": "Status not verified",
   "text_hash": "c79891753e0f355f",
-  "sections": 26,
+  "sections": 16,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig194016.pdf"
+ },
+ "kwara-state-2024-appropriation-law": {
+  "title": "KWARA-STATE-2024-APPROPRIATION-LAW",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2024,
+  "status": "Status not verified",
+  "text_hash": "f5440da96a21da8d",
+  "sections": 7,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/5724/1/Kwara%20State%20Appropriation-Law-2024.pdf"
  },
  "labour-act-cap-l1": {
   "title": "Labour Act",
@@ -3768,6 +4280,18 @@
   "text_hash": "ccd180595406b6d8",
   "sections": 10,
   "origin": "seed"
+ },
+ "lagos-state-2024-appropriation-law": {
+  "title": "LAGOS-STATE-2024-APPROPRIATION-LAW",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2024,
+  "status": "Status not verified",
+  "text_hash": "cc60f8648902ca4c",
+  "sections": 5,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/5728/1/Lagos%20State-2024-Appropriation-law-in-Published-NCoA-format.pdf"
  },
  "lagos-state-infectious-diseases-emergency-prevention-regulations-2020": {
   "title": "Lagos State Infectious Diseases (Emergency Prevention) Regulations 2020",
@@ -3845,6 +4369,54 @@
   "sections": 4,
   "origin": "seed"
  },
+ "law-reports-of-eastern-nigeria-1966-67": {
+  "title": "Law reports of eastern Nigeria 1966 - 67:",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1966,
+  "status": "Status not verified",
+  "text_hash": "890dcdf9abe4ff75",
+  "sections": 19,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/c520a318-ac76-4dda-a482-0ad13d715652/download"
+ },
+ "law-reports-of-the-high-court-of-lagos-1966": {
+  "title": "Law Reports of the High Court of Lagos 1966",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1966,
+  "status": "Status not verified",
+  "text_hash": "550c978b09f1d8e7",
+  "sections": 15,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/a76f9149-d1ae-47ad-952f-9c006b17b831/download"
+ },
+ "law-reports-of-the-high-court-of-the-federal-territory-of-lagos-1960": {
+  "title": "Law Reports of the High Court of the Federal Territory of Lagos 1960",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 1960,
+  "status": "Status not verified",
+  "text_hash": "1c27f2ff96b3e1b8",
+  "sections": 15,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/f38aba77-9599-4ce2-8012-015411fa9acf/download"
+ },
+ "law-reports-of-the-northern-region-of-the-federation-of-nigeria-1956-1958": {
+  "title": "LAW reports of the northern region of the Federation of Nigeria 1956-1958",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1956,
+  "status": "Status not verified",
+  "text_hash": "cfacb25dcff68dc3",
+  "sections": 37,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/2f3981b3-5e93-4fc2-9ad4-be4b3a6ab5bb/download"
+ },
  "legal-aid-act-cap-l9": {
   "title": "Legal Aid Act",
   "cap": "L9",
@@ -3918,6 +4490,18 @@
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig237089.pdf"
  },
+ "licensing-regulation-template": {
+  "title": "Licensing Regulation Template",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "41143cfbba79be87",
+  "sections": 41,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7093/1/EMRC-%20Licensing%20Regulation%20Template%20v2-0%202025-08-08.pdf"
+ },
  "liquor-law": {
   "title": "Liquor Law",
   "cap": null,
@@ -3926,7 +4510,7 @@
   "year": null,
   "status": "Status not verified",
   "text_hash": "c3ab726a786d3ad1",
-  "sections": 39,
+  "sections": 37,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig193500.pdf"
  },
@@ -3938,7 +4522,7 @@
   "year": null,
   "status": "Status not verified",
   "text_hash": "af0982723fec372a",
-  "sections": 17,
+  "sections": 11,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig194013.pdf"
  },
@@ -3989,7 +4573,7 @@
   "year": 1946,
   "status": "In force (LFN 2004 text)",
   "text_hash": "6137e0eaa7c60b8a",
-  "sections": 41,
+  "sections": 52,
   "origin": "seed"
  },
  "maintenance-orders-act-cap-m1": {
@@ -4079,7 +4663,7 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "5981f73795d68013",
-  "sections": 77,
+  "sections": 20,
   "origin": "seed"
  },
  "medical-laboratory-science-council-of-nigeria-act": {
@@ -4119,7 +4703,7 @@
   "year": 1916,
   "status": "In force (LFN 2004 text)",
   "text_hash": "07b82356daf2dad3",
-  "sections": 18,
+  "sections": 24,
   "origin": "seed"
  },
  "merchant-shipping-pilot-ladders-rules-statutory-instrument-no-13-of-2010": {
@@ -4166,7 +4750,7 @@
   "year": 2023,
   "status": "Status not verified",
   "text_hash": "1b5b840676f1499c",
-  "sections": 30,
+  "sections": 19,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig219056.pdf"
  },
@@ -4178,7 +4762,7 @@
   "year": 2023,
   "status": "Status not verified",
   "text_hash": "417d0cbf281af809",
-  "sections": 51,
+  "sections": 32,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig218791.pdf"
  },
@@ -4190,7 +4774,7 @@
   "year": 2023,
   "status": "Status not verified",
   "text_hash": "4344f6ddcf7835bf",
-  "sections": 57,
+  "sections": 34,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig218790.pdf"
  },
@@ -4214,7 +4798,7 @@
   "year": 2021,
   "status": "Status not verified",
   "text_hash": "0486751a94d7f1f3",
-  "sections": 9,
+  "sections": 8,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig188321.pdf"
  },
@@ -4273,9 +4857,9 @@
   "cap": null,
   "collection": "Post-2002 Act (PLAC)",
   "year": 2011,
-  "status": "In force",
+  "status": "Repealed by the Money Laundering (Prevention and Prohibition) Act 2022",
   "text_hash": "7d09b5b2cc4857b7",
-  "sections": 14,
+  "sections": 17,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/MoneyLaunderingAct2011.pdf"
  },
@@ -4286,7 +4870,7 @@
   "year": 2022,
   "status": "In force",
   "text_hash": "c06c62155e27faf1",
-  "sections": 16,
+  "sections": 18,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2022/05/Money-Laundering-Prevention-and-Prohibition-Act-2022.pdf"
  },
@@ -4295,10 +4879,34 @@
   "cap": null,
   "collection": "Annual volume 2011",
   "year": 2011,
-  "status": "In force (LFN 2004 text)",
+  "status": "Repealed by the Money Laundering (Prevention and Prohibition) Act 2022",
   "text_hash": "9474af20d78ce69d",
   "sections": 26,
   "origin": "seed"
+ },
+ "money-laundering-prohibition-act-2011-explanatory-memorandum": {
+  "title": "MONEY LAUNDERING (PROHIBITION) ACT, 2011 EXPLANATORY MEMORANDUM",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2011,
+  "status": "Repealed by the Money Laundering (Prevention and Prohibition) Act 2022",
+  "text_hash": "def99e6d038aa0b6",
+  "sections": 22,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/944/1/Money_Laundering_Act_2011.pdf"
+ },
+ "money-laundering-prohibition-act-amended-2012": {
+  "title": "MONEY LAUNDERING PROHIBITION ACT (AMENDED) 2012",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2012,
+  "status": "Status not verified",
+  "text_hash": "ead96c8984067248",
+  "sections": 10,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/945/1/MONEY%20LAUNDERING%20PROHIBITION%20ACT%20%28AMENDED%29%202012.pdf"
  },
  "monitoring-of-revenue-allocation-to-local-governments-act-2005-2005": {
   "title": "Monitoring of Revenue Allocation to Local Governments Act 2005",
@@ -4369,6 +4977,30 @@
   "text_hash": "b7bebcb9215e959d",
   "sections": 30,
   "origin": "seed"
+ },
+ "nasarawa-state-government-regulation-for-strengthening-the-nasarawa-state-investment-and-development-agency-nasida-law-2": {
+  "title": "Nasarawa State Government Regulation for Strengthening the Nasarawa State Investment and Development Agency (NASIDA) Law 2020 and to Improve the Framework for Public Private Partnership in Nasarawa State",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Nasarawa",
+  "year": 2020,
+  "status": "Status not verified",
+  "text_hash": "e47bb9d10bffa7e8",
+  "sections": 9,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7258/1/PPP-REGULATIONS%20%282%29%20%281%29.pdf"
+ },
+ "national-agency-for-food-and-drug-administration-and-control-act-cap-n-1-lfn-2004": {
+  "title": "NATIONAL AGENCY FOR FOOD AND DRUG ADMINISTRATION AND CONTROL ACT Cap N.1 LFN 2004",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2004,
+  "status": "Status not verified",
+  "text_hash": "bead56553a23d4ab",
+  "sections": 58,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/3177/1/NATIONAL%20DRUG%20LAW%20ENFORCEMENT%20AGENCY%20ACT.pdf"
  },
  "national-agency-for-population-programmes-and-development-act-cap-n2": {
   "title": "National Agency for Population Programmes and Development Act",
@@ -4561,8 +5193,20 @@
   "year": 1979,
   "status": "In force (LFN 2004 text)",
   "text_hash": "d444105c576cd5f0",
-  "sections": 51,
+  "sections": 25,
   "origin": "seed"
+ },
+ "national-commission-for-almajiri-and-out-of-school-children-education-act-2023": {
+  "title": "National commission for almajiri and out of school children education act, 2023",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "8df7732316525ce9",
+  "sections": 29,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/49832e2c-d269-4da4-b108-3bd7b54f9345/download"
  },
  "national-commission-for-colleges-of-education-act-cap-n17": {
   "title": "National Commission for Colleges of Education Act",
@@ -4581,7 +5225,7 @@
   "year": 1990,
   "status": "In force (LFN 2004 text)",
   "text_hash": "7bc9146bfb8c3a39",
-  "sections": 21,
+  "sections": 24,
   "origin": "plac_lfn"
  },
  "national-commission-for-mass-literacy-adult-and-non-formal-education-act-national-automotive-council-amendment-act-2007-": {
@@ -4651,8 +5295,20 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "51ae30a669f1608c",
-  "sections": 4,
+  "sections": 8,
   "origin": "plac_lfn"
+ },
+ "national-conference-on-the-constitution-reform-process-in-nigeria": {
+  "title": "National Conference on the Constitution Reform Process in Nigeria",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "204642c49869bc49",
+  "sections": 10,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/70c5d989-abba-488c-8b93-a415a14b4f53/download"
  },
  "national-council-for-arts-and-culture-act": {
   "title": "National Council For Arts and Culture Act",
@@ -4661,7 +5317,7 @@
   "year": 1975,
   "status": "In force (LFN 2004 text)",
   "text_hash": "6c519ce62b57d176",
-  "sections": 14,
+  "sections": 18,
   "origin": "plac_lfn"
  },
  "national-council-of-nigerian-vision-establishment-etc-act-cap-n26": {
@@ -4794,7 +5450,7 @@
   "year": 2011,
   "status": "Status not verified",
   "text_hash": "31ee8276aff3b22d",
-  "sections": 113,
+  "sections": 51,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig195009.pdf"
  },
@@ -4806,7 +5462,7 @@
   "year": 2023,
   "status": "Status not verified",
   "text_hash": "04186bfbc877496d",
-  "sections": 108,
+  "sections": 91,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig228077.pdf"
  },
@@ -4818,7 +5474,7 @@
   "year": 2011,
   "status": "Status not verified",
   "text_hash": "8fdcf755344de996",
-  "sections": 39,
+  "sections": 3,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig195012.pdf"
  },
@@ -4830,7 +5486,7 @@
   "year": 2013,
   "status": "Status not verified",
   "text_hash": "8fb897a33b27d0bc",
-  "sections": 60,
+  "sections": 46,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig195010.pdf"
  },
@@ -4854,7 +5510,7 @@
   "year": 2014,
   "status": "Status not verified",
   "text_hash": "bebd4c15600f02a6",
-  "sections": 36,
+  "sections": 29,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/NIG208274.pdf"
  },
@@ -4866,7 +5522,7 @@
   "year": 2011,
   "status": "Status not verified",
   "text_hash": "ad8fbcd5591097c5",
-  "sections": 61,
+  "sections": 11,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/NIG208299.pdf"
  },
@@ -4878,7 +5534,7 @@
   "year": 2014,
   "status": "Status not verified",
   "text_hash": "56af00d0e3b9c392",
-  "sections": 87,
+  "sections": 27,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/NIG208253.pdf"
  },
@@ -4902,7 +5558,7 @@
   "year": 2022,
   "status": "Status not verified",
   "text_hash": "452876c947a57428",
-  "sections": 69,
+  "sections": 68,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig225823.pdf"
  },
@@ -4914,7 +5570,7 @@
   "year": 2014,
   "status": "Status not verified",
   "text_hash": "36076ed11ed22013",
-  "sections": 112,
+  "sections": 92,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/NIG208216.pdf"
  },
@@ -4926,7 +5582,7 @@
   "year": 2009,
   "status": "Status not verified",
   "text_hash": "902b1746cd8201d9",
-  "sections": 86,
+  "sections": 46,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig204465.pdf"
  },
@@ -4938,7 +5594,7 @@
   "year": 2014,
   "status": "Status not verified",
   "text_hash": "7300c66de3108589",
-  "sections": 119,
+  "sections": 103,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/NIG208254.pdf"
  },
@@ -4950,7 +5606,7 @@
   "year": 2021,
   "status": "Status not verified",
   "text_hash": "f96e0df3ec804ac9",
-  "sections": 59,
+  "sections": 34,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/NIG208179.pdf"
  },
@@ -4974,7 +5630,7 @@
   "year": 2013,
   "status": "Status not verified",
   "text_hash": "964394b6a6df7ec0",
-  "sections": 12,
+  "sections": 31,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/NIG208275.pdf"
  },
@@ -4998,7 +5654,7 @@
   "year": 2009,
   "status": "Status not verified",
   "text_hash": "528340952d531176",
-  "sections": 91,
+  "sections": 9,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/NIG208799.pdf"
  },
@@ -5010,7 +5666,7 @@
   "year": 2020,
   "status": "Status not verified",
   "text_hash": "dc57085c16073c51",
-  "sections": 59,
+  "sections": 72,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig225822.pdf"
  },
@@ -5046,7 +5702,7 @@
   "year": 2009,
   "status": "Status not verified",
   "text_hash": "105a147ddd4173d5",
-  "sections": 111,
+  "sections": 83,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig204466.pdf"
  },
@@ -5068,7 +5724,7 @@
   "year": 2011,
   "status": "Status not verified",
   "text_hash": "e5808a0ec12cbd5c",
-  "sections": 9,
+  "sections": 8,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/NIG208751.pdf"
  },
@@ -5080,7 +5736,7 @@
   "year": 2009,
   "status": "Status not verified",
   "text_hash": "930af2d051198e81",
-  "sections": 83,
+  "sections": 69,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig195244.pdf"
  },
@@ -5151,7 +5807,7 @@
   "year": 2006,
   "status": "In force (LFN 2004 text)",
   "text_hash": "b7e86b1deed994d9",
-  "sections": 18,
+  "sections": 22,
   "origin": "plac_lfn"
  },
  "national-health-insurance-scheme-act-cap-n42": {
@@ -5159,7 +5815,7 @@
   "cap": "N42",
   "collection": "LFN 2004",
   "year": null,
-  "status": "In force (LFN 2004 text)",
+  "status": "Repealed by the National Health Insurance Authority Act 2022",
   "text_hash": "ca18c662ebda969a",
   "sections": 55,
   "origin": "seed"
@@ -5223,6 +5879,78 @@
   "text_hash": "1935dd584d9ec9a4",
   "sections": 56,
   "origin": "seed"
+ },
+ "national-identity-management-commission-act-2007-a587": {
+  "title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT 2007 A587",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2007,
+  "status": "Status not verified",
+  "text_hash": "09520731d262a90d",
+  "sections": 17,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/946/1/NATIONAL%20IDENTITY%20MANAGEMENT%20COMMISSION%20ACT%202007%20A587.pdf"
+ },
+ "national-identity-management-commission-act-2007-access-to-registered-information-in-the-national-identity-database-regu": {
+  "title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 ACCESS TO REGISTERED INFORMATION IN THE NATIONAL IDENTITY DATABASE REGULATIONS, 2017",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2007,
+  "status": "Status not verified",
+  "text_hash": "b1b90f3c52327df6",
+  "sections": 11,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/947/1/NIMC%20Access%20to%20Registered%20Information%20Act2017.pdf"
+ },
+ "national-identity-management-commission-act-2007-licencing-of-the-frontend-services-of-the-national-identity-management-": {
+  "title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 LICENCING OF THE FRONTEND SERVICES OF THE NATIONAL IDENTITY MANAGEMENT COMMISSION, REGULATIONS, 2017",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2007,
+  "status": "Status not verified",
+  "text_hash": "a68c1072eff2156c",
+  "sections": 12,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/949/1/NIMC%20licencing_frontend_services%20Act%202017.pdf"
+ },
+ "national-identity-management-commission-act-2007-mandatory-use-of-the-national-identification-number-regulations-2017": {
+  "title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 MANDATORY USE OF THE NATIONAL IDENTIFICATION NUMBER, REGULATIONS, 2017",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2007,
+  "status": "Status not verified",
+  "text_hash": "81e45d407cf1999d",
+  "sections": 7,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/941/1/Mandatory%20Use%20of%20%20the%20National%20Identification%20Number%20Regulations%20_Gazetted_2017.pdf"
+ },
+ "national-identity-management-commission-act-2007-nigeria-biometrics-standards-regulations-2017": {
+  "title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 NIGERIA BIOMETRICS STANDARDS REGULATIONS, 2017",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2007,
+  "status": "Status not verified",
+  "text_hash": "4f97c4ae7b4f4a2e",
+  "sections": 8,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/948/1/NIMC%20biometric_standard%20Regulations%20act%202017.pdf"
+ },
+ "national-identity-management-commission-act-2007-registration-of-persons-and-contents-of-the-national-identity-database-": {
+  "title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 REGISTRATION OF PERSONS AND CONTENTS OF THE NATIONAL IDENTITY DATABASE REGULATIONS, 2017",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2007,
+  "status": "Status not verified",
+  "text_hash": "cdd8c56b45b25bf7",
+  "sections": 14,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/950/1/NIMC%20registration_person_contents%20Act%202007.pdf"
  },
  "national-industrial-court-act": {
   "title": "National Industrial Court Act",
@@ -5312,7 +6040,7 @@
   "year": 2017,
   "status": "Amending Act",
   "text_hash": "29ec47a7878868dd",
-  "sections": 13,
+  "sections": 14,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/National-Institute-for-Legislative-studies-Amendment-ACT-2017.pdf"
  },
@@ -5407,6 +6135,30 @@
   "sections": 49,
   "origin": "seed"
  },
+ "national-library-decree-1970-supplement-to-official-gazette-no-27-vol-57-14th-may-1970-part-a": {
+  "title": "National Library Decree 1970 : Supplement to Official Gazette No. 27, Vol. 57, 14th May, 1970 Part A",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1970,
+  "status": "Status not verified",
+  "text_hash": "899b8196e24c1b44",
+  "sections": 30,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/f8788d84-59f3-4fb5-9149-58e26d001bdf/download"
+ },
+ "national-library-decree-1970-supplement-to-official-gazette-no-27-vol-57-14th-may-1970-part-a-7d009": {
+  "title": "National Library Decree 1970 supplement to official gazette no. 27, vol. 57 14th may, 1970 (Part A)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1970,
+  "status": "Status not verified",
+  "text_hash": "6eccdc43b72e4e15",
+  "sections": 31,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/db541459-250b-4b3f-848d-57e60fb47476/download"
+ },
  "national-lottery-act-2005-2005": {
   "title": "National Lottery Act 2005",
   "cap": null,
@@ -5426,6 +6178,18 @@
   "text_hash": "e9132fe77027003e",
   "sections": 29,
   "origin": "seed"
+ },
+ "national-mathematical-centre-act-2004-proposed-amendment": {
+  "title": "National mathematical centre act 2004 - proposed amendment",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2004,
+  "status": "Status not verified",
+  "text_hash": "3d34c04012a90dc6",
+  "sections": 20,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/9e8b6f25-1130-4776-8eaf-b5cc08a07430/download"
  },
  "national-mathematical-centre-act-cap-n58": {
   "title": "National Mathematical Centre Act",
@@ -5614,23 +6378,12 @@
   "year": 2017,
   "status": "In force",
   "text_hash": "1b77ac0c1ad1d3ae",
-  "sections": 16,
+  "sections": 12,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/National-Senior-Citizens-Centre-Act-2017.pdf"
  },
- "national-social-investment-programe-agency-act-2023": {
-  "title": "National Social Investment Programe Agency Act 2023",
-  "cap": null,
-  "collection": "Post-2002 Act (PLAC)",
-  "year": 2023,
-  "status": "In force",
-  "text_hash": "260d3d77ad48ca9a",
-  "sections": 21,
-  "origin": "plac",
-  "source_url": "https://placng.org/i/wp-content/uploads/2026/09/National-Social-Investment-Programe-Agency-Act-2023.pdf"
- },
  "national-social-investment-programme-agency-act-2023": {
-  "title": "National Social Investment Programme Agency Act 2023 →",
+  "title": "National Social Investment Programme Agency Act 2023",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
@@ -5679,7 +6432,7 @@
   "year": 2023,
   "status": "Status not verified",
   "text_hash": "354b130192ad1fce",
-  "sections": 22,
+  "sections": 12,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig219145.pdf"
  },
@@ -5720,7 +6473,7 @@
   "year": 2015,
   "status": "In force",
   "text_hash": "25da3afb1e5504ab",
-  "sections": 47,
+  "sections": 30,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/NationalTobaccoControlAct2015.pdf"
  },
@@ -5761,7 +6514,7 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "f68288d4fcc516aa",
-  "sections": 32,
+  "sections": 40,
   "origin": "seed"
  },
  "natural-gas-pipeline-tariff-regulations-statutory-instrument-no-5-of-2023": {
@@ -5772,7 +6525,7 @@
   "year": 2023,
   "status": "Status not verified",
   "text_hash": "ff73b09fde962774",
-  "sections": 12,
+  "sections": 8,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig219182.pdf"
  },
@@ -5784,7 +6537,7 @@
   "year": 1917,
   "status": "Status not verified",
   "text_hash": "95205f3482a78f71",
-  "sections": 5,
+  "sections": 8,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig237086.pdf"
  },
@@ -5812,6 +6565,30 @@
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig237088.pdf"
  },
+ "ndic-quarterly-vol-35-no-12-2020-article-mediating-role-of-central-bank-of-nigeria-s-regulations-on-the-agent-banking-an": {
+  "title": "NDIC Quarterly Vol. 35 No. 12 2020 Article Mediating Role of Central Bank of Nigeria’s Regulations on the Agent Banking and Mobile Payment Sustainability Strategies in Nigeria",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2020,
+  "status": "Status not verified",
+  "text_hash": "f906e2a5cb0c8ba2",
+  "sections": 7,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/debe9628-9e91-41b2-bb9b-7db3c25a79c2/download"
+ },
+ "neiti-act-2007": {
+  "title": "NEITI ACT 2007",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2007,
+  "status": "Status not verified",
+  "text_hash": "63e8db0a862cdfb6",
+  "sections": 21,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/3382/1/NEITI%20ACT%202007.pdf"
+ },
  "news-agency-of-nigeria-act": {
   "title": "News Agency of Nigeria Act",
   "cap": null,
@@ -5821,6 +6598,18 @@
   "text_hash": "e59e1f50f40234ca",
   "sections": 21,
   "origin": "plac_lfn"
+ },
+ "ngf-library-rules-and-regulations": {
+  "title": "NGF LIBRARY RULES AND REGULATIONS",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "83c4a43f262459f2",
+  "sections": 14,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/5376/1/NGF%20LIBRARY%20RULES%20AND%20REGULATIONS.pdf"
  },
  "niger-delta-development-commission-establishment-etc-act-cap-n86": {
   "title": "Niger Delta Development Commission Establishment etc. Act",
@@ -5843,6 +6632,18 @@
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Niger-Delta-Development-Commission-Establishment-etc-Amendment-Act-2017.pdf"
  },
+ "niger-state-fiscal-responbility-law": {
+  "title": "Niger State Fiscal Responbility Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Niger",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "6207740a1f05df41",
+  "sections": 43,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/3455/1/NIGER%20STATE%20FISCAL%20RESPONBILITY%20LAW.pdf"
+ },
  "nigeria-centre-for-disease-control-and-prevention-establishment-act-2018-no-18-of-2018": {
   "title": "Nigeria Centre for Disease Control and Prevention (Establishment) Act, 2018 (No. 18 of 2018)",
   "cap": null,
@@ -5854,6 +6655,18 @@
   "sections": 17,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig195227.pdf"
+ },
+ "nigeria-child-rights-act-no-26-of-2003": {
+  "title": "Nigeria - Child Rights Act No. 26 of 2003",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2003,
+  "status": "Status not verified",
+  "text_hash": "3704ef1493a266c9",
+  "sections": 145,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7502/1/Nigeria%20-%20Child%20Rights%20Act%20No.%2026%20of%202003.pdf"
  },
  "nigeria-christian-pilgrim-commission-act": {
   "title": "Nigeria Christian Pilgrim Commission Act",
@@ -5884,7 +6697,7 @@
   "year": 2023,
   "status": "In force",
   "text_hash": "3bba0cae5d5561d9",
-  "sections": 50,
+  "sections": 57,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/06/Nigeria-Data-Protection-Act-2023.pdf"
  },
@@ -5905,7 +6718,7 @@
   "year": 2007,
   "status": "In force (LFN 2004 text)",
   "text_hash": "3a4297ca2442050e",
-  "sections": 20,
+  "sections": 23,
   "origin": "plac_lfn"
  },
  "nigeria-hydrological-services-agency-establishment-act-2010-2010": {
@@ -5918,6 +6731,18 @@
   "sections": 35,
   "origin": "seed"
  },
+ "nigeria-issues-in-the-1999-constitution": {
+  "title": "NIGERIA issues in the 1999 constitution.",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1999,
+  "status": "Status not verified",
+  "text_hash": "abe1efe49999dfd5",
+  "sections": 81,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/c1db375a-ea85-4e8e-a628-35556d7bec15/download"
+ },
  "nigeria-lng-fiscal-incentives-guarantees-and-assurances-act": {
   "title": "Nigeria Lng (Fiscal Incentives, Guarantees and Assurances) Act",
   "cap": null,
@@ -5929,16 +6754,40 @@
   "origin": "plac_lfn"
  },
  "nigeria-police-act-2020": {
-  "title": "Nigeria Police Act, 2020 →",
+  "title": "Nigeria Police Act, 2020",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
   "year": 2020,
   "status": "Status not verified",
   "text_hash": "a1b643552ff0db05",
-  "sections": 59,
+  "sections": 94,
   "origin": "plac_acts",
   "source_url": "https://placng.org/i/wp-content/uploads/2020/09/Police-Act-2020.pdf"
+ },
+ "nigeria-revenue-service-establishment-act-2025": {
+  "title": "Nigeria Revenue Service (Establishment) Act, 2025",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2025,
+  "status": "Status not verified",
+  "text_hash": "3b964883ff154c96",
+  "sections": 29,
+  "origin": "Official text (public copy)",
+  "source_url": "https://sabilaw.org/wp-content/uploads/2026/01/Approved-Copy-to-Print.-Nigeria-Revenue-Service-Establishment-Act-2025-1.pdf"
+ },
+ "nigeria-s-constitution-of-1999-with-amendments-through-2011": {
+  "title": "Nigeria's constitution of 1999 with amendments through 2011:",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1999,
+  "status": "Status not verified",
+  "text_hash": "28f5fa9682a97f64",
+  "sections": 295,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/4fdea387-f80e-4d9d-81ed-4e546203d9be/download"
  },
  "nigeria-security-and-civil-defence-corps-act": {
   "title": "Nigeria Security and Civil Defence Corps Act",
@@ -5987,9 +6836,33 @@
   "year": 2022,
   "status": "In force",
   "text_hash": "fa0290943d5b712d",
-  "sections": 29,
+  "sections": 26,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2023/01/NIGERIA-STARTUP-ACT-2022.pdf"
+ },
+ "nigeria-tax-act-2025": {
+  "title": "Nigeria Tax Act, 2025",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2025,
+  "status": "Status not verified",
+  "text_hash": "d8bf3a6926d3e73c",
+  "sections": 212,
+  "origin": "Official text (public copy)",
+  "source_url": "https://thenigerialawyer.com/wp-content/uploads/2025/06/FINAL-COPY-NIGERIA-TAX-ACT-2025-TheNigeriaLawyer.pdf"
+ },
+ "nigeria-tax-administration-act-2025": {
+  "title": "Nigeria Tax Administration Act, 2025",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2025,
+  "status": "Status not verified",
+  "text_hash": "37e1894bcd6959d0",
+  "sections": 81,
+  "origin": "Official text (public copy)",
+  "source_url": "https://gazettengr.com/wp-content/uploads/NIGERIA-TAX-ADMINISTRATION-ACT-2025.pdf"
  },
  "nigerian-accounting-standards-board-act": {
   "title": "Nigerian Accounting Standards Board Act",
@@ -6128,7 +7001,7 @@
   "year": 2019,
   "status": "In force",
   "text_hash": "5c5a6ce60ee40442",
-  "sections": 35,
+  "sections": 37,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Nigerian-Correctional-Service-Act-2019.pdf"
  },
@@ -6139,7 +7012,7 @@
   "year": 2022,
   "status": "In force",
   "text_hash": "0fda29ba17471a65",
-  "sections": 11,
+  "sections": 20,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Nigerian-Council-for-Management-Development-Act-2022.pdf"
  },
@@ -6182,7 +7055,7 @@
   "year": 1992,
   "status": "In force (LFN 2004 text)",
   "text_hash": "1c38e5ac2cc04c4f",
-  "sections": 16,
+  "sections": 18,
   "origin": "plac_lfn"
  },
  "nigerian-customs-service-board-act-formerly-board-of-customs-and-excise-act-cap-n100": {
@@ -6265,6 +7138,18 @@
   "sections": 36,
   "origin": "seed"
  },
+ "nigerian-financial-intelligent-unit-act-2018": {
+  "title": "NIGERIAN FINANCIAL INTELLIGENT UNIT ACT, 2018",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2018,
+  "status": "Status not verified",
+  "text_hash": "d47bb37cc3de6092",
+  "sections": 28,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/3124/1/Nigerian-Financial-Intelligence-Unit-Act-2018.pdf"
+ },
  "nigerian-football-association-act-cap-n110": {
   "title": "Nigerian Football Association Act",
   "cap": "N110",
@@ -6302,7 +7187,7 @@
   "year": 2007,
   "status": "In force (LFN 2004 text)",
   "text_hash": "adb8ad582fb7a3ca",
-  "sections": 31,
+  "sections": 39,
   "origin": "plac_lfn"
  },
  "nigerian-institute-of-international-affairs-act-cap-n113": {
@@ -6382,7 +7267,7 @@
   "year": 2022,
   "status": "In force",
   "text_hash": "4b90402f485bdfe9",
-  "sections": 12,
+  "sections": 13,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2022/05/Nigerian-Law-Reform-Commission-Act-2022.pdf"
  },
@@ -6395,6 +7280,18 @@
   "text_hash": "0db6a862989f5ea6",
   "sections": 15,
   "origin": "seed"
+ },
+ "nigerian-law-reform-commission-report-on-reform-of-the-icpc-act-2000": {
+  "title": "Nigerian Law Reform Commission Report On Reform Of The ICPC ACT, 2000",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": 2000,
+  "status": "Status not verified",
+  "text_hash": "989ac867be09de26",
+  "sections": 94,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/3586/1/NIGERIAN%20LAW%20REFORM%20COMMISSION%20REPORT%20ON%20REFORM%20OF%20THE%20ICPC%20ACT%2c%202000.pdf"
  },
  "nigerian-legion-act-cap-n119": {
   "title": "Nigerian Legion Act",
@@ -6423,7 +7320,7 @@
   "year": 2003,
   "status": "In force (LFN 2004 text)",
   "text_hash": "103695cbcf11b61c",
-  "sections": 46,
+  "sections": 52,
   "origin": "plac_lfn"
  },
  "nigerian-meteorological-agency": {
@@ -6436,26 +7333,15 @@
   "sections": 42,
   "origin": "plac_lfn"
  },
- "nigerian-meteorological-agency-est-act-2022": {
-  "title": "Nigerian Meteorological Agency Est Act 2022",
-  "cap": null,
-  "collection": "Post-2002 Act (PLAC)",
-  "year": 2022,
-  "status": "In force",
-  "text_hash": "7c8303a89279433f",
-  "sections": 25,
-  "origin": "plac",
-  "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Nigerian-Meteorological-Agency-Est-Act-2022.pdf"
- },
  "nigerian-meteorological-agency-establishment-act-2022": {
-  "title": "Nigerian Meteorological Agency (Establishment) Act, 2022 →",
+  "title": "Nigerian Meteorological Agency (Establishment) Act, 2022",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
   "year": 2022,
   "status": "Status not verified",
   "text_hash": "7c8303a89279433f",
-  "sections": 25,
+  "sections": 17,
   "origin": "plac_acts",
   "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Nigerian-Meteorological-Agency-Est-Act-2022.pdf"
  },
@@ -6528,6 +7414,18 @@
   "text_hash": "2bfccca2be3f721a",
   "sections": 104,
   "origin": "seed"
+ },
+ "nigerian-politics-and-military-rules": {
+  "title": "Nigerian politics and military rules:",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "174670d30c437bcd",
+  "sections": 126,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/1c77fcb8-9bb8-42bb-9836-5799e2e44acc/download"
  },
  "nigerian-ports-authority-act-cap-n126": {
   "title": "Nigerian Ports Authority Act",
@@ -6693,19 +7591,8 @@
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig188320.pdf"
  },
- "north-central-development-commision-establishment-act-2024": {
-  "title": "North Central Development Commision Establishment Act 2024",
-  "cap": null,
-  "collection": "Post-2002 Act (PLAC)",
-  "year": 2024,
-  "status": "In force",
-  "text_hash": "d1d6bacd0437af3d",
-  "sections": 34,
-  "origin": "plac",
-  "source_url": "https://placng.org/i/wp-content/uploads/2025/05/North-Central-Development-Commision-Establishment-Act-2024.pdf"
- },
  "north-central-development-commission-establishment-act-2024": {
-  "title": "North Central Development Commission (Establishment) Act, 2024 →",
+  "title": "North Central Development Commission (Establishment) Act, 2024",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
@@ -6717,26 +7604,15 @@
   "source_url": "https://placng.org/i/wp-content/uploads/2025/05/North-Central-Development-Commision-Establishment-Act-2024.pdf"
  },
  "north-east-development-commission-act-2017": {
-  "title": "North East Development Commission Act 2017 →",
+  "title": "North East Development Commission Act 2017",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
   "year": 2017,
   "status": "Status not verified",
   "text_hash": "0d8012000714761c",
-  "sections": 9,
+  "sections": 15,
   "origin": "plac_acts",
-  "source_url": "https://placng.org/i/wp-content/uploads/2019/12/North-East-Development-Commission-Act-2017n.pdf"
- },
- "north-east-development-commission-act-2017n": {
-  "title": "North East Development Commission Act 2017N",
-  "cap": null,
-  "collection": "Post-2002 Act (PLAC)",
-  "year": 2017,
-  "status": "In force",
-  "text_hash": "0d8012000714761c",
-  "sections": 9,
-  "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/North-East-Development-Commission-Act-2017n.pdf"
  },
  "north-east-development-commission-establishment-act-no-7-of-2017": {
@@ -6758,7 +7634,7 @@
   "year": 2025,
   "status": "In force",
   "text_hash": "02c3ca275a43b947",
-  "sections": 33,
+  "sections": 28,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2025/05/North-West-Development-Commission-Establishment-Act-2025.pdf"
  },
@@ -6789,7 +7665,7 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "69ee37a333d4ffdb",
-  "sections": 7,
+  "sections": 6,
   "origin": "seed"
  },
  "oaths-act-cap-o1": {
@@ -6819,7 +7695,7 @@
   "year": 1975,
   "status": "In force (LFN 2004 text)",
   "text_hash": "93d49089bf529ee6",
-  "sections": 167,
+  "sections": 20,
   "origin": "seed"
  },
  "off-shore-oil-revenues-registration-of-grants-act-cap-o4": {
@@ -6833,7 +7709,7 @@
   "origin": "seed"
  },
  "official-gazette-electoral-act-2026": {
-  "title": "Official Gazette Electoral Act, 2026 →",
+  "title": "Official Gazette Electoral Act, 2026",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
@@ -6843,6 +7719,18 @@
   "sections": 132,
   "origin": "plac_acts",
   "source_url": "https://placng.org/i/wp-content/uploads/2026/11/Official-Gazette-Electoral-Act-2026.pdf"
+ },
+ "official-gazette-on-designation-and-protection-of-critical-national-information-infrastructure-order-2024-no-107-vol-111": {
+  "title": "Official gazette on designation and protection of critical national information infrastructure order, 2024. No. 107 vol. 111",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2024,
+  "status": "Status not verified",
+  "text_hash": "84d30cc36605f3c2",
+  "sections": 9,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/4a9f6507-dbc9-4516-8242-a556607ee31b/download"
  },
  "official-secrets-act-cap-o3": {
   "title": "Official Secrets Act",
@@ -6861,7 +7749,7 @@
   "year": 1996,
   "status": "In force (LFN 2004 text)",
   "text_hash": "d5700f51d7a61fc1",
-  "sections": 81,
+  "sections": 53,
   "origin": "seed"
  },
  "oil-palm-development-agency-law-a-s-n-no-9-of-1989-chapter-99": {
@@ -6895,6 +7783,30 @@
   "text_hash": "66fd2c38c9c850b9",
   "sections": 34,
   "origin": "seed"
+ },
+ "ondo-state-2024-appropriation-law": {
+  "title": "ONDO-STATE-2024-APPROPRIATION-LAW",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2024,
+  "status": "Status not verified",
+  "text_hash": "6a4b2f826eb71274",
+  "sections": 3,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/5743/1/ONDO-STATE-2024-APPROPRIATION-LAW.pdf"
+ },
+ "ondo-state-anti-kidnapping-and-anti-abduction-law-2010": {
+  "title": "ONDO STATE ANTI-KIDNAPPING AND ANTI-ABDUCTION LAW 2010",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Ondo",
+  "year": 2010,
+  "status": "Status not verified",
+  "text_hash": "4f402ea5ea6970db",
+  "sections": 4,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/3979/1/ONDO%20state%20anti-kidnapping%20and%20anti-abduction%20law%202010.pdf"
  },
  "optometrists-and-dispensing-opticiansregistration-etc-act-cap-o9": {
   "title": "Optometrists and Dispensing Opticiansregistration etc. Act",
@@ -6938,6 +7850,42 @@
   "sections": 5,
   "origin": "seed"
  },
+ "osun-state-bureau-of-public-procurement-law-2008": {
+  "title": "Osun State Bureau Of Public Procurement Law 2008",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Osun",
+  "year": 2008,
+  "status": "Status not verified",
+  "text_hash": "b180d21dc0293bea",
+  "sections": 39,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/3485/1/OSUN%20STATE%20BUREAU%20OF%20PUBLIC%20PROCUMENT%20PUBLIC%20PROCUMENT%20LAW%202008.pdf"
+ },
+ "papers-of-the-third-annual-conference-of-the-nigerian-society-of-international-law": {
+  "title": "Papers of the third annual conference of the Nigerian society of international law.",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "355caaba7b3a7e77",
+  "sections": 5,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/2fa50b5a-2004-4a01-894a-b17f54b7f552/download"
+ },
+ "part-2-presumptive-tax-regulations-implementation": {
+  "title": "PART 2 - PRESUMPTIVE TAX REGULATIONS IMPLEMENTATION",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "fa825752a07ecbed",
+  "sections": 12,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/1137/1/PART%202%20-%20PRESUMPTIVE%20TAX%20REGULATIONS%20IMPLEMENTATION.pdf"
+ },
  "passport-miscellaneous-provisions-act": {
   "title": "Passport (Miscellaneous Provisions) Act",
   "cap": null,
@@ -6945,7 +7893,7 @@
   "year": 1985,
   "status": "In force (LFN 2004 text)",
   "text_hash": "c977231fc9235007",
-  "sections": 2,
+  "sections": 4,
   "origin": "plac_lfn"
  },
  "patents-and-designs-act-cap-p2": {
@@ -6965,7 +7913,7 @@
   "year": 1960,
   "status": "In force (LFN 2004 text)",
   "text_hash": "0762e21c14db413e",
-  "sections": 7,
+  "sections": 69,
   "origin": "seed"
  },
  "pension-reform-act-2004": {
@@ -6977,6 +7925,42 @@
   "text_hash": "edee96d4eb165f4c",
   "sections": 138,
   "origin": "seed"
+ },
+ "pension-reform-act-2004-2004-act-no-2": {
+  "title": "Pension Reform Act 2004 (2004 Act No. 2)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2004,
+  "status": "Status not verified",
+  "text_hash": "881603e1434a661f",
+  "sections": 69,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/94bfb17b-c70b-4802-be70-a77dd4a600c4/download"
+ },
+ "pension-reform-act-2004-2f55b": {
+  "title": "PENSION REFORM ACT, 2004",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2004,
+  "status": "Status not verified",
+  "text_hash": "431a692f2f48b351",
+  "sections": 69,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/952/1/Nigeria_PensionReformAct2004.pdf"
+ },
+ "pension-reform-act-2014": {
+  "title": "PENSION REFORM ACT, 2014",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2014,
+  "status": "Status not verified",
+  "text_hash": "5b057ac08185eaed",
+  "sections": 61,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/968/1/PENSION%20REFORM%20ACT%202014%20-%20GAZETTED%20COPY.pdf"
  },
  "pension-rights-of-judges-act": {
   "title": "Pension Rights of Judges Act",
@@ -7005,7 +7989,7 @@
   "year": 1985,
   "status": "In force (LFN 2004 text)",
   "text_hash": "e789b0044e059790",
-  "sections": 3,
+  "sections": 6,
   "origin": "seed"
  },
  "pensions-rights-of-judges-act-cap-p5": {
@@ -7045,7 +8029,7 @@
   "year": 2011,
   "status": "Amending Act",
   "text_hash": "137b17390e4e20bb",
-  "sections": 33,
+  "sections": 30,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/PersonalIncomeTaxAmendmentAct2011.pdf"
  },
@@ -7078,7 +8062,7 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "46733ca2e672d26a",
-  "sections": 410,
+  "sections": 268,
   "origin": "seed"
  },
  "petroleum-equalisation-fund-management-board-etc-act-cap-p11": {
@@ -7098,7 +8082,7 @@
   "year": 2021,
   "status": "In force",
   "text_hash": "51acc19c70393ac0",
-  "sections": 109,
+  "sections": 194,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2021/08/Petroleum-Industry-Act-2021.pdf"
  },
@@ -7119,7 +8103,7 @@
   "year": 2003,
   "status": "In force (LFN 2004 text)",
   "text_hash": "2095c1cf52409675",
-  "sections": 29,
+  "sections": 34,
   "origin": "plac_lfn"
  },
  "petroleum-special-trust-fund-act-1994": {
@@ -7169,7 +8153,7 @@
   "year": 2022,
   "status": "In force",
   "text_hash": "d3ffb1943e0dca24",
-  "sections": 46,
+  "sections": 48,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2022/10/Pharmacy-Council-of-Nigeria-Establishment-Act-2022.pdf"
  },
@@ -7195,16 +8179,17 @@
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig214136.pdf"
  },
- "police-act-2020": {
-  "title": "Police Act 2020",
+ "plateau-a-law-to-provide-for-public-private-partnership": {
+  "title": "PLATEAU A LAW TO PROVIDE FOR PUBLIC PRIVATE PARTNERSHIP",
   "cap": null,
-  "collection": "Post-2002 Act (PLAC)",
-  "year": 2020,
-  "status": "In force",
-  "text_hash": "a1b643552ff0db05",
-  "sections": 59,
-  "origin": "plac",
-  "source_url": "https://placng.org/i/wp-content/uploads/2020/09/Police-Act-2020.pdf"
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "62841fb56f91109e",
+  "sections": 85,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/4046/1/PLATEAU%20a%20law%20to%20provide%20for%20public%20private%20partnership.pdf"
  },
  "police-and-other-agencies-pensions-offices-establishment-etc-act-cap-p20": {
   "title": "Police and Other Agencies Pensions Offices Establishment etc. Act",
@@ -7254,7 +8239,7 @@
   "year": 2018,
   "status": "Status not verified",
   "text_hash": "b70dececae94441f",
-  "sections": 55,
+  "sections": 54,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig188319.pdf"
  },
@@ -7325,7 +8310,7 @@
   "year": 2022,
   "status": "In force",
   "text_hash": "7644872759bfb825",
-  "sections": 36,
+  "sections": 37,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2022/05/Proceeds-of-Crime-Recovery-and-Management-Act-2022.pdf"
  },
@@ -7370,6 +8355,18 @@
   "sections": 8,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/NIG210934.pdf"
+ },
+ "proposed-economic-and-financial-crimes-amendment-act-2017": {
+  "title": "Proposed Economic And Financial Crimes Amendment Act 2017",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2017,
+  "status": "Status not verified",
+  "text_hash": "c7284592276a06b9",
+  "sections": 28,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/1550/1/PROPOSED%20ECONOMIC%20AND%20FINANCIAL%20CRIMES%20AMENDMENT%20ACT%202017.pdf"
  },
  "psychiatric-hospitals-management-board-act-cap-p34": {
   "title": "Psychiatric Hospitals Management Board Act",
@@ -7431,7 +8428,7 @@
   "year": 1917,
   "status": "Status not verified",
   "text_hash": "53b0347f1ea407d2",
-  "sections": 3,
+  "sections": 5,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig236781.pdf"
  },
@@ -7443,7 +8440,7 @@
   "year": 1951,
   "status": "Status not verified",
   "text_hash": "7c2f60c9b122431d",
-  "sections": 21,
+  "sections": 26,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig236796.pdf"
  },
@@ -7476,6 +8473,18 @@
   "text_hash": "9f89490eb870d127",
   "sections": 60,
   "origin": "seed"
+ },
+ "public-service-rules-2008-edition": {
+  "title": "Public service rules (2008 edition):",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2008,
+  "status": "Status not verified",
+  "text_hash": "6bbb60584b9f5ce4",
+  "sections": 31,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/cb8da6eb-4def-4b52-8641-714d1d4e955f/download"
  },
  "quality-surveyors-registration-amendment-act-2016-2016": {
   "title": "Quality Surveyors Registration Amendment Act 2016",
@@ -7603,6 +8612,18 @@
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig199559.pdf"
  },
+ "regulations-and-administrative-rules-of-the-staff-health-insurance-fund": {
+  "title": "Regulations and Administrative Rules of the Staff Health Insurance Fund",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "a9b8f3d17bde6842",
+  "sections": 11,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/41a1370f-f2b2-4218-a183-f35f2385de15/download"
+ },
  "remuneration-of-former-presidents-and-heads-of-state-and-other-ancillary-matters-act-cap-r6": {
   "title": "Remuneration of Former Presidents and Heads of State and Other Ancillary Matters Act",
   "cap": "R6",
@@ -7612,6 +8633,30 @@
   "text_hash": "3ae26a8224818ed3",
   "sections": 17,
   "origin": "seed"
+ },
+ "report-of-the-senate-committee-on-the-review-of-the-1999-constitution": {
+  "title": "Report Of The Senate Committee On The Review Of The 1999 Constitution",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1999,
+  "status": "Status not verified",
+  "text_hash": "c3ef6c93459a1361",
+  "sections": 40,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/1551/1/REPORT%20OF%20THE%20SENATE%20COMMITTEE%20ON%20THE%20REVIEW%20OF%20THE%201999%20CONSTITUTION.pdf"
+ },
+ "report-on-the-roundtable-on-the-electricity-act-2023": {
+  "title": "REPORT ON THE ROUNDTABLE ON THE ELECTRICITY ACT 2023",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "e68d24c84f4f2e19",
+  "sections": 9,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/5580/1/REPORT%20ON%20THE%20ROUNDTABLE%20ON%20THE%20ELECTRICITY%20ACT%202023.pdf"
  },
  "research-institutes-establishment-etc-order-of-1975": {
   "title": "Research Institutes (Establishment, etc.) Order of 1975",
@@ -7655,6 +8700,42 @@
   "sections": 4,
   "origin": "seed"
  },
+ "rivers-public-procurement-law": {
+  "title": "RIVERS PUBLIC PROCUREMENT LAW",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "eb4491143bd3135d",
+  "sections": 49,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/4050/1/RIVERS%20%20public%20procurement%20law.pdf"
+ },
+ "rivers-state-appropriation-law": {
+  "title": "Rivers State Appropriation Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Rivers",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "6a6f34d67fee1e06",
+  "sections": 169,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7014/1/Rivers%20State%202022%20Budget.pdf"
+ },
+ "rivers-state-revised-appropriation-law": {
+  "title": "Rivers State Revised Appropriation Law",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "Rivers",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "bce338ad780866e0",
+  "sections": 6,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7039/1/Rivers%20State%202020%20Revised%20Budget.pdf"
+ },
  "robbery-and-firearms-special-provisions-act-cap-r11": {
   "title": "Robbery and Firearms Special Provisions Act",
   "cap": "R11",
@@ -7665,6 +8746,18 @@
   "sections": 11,
   "origin": "seed"
  },
+ "rural-electrification-act": {
+  "title": "Rural Electrification Act",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "833e7ab2f3d61c0f",
+  "sections": 12,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/6649/1/Rural%20Electrification%20Act_2023_Eng.pdf"
+ },
  "sale-of-food-law": {
   "title": "Sale of Food Law",
   "cap": null,
@@ -7673,7 +8766,7 @@
   "year": null,
   "status": "Status not verified",
   "text_hash": "e131485a9913d403",
-  "sections": 20,
+  "sections": 12,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig194014.pdf"
  },
@@ -7758,7 +8851,7 @@
   "year": 2017,
   "status": "In force",
   "text_hash": "c309b9d713104bf9",
-  "sections": 9,
+  "sections": 19,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/Secured-Transactions-in-Movable-Assets-Act-2017.pdf"
  },
@@ -7771,6 +8864,18 @@
   "text_hash": "b64ac53b71315dd8",
   "sections": 63,
   "origin": "seed"
+ },
+ "senate-order-paper-23-july-2013": {
+  "title": "Senate Order Paper 23 July 2013",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2013,
+  "status": "Status not verified",
+  "text_hash": "c7586a9a46749e32",
+  "sections": 5,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/1553/1/SENATE%20ORDER%20PAPER%2023%20JULY%202013.pdf"
  },
  "sewage-disposal-system-law": {
   "title": "Sewage Disposal System Law",
@@ -7857,7 +8962,7 @@
   "year": 2025,
   "status": "In force",
   "text_hash": "8a66e91a78c7356a",
-  "sections": 31,
+  "sections": 28,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2025/05/South-East-Development-Commission-Establishment-Act-2025.pdf"
  },
@@ -7868,7 +8973,7 @@
   "year": 2025,
   "status": "In force",
   "text_hash": "b0ebb55a38f4e8ee",
-  "sections": 47,
+  "sections": 18,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2025/05/South-South-Development-Commission-Establishment-Act-2025.pdf"
  },
@@ -7879,7 +8984,7 @@
   "year": 2025,
   "status": "In force",
   "text_hash": "a14ebbd2c9d9f9ac",
-  "sections": 30,
+  "sections": 26,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2025/05/South-West-Development-Commission-Establishment-Act-2025.pdf"
  },
@@ -7900,10 +9005,22 @@
   "cap": "S8",
   "collection": "LFN 2004",
   "year": null,
-  "status": "In force (LFN 2004 text)",
+  "status": "Repealed by the Nigeria Tax Act 2025 (from 1 January 2026)",
   "text_hash": "ee40c14e34681daa",
-  "sections": 102,
+  "sections": 22,
   "origin": "seed"
+ },
+ "standardised-operational-framework-for-state-electricity-regulation-commission-serc-template": {
+  "title": "Standardised Operational Framework for State Electricity Regulation Commission (SERC) Template",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "7a6b9ba0bd1617b0",
+  "sections": 9,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7089/1/EMRC-%20The%20Standardized%20Operational%20Framework%20v2-0%202025-08-08.pdf"
  },
  "standards-organisation-of-nigeria-act-2015-2015": {
   "title": "Standards Organisation of Nigeria Act 2015",
@@ -7912,7 +9029,7 @@
   "year": 2015,
   "status": "In force (LFN 2004 text)",
   "text_hash": "5b3685ea0997ac33",
-  "sections": 22,
+  "sections": 31,
   "origin": "seed"
  },
  "standards-organisation-of-nigeria-act-cap-s9": {
@@ -7922,8 +9039,20 @@
   "year": 1970,
   "status": "superseded by Standards Organisation of Nigeria Act 2015",
   "text_hash": "93575b69d32892d1",
-  "sections": 153,
+  "sections": 58,
   "origin": "seed"
+ },
+ "state-electricity-law-template": {
+  "title": "State Electricity Law Template",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "bf6587710954087f",
+  "sections": 91,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7090/1/EMRC-%20State%20Electricity%20Law%20%20v2-0%202025-08-08.pdf"
  },
  "state-lands-allocation-regulations-no-15-of-1977": {
   "title": "State Lands Allocation Regulations, no. 15 of 1977",
@@ -7949,6 +9078,18 @@
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig237118.pdf"
  },
+ "state-of-osun-public-procurement-law-2015": {
+  "title": "STATE OF OSUN PUBLIC PROCUREMENT LAW, 2015",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2015,
+  "status": "Status not verified",
+  "text_hash": "be9c5657af1d6471",
+  "sections": 75,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/1020/1/State-of-Osun-Public-Procurement-Law-2015.pdf"
+ },
  "statistics-act": {
   "title": "Statistics Act",
   "cap": null,
@@ -7956,7 +9097,7 @@
   "year": 1957,
   "status": "In force (LFN 2004 text)",
   "text_hash": "e5894f89a376f3ca",
-  "sections": 14,
+  "sections": 15,
   "origin": "plac_lfn"
  },
  "statutory-corporations-etc-special-provisions-act": {
@@ -8086,6 +9227,42 @@
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig194009.pdf"
  },
+ "tax-planning-possibilities-in-the-new-personal-income-tax-amendment-act-2011": {
+  "title": "Tax Planning Possibilities In The New Personal Income Tax (Amendment) ACT, 2011",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2011,
+  "status": "Status not verified",
+  "text_hash": "50b9cb08a222be39",
+  "sections": 12,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/2371/1/TAX%20PLANNING%20POSSIBILITIES%20IN%20THE%20NEW%20PERSONAL%20INCOME%20TAX%20%28AMENDMENT%29%20ACT%2c%202011.pdf"
+ },
+ "taxation-and-fiscal-regulations-in-nigeria": {
+  "title": "Taxation And Fiscal Regulations In Nigeria",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "1565fcbfe3433c08",
+  "sections": 4,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/2370/1/TAXATION%20AND%20FISCAL%20REGULATIONS%20IN%20NIGERIA.pdf"
+ },
+ "taxes-and-levies-approved-list-for-collection-act-arrangement-of-section": {
+  "title": "Taxes And Levies (Approved List For Collection) Act Arrangement Of Section",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1998,
+  "status": "Status not verified",
+  "text_hash": "b4c034f537658ac3",
+  "sections": 20,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/1626/1/TAXES%20AND%20LEVIES%20%28APPROVED%20LIST%20FOR%20COLLECTION%29%20ACT%20ARRANGEMENT%20OF%20SECTION.pdf"
+ },
  "taxes-and-levies-approved-list-for-collection-act-cap-t2": {
   "title": "Taxes and Levies Approved List for Collection Act",
   "cap": "T2",
@@ -8093,7 +9270,7 @@
   "year": 1998,
   "status": "In force (LFN 2004 text)",
   "text_hash": "dc0409c783a0dddc",
-  "sections": 25,
+  "sections": 19,
   "origin": "seed"
  },
  "teachers-registration-council-of-nigeria-act-cap-t3": {
@@ -8103,7 +9280,7 @@
   "year": 1993,
   "status": "In force (LFN 2004 text)",
   "text_hash": "82033cf6c3f694fe",
-  "sections": 34,
+  "sections": 38,
   "origin": "seed"
  },
  "telecommunications-and-postal-offences-act-cap-t4": {
@@ -8136,6 +9313,18 @@
   "sections": 3,
   "origin": "seed"
  },
+ "terrorism-prevention-act-2011-as-amended": {
+  "title": "TERRORISM (PREVENTION) ACT 2011 (AS AMENDED)",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2011,
+  "status": "Repealed by the Terrorism (Prevention and Prohibition) Act 2022",
+  "text_hash": "3643a3924056718a",
+  "sections": 21,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/3126/1/TERRORISM%20PREVENTION%20ACT%202011.pdf"
+ },
  "terrorism-prevention-and-prohibition-act-2022": {
   "title": "Terrorism Prevention and Prohibition Act 2022",
   "cap": null,
@@ -8143,7 +9332,7 @@
   "year": 2022,
   "status": "In force",
   "text_hash": "c795256745e97666",
-  "sections": 85,
+  "sections": 60,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2022/05/Terrorism-Prevention-and-Prohibition-Act-2022.pdf"
  },
@@ -8179,7 +9368,7 @@
   "year": null,
   "status": "Status not verified",
   "text_hash": "aeb11106e88c99a7",
-  "sections": 23,
+  "sections": 86,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig225540.pdf"
  },
@@ -8194,6 +9383,54 @@
   "sections": 11,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig225545.pdf"
+ },
+ "the-customary-law-manual": {
+  "title": "The CUSTOMARY law manual:",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "644734067220ea0d",
+  "sections": 350,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/d79e6fa5-62da-4eb8-8c53-2eece5abefd2/download"
+ },
+ "the-electricity-act-2023-imperatives-and-opportunities-for-the-states": {
+  "title": "The Electricity Act, 2023: Imperatives and Opportunities for the States",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2023,
+  "status": "Status not verified",
+  "text_hash": "4181c1ea4f03fb8d",
+  "sections": 5,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/5579/1/The%20Electricity%20Act%2c%202023%20-%20Imperatives%20and%20Opportunities%20for%20the%20States.pdf"
+ },
+ "the-ibo-law-of-property": {
+  "title": "The Ibo law of Property",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "b27b13e3d6775d44",
+  "sections": 15,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/ac68d9c2-ca15-4833-b9e2-d89e802fee2a/download"
+ },
+ "the-law-of-evidence-in-nigeria": {
+  "title": "The Law of Evidence in Nigeria",
+  "cap": null,
+  "collection": "State law",
+  "jurisdiction": "State (not identified)",
+  "year": null,
+  "status": "Status not verified",
+  "text_hash": "8ca852092fe3b6eb",
+  "sections": 229,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/d228f475-7d47-4ca4-8b25-edbe5c3d9b65/download"
  },
  "the-national-biosafety-implementation-etc-regulations-2017": {
   "title": "The National Biosafety (Implementation, etc.) Regulations, 2017",
@@ -8227,7 +9464,7 @@
   "year": 2022,
   "status": "Status not verified",
   "text_hash": "dd8a70876b5e6922",
-  "sections": 54,
+  "sections": 44,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig225819.pdf"
  },
@@ -8251,7 +9488,7 @@
   "year": 2019,
   "status": "Status not verified",
   "text_hash": "7802b57a1b10b1ec",
-  "sections": 15,
+  "sections": 22,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig217470.pdf"
  },
@@ -8266,6 +9503,18 @@
   "sections": 43,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig217469.pdf"
+ },
+ "third-annual-report-of-the-eastern-regional-marketing-board-established-under-the-eastern-regional-marketing-board-law-1": {
+  "title": "Third Annual Report of the Eastern Regional Marketing Board (Established under the eastern regional marketing board law, 1954 (No. 5 of 1954)):",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 1954,
+  "status": "Status not verified",
+  "text_hash": "0252f9e899aad4f4",
+  "sections": 40,
+  "origin": "National Repository of Nigeria (National Library)",
+  "source_url": "https://nigeriareposit.nln.gov.ng/bitstreams/1c60ed1e-e6d6-4e0d-88f7-2788b146c933/download"
  },
  "tobacco-smoking-control-act-cap-t6": {
   "title": "Tobacco Smoking Control Act",
@@ -8346,7 +9595,7 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "0c06209ad2aec7ad",
-  "sections": 160,
+  "sections": 45,
   "origin": "seed"
  },
  "trade-unions-international-affiliation-act-cap-t15": {
@@ -8366,7 +9615,7 @@
   "year": 2015,
   "status": "In force",
   "text_hash": "9a663fde8713f21c",
-  "sections": 40,
+  "sections": 46,
   "origin": "plac",
   "source_url": "https://placng.org/i/wp-content/uploads/2019/12/TraffickingInPersonsEnforcementAndAdministrationAct2015.pdf"
  },
@@ -8403,7 +9652,7 @@
   "origin": "seed"
  },
  "transfer-of-convicted-offenders-enactment-and-enforcement-amendment-act-2013": {
-  "title": "Transfer of Convicted Offenders (Enactment and Enforcement) (Amendment) Act, 2013 →",
+  "title": "Transfer of Convicted Offenders (Enactment and Enforcement) (Amendment) Act, 2013",
   "cap": null,
   "collection": "Federal Act",
   "jurisdiction": "Federal",
@@ -8471,7 +9720,7 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "57ab3e052282c899",
-  "sections": 33,
+  "sections": 10,
   "origin": "seed"
  },
  "tribunals-of-inquiry-act-cap-t21": {
@@ -8501,7 +9750,7 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "5604df2e249c9abc",
-  "sections": 3,
+  "sections": 8,
   "origin": "plac_lfn"
  },
  "university-college-hospital-act-cap-u1": {
@@ -8704,12 +9953,24 @@
   "sections": 6,
   "origin": "seed"
  },
+ "utilizing-approved-taxes-and-levies-collection-act-2004-for-effective-revenue-generation-at-states-level": {
+  "title": "Utilizing Approved Taxes And Levies Collection Act 2004 For Effective Revenue Generation At States Level",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2004,
+  "status": "Status not verified",
+  "text_hash": "06d8a2b5819b16eb",
+  "sections": 5,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/2362/1/UTILIZING%20APPROVED%20TAXES%20AND%20LEVIES%20COLLECTION%20ACT%202004%20FOR%20EFFECTIVE%20%20REVENUE%20GENERATION%20AT%20STATES%20LEVEL.pdf"
+ },
  "value-added-tax-act-cap-v1": {
   "title": "Value Added Tax Act",
   "cap": "V1",
   "collection": "LFN 2004",
   "year": 1993,
-  "status": "In force (LFN 2004 text)",
+  "status": "Repealed by the Nigeria Tax Act 2025 (from 1 January 2026)",
   "text_hash": "7eb3ba941a2ba5ff",
   "sections": 81,
   "origin": "seed"
@@ -8722,7 +9983,7 @@
   "year": null,
   "status": "Status not verified",
   "text_hash": "2c30900592880745",
-  "sections": 8,
+  "sections": 9,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig194020.pdf"
  },
@@ -8820,7 +10081,7 @@
   "year": 2023,
   "status": "Status not verified",
   "text_hash": "cf4969eba092353e",
-  "sections": 74,
+  "sections": 35,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig236122.pdf"
  },
@@ -8854,7 +10115,7 @@
   "year": 2016,
   "status": "Status not verified",
   "text_hash": "2b90f7cf9edb1d7f",
-  "sections": 47,
+  "sections": 33,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig236686.pdf"
  },
@@ -8865,7 +10126,7 @@
   "year": null,
   "status": "In force (LFN 2004 text)",
   "text_hash": "1d6126c1e9376ab4",
-  "sections": 174,
+  "sections": 109,
   "origin": "seed"
  },
  "west-african-examination-council-act-cap-w4": {
@@ -8906,7 +10167,7 @@
   "year": 1965,
   "status": "Status not verified",
   "text_hash": "c28e8bed9aa23317",
-  "sections": 48,
+  "sections": 26,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig237139.pdf"
  },
@@ -8918,7 +10179,7 @@
   "year": 1975,
   "status": "Status not verified",
   "text_hash": "d6db12ea1321ecf1",
-  "sections": 6,
+  "sections": 7,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig7765.pdf"
  },
@@ -8993,5 +10254,17 @@
   "sections": 24,
   "origin": "faolex",
   "source_url": "http://faolex.fao.org/docs/pdf/nig188315.pdf"
+ },
+ "zamfara-state-2024-appropriation-law": {
+  "title": "ZAMFARA-STATE-2024-APPROPRIATION-LAW",
+  "cap": null,
+  "collection": "Federal Act",
+  "jurisdiction": "Federal",
+  "year": 2024,
+  "status": "Status not verified",
+  "text_hash": "3139b1fcdb6bccc7",
+  "sections": 6,
+  "origin": "Nigeria Governors' Forum repository",
+  "source_url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/5775/1/ZAMFARA-STATE-2024-APPROPRIATION-LAW.pdf"
  }
 }

@@ -1,10 +1,16 @@
 {
- "chain": 0,
- "complete": true,
+ "chain": 1,
+ "complete": false,
  "history": [
   {
    "cases_more": false,
    "inventory_remaining": 0
+  },
+  {
+   "cases_more": false,
+   "inventory_remaining": 0,
+   "deep_remaining": 5436,
+   "repositories_more": true
   }
  ]
 }
