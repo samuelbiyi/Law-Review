@@ -179,7 +179,7 @@ def llms_txt(site, reg, laws_count, prov_count, issues, top_laws, issue_types):
              f"- [Explore laws]({BASE}/laws/index.html): all laws by jurisdiction and subject", f"- [News and alerts]({BASE}/news.html): how laws are being used, with assessments",
              f"- [Compliance burden]({BASE}/compliance/index.html): what the law requires of companies, banks, employers and others",
              f"- [Regulators' rules]({BASE}/regulators/index.html): circulars and regulations from the CBN, SEC, NCC, NDPC and others",
-             f"- [Glossary]({BASE}/glossary.html): legal terms explained in English, Pidgin, Hausa, Yoruba and Igbo",
+             f"- [Glossary]({BASE}/glossary.html): legal terms explained plainly",
              f"- [Methodology]({BASE}/method.html): how findings are made and how sure we are", "", "## Issue types"]
     lines += [f"- [{t}]({BASE}/issues/{c}.html)" for c, t in issue_types]
     lines += ["", "## Most important laws"] + [f"- [{reg[l]['title']}]({BASE}/laws/{l}.html)" for l in top_laws]

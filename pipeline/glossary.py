@@ -1,4 +1,4 @@
-"""Glossary of legal terms used across the laws, explained plainly in English, Pidgin, Hausa, Yoruba and Igbo.
+"""Glossary of legal terms used across the laws, explained plainly in English.
 Statutory definitions (terms each Act defines for itself) are taken from the Acts at build time; this job adds
 plain explanations of general legal terms. Stored in data/glossary.json."""
 import os
@@ -21,8 +21,8 @@ reverse burden; strict liability; consent judgment; garnishee; receivership; win
 data controller; data processor; licensee; levy; ad valorem; stamp duty; withholding tax; customs duty; excise""".replace("\n", " ")
 TERMS = [t.strip() for t in TERMS.split(";") if t.strip()]
 SYSTEM = """You explain Nigerian legal terms to ordinary people. For each term, give a plain explanation of 1-2 sentences
-as used in Nigerian law, in English (en), Nigerian Pidgin (pcm), Hausa (ha), Yoruba with tone marks (yo) and Igbo (ig).
-Reply with JSON only: {"terms":{"<term>":{"en":"...","pcm":"...","ha":"...","yo":"...","ig":"..."}}}"""
+as used in Nigerian law, in plain English (en).
+Reply with JSON only: {"terms":{"<term>":{"en":"..."}}}"""
 
 
 def build(st, limit):

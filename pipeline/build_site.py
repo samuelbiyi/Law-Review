@@ -149,12 +149,12 @@ def page(title, body, depth=0, on=None, desc="", ld=None):
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><!--SEO-->{'<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + '</script>' if ld else ''}</head>
 <body data-root="{r}"><a class="skip" href="#main">Skip to content</a>
-<header class="mbar"><a href="{r}index.html" style="display:flex;align-items:center;gap:10px">{LOGO}<span class="mt">nigeria<b>law</b>check</span></a><label class="langpick mlang" title="Language for plain summaries">{ICON['globe']}<select class="langsel" data-langsel aria-label="Language"><option value="en">EN</option><option value="pcm">Pidgin</option><option value="ha">Hausa</option><option value="yo">Yorùbá</option><option value="ig">Igbo</option></select></label><button id="msearch" aria-label="Search">{ICON['search']}</button></header>
+<header class="mbar"><a href="{r}index.html" style="display:flex;align-items:center;gap:10px">{LOGO}<span class="mt">nigeria<b>law</b>check</span></a><button id="msearch" aria-label="Search">{ICON['search']}</button></header>
 <div class="app">
 <aside class="side"><a class="wm" href="{r}index.html" aria-label="{NAME}">{LOGO}<span class="wt">nigeria<b>law</b>check</span></a>{sidebar(r, on2)}<div class="foot">Not legal advice.</div></aside>
 <div><div class="top"><button class="iconbtn mtop" id="menu" aria-label="Menu">{ICON['grid']}</button>
 <label class="tsearch">{ICON['search']}<input id="tq" type="search" placeholder="Search laws, sections, findings, institutions" aria-label="Search"><span class="kbd">⌘K</span></label>
-<button class="mclose" id="mclose">Cancel</button><div id="tres" class="tres"></div><div class="tright"><label class="langpick" title="Language for plain summaries">{ICON['globe']}<select id="lang" class="langsel" data-langsel aria-label="Language"><option value="en">English</option><option value="pcm">Pidgin</option><option value="ha">Hausa</option><option value="yo">Yorùbá</option><option value="ig">Igbo</option></select></label><button class="iconbtn" id="theme" aria-label="Switch theme">{ICON['sun']}</button><a class="btn" href="{r}ask.html">{ICON['search']}<span class="lbl">Ask the Law</span></a></div></div>
+<button class="mclose" id="mclose">Cancel</button><div id="tres" class="tres"></div><div class="tright"><button class="iconbtn" id="theme" aria-label="Switch theme">{ICON['sun']}</button><a class="btn" href="{r}ask.html">{ICON['search']}<span class="lbl">Ask the Law</span></a></div></div>
 <main id="main">{body}</main></div></div>
 <nav class="tabbar" aria-label="Main">{tabbar(r, on2)}</nav>
 <div class="msheet" id="msheet"><div><div class="grab"></div>{sidebar(r, on2)}<a class="nl" id="mtheme" href="javascript:void 0">{ICON['sun']}Light or dark</a></div></div><script src="/app.js" defer></script></body></html>"""
@@ -271,7 +271,7 @@ def urg_cls(u):
     return "h" if u >= 7 else "m" if u >= 5 else ""
 
 
-LANG_NAMES = {"en": "English", "pcm": "Pidgin", "ha": "Hausa", "yo": "Yorùbá", "ig": "Igbo"}
+LANG_NAMES = {"en": "English"}
 
 
 def ml(d, tag="span"):
@@ -306,7 +306,7 @@ def plain_law_block(pl):
         x = pl.get(k) or pl.get("en") or {}
         pts = "".join(f"<li>{e(p)}</li>" for p in x.get("points", [])[:5])
         return f'<div data-l="{k}"><p class="pw">{e(x.get("what", ""))}</p><p class="meta">{e(x.get("who", ""))}</p><ul>{pts}</ul></div>'
-    return f'<div class="plain glass"><div class="ph"><span class="kick">In plain words</span><div class="lseg" role="tablist">{"".join(f'<button data-setlang="{k}">{n}</button>' for k, n in LANG_NAMES.items())}</div></div>{"".join(one(k) for k in LANG_NAMES)}</div>'
+    return f'<div class="plain glass"><div class="ph"><span class="kick">In plain words</span></div>{"".join(one(k) for k in LANG_NAMES)}</div>'
 
 
 def gloss_html(html, terms):
@@ -1629,7 +1629,7 @@ q.oninput=f;document.querySelectorAll('[data-k]').forEach(a=>{{if(a.tagName!=='A
         return f'<tr data-t="{e(t)}"><td><b>{e(t)}</b></td><td>{uses}{more}</td></tr>'
     def_rows = "".join(def_row(t, v) for t, v in sorted(alldefs.items(), key=lambda kv: (-len(kv[1]), kv[0]))[:2500])
     (SITE / "glossary.html").write_text(page("Glossary", f"""<div class="phead"><div><p class="kick">Glossary</p><h1>What the words mean</h1>
-<p class="lede">Legal terms explained plainly, in English, Pidgin, Hausa, Yorùbá and Igbo, and every term the Acts define for themselves.</p></div></div>
+<p class="lede">Legal terms explained plainly, and every term the Acts define for themselves.</p></div></div>
 <div class="panel" style="padding:0;margin-bottom:14px"><div class="tfilter">{ICON['search']}<input id="gq" type="search" placeholder="Find a term"></div></div>
 <h2>Legal terms</h2><div class="glist">{gl_rows or '<p class="empty">None yet.</p>'}</div>
 <h2>Terms defined in the Acts <span class="meta">({len(alldefs):,})</span></h2><div class="panel" style="padding:0"><table id="dt"><thead><tr><th>Term</th><th>How the law defines it</th></tr></thead><tbody>{def_rows}</tbody></table></div>

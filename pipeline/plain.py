@@ -1,4 +1,4 @@
-"""Plain-language summaries of every law and section, in English, Nigerian Pidgin, Hausa, Yoruba and Igbo.
+"""Plain-language summaries of every law and section, in English.
 Summaries sit beside the original wording and never replace it. Uses the fast model; stored per law in
 data/plain/<law>.json and refreshed when a section's text changes."""
 import os, re
@@ -9,18 +9,17 @@ import batchjob
 OUT = DATA / "plain"
 OUT.mkdir(exist_ok=True)
 CHUNK = 9000
-LANGS = ("en", "pcm", "ha", "yo", "ig")
+LANGS = ("en",)
 
 SEC_SYSTEM = """You explain Nigerian laws to ordinary people. For each section given, write a plain summary of what it
 does and who it affects, 1-2 short sentences, no legal jargon, no opinions, no advice. Skip pure boilerplate
-(citation, commencement) with an empty string. Give each summary in English (en), Nigerian Pidgin (pcm), Hausa (ha),
-Yoruba with tone marks (yo) and Igbo (ig). Keep section numbers, amounts and names exactly as in the text.
-Reply with JSON only: {"sections":{"<section number>":{"en":"...","pcm":"...","ha":"...","yo":"...","ig":"..."}}}"""
+(citation, commencement) with an empty string. Keep section numbers, amounts and names exactly as in the text.
+Reply with JSON only: {"sections":{"<section number>":{"en":"..."}}}"""
 
 LAW_SYSTEM = """You explain Nigerian laws to ordinary people. From the title and contents of a law, write a plain
 overview: what the law is for, who it affects, the main rules and penalties. No jargon, no opinions, no advice.
-Give it in English (en), Nigerian Pidgin (pcm), Hausa (ha), Yoruba with tone marks (yo) and Igbo (ig).
-Reply with JSON only: {"<lang>":{"what":"1-2 sentences","who":"1 sentence","points":["3-5 short points"]}} for each of en, pcm, ha, yo, ig."""
+Give it in English (en).
+Reply with JSON only: {"<lang>":{"what":"1-2 sentences","who":"1 sentence","points":["3-5 short points"]}} for en only."""
 
 
 def law_store(lid):
@@ -41,7 +40,7 @@ def build(st, limit):
             if len(work) < limit:
                 toc = "\n".join(f"s.{s['num']} {s.get('heading','')[:90]}" for s in secs[:150])
                 body = "\n\n".join(f"Section {s['num']}. {s['text'][:800]}" for s in secs[:6])
-                work.append((f"pl-{sha(lid)[:24]}", {"model": FAST, "max_tokens": 2500, "system": LAW_SYSTEM,
+                work.append((f"pl-{sha(lid)[:24]}", {"model": FAST, "max_tokens": 700, "system": LAW_SYSTEM,
                              "messages": [{"role": "user", "content": f"Law: {law['title']} (c.{law.get('year') or 'unknown'})\nContents:\n{toc}\n\nOpening sections:\n{body}"[:12000]}]},
                              {"kind": "law", "lid": lid, "h": lh}))
         cur, size = [], 0
@@ -51,7 +50,7 @@ def build(st, limit):
             if cur and (s is None or size + len(t) > CHUNK):
                 total += 1
                 if len(work) < limit:
-                    work.append((f"ps-{sha(lid + cur[0][0])[:24]}", {"model": FAST, "max_tokens": 600 * len(cur) + 300, "system": SEC_SYSTEM,
+                    work.append((f"ps-{sha(lid + cur[0][0])[:24]}", {"model": FAST, "max_tokens": 160 * len(cur) + 300, "system": SEC_SYSTEM,
                                  "messages": [{"role": "user", "content": f"Law: {law['title']}\n\n" + "\n\n".join(x[1] for x in cur)}]},
                                  {"kind": "sec", "lid": lid, "h": {n: sha(next(z["text"] for z in secs if z["num"] == n))[:10] for n, _ in cur}}))
                 cur, size = [], 0
