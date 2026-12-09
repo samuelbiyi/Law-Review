@@ -1,0 +1,71 @@
+{
+ "id": "pencom-circular-on-digitazation",
+ "title": "Circular on Digitazation (PenCom)",
+ "cap": null,
+ "collection": "Circular (PenCom)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the National Pension Commission",
+ "regulator": "PenCom",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "National Pension Commission website",
+   "url": "https://www.pencom.gov.ng/wp-content/uploads/2026/07/Circular-on-Digitazation.pdf"
+  }
+ ],
+ "text_hash": "fc5849a1b5ad13ba",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "1 The National Pension Commission (the Commission) has introduced",
+   "text": "transformative reforms to revolutionize the Nigerian pension industry,\nleveraging technology and innovation to enhance service delivery and\ndemocratize pension access. This aligns with global best practices for\ndigitalizing processes to strengthen transparency, efficiency, and sustainability\nof the Contributory Pension Scheme (CPS).\n\n1.2 In furtherance of this drive, the Commission hereby issues this Circular to\nestablish the adoption of digital onboarding registration and electronic\nprocesses for all benefits payment processes for beneficiaries. These tools will\nstreamline the registration process of new clients into the scheme and facilitate\nthe process of benefits payment.\n\n2.0 OBJECTIVE\n2.1 The objectives of this Circular are to provide PFAs with standardized options\nfor electronic registration of new Contributors and digital benefits payment\nprocesses under the CPS."
+  },
+  {
+   "num": "2",
+   "heading": "2 Specifically, the Circular seeks to:",
+   "text": "Page 1 of 4 Public\nI. Enhance efficiency in Pension and Benefit administration.\nII. Reduce paperwork and manual errors.\nIII. Improve accessibility for clients across Nigeria and in the diaspora.\nIV. Ensure secure storage and retrieval of client data.\nV. Strengthen data protection and fraud prevention.\nVI. Promote financial inclusion and improve access to pension services\nthrough secure digital channels.\n\n3.0 APPROVED DIGITAL SERVICE CHANNELS"
+  },
+  {
+   "num": "3",
+   "heading": "1 PFAs shall establish and maintain secure digital platforms to facilitate the",
+   "text": "electronic delivery of pension services and interactions with RSA holders,\nretirees, beneficiaries, employers and other stakeholders. Such platforms may\ninclude web portals, mobile applications, USSD services, customer self-service\nchannels, digital retirement portals, electronic document management\nsystems, virtual engagement platforms, secure system integrations and other\ntechnology solutions approved by the Commission and in line with the\napproved Pension Industry ICT Guidelines.\n\n3.2 PFAs shall ensure that these platforms are adequately secured, continuously\navailable, resilient and capable of supporting the digital onboarding,\nadministration and processing of pension-related transactions.\n\n3.3 Electronic platforms for accessing these critical services shall complement the\nexisting processes that allow physical submission of applications and\ndocumentation to allow clients use their preferred options.\n\n4.0 IDENTITY VERIFICATION AND AUTHENTICATION"
+  },
+  {
+   "num": "4",
+   "heading": "1 PFAs shall implement robust identity verification and authentication",
+   "text": "mechanisms for all digital transactions. The system must validate the user\nusing their unique Personal Identification Number (PIN), National Identification\nNumber (NIN), and any other approved identity credentials. Such controls shall\nbe designed to ensure the integrity of transactions, prevent unauthorised\naccess and mitigate the risk of fraud.\n\n4.2 To support secure digital service delivery, PFAs may adopt one or more\nauthentication mechanisms, including One-Time Passwords (OTP), biometric\nverification, facial recognition technology, NIN-based verification, digital\ncertificates, device authentication and other risk-based security measures\ndeemed appropriate. The authentication framework adopted by PFAs shall be\n\nPage 2 of 4 Public\ncommensurate with the nature, complexity and risk profile of the transaction\nbeing processed.\n\n5.0 RSA REGISTRATION AND ONBOARDING"
+  },
+  {
+   "num": "5",
+   "heading": "1 PFAs shall provide secure electronic channels for the registration of new",
+   "text": "contributors, and digital registration systems must comply with all applicable\nPenCom Guidelines on RSA Registration.\n\n5.2 PFAs shall maintain adequate controls to prevent duplicate registrations and\nidentity fraud.\n\n6.0 PROCESSING BENEFITS APPLICATIONS AND PAYMENTS"
+  },
+  {
+   "num": "6",
+   "heading": "1 PFAs shall establish secure digital platforms for the administration of all",
+   "text": "retirement and benefit-related applications, including retirement benefits,\nProgrammed Withdrawal, Retiree Life Annuity, temporary loss of employment\nwithdrawals, residential mortgage equity contributions, death benefits,\nadditional benefits, and such other benefits as may be approved by the\nCommission. The benefits payment process shall be in line with the Regulation\nfor Administration of Terminal and Retirement Benefits, and all extant\nregulations relating to benefit process and payments.\n6.2 The digital platform shall provide RSA holders, retirees, beneficiaries, and\nother eligible applicants with the capability to electronically initiate and manage\nbenefits-related transactions, including the submission of applications and\nsupporting documentation, access to educational and retirement planning\nresources, review of benefit options and projections, completion of identity\nverification and authentication requirements, electronic execution of\napplications, agreements and consents, receipt of notifications, monitoring of\napplication status, and access to other services necessary for the efficient\nadministration of pension benefits.\n7.0 CYBERSECURITY AND DATA PROTECTION"
+  },
+  {
+   "num": "7",
+   "heading": "1 PFAs shall comply with all applicable laws, regulations, standards, and",
+   "text": "guidelines relating to cybersecurity, data protection, privacy, and information\nsecurity in the deployment and operation of digital pension services in line with\nthe Pension Industry Cybersecurity Framework.\n8.0 AUDIT TRAILS AND RECORD RETENTION"
+  },
+  {
+   "num": "8",
+   "heading": "1 PFAs shall maintain comprehensive and tamper-evident audit trails for all",
+   "text": "digital transactions and activities conducted through their digital platforms. The\n\nPage 3 of 4 Public\nsystem must lock the document post-execution using a cryptographic hash to\nprevent subsequent tampering. An audit log must record the precise IP\naddress, timestamp, device identifier, and OTP logs associated with the\nsigning event."
+  },
+  {
+   "num": "9",
+   "heading": "0 Effective Date:",
+   "text": "This Circular shall take effect from 1 January 2027."
+  },
+  {
+   "num": "10",
+   "heading": "0 Enquiries",
+   "text": "All enquiries regarding this Circular should be directed to the undersigned.\n\nThank you.\n\nA. M. Saleem\nDirector, Surveillance Department.\n\nPage 4 of 4 Public"
+  }
+ ],
+ "parser": 2
+}

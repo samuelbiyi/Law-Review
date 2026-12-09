@@ -1,0 +1,36 @@
+{
+ "id": "naicom-service-level-agreement",
+ "title": "Service Level Agreement (NAICOM)",
+ "cap": null,
+ "collection": "Circular (NAICOM)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the National Insurance Commission",
+ "regulator": "NAICOM",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "National Insurance Commission website",
+   "url": "https://naicom.gov.ng/wp-content/uploads/2026/05/NAICOM-SLA.pdf"
+  }
+ ],
+ "text_hash": "dbc1731781b196fc",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Evidence of capital",
+   "text": "importation where\napplicable"
+  },
+  {
+   "num": "2",
+   "heading": "Letter of comfort",
+   "text": "confirming the assets,\nliabilities and share\n\nS/N Service Document required Application Timeline Cost Procedures\nprocess (in days) number/email\nstructures have been\nharmonized"
+  },
+  {
+   "num": "3",
+   "heading": "Final Court order",
+   "text": "Authorizing\nMerger/acquisition.\n\nThe National Insurance Commission is committed to efficient, transparent, and timely service delivery in\naccordance with this Service Level Agreement. The timelines stipulated herein shall apply upon receipt of complete\nand accurate documentation.\nAs a future focused regulator, the Commission will continuously review and improve its processes, adopt\ninnovative solutions, and enhance service delivery in line with global best practices, while promoting efficiency,\ntransparency, and ease of doing business to meet evolving stakeholder needs\n\n102"
+  }
+ ],
+ "parser": 2
+}

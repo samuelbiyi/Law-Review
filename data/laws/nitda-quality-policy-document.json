@@ -1,0 +1,26 @@
+{
+ "id": "nitda-quality-policy-document",
+ "title": "Quality Policy Document (NITDA)",
+ "cap": null,
+ "collection": "Circular (NITDA)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the National Information Technology Development Agency",
+ "regulator": "NITDA",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "National Information Technology Development Agency website",
+   "url": "https://nitda.gov.ng/wp-content/uploads/2026/06/QUALITY-POLICY-DOCUMENT.pdf"
+  }
+ ],
+ "text_hash": "c440babba5849954",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "ISSUE NO: 2.0 REVISION NO: 01 DOCUMENT NO: NITDA QMS05001",
+   "text": "ISSUE NO: 2.0 REVISION NO: 01 DOCUMENT NO: NITDA QMS05001\n\nNational Information Tect\nDevel\nevelopment Agenc y\n\nISSUE DATE: APRIL 2026 | NEXT REVIEW DATE: APRIL 2028 | CLASSIFICATION: INTERNAL &\n\nNITDA QUALITY POLICY STATEMENT\n\nNITDA, in line with our strategic mandate is committed to make\n\nNigeria a digitally empowered nation, fostering inclusive economic\n\ngrowth through technological innovation.\n\nEmphasizing on a customer-centric approach and excellence in\n\nservice delivery, we will proactively drive digital transformation to\n\nempower Nigerians through digital innovation, accessibility, and\n\nenabling regulations using global best practices to\n\nexceed stakeholder expectations.\n\nOur commitment to continuous collaboration,\n\npartnerships ensure compliance with\n\nregulatory, and contractual requirements related to the Quality\n\nManagement System of our services and operations.\n\nThis Quality Policy affirms\n\ncontinual improvement of our processes\n\nframework for NITDA Quality Objectives and is the primary policy\n\nfrom which all other related policies emanate."
+  }
+ ],
+ "parser": 2
+}

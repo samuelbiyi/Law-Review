@@ -1,0 +1,36 @@
+{
+ "id": "sec-view-circular",
+ "title": "View Circular>> (SEC)",
+ "cap": null,
+ "collection": "Circular (SEC)",
+ "jurisdiction": "Federal",
+ "year": null,
+ "status": "Issued by the Securities and Exchange Commission",
+ "regulator": "SEC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Securities and Exchange Commission website",
+   "url": "https://sec.gov.ng/documents/87/CIRCULAR-TO-ALL-BANKS-AND-OTHER-FINANCIAL-INSTITUTIONS.pdf"
+  }
+ ],
+ "text_hash": "8ac333695fae1e0e",
+ "sections": [
+  {
+   "num": "2",
+   "heading": "Discontinuation of actual address verification in account opening, for customer",
+   "text": "with the Bank Verification Number (BVN).\n\n3, Banks should begin to embed BVN biometric data in payment cardscustissue d\nhenceforth, to facilitate off-line BVN verification and biometric-based omer\nauthentication on such payment devices as, ATMs, POS, Kiosks, etc."
+  },
+  {
+   "num": "4",
+   "heading": "Approval of BVN Watch-listing modalities and release by CBN offornece ssary",
+   "text": "Credit Risk Management System (CRMS) data, to facilitate its use enriching\nthe BVN watch-list."
+  },
+  {
+   "num": "5",
+   "heading": "Savings account customers with BVN should be allowed to depositaccou",
+   "text": "more than N2,000,000.00 (two million naira) in value into their\ncustomer, per day.\n\nPlease be guided and ensure strict compliance with the content of this circular.\n\n‘Dipo Fatgkun\nDirector, Banking & Payments System Department"
+  }
+ ],
+ "parser": 2
+}

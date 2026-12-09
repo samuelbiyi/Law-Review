@@ -1,0 +1,81 @@
+{
+ "id": "nitda-public-internet-access",
+ "title": "Public Internet Access (NITDA)",
+ "cap": null,
+ "collection": "Circular (NITDA)",
+ "jurisdiction": "Federal",
+ "year": 2020,
+ "status": "Issued by the National Information Technology Development Agency",
+ "regulator": "NITDA",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "National Information Technology Development Agency website",
+   "url": "https://nitda.gov.ng/wp-content/uploads/2020/11/PIA-Registration-Forms-Final1.pdf"
+  }
+ ],
+ "text_hash": "6be36f563b0f8149",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Comprehensive Company Profile including the organizational structure, resume of key",
+   "text": "managerial and technical staff with addresses, phone numbers and email address."
+  },
+  {
+   "num": "2",
+   "heading": "Evidence of Incorporation and/or registration with Corporate Affairs Commission. Company",
+   "text": "must enclose Certified True Copies of Certificate of Incorporation; including copies of the\nfollowing:\na. Memorandum and article of association which must show that the company has\nICT related activities as part of its objectives.\nb. Copy of CAC Form CO2 and CO7."
+  },
+  {
+   "num": "3",
+   "heading": "Evidence of Current Tax Clearance Certificate for the last three years.",
+   "text": "6P a g e NITDA/PIASP-01"
+  },
+  {
+   "num": "4",
+   "heading": "Evidence of filling of Annual Returns to CAC.",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "Evidence of Expatriate Quota, where necessary.",
+   "text": ""
+  },
+  {
+   "num": "6",
+   "heading": "Relevant Curriculum Vitae of Principal Officers and Technical Staff.",
+   "text": ""
+  },
+  {
+   "num": "7",
+   "heading": "An Affidavit that:",
+   "text": "a. The company is not bankrupt;\nb. The claim made, and information provided are true and correct in all ramifications;\nc. No Director of the company (past or present) has ever been convicted of criminal\noffences relating to fraud; and\nd. discloses whether any officer of NITDA is a former or present director, shareholder or\nhas any pecuniary interest in the registration."
+  },
+  {
+   "num": "8",
+   "heading": "Current Company Audited Account;",
+   "text": ""
+  },
+  {
+   "num": "9",
+   "heading": "Comprehensive Customer Service and support policy",
+   "text": ""
+  },
+  {
+   "num": "10",
+   "heading": "Customer Service Plan",
+   "text": ""
+  },
+  {
+   "num": "11",
+   "heading": "Data Protection Policy Document",
+   "text": ""
+  },
+  {
+   "num": "12",
+   "heading": "Incidence report form or template",
+   "text": "7P a g e NITDA/PIASP-01"
+  }
+ ],
+ "parser": 2
+}

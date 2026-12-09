@@ -1,0 +1,46 @@
+{
+ "id": "nitda-device-type-approval",
+ "title": "Device Type Approval (NITDA)",
+ "cap": null,
+ "collection": "Circular (NITDA)",
+ "jurisdiction": "Federal",
+ "year": 2020,
+ "status": "Issued by the National Information Technology Development Agency",
+ "regulator": "NITDA",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "National Information Technology Development Agency website",
+   "url": "https://nitda.gov.ng/wp-content/uploads/2020/11/OEMTypeApprovalForm1.pdf"
+  }
+ ],
+ "text_hash": "3a8d04e90a04952f",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "RESPONSIBILITY AND DISCLOSURES",
+   "text": "The OEM must take ultimate responsibility for their product brand\nin terms of integrity, quality, reliability, and service.\nThe OEM will provide continuous support (including training, skills\ntransfer, certification, product warranties, etc.) to partners,\nresellers, and the rest of the channel, as per its reseller\nagreements with its channel partners.\nThese include access to OEM-developed design and deployment\ntools to enable more effective service delivery.\nThe OEM will share all applicable required technical information;\nincluding both public and confidential product information with\nNITDA where necessary.\nAll information provided as part of the OEM Registration process\n(including technical details, performance figures, measurements,\netc.) must be guaranteed to be accurate to the best of the OEM’s\nabilities. Any deliberate inaccuracies may result in blacklisting of\nthe OEM.\n\n3P a g e NITDA/ITL-02"
+  },
+  {
+   "num": "2",
+   "heading": "MANUFACTURING CERTIFCIATIONS",
+   "text": "Manufacturing and design quality processes: ISO 9001:2015\nWindows Hardware Certification (for PC, Laptop)\nCompatibility Test Suite Certification (Android for Tablet)\nSupport for Nigerian Languages (Hardware and Software Support)"
+  },
+  {
+   "num": "3",
+   "heading": "PRODUCT EVALUATION Accept Do not",
+   "text": "A physical Lab test/evaluation of each product to be submitted as\npart of the technical product certification process.\nAll required technical information (datasheets, technical specs,\ncertificates, white papers, etc.) must accompany the type approval\napplication. Failure to provide required information up front will\ndelay the process.\nIn certain cases, NITDA may request longer-term evaluation of\ncertain product models. This will be arranged with OEMs as\nrequired."
+  },
+  {
+   "num": "4",
+   "heading": "AFTER SALES SUPPORT Accept Do not",
+   "text": "All supplied products and systems, except where specifically\nexcluded, must include the following standard warranty and support\ncontract:\nCountrywide on-site with full coverage (parts and labour for entire\nItem, upgrades, and accessories) during office hours (8:00 - 17:00),\nwithin 3-7 business-days turnaround. This warranty is for 1 year\n(12 months) from date of delivery.\n\n4P a g e NITDA/ITL-02"
+  },
+  {
+   "num": "5",
+   "heading": "BATCH REPORTING Accept Do not",
+   "text": "Registered OEMs shall send to NITDA verifiable product testing\nreport as identified on PART C 3 on all batches of devices/\nproducts assembled/ manufactured before sale to the public.\n\nUNDERTAKING:\n\nI/We _____________________________________________ hereby certify that the\ninformation supplied in this application form is true in all respects and give an\nundertaking that upon grant of the License, I/We shall abide by the terms and conditions\nupon which the License is granted. I/We accept that my/our license maybe revoked, and\nthe appropriate penalty applied if it is established that I/We have been granted license\nbased on incorrect information and I/We will not sell uncertified products in Nigeria.\nContravention of this condition may result in blacklisting of our company, sales channels,\nsupplier, or product.\n\n___________________________________\n\nSIGNED DATE\nCertified Passport Photographs of authorized representative & Company Seal.\n\n5P a g e NITDA/ITL-02\n6P a g e NITDA/ITL-02"
+  }
+ ],
+ "parser": 2
+}

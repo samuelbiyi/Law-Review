@@ -1,0 +1,46 @@
+{
+ "id": "sec-maintaining-and-updating-comprehensive-investors-shareholders-account-information-published-march-13-2020",
+ "title": "Maintaining And Updating Comprehensive Investors/Shareholders Account Information Published: March 13, 2020 (SEC)",
+ "cap": null,
+ "collection": "Circular (SEC)",
+ "jurisdiction": "Federal",
+ "year": 2020,
+ "status": "Issued by the Securities and Exchange Commission",
+ "regulator": "SEC",
+ "instrument": "Circular",
+ "sources": [
+  {
+   "name": "Securities and Exchange Commission website",
+   "url": "https://sec.gov.ng/for-investors/keep-track-of-circulars/maintaining-and-updating-comprehensive-investorsshareholders-account-information/"
+  }
+ ],
+ "text_hash": "4fb8fb42b9eb29d4",
+ "sections": [
+  {
+   "num": "2",
+   "heading": "Central Securities Clearing System (CSCS) should send to all Brokers, in an editable forma…",
+   "text": "Central Securities Clearing System (CSCS) should send to all Brokers, in an editable format, a list of the respective Broker clients with incomplete records, for the Brokers to update and revert to CSCS."
+  },
+  {
+   "num": "3",
+   "heading": "No trades/transaction should be effected on any client/investor account without an updated and validated KYC information.",
+   "text": ""
+  },
+  {
+   "num": "4",
+   "heading": "Where a transaction is consummated on an account without the relevant KYC or updated and validated information, the Broker shall be sanctioned accordingly.",
+   "text": ""
+  },
+  {
+   "num": "5",
+   "heading": "CSCS should ensure transmission of full information to the Registrars following transactions.",
+   "text": ""
+  },
+  {
+   "num": "6",
+   "heading": "Registrars should ensure that new or updated investors/shareholders information transmitte…",
+   "text": "Registrars should ensure that new or updated investors/shareholders information transmitted to them are properly captured in the relevant company’s register of members\nThe relevant Capital Market Operators are hereby advised to note that monitoring and enforcement of strict compliance with the foregoing will commence on April 1, 2020.\nKeep Track of Circulars\nMaintaining And Updating Comprehensive Investors/Shareholders Account Information"
+  }
+ ],
+ "parser": 2
+}
