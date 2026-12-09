@@ -8,9 +8,10 @@ bad = collections.Counter()
 pages = list(SITE.rglob("*.html"))
 for f in pages:
     for h in re.findall(r'href="([^"#?]+)', f.read_text()):
-        if h.startswith(("http", "mailto:")) or "${" in h:
+        if h.startswith(("http", "mailto:", "data:")) or "${" in h:
             continue
-        if not (f.parent / h).resolve().exists():
+        t = (SITE / h.lstrip("/")) if h.startswith("/") else (f.parent / h)
+        if not t.resolve().exists():
             bad[h] += 1
 empty = sum(1 for f in (SITE / "laws").rglob("*.html") if "No text captured" in f.read_text())
 idx = (SITE / "search.json").stat().st_size // 1024

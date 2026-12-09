@@ -102,6 +102,8 @@ button.copy{font:13px var(--sans);border:1px solid var(--line2);background:var(-
 footer{border-top:1px solid var(--line);font-size:13px;color:var(--mut)}footer div{max-width:1160px;margin:auto;padding:26px 20px;display:flex;gap:30px;flex-wrap:wrap;justify-content:space-between}
 """
 
+from design import CSS, LOGO, ICON  # design system v2 overrides the CSS above
+
 NAV = [("Explore Laws", "laws/index.html"), ("Findings", "findings/index.html"), ("Cases & Enforcement", "cases.html"),
        ("Intelligence", "intelligence.html"), ("Bills & Reform", "reform.html"), ("Coverage", "coverage.html")]
 
@@ -128,11 +130,13 @@ def page(title, body, depth=0, on=None, desc=""):
     r = "../" * depth
     nav = "".join(f'<a href="{r}{u}" class="{"on" if on == n else ""}">{n}</a>' for n, u in NAV)
     return f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)} · {NAME}</title><meta name="description" content="{e(desc or 'Nigerian law, checked section by section.')}"><link rel="stylesheet" href="{r}style.css"></head>
-<body data-root="{r}"><a class="skip" href="#main">Skip to content</a><header class="top"><div class="bar"><a class="wm" href="{r}index.html"><b>§</b>{NAME}</a>
-<nav class="nav" aria-label="Main">{nav}</nav><details class="mnav"><summary aria-label="Menu">Menu</summary><div>{nav}</div></details><a class="askbtn" href="{r}ask.html">Ask the Law</a></div></header>
-<main id="main">{body}</main><footer><div><span><b style="font-family:var(--serif)">{NAME}</b> · Independent analysis of Nigerian law. Not legal advice.</span>
-<span><a href="{r}news.html">Law in the news</a> · <a href="{r}method.html">Methodology</a> · <a href="{r}coverage.html">Coverage</a> · Updated {TODAY}</span></div></footer>{SEARCH_JS}{TM_JS}</body></html>"""
+<title>{e(title)} · {NAME}</title><meta name="description" content="{e(desc or 'Nigerian law, checked section by section.')}"><meta name="theme-color" content="#ffffff">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{r}style.css">
+<link rel="icon" href="data:image/svg+xml,{LOGO.replace('class="mark" ', 'xmlns="http://www.w3.org/2000/svg" ').replace('var(--acc)', '%231b5e3b').replace('#', '%23').replace('%23%231b','%231b').replace('"', "'")}"></head>
+<body data-root="{r}"><a class="skip" href="#main">Skip to content</a><header class="top"><div class="bar"><a class="wm" href="{r}index.html" aria-label="{NAME} home">{LOGO}{NAME}</a>
+<nav class="nav" aria-label="Main">{nav}</nav><details class="mnav"><summary aria-label="Menu">Menu</summary><div>{nav}<a href="{r}ask.html">Ask the Law</a></div></details><a class="btn" href="{r}ask.html">Ask the Law</a></div></header>
+<main id="main">{body}</main><footer><div><span style="display:flex;align-items:center;gap:8px;color:var(--ink)">{LOGO}<b style="font-weight:600;letter-spacing:-.02em">{NAME}</b></span>
+<span>Independent analysis of Nigerian law. Not legal advice.</span><span><a href="{r}news.html">Law in the news</a> · <a href="{r}method.html">Methodology</a> · <a href="{r}coverage.html">Coverage</a></span></div></footer>{SEARCH_JS}{TM_JS}</body></html>"""
 
 
 CODE_LAWS = set()  # Acts whose substance is a Code in the Schedule (Criminal Code, Penal Code)
@@ -175,7 +179,7 @@ def item(f, r):
     u = f["scores"]["urgency"]
     lab, cls = STATUS[f["status"]]
     where = f"{f['law_title']}" + (f", {secl(f['section'], f['law_id'])}" if f["section"] else "")
-    return f"""<div class="item"><div class="sc {urg_cls(u)}" title="Reform priority, provisional">{u:g}</div><div>
+    return f"""<div class="item"><div class="sc {urg_cls(u)}" title="Reform priority, provisional, out of 10">Priority {u:g}</div><div>
 <h3><a href="{r}findings/{f['id']}.html">{e(headline(f))}</a></h3><div class="meta"><span class="pill {cls}">{lab}</span>{e(where)}</div></div></div>"""
 
 
@@ -324,10 +328,14 @@ def main():
     for d in ("findings", "laws", "subjects"):
         (SITE / d).mkdir(parents=True)
     (SITE / "style.css").write_text(CSS)
+    shutil.copytree(SITE.parent / "assets" / "fonts", SITE / "fonts")
     reg = registry()
     for lid in reg:
         pass
     laws = {lid: load_json(LAWS / f"{lid}.json") for lid in reg}
+    for law in laws.values():
+        for x in law["sources"]:
+            x["name"] = {"Text used (LFN dataset on GitHub)": "Laws of the Federation 2004 (public copy)"}.get(x["name"], x["name"])
     for law in laws.values():  # drop empty headings (e.g. bare schedule titles) from pages and navigation
         law["sections"] = [x for x in law["sections"] if x["text"].strip()]
     for lid, law in laws.items():
@@ -448,7 +456,7 @@ def main():
                    for lid, v in sorted(reg.items(), key=lambda kv: kv[1]["title"]))
     (SITE / "laws" / "index.html").write_text(page("Explore laws", f"""<p class="kick">Explore laws</p><h1>Nigerian legislation</h1>
 <p class="lede">{len(reg)} laws, {nsec:,} provisions: {", ".join(f"{n} {j}" for j, n in Counter(v.get("jurisdiction", "Federal") for v in reg.values()).most_common())}. More are added with every run; see <a href="../coverage.html">coverage</a>.</p>
-<form class="search" role="search"><input id="q" type="search" placeholder="Search laws and provisions" aria-label="Search"><button>Search</button></form><div class="res" id="res"></div>
+<form class="search left" role="search">{ICON['search']}<input id="q" type="search" placeholder="Search laws and provisions" aria-label="Search"><button aria-label="Search">{ICON['arrow']}</button></form><div class="res" id="res"></div>
 <h2>By jurisdiction</h2><div class="grid4">{jur_tiles}</div><h2>By subject</h2><div class="grid4">{tiles}</div><h2>All laws</h2><table><tr><th>Law</th><th>Year</th><th>Cap.</th><th>Findings</th></tr>{rows}</table>""", 1, "Explore Laws"))
     for s, ids in by_subj.items():
         lst = "".join(f'<div class="item"><div class="sc">{len(by_law.get(i, []))}</div><div><h3><a href="../laws/{i}.html">{e(reg[i]["title"])}</a></h3><div class="meta">{reg[i].get("year") or ""} · {reg[i]["sections"]} provisions</div></div></div>'
@@ -494,12 +502,20 @@ def main():
         clusters[(f["category"], f["law_id"])].append(f)
     cl = sorted(clusters.items(), key=lambda kv: -(max(x["scores"]["urgency"] for x in kv[1]) + 0.15 * min(len(kv[1]), 10)))
 
+    PHRASE = {"vague_offence": "{n} offence{s} rest on undefined words", "warrantless_power": "{n} power{s} to act without a warrant",
+              "unfettered_discretion": "{n} provision{s} give open-ended discretion", "eroded_penalty": "{n} fine{s} worn away by inflation",
+              "reverse_burden": "{n} provision{s} shift the burden of proof to the accused", "immunity": "{n} provision{s} shield officials from suit",
+              "ouster": "Courts shut out of review", "death_penalty": "{n} offence{s} carry the death penalty", "corporal_punishment": "{n} provision{s} allow whipping or caning",
+              "military_era": "Still refers to military-era bodies", "colonial_era": "Still refers to colonial institutions", "obsolete_currency": "Sums still stated in pounds and shillings",
+              "spent_deadline": "{n} deadline{s} that have already passed", "broken_xref": "{n} reference{s} to sections that do not exist", "unused_definition": "{n} defined term{s} never used",
+              "unresolved_law": "Refers to laws not found in the corpus", "old_instrument": "Cites Decrees and Ordinances by their old form", "hard_labour": "Still provides for hard labour", "text_slip": "Drafting slips"}
+
     def cluster_card(key, fs, r):
         cat, lid = key
         top = max(x["scores"]["urgency"] for x in fs)
         n = len(fs)
         secs = ", ".join(secl(x["section"], lid) for x in fs[:4] if x["section"]) + ("…" if n > 4 else "")
-        return f"""<div class="item"><div class="sc {urg_cls(top)}">{top:g}</div><div><h3><a href="{r}findings/{fs[0]['id']}.html">{e(reg[lid]['title'])}: {n} × {e(CATS[cat][0].lower())}</a></h3>
+        return f"""<div class="item"><div class="sc {urg_cls(top)}">Priority {top:g}</div><div><h3><a href="{r}findings/{fs[0]['id']}.html">{e(reg[lid]['title'])}: {e(PHRASE.get(cat, CATS[cat][0]).format(n=n, s='' if n == 1 else 's'))}</a></h3>
 <div class="meta"><span class="pill {STATUS[fs[0]['status']][1]}">{STATUS[fs[0]['status']][0]}</span>{e(secs)}</div></div></div>"""
 
     cat_rows = "".join(f'<div><a href="#{c}">{e(CATS[c][0])}</a><span class="b" style="width:{min(100, 100 * len(v) / max(len(x) for x in by_cat.values())):.0f}%"></span><span>{len(v)}</span></div>'
@@ -520,19 +536,33 @@ def main():
              ("Law in Practice", "How often a law is used in court and enforcement, and how cases end.", "cases.html"),
              ("Legislative Impact Simulator", "Change a provision and see what else breaks.", "reform/simulator.html"),
              ("One Country, Different Laws", "Compare how the 36 states and the FCT treat the same issue.", "intelligence.html#states")]
-    home = f"""<div class="grid2" style="align-items:end"><div><p class="kick">Nigeria Law Check</p><h1>Understand Nigerian law.</h1>
-<p class="lede">Explore legislation, court decisions and the laws shaping everyday life, checked section by section for what is broken, outdated or open to abuse.</p></div><div></div></div>
-<form class="search" role="search" style="margin-top:22px"><input id="q" type="search" placeholder="Search a law, a section or a phrase: Police Act, without warrant, false news" aria-label="Search"><button>Search</button></form>
-<div class="hints">Try: <a href="?q=without+warrant">without warrant</a><a href="?q=sedition">sedition</a><a href="?q=land+use">Land Use Act</a><a href="ask.html">Ask a question →</a></div><div class="res" id="res"></div>
-<div class="grid4" style="margin-top:42px"><div class="stat"><div class="fig">{len(reg)}</div><div class="figl">federal Acts in the corpus</div></div>
-<div class="stat"><div class="fig">{nsec:,}</div><div class="figl">provisions, each with its own page</div></div><div class="stat"><div class="fig">{len(F):,}</div><div class="figl">issues detected</div></div>
-<div class="stat"><div class="fig">{colonial}</div><div class="figl">Acts dating from before 1960</div></div></div>
-<div class="grid2"><div><h2 class="rule">What needs fixing</h2>{''.join(cluster_card(k, v, '') for k, v in cl[:8])}<p><a href="findings/index.html">All findings →</a></p></div>
-<div><h2 class="rule">When the law was written</h2><p class="meta">Issues detected, by decade the Act was made</p><div class="bars" style="font-size:13px">{dec_bars.replace('220px','60px')}</div>
-<h2 class="rule">Explore by subject</h2>{''.join(f'<div style="padding:6px 0;border-bottom:1px solid var(--line)"><a href="subjects/{s}.html">{e(SUBJ_LABEL[s])}</a> <span class="meta">{len(by_subj[s])}</span></div>' for s in sorted(by_subj, key=lambda s: -len(by_subj[s]))[:10])}</div></div>
-<h2 class="rule">The law in the news</h2>{news_list(NEWS, '', 6, True, reg)}<p><a href="news.html">More reporting →</a></p>
-<h2 class="rule">Intelligence tools</h2><div class="grid3">{''.join(f'<div class="tool"><h3><a href="{u}">{n}</a></h3><p>{d}</p></div>' for n, d, u in tools)}</div>"""
-    (SITE / "index.html").write_text(page("Understand Nigerian law", home.replace('grid-template-columns:220px', 'grid-template-columns:60px')))
+    seen_c, home_cl = set(), []
+    for k, v in cl:
+        if k[0] not in seen_c and k[0] not in ("unresolved_law", "text_slip", "unused_definition"):
+            seen_c.add(k[0]); home_cl.append((k, v))
+        if len(home_cl) == 6:
+            break
+    tools = [("clock", "Legal Time Machine", "Read a law as it stood on any date.", "intelligence/time-machine.html"),
+             ("shield", "Discretion &amp; Safeguards Index", "Who holds which powers, and what checks them.", "intelligence/powers.html"),
+             ("scale", "Law in Practice", "How often laws are used in court, and how cases end.", "cases.html"),
+             ("edit", "Impact Simulator", "Change a section and see what else breaks.", "reform/simulator.html"),
+             ("map", "One Country, Different Laws", "How the states treat the same issue.", "intelligence.html#states"),
+             ("news", "Law in the news", "Reporting linked to the laws it is about.", "news.html")]
+    entry = [("book", "Explore laws", f"{len(reg):,} laws, every section on its own page.", "laws/index.html"),
+             ("alert", "What needs fixing", f"{len(F):,} issues found, ranked by priority.", "findings/index.html"),
+             ("search", "Ask the Law", "Ask in plain English and get the sections that apply.", "ask.html")]
+    home = f"""<section class="hero"><h1>Understand Nigerian law.</h1>
+<p class="lede">Every federal law, section by section, with what is broken, outdated or open to abuse.</p>
+<form class="search" role="search">{ICON['search']}<input id="q" type="search" placeholder="Search a law, a section or a phrase" aria-label="Search"><button aria-label="Search">{ICON['arrow']}</button></form>
+<div class="chips"><a class="chip" href="?q=without+warrant">Without warrant</a><a class="chip" href="?q=police+act">Police Act</a><a class="chip" href="?q=land+use">Land Use Act</a><a class="chip" href="?q=false+news">False news</a><a class="chip" href="?q=freedom+of+information">Freedom of information</a></div>
+<div class="res" id="res"></div></section>
+<div class="grid3" style="margin-top:72px">{''.join(f'<a class="card" href="{u}"><div class="ic">{ICON[i]}</div><h3>{n}</h3><p>{d}</p></a>' for i, n, d, u in entry)}</div>
+<h2>What needs fixing</h2>{''.join(cluster_card(k, v, '') for k, v in home_cl)}<p style="margin-top:18px"><a href="findings/index.html">See all findings</a></p>
+<h2>Tools</h2><div class="grid3">{''.join(f'<a class="card" href="{u}"><div class="ic">{ICON[i]}</div><h3>{n}</h3><p>{d}</p></a>' for i, n, d, u in tools)}</div>
+{f'<h2>The law in the news</h2>{news_list(NEWS, "", 5, True, reg)}<p style="margin-top:18px"><a href="news.html">More reporting</a></p>' if NEWS else ''}
+<h2>Browse by subject</h2><div class="chips" style="justify-content:flex-start">{''.join(f'<a class="chip" href="subjects/{s}.html">{e(SUBJ_LABEL[s])} · {len(by_subj[s])}</a>' for s in sorted(by_subj, key=lambda s: -len(by_subj[s])) if s != "other")}</div>
+<div class="figs"><span><b>{len(reg):,}</b>laws</span><span><b>{nsec:,}</b>provisions</span><span><b>{len(F):,}</b>issues detected</span><span><b>{colonial}</b>Acts from before 1960</span></div>"""
+    (SITE / "index.html").write_text(page("Understand Nigerian law", home))
 
 
     # ---------- Discretion & Safeguards Index ----------
@@ -609,9 +639,9 @@ f.addEventListener('submit',e=>{{e.preventDefault();const v=+yr.value;if(v>=1900
     (SITE / "reform.html").write_text(feature("Bills &amp; Reform", "Bills &amp; Reform", "Bills before the National Assembly, reform priorities and a simulator for testing amendments.", [
         ("bills", "Bills tracker", "Bills with sponsor, stage and what they would change in existing law.", "No bills tracked yet."),
         ("simulator", '<a href="reform/simulator.html">Legislative Impact Simulator</a>', "Edit a provision, change a penalty or repeal a section, and see which references, definitions and powers are affected.", "First version live.")], "Bills & Reform"))
-    (SITE / "ask.html").write_text(page("Ask the Law", f"""<p class="kick">Ask the Law</p><h1>Ask a question about Nigerian law.</h1>
-<p class="lede">Answers will cite the exact sections they rely on. Until question answering goes live, search the corpus directly.</p>
-<form class="search" role="search"><input id="q" type="search" placeholder="Can the police search my phone without a warrant?" aria-label="Question"><button>Search</button></form><div class="res" id="res"></div>""", 0, None))
+    (SITE / "ask.html").write_text(page("Ask the Law", f"""<section class="hero"><h1>Ask the Law</h1>
+<p class="lede">Answers will cite the exact sections they rely on. For now, search the corpus directly.</p>
+<form class="search" role="search">{ICON['search']}<input id="q" type="search" placeholder="Can the police search my phone without a warrant?" aria-label="Question"><button aria-label="Search">{ICON['arrow']}</button></form><div class="res" id="res"></div>""", 0, None))
 
 
     # ---------- Cases & Enforcement ----------

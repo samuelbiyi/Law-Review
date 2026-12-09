@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## 2026-12-09 · Design v2
+- Full redesign after owner feedback: self-hosted Inter and Source Serif, new mark and favicon, search-first homepage, entry and tool cards with line icons, varied plain-English finding headlines, status dots instead of uppercase pills, soft statute panels, pill tabs.
+
 ## 2026-12-08 · QA
 - pipeline/qa.py runs after every build: 21,523 pages, 0 broken internal links; writes QUALITY_REPORT.md.
 

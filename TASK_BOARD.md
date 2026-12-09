@@ -10,7 +10,7 @@ Status: todo · doing · done · blocked. Owner = workstream (see mandate §3).
 | T004 | Two-reader AI review via Batch API | Verification | key | Resumable, budget-capped | done | pipeline/review.py |
 | T005 | Control files | Orchestrator | – | Files in repo | done | *.md |
 | T006 | Status taxonomy per mandate §25 | Verification | – | No "verified" without source + cross-check | done | build_site.py |
-| T007 | Design system v1 | Design | – | DESIGN_SYSTEM.md + CSS | done | pipeline/build_site.py |
+| T007 | Design system v2 (owner: america.gov-level clean) | Design | – | DESIGN_SYSTEM.md + design.py | done | pipeline/design.py |
 | T008 | Provision pages | Frontend | T001 | Every section has a URL | done | build_site.py |
 | T009 | Clustered findings on home | Editorial | T003 | No flood of near-duplicates | done | build_site.py |
 | T010 | Coverage page | Orchestrator | T001 | Discovered/parsed/analysed/gaps shown | done | build_site.py |
