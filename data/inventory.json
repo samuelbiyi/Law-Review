@@ -5146,9 +5146,9 @@
    "title": "Transfer of Convicted Offenders Act 2013",
    "jurisdiction": "Federal",
    "sources": {
-    "corpus": "transfer-of-convicted-offenders-act-2013"
+    "corpus": "transfer-of-convicted-offenders-act-2013-14754"
    },
-   "acquired": "transfer-of-convicted-offenders-act-2013"
+   "acquired": "transfer-of-convicted-offenders-act-2013-14754"
   },
   "transferconvictedoffendersenactmentenforcement": {
    "title": "Transfer of Convicted Offenders Enactment and Enforcement Act",
@@ -6133,7 +6133,8 @@
    "title": "2026 Appropriation Act →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/AppropriationAct20152.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/AppropriationAct20152.pdf",
+    "corpus": "2026-appropriation-act"
    },
    "acquired": "2026-appropriation-act"
   },
@@ -6141,7 +6142,8 @@
    "title": "Official Gazette Electoral Act, 2026 →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2026/11/Official-Gazette-Electoral-Act-2026.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2026/11/Official-Gazette-Electoral-Act-2026.pdf",
+    "corpus": "official-gazette-electoral-act-2026"
    },
    "acquired": "official-gazette-electoral-act-2026"
   },
@@ -6150,7 +6152,8 @@
    "jurisdiction": "Federal",
    "sources": {
     "plac_acts": "https://placng.org/i/wp-content/uploads/2025/05/North-Central-Development-Commision-Establishment-Act-2024.pdf",
-    "faolex": "http://faolex.fao.org/docs/pdf/nig235337.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig235337.pdf",
+    "corpus": "north-central-development-commission-establishment-act-2024"
    },
    "acquired": "north-central-development-commission-establishment-act-2024"
   },
@@ -6158,7 +6161,8 @@
    "title": "Constitution of the Federal Republic of Nigeria, 1999 (Fifth Alteration) (No. 37) Act, 2023 →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-34-Act-2023.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2023/05/Constitution-of-the-Federal-Republic-of-Nigeria-1999-Fifth-Alteration-No.-34-Act-2023.pdf",
+    "corpus": "constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-37-act-2023"
    },
    "acquired": "constitution-of-the-federal-republic-of-nigeria-1999-fifth-alteration-no-37-act-2023"
   },
@@ -6166,7 +6170,8 @@
    "title": "National Social Investment Programme Agency Act 2023 →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2026/09/National-Social-Investment-Programe-Agency-Act-2023.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2026/09/National-Social-Investment-Programe-Agency-Act-2023.pdf",
+    "corpus": "national-social-investment-programme-agency-act-2023"
    },
    "acquired": "national-social-investment-programme-agency-act-2023"
   },
@@ -6174,7 +6179,8 @@
    "title": "Nigerian Meteorological Agency (Establishment) Act, 2022 →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2022/10/Nigerian-Meteorological-Agency-Est-Act-2022.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2022/10/Nigerian-Meteorological-Agency-Est-Act-2022.pdf",
+    "corpus": "nigerian-meteorological-agency-establishment-act-2022"
    },
    "acquired": "nigerian-meteorological-agency-establishment-act-2022"
   },
@@ -6191,7 +6197,8 @@
    "title": "Chartered Institute of Social Work Practitioners Establishment Act, 2022 →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2022/10/Chartered-Institute-of-social-Work-Practioners-Establishment-Act-2022.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2022/10/Chartered-Institute-of-social-Work-Practioners-Establishment-Act-2022.pdf",
+    "corpus": "chartered-institute-of-social-work-practitioners-establishment-act-2022"
    },
    "acquired": "chartered-institute-of-social-work-practitioners-establishment-act-2022"
   },
@@ -6199,7 +6206,8 @@
    "title": "Nigeria Police Act, 2020 →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2020/09/Police-Act-2020.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2020/09/Police-Act-2020.pdf",
+    "corpus": "nigeria-police-act-2020"
    },
    "acquired": "nigeria-police-act-2020"
   },
@@ -6207,7 +6215,8 @@
    "title": "FCT 2017 Statutory Appropriation Act →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/FCT-2018-statutory-appropriation-act.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/FCT-2018-statutory-appropriation-act.pdf",
+    "corpus": "fct-2017-statutory-appropriation-act"
    },
    "acquired": "fct-2017-statutory-appropriation-act"
   },
@@ -6215,7 +6224,8 @@
    "title": "Electoral Act 2010 (Updated) →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2020/02/Electoral-Act-2010.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2020/02/Electoral-Act-2010.pdf",
+    "corpus": "electoral-act-2010-updated"
    },
    "acquired": "electoral-act-2010-updated"
   },
@@ -6223,7 +6233,8 @@
    "title": "2018 Budget Passed by the National Assembly and Assented by President Muhammadu Buhari →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/2018-Appropriation-Act.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/2018-Appropriation-Act.pdf",
+    "corpus": "2018-budget-passed-by-the-national-assembly-and-assented-by-president-muhammadu-buhari"
    },
    "acquired": "2018-budget-passed-by-the-national-assembly-and-assented-by-president-muhammadu-buhari"
   },
@@ -6240,7 +6251,8 @@
    "title": "Avoidance of Double Taxation Agreement Between the Federal Republic of Nigeria and the Kingdom of Spain (Domestication and Enforcement) Act, 2017 →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/Avoidance-of-double-taxation-agreement-between-the-Federal-Republic-of-Nigeria-dn-the-Kingdom-of-spain-Domestication-and-Enforcement-ACT-2017.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/Avoidance-of-double-taxation-agreement-between-the-Federal-Republic-of-Nigeria-dn-the-Kingdom-of-spain-Domestication-and-Enforcement-ACT-2017.pdf",
+    "corpus": "avoidance-of-double-taxation-agreement-between-the-federal-republic-of-nigeria-and-the-kingdom-of-spain-domestication-an"
    },
    "acquired": "avoidance-of-double-taxation-agreement-between-the-federal-republic-of-nigeria-and-the-kingdom-of-spain-domestication-an"
   },
@@ -6248,7 +6260,8 @@
    "title": "Chartered Institute of Local Government and Public Administration Act, 2017 →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/Charterd-Institute-of-Local-Government-and-Public-Administration-Act-2017.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/Charterd-Institute-of-Local-Government-and-Public-Administration-Act-2017.pdf",
+    "corpus": "chartered-institute-of-local-government-and-public-administration-act-2017"
    },
    "acquired": "chartered-institute-of-local-government-and-public-administration-act-2017"
   },
@@ -6274,7 +6287,8 @@
    "title": "North East Development Commission Act 2017 →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/North-East-Development-Commission-Act-2017n.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/North-East-Development-Commission-Act-2017n.pdf",
+    "corpus": "north-east-development-commission-act-2017"
    },
    "acquired": "north-east-development-commission-act-2017"
   },
@@ -6282,7 +6296,8 @@
    "title": "Cyber Crime (Prohibition,Prevention,etc) Act, 2015 →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/CyberCrime_ProhibitionPreventionetc_Act_2015.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/CyberCrime_ProhibitionPreventionetc_Act_2015.pdf",
+    "corpus": "cyber-crime-prohibition-prevention-etc-act-2015"
    },
    "acquired": "cyber-crime-prohibition-prevention-etc-act-2015"
   },
@@ -6308,7 +6323,8 @@
    "title": "Transfer of Convicted Offenders (Enactment and Enforcement) (Amendment) Act, 2013 →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/TransferOfConvictedOffendersAct2013.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/TransferOfConvictedOffendersAct2013.pdf",
+    "corpus": "transfer-of-convicted-offenders-enactment-and-enforcement-amendment-act-2013"
    },
    "acquired": "transfer-of-convicted-offenders-enactment-and-enforcement-amendment-act-2013"
   },
@@ -6325,7 +6341,8 @@
    "title": "Immigtation Act 2015 →",
    "jurisdiction": "Federal",
    "sources": {
-    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/ImmigrationAct2015.pdf"
+    "plac_acts": "https://placng.org/i/wp-content/uploads/2019/12/ImmigrationAct2015.pdf",
+    "corpus": "immigtation-act-2015"
    },
    "acquired": "immigtation-act-2015"
   },
@@ -6342,7 +6359,8 @@
    "title": "Kaduna State Livestock Regulatory Authority Law, No. 14 of 2018",
    "jurisdiction": "Kaduna",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig200512.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig200512.pdf",
+    "corpus": "kaduna-state-livestock-regulatory-authority-law-no-14-of-2018"
    },
    "acquired": "kaduna-state-livestock-regulatory-authority-law-no-14-of-2018"
   },
@@ -6350,7 +6368,8 @@
    "title": "Kaduna Investment Promotion Agency Law, 2015",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig200513.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig200513.pdf",
+    "corpus": "kaduna-investment-promotion-agency-law-2015"
    },
    "acquired": "kaduna-investment-promotion-agency-law-2015"
   },
@@ -6358,7 +6377,8 @@
    "title": "Kaduna State Forestry Law, 2019- 29th May, 2019",
    "jurisdiction": "Kaduna",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig200525.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig200525.pdf",
+    "corpus": "kaduna-state-forestry-law-2019-29th-may-2019"
    },
    "acquired": "kaduna-state-forestry-law-2019-29th-may-2019"
   },
@@ -6366,7 +6386,8 @@
    "title": "Kaduna State Community and Social Development Agency Law, No. 4 0f 2020",
    "jurisdiction": "Kaduna",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig200526.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig200526.pdf",
+    "corpus": "kaduna-state-community-and-social-development-agency-law-no-4-0f-2020"
    },
    "acquired": "kaduna-state-community-and-social-development-agency-law-no-4-0f-2020"
   },
@@ -6374,7 +6395,8 @@
    "title": "Forestry Law, 1998",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig203191.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig203191.pdf",
+    "corpus": "forestry-law-1998"
    },
    "acquired": "forestry-law-1998"
   },
@@ -6382,7 +6404,8 @@
    "title": "National Agricultural Seeds Council Act, 2019",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig203197.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig203197.pdf",
+    "corpus": "national-agricultural-seeds-council-act-2019"
    },
    "acquired": "national-agricultural-seeds-council-act-2019"
   },
@@ -6390,7 +6413,8 @@
    "title": "Order no. NERC/NERC/182/2019 on the mandatory dispatch of hydro power plants in the Nigerian electricity supply industry.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig218499.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig218499.pdf",
+    "corpus": "order-no-nerc-nerc-182-2019-on-the-mandatory-dispatch-of-hydro-power-plants-in-the-nigerian-electricity-supply-industry"
    },
    "acquired": "order-no-nerc-nerc-182-2019-on-the-mandatory-dispatch-of-hydro-power-plants-in-the-nigerian-electricity-supply-industry"
   },
@@ -6398,7 +6422,8 @@
    "title": "Midstream and Downstream Environmental Remediation Fund Regulations, Statutory Instrument no. 36 of 2023.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig218834.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig218834.pdf",
+    "corpus": "midstream-and-downstream-environmental-remediation-fund-regulations-statutory-instrument-no-36-of-2023"
    },
    "acquired": "midstream-and-downstream-environmental-remediation-fund-regulations-statutory-instrument-no-36-of-2023"
   },
@@ -6406,7 +6431,8 @@
    "title": "Regulation",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237140.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237140.pdf",
+    "corpus": "regulation"
    },
    "acquired": "regulation"
   },
@@ -6414,7 +6440,8 @@
    "title": "Gas Distribution System Regulations, Statutory Instrument no. 9 of 2023.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig218873.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig218873.pdf",
+    "corpus": "gas-distribution-system-regulations-statutory-instrument-no-9-of-2023"
    },
    "acquired": "gas-distribution-system-regulations-statutory-instrument-no-9-of-2023"
   },
@@ -6422,7 +6449,8 @@
    "title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig218889.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig218889.pdf",
+    "corpus": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023"
    },
    "acquired": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023"
   },
@@ -6430,7 +6458,8 @@
    "title": "National Strategic Stocks Regulations, Statutory Instrument no. 13 of 2023.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig219145.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig219145.pdf",
+    "corpus": "national-strategic-stocks-regulations-statutory-instrument-no-13-of-2023"
    },
    "acquired": "national-strategic-stocks-regulations-statutory-instrument-no-13-of-2023"
   },
@@ -6438,7 +6467,8 @@
    "title": "Midstream and Downstream Petroleum Alternative Dispute Resolution Regulations, Statutory Instrument no. 10 of 2023.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig219056.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig219056.pdf",
+    "corpus": "midstream-and-downstream-petroleum-alternative-dispute-resolution-regulations-statutory-instrument-no-10-of-2023"
    },
    "acquired": "midstream-and-downstream-petroleum-alternative-dispute-resolution-regulations-statutory-instrument-no-10-of-2023"
   },
@@ -6446,7 +6476,8 @@
    "title": "Midstream Gas Flare Regulations, Statutory Instrument no. 11 of 2023.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig219072.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig219072.pdf",
+    "corpus": "midstream-gas-flare-regulations-statutory-instrument-no-11-of-2023"
    },
    "acquired": "midstream-gas-flare-regulations-statutory-instrument-no-11-of-2023"
   },
@@ -6454,7 +6485,8 @@
    "title": "Gas Pricing and Domestic Demand Regulations, Statutory Instrument no. 7 of 2023.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig219162.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig219162.pdf",
+    "corpus": "gas-pricing-and-domestic-demand-regulations-statutory-instrument-no-7-of-2023"
    },
    "acquired": "gas-pricing-and-domestic-demand-regulations-statutory-instrument-no-7-of-2023"
   },
@@ -6462,7 +6494,8 @@
    "title": "Natural Gas Pipeline Tariff Regulations, Statutory Instrument no. 5 of 2023.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig219182.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig219182.pdf",
+    "corpus": "natural-gas-pipeline-tariff-regulations-statutory-instrument-no-5-of-2023"
    },
    "acquired": "natural-gas-pipeline-tariff-regulations-statutory-instrument-no-5-of-2023"
   },
@@ -6470,7 +6503,8 @@
    "title": "Midstream and Downstream Petroleum Safety Regulations, Statutory Instrument no. 33 of 2023.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig218790.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig218790.pdf",
+    "corpus": "midstream-and-downstream-petroleum-safety-regulations-statutory-instrument-no-33-of-2023"
    },
    "acquired": "midstream-and-downstream-petroleum-safety-regulations-statutory-instrument-no-33-of-2023"
   },
@@ -6478,7 +6512,8 @@
    "title": "Midstream and Downstream Petroleum Environmental Regulations, Statutory Instrument no. 34 of 2023.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig218791.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig218791.pdf",
+    "corpus": "midstream-and-downstream-petroleum-environmental-regulations-statutory-instrument-no-34-of-2023"
    },
    "acquired": "midstream-and-downstream-petroleum-environmental-regulations-statutory-instrument-no-34-of-2023"
   },
@@ -6495,7 +6530,8 @@
    "title": "The Bauchi State Budget Monitoring, Price Intelligence and Public Procurement Agency Law.",
    "jurisdiction": "Bauchi",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig225540.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig225540.pdf",
+    "corpus": "the-bauchi-state-budget-monitoring-price-intelligence-and-public-procurement-agency-law"
    },
    "acquired": "the-bauchi-state-budget-monitoring-price-intelligence-and-public-procurement-agency-law"
   },
@@ -6503,7 +6539,8 @@
    "title": "The Bauchi State Geographic Information Service Law.",
    "jurisdiction": "Bauchi",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig225545.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig225545.pdf",
+    "corpus": "the-bauchi-state-geographic-information-service-law"
    },
    "acquired": "the-bauchi-state-geographic-information-service-law"
   },
@@ -6511,7 +6548,8 @@
    "title": "Nigeria Customs Service Act, no. 35 of 2023.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig224135.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig224135.pdf",
+    "corpus": "nigeria-customs-service-act-no-35-of-2023"
    },
    "acquired": "nigeria-customs-service-act-no-35-of-2023"
   },
@@ -6519,7 +6557,8 @@
    "title": "Nigerian Council of Food Science and Technology (Establishment) Act, no. 11 of 2019.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig224138.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig224138.pdf",
+    "corpus": "nigerian-council-of-food-science-and-technology-establishment-act-no-11-of-2019"
    },
    "acquired": "nigerian-council-of-food-science-and-technology-establishment-act-no-11-of-2019"
   },
@@ -6527,7 +6566,8 @@
    "title": "Liquor Law.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig193500.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig193500.pdf",
+    "corpus": "liquor-law"
    },
    "acquired": "liquor-law"
   },
@@ -6535,7 +6575,8 @@
    "title": "Fund for Rural Development Law.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig193354.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig193354.pdf",
+    "corpus": "fund-for-rural-development-law"
    },
    "acquired": "fund-for-rural-development-law"
   },
@@ -6543,7 +6584,8 @@
    "title": "Border Communities Development Agency (Establishment, etc.,) Amendment Act, 2006",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192644.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192644.pdf",
+    "corpus": "border-communities-development-agency-establishment-etc-amendment-act-2006"
    },
    "acquired": "border-communities-development-agency-establishment-etc-amendment-act-2006"
   },
@@ -6551,7 +6593,8 @@
    "title": "Covid-19 Regulations, 2020",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194512.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194512.pdf",
+    "corpus": "covid-19-regulations-2020"
    },
    "acquired": "covid-19-regulations-2020"
   },
@@ -6559,7 +6602,8 @@
    "title": "Lagos State Infectious Diseases (Emergency Prevention) Regulations 2020",
    "jurisdiction": "Lagos",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194513.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194513.pdf",
+    "corpus": "lagos-state-infectious-diseases-emergency-prevention-regulations-2020"
    },
    "acquired": "lagos-state-infectious-diseases-emergency-prevention-regulations-2020"
   },
@@ -6567,7 +6611,8 @@
    "title": "Acquisition of Land by Aliens Law.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192777.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192777.pdf",
+    "corpus": "acquisition-of-land-by-aliens-law"
    },
    "acquired": "acquisition-of-land-by-aliens-law"
   },
@@ -6575,7 +6620,8 @@
    "title": "Agriculture Law of Enugu State (Cap.10)",
    "jurisdiction": "Enugu",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192807.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192807.pdf",
+    "corpus": "agriculture-law-of-enugu-state-cap-10"
    },
    "acquired": "agriculture-law-of-enugu-state-cap-10"
   },
@@ -6583,7 +6629,8 @@
    "title": "Bush Burning (Prohibition) Law of Enugu State.",
    "jurisdiction": "Enugu",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192810.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192810.pdf",
+    "corpus": "bush-burning-prohibition-law-of-enugu-state"
    },
    "acquired": "bush-burning-prohibition-law-of-enugu-state"
   },
@@ -6591,7 +6638,8 @@
    "title": "Cattle (Taxation and Control) Law.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192814.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192814.pdf",
+    "corpus": "cattle-taxation-and-control-law"
    },
    "acquired": "cattle-taxation-and-control-law"
   },
@@ -6599,7 +6647,8 @@
    "title": "Co-operative Societies Law.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192815.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192815.pdf",
+    "corpus": "co-operative-societies-law"
    },
    "acquired": "co-operative-societies-law"
   },
@@ -6607,7 +6656,8 @@
    "title": "Disease of Animals Law.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192816.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192816.pdf",
+    "corpus": "disease-of-animals-law"
    },
    "acquired": "disease-of-animals-law"
   },
@@ -6615,7 +6665,8 @@
    "title": "Dogs Law.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192817.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192817.pdf",
+    "corpus": "dogs-law"
    },
    "acquired": "dogs-law"
   },
@@ -6623,7 +6674,8 @@
    "title": "Enugu State Agricultural Development Project Law.",
    "jurisdiction": "Enugu",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192818.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192818.pdf",
+    "corpus": "enugu-state-agricultural-development-project-law"
    },
    "acquired": "enugu-state-agricultural-development-project-law"
   },
@@ -6631,7 +6683,8 @@
    "title": "Enugu State Agricultural Loans Scheme Law.",
    "jurisdiction": "Enugu",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192819.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192819.pdf",
+    "corpus": "enugu-state-agricultural-loans-scheme-law"
    },
    "acquired": "enugu-state-agricultural-loans-scheme-law"
   },
@@ -6639,7 +6692,8 @@
    "title": "Enugu State Grains Production Agency Law",
    "jurisdiction": "Enugu",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192859.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192859.pdf",
+    "corpus": "enugu-state-grains-production-agency-law"
    },
    "acquired": "enugu-state-grains-production-agency-law"
   },
@@ -6647,7 +6701,8 @@
    "title": "Enugu State Oil Palm Development Agency Law.",
    "jurisdiction": "Enugu",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192860.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192860.pdf",
+    "corpus": "enugu-state-oil-palm-development-agency-law"
    },
    "acquired": "enugu-state-oil-palm-development-agency-law"
   },
@@ -6655,7 +6710,8 @@
    "title": "Enugu State Rural Water Supply and Sanitation Agency Law.",
    "jurisdiction": "Enugu",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192919.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192919.pdf",
+    "corpus": "enugu-state-rural-water-supply-and-sanitation-agency-law"
    },
    "acquired": "enugu-state-rural-water-supply-and-sanitation-agency-law"
   },
@@ -6663,7 +6719,8 @@
    "title": "Enugu State Water Corporation Law.",
    "jurisdiction": "Enugu",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192922.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192922.pdf",
+    "corpus": "enugu-state-water-corporation-law"
    },
    "acquired": "enugu-state-water-corporation-law"
   },
@@ -6671,7 +6728,8 @@
    "title": "Forest Law",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192923.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192923.pdf",
+    "corpus": "forest-law"
    },
    "acquired": "forest-law"
   },
@@ -6679,7 +6737,8 @@
    "title": "Nigeria Centre for Disease Control and Prevention (Establishment) Act, 2018 (No. 18 of 2018).",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig195227.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig195227.pdf",
+    "corpus": "nigeria-centre-for-disease-control-and-prevention-establishment-act-2018-no-18-of-2018"
    },
    "acquired": "nigeria-centre-for-disease-control-and-prevention-establishment-act-2018-no-18-of-2018"
   },
@@ -6687,7 +6746,8 @@
    "title": "Disease of Animals Regulations",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194007.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194007.pdf",
+    "corpus": "disease-of-animals-regulations"
    },
    "acquired": "disease-of-animals-regulations"
   },
@@ -6695,7 +6755,8 @@
    "title": "Bud-Rot Regulations",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194008.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194008.pdf",
+    "corpus": "bud-rot-regulations"
    },
    "acquired": "bud-rot-regulations"
   },
@@ -6703,7 +6764,8 @@
    "title": "Swollen Shoot Regulations",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194009.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194009.pdf",
+    "corpus": "swollen-shoot-regulations"
    },
    "acquired": "swollen-shoot-regulations"
   },
@@ -6711,7 +6773,8 @@
    "title": "Control of Trade Cattle Regulations",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194010.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194010.pdf",
+    "corpus": "control-of-trade-cattle-regulations"
    },
    "acquired": "control-of-trade-cattle-regulations"
   },
@@ -6719,7 +6782,8 @@
    "title": "Forest Regulations",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194011.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194011.pdf",
+    "corpus": "forest-regulations"
    },
    "acquired": "forest-regulations"
   },
@@ -6727,7 +6791,8 @@
    "title": "Hides and Skins Regulations",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194012.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194012.pdf",
+    "corpus": "hides-and-skins-regulations"
    },
    "acquired": "hides-and-skins-regulations"
   },
@@ -6735,7 +6800,8 @@
    "title": "Liquor (Licensing) Regulations",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194013.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194013.pdf",
+    "corpus": "liquor-licensing-regulations"
    },
    "acquired": "liquor-licensing-regulations"
   },
@@ -6743,7 +6809,8 @@
    "title": "Sale of Food Law",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194014.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194014.pdf",
+    "corpus": "sale-of-food-law"
    },
    "acquired": "sale-of-food-law"
   },
@@ -6751,7 +6818,8 @@
    "title": "Kola Tenancies Law",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194016.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194016.pdf",
+    "corpus": "kola-tenancies-law"
    },
    "acquired": "kola-tenancies-law"
   },
@@ -6759,7 +6827,8 @@
    "title": "Sewage Disposal System Law",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194018.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194018.pdf",
+    "corpus": "sewage-disposal-system-law"
    },
    "acquired": "sewage-disposal-system-law"
   },
@@ -6767,7 +6836,8 @@
    "title": "Vegetable Oil Refining (Licensing and Control) Law",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194020.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194020.pdf",
+    "corpus": "vegetable-oil-refining-licensing-and-control-law"
    },
    "acquired": "vegetable-oil-refining-licensing-and-control-law"
   },
@@ -6775,7 +6845,8 @@
    "title": "Vegetable Oil Refining Regulations",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194022.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194022.pdf",
+    "corpus": "vegetable-oil-refining-regulations"
    },
    "acquired": "vegetable-oil-refining-regulations"
   },
@@ -6783,7 +6854,8 @@
    "title": "Wild Animals Preservation Law",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194026.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194026.pdf",
+    "corpus": "wild-animals-preservation-law"
    },
    "acquired": "wild-animals-preservation-law"
   },
@@ -6791,7 +6863,8 @@
    "title": "Wild Animals Preservation (Prohibition of Dazzle) Regulations",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237143.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237143.pdf",
+    "corpus": "wild-animals-preservation-prohibition-of-dazzle-regulations"
    },
    "acquired": "wild-animals-preservation-prohibition-of-dazzle-regulations"
   },
@@ -6799,7 +6872,8 @@
    "title": "Wild Animals Preservation (Licence) Regulations",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig194028.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig194028.pdf",
+    "corpus": "wild-animals-preservation-licence-regulations"
    },
    "acquired": "wild-animals-preservation-licence-regulations"
   },
@@ -6807,7 +6881,8 @@
    "title": "Enugu State Rural Development Authority Law.",
    "jurisdiction": "Enugu",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig192893.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig192893.pdf",
+    "corpus": "enugu-state-rural-development-authority-law"
    },
    "acquired": "enugu-state-rural-development-authority-law"
   },
@@ -6815,7 +6890,8 @@
    "title": "Ekiti State Public Procurement (Reenactment) Law, no. 4 of 2020.",
    "jurisdiction": "Ekiti",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG210876.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG210876.pdf",
+    "corpus": "ekiti-state-public-procurement-reenactment-law-no-4-of-2020"
    },
    "acquired": "ekiti-state-public-procurement-reenactment-law-no-4-of-2020"
   },
@@ -6823,7 +6899,8 @@
    "title": "Ekiti State Mineral Resources Development Agency Law, no. 4 of 2015.",
    "jurisdiction": "Ekiti",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG210909.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG210909.pdf",
+    "corpus": "ekiti-state-mineral-resources-development-agency-law-no-4-of-2015"
    },
    "acquired": "ekiti-state-mineral-resources-development-agency-law-no-4-of-2015"
   },
@@ -6831,7 +6908,8 @@
    "title": "National Agency for the Great Green Wall (Establishment) Act, no. 3 of 2015.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG210861.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG210861.pdf",
+    "corpus": "national-agency-for-the-great-green-wall-establishment-act-no-3-of-2015"
    },
    "acquired": "national-agency-for-the-great-green-wall-establishment-act-no-3-of-2015"
   },
@@ -6839,7 +6917,8 @@
    "title": "Ekiti State Forestry Law, no. 1 of 2016.",
    "jurisdiction": "Ekiti",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG210864.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG210864.pdf",
+    "corpus": "ekiti-state-forestry-law-no-1-of-2016"
    },
    "acquired": "ekiti-state-forestry-law-no-1-of-2016"
   },
@@ -6847,7 +6926,8 @@
    "title": "Sustainable Development Goals Law, no. 2 of 2019.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG210927.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG210927.pdf",
+    "corpus": "sustainable-development-goals-law-no-2-of-2019"
    },
    "acquired": "sustainable-development-goals-law-no-2-of-2019"
   },
@@ -6855,7 +6935,8 @@
    "title": "Ekiti State Development and Investment Promotion Agency (EKDIPA) Law, no. 8 of 2019.",
    "jurisdiction": "Ekiti",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG210929.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG210929.pdf",
+    "corpus": "ekiti-state-development-and-investment-promotion-agency-ekdipa-law-no-8-of-2019"
    },
    "acquired": "ekiti-state-development-and-investment-promotion-agency-ekdipa-law-no-8-of-2019"
   },
@@ -6863,7 +6944,8 @@
    "title": "Prohibition of cattle and other ruminants grazing in Ekiti State Law, no. 4 of 2016.",
    "jurisdiction": "Ekiti",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG210934.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG210934.pdf",
+    "corpus": "prohibition-of-cattle-and-other-ruminants-grazing-in-ekiti-state-law-no-4-of-2016"
    },
    "acquired": "prohibition-of-cattle-and-other-ruminants-grazing-in-ekiti-state-law-no-4-of-2016"
   },
@@ -6871,7 +6953,8 @@
    "title": "Ekiti State Urban and Regional Planning and Development Law, no. 16 of 2011.",
    "jurisdiction": "Ekiti",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG210937.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG210937.pdf",
+    "corpus": "ekiti-state-urban-and-regional-planning-and-development-law-no-16-of-2011"
    },
    "acquired": "ekiti-state-urban-and-regional-planning-and-development-law-no-16-of-2011"
   },
@@ -6879,7 +6962,8 @@
    "title": "Constitutive Act of the African Union.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/mul-210942.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/mul-210942.pdf",
+    "corpus": "constitutive-act-of-the-african-union"
    },
    "acquired": "constitutive-act-of-the-african-union"
   },
@@ -6887,7 +6971,8 @@
    "title": "Ekiti State Urban and Regional Planning and Development (Amendment) Law, no. 2 of 2013.",
    "jurisdiction": "Ekiti",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG210951.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG210951.pdf",
+    "corpus": "ekiti-state-urban-and-regional-planning-and-development-amendment-law-no-2-of-2013"
    },
    "acquired": "ekiti-state-urban-and-regional-planning-and-development-amendment-law-no-2-of-2013"
   },
@@ -6895,7 +6980,8 @@
    "title": "Ekiti State Freedom of Information Law, no. 4 of 2013.",
    "jurisdiction": "Ekiti",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG210961.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG210961.pdf",
+    "corpus": "ekiti-state-freedom-of-information-law-no-4-of-2013"
    },
    "acquired": "ekiti-state-freedom-of-information-law-no-4-of-2013"
   },
@@ -6903,7 +6989,8 @@
    "title": "Ekiti State Water Supply and Sanitation Law, no. 8 of 2013.",
    "jurisdiction": "Ekiti",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG210963.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG210963.pdf",
+    "corpus": "ekiti-state-water-supply-and-sanitation-law-no-8-of-2013"
    },
    "acquired": "ekiti-state-water-supply-and-sanitation-law-no-8-of-2013"
   },
@@ -6911,7 +6998,8 @@
    "title": "National Environmental (Dams and Reservoirs) Regulations, 2014. S.I. no. 66/2014.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG208253.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG208253.pdf",
+    "corpus": "national-environmental-dams-and-reservoirs-regulations-2014-s-i-no-66-2014"
    },
    "acquired": "national-environmental-dams-and-reservoirs-regulations-2014-s-i-no-66-2014"
   },
@@ -6919,7 +7007,8 @@
    "title": "National Environmental (Hazardous Chemicals and Pesticides) Regulations 2014. S.I. no. 65/2014.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG208254.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG208254.pdf",
+    "corpus": "national-environmental-hazardous-chemicals-and-pesticides-regulations-2014-s-i-no-65-2014"
    },
    "acquired": "national-environmental-hazardous-chemicals-and-pesticides-regulations-2014-s-i-no-65-2014"
   },
@@ -6927,7 +7016,8 @@
    "title": "National Environmental (Control of Charcoal Production and Export) Regulations, 2014. S.I. no. 62/2014.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG208274.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG208274.pdf",
+    "corpus": "national-environmental-control-of-charcoal-production-and-export-regulations-2014-s-i-no-62-2014"
    },
    "acquired": "national-environmental-control-of-charcoal-production-and-export-regulations-2014-s-i-no-62-2014"
   },
@@ -6935,7 +7025,8 @@
    "title": "National Environmental (Motor vehicle and miscellaneous assembly sector) Regulations, 2013. S.I. no. 35/2013.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG208275.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG208275.pdf",
+    "corpus": "national-environmental-motor-vehicle-and-miscellaneous-assembly-sector-regulations-2013-s-i-no-35-2013"
    },
    "acquired": "national-environmental-motor-vehicle-and-miscellaneous-assembly-sector-regulations-2013-s-i-no-35-2013"
   },
@@ -6943,7 +7034,8 @@
    "title": "National Environmental (Quarrying and Blasting Operations) Regulations, 2013. S.I. no. 33/2013.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG208283.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG208283.pdf",
+    "corpus": "national-environmental-quarrying-and-blasting-operations-regulations-2013-s-i-no-33-2013"
    },
    "acquired": "national-environmental-quarrying-and-blasting-operations-regulations-2013-s-i-no-33-2013"
   },
@@ -6951,7 +7043,8 @@
    "title": "National Environmental (Energy Sector) Regulations, 2014. S.I. no. 63/2014.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG208216.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG208216.pdf",
+    "corpus": "national-environmental-energy-sector-regulations-2014-s-i-no-63-2014"
    },
    "acquired": "national-environmental-energy-sector-regulations-2014-s-i-no-63-2014"
   },
@@ -6959,7 +7052,8 @@
    "title": "National Environmental (Control of vehicular emissions from petrol and diesel engines) Regulations, 2011. S.I. no. 20/2011.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG208299.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG208299.pdf",
+    "corpus": "national-environmental-control-of-vehicular-emissions-from-petrol-and-diesel-engines-regulations-2011-s-i-no-20-2011"
    },
    "acquired": "national-environmental-control-of-vehicular-emissions-from-petrol-and-diesel-engines-regulations-2011-s-i-no-20-2011"
   },
@@ -6967,7 +7061,8 @@
    "title": "National Environmental (Healthcare Waste Control) Regulations 2021. S.I. no. 44/2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG208179.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG208179.pdf",
+    "corpus": "national-environmental-healthcare-waste-control-regulations-2021-s-i-no-44-2021"
    },
    "acquired": "national-environmental-healthcare-waste-control-regulations-2021-s-i-no-44-2021"
   },
@@ -6975,7 +7070,8 @@
    "title": "Climate Change Act, 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG208055.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG208055.pdf",
+    "corpus": "climate-change-act-2021"
    },
    "acquired": "climate-change-act-2021"
   },
@@ -6983,7 +7079,8 @@
    "title": "National Environmental (Permitting and Licensing System) Regulations 2009. S.I. no. 29/2009.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG208799.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG208799.pdf",
+    "corpus": "national-environmental-permitting-and-licensing-system-regulations-2009-s-i-no-29-2009"
    },
    "acquired": "national-environmental-permitting-and-licensing-system-regulations-2009-s-i-no-29-2009"
   },
@@ -7000,7 +7097,8 @@
    "title": "National Environmental (Standards for telecommunications and broadcast facilities) Regulations 2011. S.I. no. 11/2011.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG208751.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG208751.pdf",
+    "corpus": "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011"
    },
    "acquired": "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011"
   },
@@ -7008,7 +7106,8 @@
    "title": "National Environmental (Noise Standards and Control) Regulations 2009 (S.I. 288 of 2009).",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig146077.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig146077.pdf",
+    "corpus": "national-environmental-noise-standards-and-control-regulations-2009-s-i-288-of-2009"
    },
    "acquired": "national-environmental-noise-standards-and-control-regulations-2009-s-i-288-of-2009"
   },
@@ -7016,7 +7115,8 @@
    "title": "Regulation for the Feed Milling Industry in Nigeria, 2017",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig199559.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig199559.pdf",
+    "corpus": "regulation-for-the-feed-milling-industry-in-nigeria-2017"
    },
    "acquired": "regulation-for-the-feed-milling-industry-in-nigeria-2017"
   },
@@ -7024,7 +7124,8 @@
    "title": "Kaduna Master Plan Law, 2016",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig199560.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig199560.pdf",
+    "corpus": "kaduna-master-plan-law-2016"
    },
    "acquired": "kaduna-master-plan-law-2016"
   },
@@ -7032,7 +7133,8 @@
    "title": "National Environmental (Base Metals, Iron and Steel Manufacturing/Recycling Industries Sector) Regulations, 2011 (S.I. No.14 9f 2011).",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig195009.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig195009.pdf",
+    "corpus": "national-environmental-base-metals-iron-and-steel-manufacturing-recycling-industries-sector-regulations-2011-s-i-no-14-9"
    },
    "acquired": "national-environmental-base-metals-iron-and-steel-manufacturing-recycling-industries-sector-regulations-2011-s-i-no-14-9"
   },
@@ -7040,7 +7142,8 @@
    "title": "National Environmental (Control of Alien and Invasive Species) Regulations, 2013 (S I No. 32 of 2013).",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig195010.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig195010.pdf",
+    "corpus": "national-environmental-control-of-alien-and-invasive-species-regulations-2013-s-i-no-32-of-2013"
    },
    "acquired": "national-environmental-control-of-alien-and-invasive-species-regulations-2013-s-i-no-32-of-2013"
   },
@@ -7048,7 +7151,8 @@
    "title": "National Environmental (Control of Bush, Forest Fire and Open Burning) Regulations, 2011 (S.I. No. 15 of 2011).",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig195011.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig195011.pdf",
+    "corpus": "national-environmental-control-of-bush-forest-fire-and-open-burning-regulations-2011-s-i-no-15-of-2011"
    },
    "acquired": "national-environmental-control-of-bush-forest-fire-and-open-burning-regulations-2011-s-i-no-15-of-2011"
   },
@@ -7056,7 +7160,8 @@
    "title": "National Environmental (Coastal and Marine Area Protection) Regulations, 2011 (S.I. No. 18 of 2011).",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig195012.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig195012.pdf",
+    "corpus": "national-environmental-coastal-and-marine-area-protection-regulations-2011-s-i-no-18-of-2011"
    },
    "acquired": "national-environmental-coastal-and-marine-area-protection-regulations-2011-s-i-no-18-of-2011"
   },
@@ -7064,7 +7169,8 @@
    "title": "National Environmental (Desertification Control and Drought Mitigation) Regulations, 2011 (S.I. No. 13 of 2011).",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig195013.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig195013.pdf",
+    "corpus": "national-environmental-desertification-control-and-drought-mitigation-regulations-2011-s-i-no-13-of-2011"
    },
    "acquired": "national-environmental-desertification-control-and-drought-mitigation-regulations-2011-s-i-no-13-of-2011"
   },
@@ -7072,7 +7178,8 @@
    "title": "National Environmental (Mining and Processing of Coal, Ores and Industrial Minerals) Regulations, 2009 (S.I. No. 31 of 2009).",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig195074.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig195074.pdf",
+    "corpus": "national-environmental-mining-and-processing-of-coal-ores-and-industrial-minerals-regulations-2009-s-i-no-31-of-2009"
    },
    "acquired": "national-environmental-mining-and-processing-of-coal-ores-and-industrial-minerals-regulations-2009-s-i-no-31-of-2009"
   },
@@ -7080,7 +7187,8 @@
    "title": "National Environmental (Protection of Watershed, Mountainous, Hilly and Catchment Areas) Regulations, 2009 (S.I. No. 27 of 2011).",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig195075.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig195075.pdf",
+    "corpus": "national-environmental-protection-of-watershed-mountainous-hilly-and-catchment-areas-regulations-2009-s-i-no-27-of-2011"
    },
    "acquired": "national-environmental-protection-of-watershed-mountainous-hilly-and-catchment-areas-regulations-2009-s-i-no-27-of-2011"
   },
@@ -7088,7 +7196,8 @@
    "title": "National Environmental (Wetlands, River Banks and Lake Shores Protection) Regulations, 2009 (S.I. No. 26 of 2009).",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig195244.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig195244.pdf",
+    "corpus": "national-environmental-wetlands-river-banks-and-lake-shores-protection-regulations-2009-s-i-no-26-of-2009"
    },
    "acquired": "national-environmental-wetlands-river-banks-and-lake-shores-protection-regulations-2009-s-i-no-26-of-2009"
   },
@@ -7096,7 +7205,8 @@
    "title": "National Environmental (Food, Beverages and Tobacco Sector) Regulations, 2009",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig204465.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig204465.pdf",
+    "corpus": "national-environmental-food-beverages-and-tobacco-sector-regulations-2009"
    },
    "acquired": "national-environmental-food-beverages-and-tobacco-sector-regulations-2009"
   },
@@ -7104,7 +7214,8 @@
    "title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig204466.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig204466.pdf",
+    "corpus": "national-environmental-sanitation-and-wastes-control-regulations-2009"
    },
    "acquired": "national-environmental-sanitation-and-wastes-control-regulations-2009"
   },
@@ -7121,7 +7232,8 @@
    "title": "Research Institutes (Establishment, etc.) Order of 1975.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig9906.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig9906.pdf",
+    "corpus": "research-institutes-establishment-etc-order-of-1975"
    },
    "acquired": "research-institutes-establishment-etc-order-of-1975"
   },
@@ -7129,7 +7241,8 @@
    "title": "Wild Animals Law (Hunting Licences) Regulations, 1975.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig7765.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig7765.pdf",
+    "corpus": "wild-animals-law-hunting-licences-regulations-1975"
    },
    "acquired": "wild-animals-law-hunting-licences-regulations-1975"
   },
@@ -7137,7 +7250,8 @@
    "title": "Wild Animals Law (Trophies) Regulations, 1975.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig7766.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig7766.pdf",
+    "corpus": "wild-animals-law-trophies-regulations-1975"
    },
    "acquired": "wild-animals-law-trophies-regulations-1975"
   },
@@ -7154,7 +7268,8 @@
    "title": "The Agricultural Credit Guarantee Scheme Fund (Amendment) Act, no. 7 of 2019.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig217461.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig217461.pdf",
+    "corpus": "the-agricultural-credit-guarantee-scheme-fund-amendment-act-no-7-of-2019"
    },
    "acquired": "the-agricultural-credit-guarantee-scheme-fund-amendment-act-no-7-of-2019"
   },
@@ -7162,7 +7277,8 @@
    "title": "The National Biosafety Management Agency (Amendment) Act, 2019.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig217463.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig217463.pdf",
+    "corpus": "the-national-biosafety-management-agency-amendment-act-2019"
    },
    "acquired": "the-national-biosafety-management-agency-amendment-act-2019"
   },
@@ -7170,7 +7286,8 @@
    "title": "The National Biosafety (Implementation, etc.) Regulations, 2017.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig217465.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig217465.pdf",
+    "corpus": "the-national-biosafety-implementation-etc-regulations-2017"
    },
    "acquired": "the-national-biosafety-implementation-etc-regulations-2017"
   },
@@ -7178,7 +7295,8 @@
    "title": "The Nigeria Agricultural Quarantine Service (Establishment) Act, 2018.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig217469.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig217469.pdf",
+    "corpus": "the-nigeria-agricultural-quarantine-service-establishment-act-2018"
    },
    "acquired": "the-nigeria-agricultural-quarantine-service-establishment-act-2018"
   },
@@ -7186,7 +7304,8 @@
    "title": "The National Fertilizer Quality (Control) Act, no. 23 of 2019.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig217470.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig217470.pdf",
+    "corpus": "the-national-fertilizer-quality-control-act-no-23-of-2019"
    },
    "acquired": "the-national-fertilizer-quality-control-act-no-23-of-2019"
   },
@@ -7194,7 +7313,8 @@
    "title": "Good Distribution Practice for Pharmaceutical Products Regulations, 2021 - S.I. no. 72 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig214117.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig214117.pdf",
+    "corpus": "good-distribution-practice-for-pharmaceutical-products-regulations-2021-s-i-no-72-of-2021"
    },
    "acquired": "good-distribution-practice-for-pharmaceutical-products-regulations-2021-s-i-no-72-of-2021"
   },
@@ -7202,7 +7322,8 @@
    "title": "Good Manufacturing Practice for Medicinal Products Regulations, 2021 - S.I. no. 73 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig214118.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig214118.pdf",
+    "corpus": "good-manufacturing-practice-for-medicinal-products-regulations-2021-s-i-no-73-of-2021"
    },
    "acquired": "good-manufacturing-practice-for-medicinal-products-regulations-2021-s-i-no-73-of-2021"
   },
@@ -7210,7 +7331,8 @@
    "title": "Plant Variety Protection Act, 2021. Act no. 5 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig214136.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig214136.pdf",
+    "corpus": "plant-variety-protection-act-2021-act-no-5-of-2021"
    },
    "acquired": "plant-variety-protection-act-2021-act-no-5-of-2021"
   },
@@ -7218,7 +7340,8 @@
    "title": "Water Sector Law.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig181941.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig181941.pdf",
+    "corpus": "water-sector-law"
    },
    "acquired": "water-sector-law"
   },
@@ -7226,7 +7349,8 @@
    "title": "Fats and Oils Regulations 2019.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188376.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188376.pdf",
+    "corpus": "fats-and-oils-regulations-2019"
    },
    "acquired": "fats-and-oils-regulations-2019"
   },
@@ -7234,7 +7358,8 @@
    "title": "Cocoa and Cocoa Products Regulations 2021. S.I. no. 60 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188377.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188377.pdf",
+    "corpus": "cocoa-and-cocoa-products-regulations-2021-s-i-no-60-of-2021"
    },
    "acquired": "cocoa-and-cocoa-products-regulations-2021-s-i-no-60-of-2021"
   },
@@ -7242,7 +7367,8 @@
    "title": "Herbal Medicine and related products (Registration) Regulations 2021. S.I. no. 77 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188378.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188378.pdf",
+    "corpus": "herbal-medicine-and-related-products-registration-regulations-2021-s-i-no-77-of-2021"
    },
    "acquired": "herbal-medicine-and-related-products-registration-regulations-2021-s-i-no-77-of-2021"
   },
@@ -7250,7 +7376,8 @@
    "title": "Herbal Medicine and Related Products Labelling Regulations 2021. S.I. no. 76 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188379.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188379.pdf",
+    "corpus": "herbal-medicine-and-related-products-labelling-regulations-2021-s-i-no-76-of-2021"
    },
    "acquired": "herbal-medicine-and-related-products-labelling-regulations-2021-s-i-no-76-of-2021"
   },
@@ -7258,7 +7385,8 @@
    "title": "Herbal Medicines and Related Products (Advertisement) Regulations 2021. S.I. no. 75 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188380.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188380.pdf",
+    "corpus": "herbal-medicines-and-related-products-advertisement-regulations-2021-s-i-no-75-of-2021"
    },
    "acquired": "herbal-medicines-and-related-products-advertisement-regulations-2021-s-i-no-75-of-2021"
   },
@@ -7266,7 +7394,8 @@
    "title": "Karu Local Government Council Bye-Law 2018 (L.N. No. 7 of 2018).",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188383.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188383.pdf",
+    "corpus": "karu-local-government-council-bye-law-2018-l-n-no-7-of-2018"
    },
    "acquired": "karu-local-government-council-bye-law-2018-l-n-no-7-of-2018"
   },
@@ -7274,7 +7403,8 @@
    "title": "Small and Medium Scale Enterprises Development Agency (Amendment) Act, 2016.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig185651.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig185651.pdf",
+    "corpus": "small-and-medium-scale-enterprises-development-agency-amendment-act-2016"
    },
    "acquired": "small-and-medium-scale-enterprises-development-agency-amendment-act-2016"
   },
@@ -7291,7 +7421,8 @@
    "title": "Veterinary Surgeons (Amendment) Act, 2016.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig185009.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig185009.pdf",
+    "corpus": "veterinary-surgeons-amendment-act-2016"
    },
    "acquired": "veterinary-surgeons-amendment-act-2016"
   },
@@ -7299,7 +7430,8 @@
    "title": "North-East Development Commission (Establishment) Act, no. 7 of 2017.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig235335.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig235335.pdf",
+    "corpus": "north-east-development-commission-establishment-act-no-7-of-2017"
    },
    "acquired": "north-east-development-commission-establishment-act-no-7-of-2017"
   },
@@ -7307,7 +7439,8 @@
    "title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994.",
    "jurisdiction": "Abia",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig236770.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig236770.pdf",
+    "corpus": "abia-state-environmental-protection-agency-law-chapter-11-1994"
    },
    "acquired": "abia-state-environmental-protection-agency-law-chapter-11-1994"
   },
@@ -7315,7 +7448,8 @@
    "title": "Inland Fisheries Law, Chapter 103 of 1999",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig236773.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig236773.pdf",
+    "corpus": "inland-fisheries-law-chapter-103-of-1999"
    },
    "acquired": "inland-fisheries-law-chapter-103-of-1999"
   },
@@ -7323,7 +7457,8 @@
    "title": "Environmental Impact Assessment Procedures and Charges Regulations, Statutory Instrument no. 109 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig225817.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig225817.pdf",
+    "corpus": "environmental-impact-assessment-procedures-and-charges-regulations-statutory-instrument-no-109-of-2021"
    },
    "acquired": "environmental-impact-assessment-procedures-and-charges-regulations-statutory-instrument-no-109-of-2021"
   },
@@ -7331,7 +7466,8 @@
    "title": "The National Environmental Standards and Regulations Enforcement Agency (Establishment) (Amendment), Act no. 26 of 2018.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig225818.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig225818.pdf",
+    "corpus": "the-national-environmental-standards-and-regulations-enforcement-agency-establishment-amendment-act-no-26-of-2018"
    },
    "acquired": "the-national-environmental-standards-and-regulations-enforcement-agency-establishment-amendment-act-no-26-of-2018"
   },
@@ -7339,7 +7475,8 @@
    "title": "The National Environmental (Ozone Layer Protection and Hydrofluorocarbons Phase Down) Regulations, Statutory Instrument no. 40 of 2022.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig225819.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig225819.pdf",
+    "corpus": "the-national-environmental-ozone-layer-protection-and-hydrofluorocarbons-phase-down-regulations-statutory-instrument-no-"
    },
    "acquired": "the-national-environmental-ozone-layer-protection-and-hydrofluorocarbons-phase-down-regulations-statutory-instrument-no-"
   },
@@ -7347,7 +7484,8 @@
    "title": "National Environmental (Polychlorinated Biphenyls (PCBs) Control and Disposal) Regulations, Statutory Instrument no. 2 of 2020.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig225822.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig225822.pdf",
+    "corpus": "national-environmental-polychlorinated-biphenyls-pcbs-control-and-disposal-regulations-statutory-instrument-no-2-of-2020"
    },
    "acquired": "national-environmental-polychlorinated-biphenyls-pcbs-control-and-disposal-regulations-statutory-instrument-no-2-of-2020"
   },
@@ -7355,7 +7493,8 @@
    "title": "National Environmental (Electrical and Electronic Sector) Regulations, Statutory Instrument no. 79 of 2022.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig225823.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig225823.pdf",
+    "corpus": "national-environmental-electrical-and-electronic-sector-regulations-statutory-instrument-no-79-of-2022"
    },
    "acquired": "national-environmental-electrical-and-electronic-sector-regulations-statutory-instrument-no-79-of-2022"
   },
@@ -7363,7 +7502,8 @@
    "title": "Merchant Shipping (Timber Deck) Rules, Statutory Instrument no. 11 of 2010.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig225832.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig225832.pdf",
+    "corpus": "merchant-shipping-timber-deck-rules-statutory-instrument-no-11-of-2010"
    },
    "acquired": "merchant-shipping-timber-deck-rules-statutory-instrument-no-11-of-2010"
   },
@@ -7371,7 +7511,8 @@
    "title": "Merchant Shipping (Pilot Ladders) Rules, Statutory Instrument no. 13 of 2010.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig225839.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig225839.pdf",
+    "corpus": "merchant-shipping-pilot-ladders-rules-statutory-instrument-no-13-of-2010"
    },
    "acquired": "merchant-shipping-pilot-ladders-rules-statutory-instrument-no-13-of-2010"
   },
@@ -7379,7 +7520,8 @@
    "title": "The Adamawa State Small Towns Water Supply and Sanitation Agency Law, no. 8 of 2011",
    "jurisdiction": "Adamawa",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig236944.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig236944.pdf",
+    "corpus": "the-adamawa-state-small-towns-water-supply-and-sanitation-agency-law-no-8-of-2011"
    },
    "acquired": "the-adamawa-state-small-towns-water-supply-and-sanitation-agency-law-no-8-of-2011"
   },
@@ -7387,7 +7529,8 @@
    "title": "Navigation (Inland Waters) Law, chapter 95 of 1917.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237086.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237086.pdf",
+    "corpus": "navigation-inland-waters-law-chapter-95-of-1917"
    },
    "acquired": "navigation-inland-waters-law-chapter-95-of-1917"
   },
@@ -7395,7 +7538,8 @@
    "title": "Navigation (State Inland Waters) Regulations.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237088.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237088.pdf",
+    "corpus": "navigation-state-inland-waters-regulations"
    },
    "acquired": "navigation-state-inland-waters-regulations"
   },
@@ -7403,7 +7547,8 @@
    "title": "Navigation (Inland Waterways) (Power driven small craft) Rules, no. 26 of 1966.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237091.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237091.pdf",
+    "corpus": "navigation-inland-waterways-power-driven-small-craft-rules-no-26-of-1966"
    },
    "acquired": "navigation-inland-waterways-power-driven-small-craft-rules-no-26-of-1966"
   },
@@ -7411,7 +7556,8 @@
    "title": "Licensing of Boats (State Inland Waters), Regulations no. 2 of 1935.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237089.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237089.pdf",
+    "corpus": "licensing-of-boats-state-inland-waters-regulations-no-2-of-1935"
    },
    "acquired": "licensing-of-boats-state-inland-waters-regulations-no-2-of-1935"
   },
@@ -7419,7 +7565,8 @@
    "title": "Land Instruments (Preparation and Registration) Law, chapter 75 of 1917.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237094.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237094.pdf",
+    "corpus": "land-instruments-preparation-and-registration-law-chapter-75-of-1917"
    },
    "acquired": "land-instruments-preparation-and-registration-law-chapter-75-of-1917"
   },
@@ -7427,7 +7574,8 @@
    "title": "Land Instruments Registration Regulations, no. 29 of 1924.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237095.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237095.pdf",
+    "corpus": "land-instruments-registration-regulations-no-29-of-1924"
    },
    "acquired": "land-instruments-registration-regulations-no-29-of-1924"
   },
@@ -7435,7 +7583,8 @@
    "title": "Oil Palm Development Agency Law, A.S.N. no. 9 of 1989, Chapter 99.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237096.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237096.pdf",
+    "corpus": "oil-palm-development-agency-law-a-s-n-no-9-of-1989-chapter-99"
    },
    "acquired": "oil-palm-development-agency-law-a-s-n-no-9-of-1989-chapter-99"
   },
@@ -7443,7 +7592,8 @@
    "title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237099.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237099.pdf",
+    "corpus": "forest-law-chapter-49-e-r-n-no-41-of-1955"
    },
    "acquired": "forest-law-chapter-49-e-r-n-no-41-of-1955"
   },
@@ -7451,7 +7601,8 @@
    "title": "Sewage Disposal System Law, Chapter 124, A.S.N. no. 13 of 1987.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237100.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237100.pdf",
+    "corpus": "sewage-disposal-system-law-chapter-124-a-s-n-no-13-of-1987"
    },
    "acquired": "sewage-disposal-system-law-chapter-124-a-s-n-no-13-of-1987"
   },
@@ -7468,7 +7619,8 @@
    "title": "Public Health Law, Chapter 139 of 1917.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig236781.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig236781.pdf",
+    "corpus": "public-health-law-chapter-139-of-1917"
    },
    "acquired": "public-health-law-chapter-139-of-1917"
   },
@@ -7476,7 +7628,8 @@
    "title": "Water Quality Regulations 2023.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig236122.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig236122.pdf",
+    "corpus": "water-quality-regulations-2023"
    },
    "acquired": "water-quality-regulations-2023"
   },
@@ -7484,7 +7637,8 @@
    "title": "Water Use and Licence Regulations 2016 (As Amended) 2020.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig236686.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig236686.pdf",
+    "corpus": "water-use-and-licence-regulations-2016-as-amended-2020"
    },
    "acquired": "water-use-and-licence-regulations-2016-as-amended-2020"
   },
@@ -7492,7 +7646,8 @@
    "title": "Public Health Rules, Legal Notice no. 47 of 1951.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig236796.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig236796.pdf",
+    "corpus": "public-health-rules-legal-notice-no-47-of-1951"
    },
    "acquired": "public-health-rules-legal-notice-no-47-of-1951"
   },
@@ -7500,7 +7655,8 @@
    "title": "Wild Animals Law, Chapter 174, no. 8 of 1965.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237139.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237139.pdf",
+    "corpus": "wild-animals-law-chapter-174-no-8-of-1965"
    },
    "acquired": "wild-animals-law-chapter-174-no-8-of-1965"
   },
@@ -7508,7 +7664,8 @@
    "title": "Environmental Protection Agency Law, Chapter 51 of 1991.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig236995.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig236995.pdf",
+    "corpus": "environmental-protection-agency-law-chapter-51-of-1991"
    },
    "acquired": "environmental-protection-agency-law-chapter-51-of-1991"
   },
@@ -7516,7 +7673,8 @@
    "title": "Public Health Law.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237059.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237059.pdf",
+    "corpus": "public-health-law"
    },
    "acquired": "public-health-law"
   },
@@ -7524,7 +7682,8 @@
    "title": "Survey Law, Chapter 132 of 1953.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237070.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237070.pdf",
+    "corpus": "survey-law-chapter-132-of-1953"
    },
    "acquired": "survey-law-chapter-132-of-1953"
   },
@@ -7532,7 +7691,8 @@
    "title": "Town and Country Planning Law, Chapter 136 of 1946.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237072.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237072.pdf",
+    "corpus": "town-and-country-planning-law-chapter-136-of-1946"
    },
    "acquired": "town-and-country-planning-law-chapter-136-of-1946"
   },
@@ -7540,7 +7700,8 @@
    "title": "Water Board Law, chapter 142 of 1992.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237074.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237074.pdf",
+    "corpus": "water-board-law-chapter-142-of-1992"
    },
    "acquired": "water-board-law-chapter-142-of-1992"
   },
@@ -7548,7 +7709,8 @@
    "title": "Bush Burning (Prohibition) Law, chapter 19, no. 9 of 1984.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237083.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237083.pdf",
+    "corpus": "bush-burning-prohibition-law-chapter-19-no-9-of-1984"
    },
    "acquired": "bush-burning-prohibition-law-chapter-19-no-9-of-1984"
   },
@@ -7556,7 +7718,8 @@
    "title": "Cattle (Taxation and Control) Law, chapter 20 of 1955.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237085.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237085.pdf",
+    "corpus": "cattle-taxation-and-control-law-chapter-20-of-1955"
    },
    "acquired": "cattle-taxation-and-control-law-chapter-20-of-1955"
   },
@@ -7564,7 +7727,8 @@
    "title": "State Lands Law, Chapter 137 of 1918.",
    "jurisdiction": "State (not identified)",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237118.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237118.pdf",
+    "corpus": "state-lands-law-chapter-137-of-1918"
    },
    "acquired": "state-lands-law-chapter-137-of-1918"
   },
@@ -7590,7 +7754,8 @@
    "title": "State Lands Allocation Regulations, no. 15 of 1977.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237126.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237126.pdf",
+    "corpus": "state-lands-allocation-regulations-no-15-of-1977"
    },
    "acquired": "state-lands-allocation-regulations-no-15-of-1977"
   },
@@ -7598,7 +7763,8 @@
    "title": "Anambra State Water Corporation Law, Chapter 150 of 1976.",
    "jurisdiction": "Anambra",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237127.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237127.pdf",
+    "corpus": "anambra-state-water-corporation-law-chapter-150-of-1976"
    },
    "acquired": "anambra-state-water-corporation-law-chapter-150-of-1976"
   },
@@ -7606,7 +7772,8 @@
    "title": "Wild Animals Preservation (Licences) Regulations, no. 12 of 1916.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237142.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237142.pdf",
+    "corpus": "wild-animals-preservation-licences-regulations-no-12-of-1916"
    },
    "acquired": "wild-animals-preservation-licences-regulations-no-12-of-1916"
   },
@@ -7623,7 +7790,8 @@
    "title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011).",
    "jurisdiction": "Katsina",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237146.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237146.pdf",
+    "corpus": "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011"
    },
    "acquired": "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011"
   },
@@ -7631,7 +7799,8 @@
    "title": "Executive Order no. 20 of 2024 for the establishment, adoption and implementation of framework for responsible and inclusive land-intensive agriculture (FRILIA).",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig237159.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig237159.pdf",
+    "corpus": "executive-order-no-20-of-2024-for-the-establishment-adoption-and-implementation-of-framework-for-responsible-and-inclusi"
    },
    "acquired": "executive-order-no-20-of-2024-for-the-establishment-adoption-and-implementation-of-framework-for-responsible-and-inclusi"
   },
@@ -7639,7 +7808,8 @@
    "title": "Adamawa State Water Supply and Sanitation Services Law, 2024.",
    "jurisdiction": "Adamawa",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig236992.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig236992.pdf",
+    "corpus": "adamawa-state-water-supply-and-sanitation-services-law-2024"
    },
    "acquired": "adamawa-state-water-supply-and-sanitation-services-law-2024"
   },
@@ -7647,7 +7817,8 @@
    "title": "Business Facilitation (Miscellaneous Provisions) Act, no. 5 of 2022.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig233822.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig233822.pdf",
+    "corpus": "business-facilitation-miscellaneous-provisions-act-no-5-of-2022"
    },
    "acquired": "business-facilitation-miscellaneous-provisions-act-no-5-of-2022"
   },
@@ -7655,7 +7826,8 @@
    "title": "Administrative Penalties Regulations, Statutory Instrument no. 68 of 2020.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig233824.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig233824.pdf",
+    "corpus": "administrative-penalties-regulations-statutory-instrument-no-68-of-2020"
    },
    "acquired": "administrative-penalties-regulations-statutory-instrument-no-68-of-2020"
   },
@@ -7663,7 +7835,8 @@
    "title": "National Environmental (Air Quality) Regulations, 2014. S.I. no. 64/2014.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/NIG208276.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/NIG208276.pdf",
+    "corpus": "national-environmental-air-quality-regulations-2014-s-i-no-64-2014"
    },
    "acquired": "national-environmental-air-quality-regulations-2014-s-i-no-64-2014"
   },
@@ -7671,7 +7844,8 @@
    "title": "Pre Packaged Food, Water and Ice (Labelling) Regulations 2018.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188319.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188319.pdf",
+    "corpus": "pre-packaged-food-water-and-ice-labelling-regulations-2018"
    },
    "acquired": "pre-packaged-food-water-and-ice-labelling-regulations-2018"
   },
@@ -7679,7 +7853,8 @@
    "title": "Non-Nutritive Sweeteners in Food Products Regulations 2021. S.I. no. 82 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188320.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188320.pdf",
+    "corpus": "non-nutritive-sweeteners-in-food-products-regulations-2021-s-i-no-82-of-2021"
    },
    "acquired": "non-nutritive-sweeteners-in-food-products-regulations-2021-s-i-no-82-of-2021"
   },
@@ -7687,7 +7862,8 @@
    "title": "Milk and Dairy Product Regulations 2021. S.I. no. 80 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188321.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188321.pdf",
+    "corpus": "milk-and-dairy-product-regulations-2021-s-i-no-80-of-2021"
    },
    "acquired": "milk-and-dairy-product-regulations-2021-s-i-no-80-of-2021"
   },
@@ -7695,7 +7871,8 @@
    "title": "Fruit Juice and Nectar Regulation, 2021. S.I. no. 71 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188322.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188322.pdf",
+    "corpus": "fruit-juice-and-nectar-regulation-2021-s-i-no-71-of-2021"
    },
    "acquired": "fruit-juice-and-nectar-regulation-2021-s-i-no-71-of-2021"
   },
@@ -7703,7 +7880,8 @@
    "title": "Food Products Advertisement Regulations 2021. S.I. no. 70 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188323.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188323.pdf",
+    "corpus": "food-products-advertisement-regulations-2021-s-i-no-70-of-2021"
    },
    "acquired": "food-products-advertisement-regulations-2021-s-i-no-70-of-2021"
   },
@@ -7711,7 +7889,8 @@
    "title": "Food Grade (Table or Cooking) Salt Regulations, 2021. S.I. no. 68 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188324.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188324.pdf",
+    "corpus": "food-grade-table-or-cooking-salt-regulations-2021-s-i-no-68-of-2021"
    },
    "acquired": "food-grade-table-or-cooking-salt-regulations-2021-s-i-no-68-of-2021"
   },
@@ -7719,7 +7898,8 @@
    "title": "Food Fortification Regulations 2021. S.I. no. 67 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188325.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188325.pdf",
+    "corpus": "food-fortification-regulations-2021-s-i-no-67-of-2021"
    },
    "acquired": "food-fortification-regulations-2021-s-i-no-67-of-2021"
   },
@@ -7727,7 +7907,8 @@
    "title": "Food Additives Regulations 2021. S.I. no. 66 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188326.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188326.pdf",
+    "corpus": "food-additives-regulations-2021-s-i-no-66-of-2021"
    },
    "acquired": "food-additives-regulations-2021-s-i-no-66-of-2021"
   },
@@ -7735,7 +7916,8 @@
    "title": "Food Irradiation Regulations 2021. S.I. no. 69 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188327.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188327.pdf",
+    "corpus": "food-irradiation-regulations-2021-s-i-no-69-of-2021"
    },
    "acquired": "food-irradiation-regulations-2021-s-i-no-69-of-2021"
   },
@@ -7743,7 +7925,8 @@
    "title": "Pesticide Registration Regulations 2021. S.I. no. 83 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188278.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188278.pdf",
+    "corpus": "pesticide-registration-regulations-2021-s-i-no-83-of-2021"
    },
    "acquired": "pesticide-registration-regulations-2021-s-i-no-83-of-2021"
   },
@@ -7751,7 +7934,8 @@
    "title": "Non-Nutritive Sweeteners in Drug Products (Prohibition) Regulations 2021. S.I. no. 81 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188279.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188279.pdf",
+    "corpus": "non-nutritive-sweeteners-in-drug-products-prohibition-regulations-2021-s-i-no-81-of-2021"
    },
    "acquired": "non-nutritive-sweeteners-in-drug-products-prohibition-regulations-2021-s-i-no-81-of-2021"
   },
@@ -7759,7 +7943,8 @@
    "title": "Drugs and Related Products (Registration) Regulations, 2021. S.I. no. 64 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188313.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188313.pdf",
+    "corpus": "drugs-and-related-products-registration-regulations-2021-s-i-no-64-of-2021"
    },
    "acquired": "drugs-and-related-products-registration-regulations-2021-s-i-no-64-of-2021"
   },
@@ -7767,7 +7952,8 @@
    "title": "Drug and Related Product Labelling Regulations 2021. S.I. no. 65 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188314.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188314.pdf",
+    "corpus": "drug-and-related-product-labelling-regulations-2021-s-i-no-65-of-2021"
    },
    "acquired": "drug-and-related-product-labelling-regulations-2021-s-i-no-65-of-2021"
   },
@@ -7775,7 +7961,8 @@
    "title": "Wine Regulations 2021. S.I. no. 57 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188315.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188315.pdf",
+    "corpus": "wine-regulations-2021-s-i-no-57-of-2021"
    },
    "acquired": "wine-regulations-2021-s-i-no-57-of-2021"
   },
@@ -7783,7 +7970,8 @@
    "title": "Drug and Related Products Advertisement Regulations, 2021. S.I. no. 63 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188316.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188316.pdf",
+    "corpus": "drug-and-related-products-advertisement-regulations-2021-s-i-no-63-of-2021"
    },
    "acquired": "drug-and-related-products-advertisement-regulations-2021-s-i-no-63-of-2021"
   },
@@ -7791,7 +7979,8 @@
    "title": "Soft Drinks Regulations 2021. S.I. no. 85 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188317.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188317.pdf",
+    "corpus": "soft-drinks-regulations-2021-s-i-no-85-of-2021"
    },
    "acquired": "soft-drinks-regulations-2021-s-i-no-85-of-2021"
   },
@@ -7799,7 +7988,8 @@
    "title": "Spirit Drinks Regulations 2021. S.I. no. 56 of 2021.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig188318.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig188318.pdf",
+    "corpus": "spirit-drinks-regulations-2021-s-i-no-56-of-2021"
    },
    "acquired": "spirit-drinks-regulations-2021-s-i-no-56-of-2021"
   },
@@ -7807,7 +7997,8 @@
    "title": "Sea Fisheries (Fishing) Regulations, 1972 (L.N. No. 99 of 1971).",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig5321.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig5321.pdf",
+    "corpus": "sea-fisheries-fishing-regulations-1972-l-n-no-99-of-1971"
    },
    "acquired": "sea-fisheries-fishing-regulations-1972-l-n-no-99-of-1971"
   },
@@ -7815,7 +8006,8 @@
    "title": "Sea Fisheries (Licensing) Regulations, 1971.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig5324.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig5324.pdf",
+    "corpus": "sea-fisheries-licensing-regulations-1971"
    },
    "acquired": "sea-fisheries-licensing-regulations-1971"
   },
@@ -7823,7 +8015,8 @@
    "title": "National Environmental (Chemicals and Pesticides) Regulations, Statutory Instrument no. 92 of 2023.",
    "jurisdiction": "Federal",
    "sources": {
-    "faolex": "http://faolex.fao.org/docs/pdf/nig228077.pdf"
+    "faolex": "http://faolex.fao.org/docs/pdf/nig228077.pdf",
+    "corpus": "national-environmental-chemicals-and-pesticides-regulations-statutory-instrument-no-92-of-2023"
    },
    "acquired": "national-environmental-chemicals-and-pesticides-regulations-statutory-instrument-no-92-of-2023"
   }
