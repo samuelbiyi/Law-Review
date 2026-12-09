@@ -82,7 +82,7 @@ h1{font-size:clamp(30px,4.4vw,46px);margin:.1em 0 .35em}h2{font-size:25px;margin
 .pill{display:inline-block;font:600 11px/1 var(--sans);letter-spacing:.04em;text-transform:uppercase;padding:5px 7px;border-radius:2px;margin-right:6px;vertical-align:1px}
 .st-det{background:var(--line);color:var(--ink2)}.st-ok{background:var(--acc2);color:var(--acc)}.st-warn{background:var(--amb2);color:var(--amb)}.st-off{background:var(--red2);color:var(--red)}
 .cite{font:13px var(--mono);color:var(--ink2)}
-.statute{font:17px/1.7 var(--serif);background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--acc);padding:18px 22px;white-space:pre-wrap;max-width:780px}
+.statute{font:17px/1.7 var(--serif);background:var(--paper);border:1px solid var(--line);padding:18px 22px;white-space:pre-wrap;max-width:780px}
 .statute a{border-bottom:1px dotted var(--acc)}.statute a:hover{text-decoration:none}
 .card{border:1px solid var(--line);background:var(--paper);padding:18px 20px;border-radius:3px}.card h3 a{color:var(--ink)}
 .tool{border-top:3px solid var(--acc);padding-top:14px}.tool p{color:var(--ink2);font-size:14.5px;margin:6px 0 0}
@@ -92,7 +92,7 @@ table{width:100%;border-collapse:collapse;font-size:14.5px}th{font:600 11.5px va
 td{border-bottom:1px solid var(--line);padding:9px 6px;vertical-align:top}
 .bars div{display:grid;grid-template-columns:220px 1fr 50px;gap:12px;align-items:center;font-size:14px;margin:6px 0}.bars span.b{height:9px;background:var(--acc);display:block;border-radius:1px}
 @media(max-width:600px){.bars div{grid-template-columns:130px 1fr 40px}}
-.empty{color:var(--mut);font-size:14.5px;border-left:2px solid var(--line2);padding:4px 0 4px 12px}
+.empty{color:var(--mut);font-size:14.5px;padding:4px 0}
 .crumbs{font-size:13px;color:var(--mut);margin-bottom:14px}.pn{display:flex;justify-content:space-between;font-size:14px;margin-top:22px;max-width:780px}
 .checks{display:flex;flex-wrap:wrap;gap:8px}.chk{font-size:13px;border:1px solid var(--line2);padding:6px 10px;border-radius:2px;color:var(--mut)}.chk.y{border-color:var(--acc);color:var(--acc)}
 button.copy{font:13px var(--sans);border:1px solid var(--line2);background:var(--paper);color:var(--ink2);padding:5px 10px;border-radius:2px;cursor:pointer}
@@ -613,14 +613,17 @@ def news_list(arts, r, n=20, show_law=True, reg=None):
     return out
 
 
+SRC_NAME = {"plac_lfn": "PLAC, Laws of the Federation 2004", "plac_acts": "PLAC, Acts since 2004", "faolex": "FAOLEX"}
+
+
 def inventory_block(INV):
     if not INV:
         return '<p class="empty">The cross-checked list of known laws is built on the next pipeline run.</p>'
     n = len(INV); a = sum(1 for i in INV.values() if i["acquired"])
-    by_src = Counter(s for i in INV.values() for s in i["sources"])
+    by_src = Counter(SRC_NAME.get(s, s) for i in INV.values() for s in i["sources"] if s != "corpus")
     missing = sorted((i for i in INV.values() if not i["acquired"]), key=lambda i: i["title"])
-    rows = "".join(f'<tr><td>{e(i["title"])}</td><td>{e(i["jurisdiction"])}</td><td>{", ".join(f"<a href=\"{e(u)}\" rel=\"noopener\">{e(k)}</a>" if isinstance(u, str) and u.startswith("http") else e(k) for k, u in i["sources"].items())}</td></tr>' for i in missing[:600])
-    return f"""<p>{n:,} distinct laws are known from {len(by_src)} independent listings ({", ".join(f"{k}: {v:,}" for k, v in by_src.most_common())}). <b>{a:,}</b> have their full text here; <b>{n - a:,}</b> are known to exist but not yet acquired.</p>
+    rows = "".join(f'<tr><td>{e(i["title"])}</td><td>{e(i["jurisdiction"])}</td><td>{", ".join(f"<a href=\"{e(u)}\" rel=\"noopener\">{e(SRC_NAME.get(k, k))}</a>" if isinstance(u, str) and u.startswith("http") else e(SRC_NAME.get(k, k)) for k, u in i["sources"].items() if k != "corpus")}</td></tr>' for i in missing[:600])
+    return f"""<p>{n:,} Acts are known from our own collection and {len(by_src)} outside listings ({", ".join(f"{k}: {v:,}" for k, v in by_src.most_common())}). <b>{a:,}</b> have their full text here; <b>{n - a:,}</b> are known to exist but not yet acquired.</p>
 <details><summary>Known but not yet acquired ({n - a:,})</summary><table><tr><th>Title</th><th>Jurisdiction</th><th>Listed by</th></tr>{rows}</table></details>"""
 
 
@@ -1183,7 +1186,8 @@ if(p.get('q'))q.value=p.get('q');q.oninput=f;f();if(d||p.get('q'))document.getEl
              ("news", "Law in the news", "Reporting linked to the laws it is about.", "news.html")]
     pri = Counter("High" if f["scores"]["urgency"] >= 7 else "Medium" if f["scores"]["urgency"] >= 5 else "Low" for f in F)
     INVh = load_json(DATA / "inventory.json", {"items": {}})["items"]
-    known = len(INVh) or len(reg)
+    n_reg = sum(1 for v in reg.values() if v.get("regulator"))
+    n_laws = len(reg) - n_reg
     top_laws = sorted(by_law.items(), key=lambda kv: (-max(x["scores"]["urgency"] for x in kv[1]), -len(kv[1])))[:10]
     dec_pairs = [(f"{d}s", hist[d]) for d in decades]
     cat_top = sorted(by_cat.items(), key=lambda kv: -len(kv[1]))[:8]
@@ -1193,7 +1197,7 @@ if(p.get('q'))q.value=p.get('q');q.oninput=f;f();if(d||p.get('q'))document.getEl
     home = f"""<div class="phead"><div><p class="kick">Overview</p><h1>The state of Nigerian law</h1><p class="lede">An analysis of all Nigerian laws.</p></div>
 <div class="chips"><a class="chip" href="intelligence/time-machine.html">Set a research date</a><a class="chip" href="coverage.html">Coverage</a></div></div>
 <div class="kpis">
-<div class="kpi"><div class="l"><i></i>Laws</div><div class="v">{len(reg):,}</div><div class="d">{'of ' + format(known, ',') + ' known' if INVh else ', '.join(f'{n} {j}' for j, n in jur.most_common(2))}</div></div>
+<div class="kpi"><div class="l"><i></i>Laws</div><div class="v">{n_laws:,}</div><div class="d">{f'plus {n_reg:,} regulators\' rules and circulars' if n_reg else ', '.join(f'{n} {j}' for j, n in jur.most_common(2))}</div></div>
 <div class="kpi"><div class="l"><i></i>Provisions</div><div class="v">{nsec:,}</div></div>
 <div class="kpi"><div class="l"><i></i>Issues detected</div><div class="v">{len(F):,}</div><div class="d">{pri.get('High', 0):,} high priority</div></div>
 <div class="kpi"><div class="l"><i></i>Cross-checked</div><div class="v">{len(checked):,}</div><div class="d">two AI readings agree</div></div>

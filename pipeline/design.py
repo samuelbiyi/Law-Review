@@ -426,7 +426,7 @@ tr.rowlink{cursor:pointer}tr:hover td{background:var(--acc2)}
 /* simulator repercussions */
 .repercussions{padding:18px;margin:4px 0 16px}.repercussions .rh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}.repercussions h3{font:400 24px var(--display)}
 .repercussions h4{font:600 12.5px var(--sans);letter-spacing:.02em;margin:0 0 8px}.pos,.neg{border-radius:12px;padding:14px 16px;background:var(--panel2);border:1px solid var(--edge)}
-.pos{box-shadow:inset 3px 0 0 var(--acc)}.neg{box-shadow:inset 3px 0 0 var(--red)}.pos h4{color:var(--acc)}.neg h4{color:var(--red)}.pos p,.neg p{font-size:13.5px;margin:0 0 8px;color:var(--ink2)}
+.pos{background:color-mix(in srgb,var(--acc) 7%,var(--glass))}.neg{background:color-mix(in srgb,var(--red) 7%,var(--glass))}.pos h4{color:var(--acc)}.neg h4{color:var(--red)}.pos p,.neg p{font-size:13.5px;margin:0 0 8px;color:var(--ink2)}
 .seg2{display:inline-flex;gap:4px;padding:4px;border-radius:11px;background:var(--panel2);border:1px solid var(--edge);margin-bottom:12px}.seg2 button{border:0;background:none;color:var(--ink2);font:500 13px var(--sans);padding:6px 12px;border-radius:8px;cursor:pointer}.seg2 button.on{background:var(--acc2);color:var(--ink)}
 .simblk{background:var(--glass);border:1px solid var(--edge);border-radius:12px;padding:4px 16px 10px}.simblk h3.rule{margin-top:12px}
 @media(max-width:980px){.kpis.k3,.kpis.k4{display:flex}.vtl::before{left:71px}.vtl li{grid-template-columns:52px 40px 1fr}}
@@ -459,10 +459,10 @@ abbr.gt{text-decoration:none;border-bottom:1px dotted color-mix(in srgb,var(--ac
 @media(max-width:980px){.basis{grid-template-columns:1fr}}
 /* news alerts */
 .alert{background:var(--glass);border:1px solid var(--edge);border-radius:14px;box-shadow:var(--sh1);padding:16px 18px;margin:10px 0;position:relative;overflow:hidden}
-.alert::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--line2)}.a-problematic::before{background:var(--red)}.a-questionable::before{background:var(--amb)}.a-appropriate::before{background:var(--acc)}
+.a-problematic{background:radial-gradient(90% 120% at 100% 0,color-mix(in srgb,var(--red) 10%,transparent),transparent 60%),var(--glass)}.a-questionable{background:radial-gradient(90% 120% at 100% 0,color-mix(in srgb,var(--amb) 10%,transparent),transparent 60%),var(--glass)}.a-appropriate{background:radial-gradient(90% 120% at 100% 0,color-mix(in srgb,var(--acc) 9%,transparent),transparent 60%),var(--glass)}
 .alert .ah{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px}.alert h3{font-size:15.5px;margin:2px 0 4px}.alert h3 a{color:var(--ink)!important}
 .alert p{font-size:13.5px;color:var(--ink2);margin:8px 0 0}.alert .aw{color:var(--ink)}.alert h4{font:600 12.5px var(--sans);margin:12px 0 4px}.alert ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink2)}
-.panel .alert{background:transparent;box-shadow:none;border-width:0 0 1px;border-radius:0;margin:0;padding:12px 4px 12px 14px}.panel .alert:last-child{border:0}
+.panel .alert{background:transparent;box-shadow:none;border-width:0 0 1px;border-radius:0;margin:0;padding:12px 4px}.panel .alert:last-child{border:0}
 /* headline type: Geist throughout (owner choice A, 9 Dec 2026) */
 :root,:root.dark{--display:Geist,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 h1{font-weight:620;letter-spacing:-.045em;line-height:1.02}h2{font-weight:600;letter-spacing:-.03em}
@@ -504,7 +504,7 @@ CSS5 = """
 .srcs{margin-top:16px}.src{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--edge)}.src b{font:600 12px var(--sans);color:var(--acc);background:var(--acc2);border-radius:6px;padding:2px 7px}
 .src .meta a{color:var(--red)!important}
 .typing::after{content:"▍";animation:blink 1s steps(1) infinite;color:var(--acc)}@keyframes blink{50%{opacity:0}}
-.snip{margin-top:8px;font-family:"Newsreader",Georgia,serif;font-size:14.5px;line-height:1.5;color:var(--ink2);border-left:2px solid var(--line2);padding-left:10px}.snip mark{background:color-mix(in srgb,var(--acc) 22%,transparent);color:var(--ink);border-radius:3px;padding:0 2px}.item .meta a.pill{color:var(--ink2)!important}
+.snip{margin-top:8px;font-family:"Newsreader",Georgia,serif;font-size:14.5px;line-height:1.5;color:var(--ink2);background:var(--soft);border-radius:8px;padding:8px 11px}.snip mark{background:color-mix(in srgb,var(--acc) 22%,transparent);color:var(--ink);border-radius:3px;padding:0 2px}.item .meta a.pill{color:var(--ink2)!important}
 """
 
 INTERACT_JS = """<script>
