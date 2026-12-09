@@ -67,6 +67,8 @@ def http(method, url, **kw):
         if r.status_code == 400 and "credit balance" in r.text.lower():
             print("Low API credit balance: stopping cleanly; next scheduled run will resume.")
             sys.exit(0)
+        if r.status_code >= 400:
+            print(f"API {r.status_code}: {r.text[:600]}")
         r.raise_for_status()
         return r
     raise RuntimeError(f"{method} {url} kept failing")
