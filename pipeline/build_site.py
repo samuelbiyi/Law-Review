@@ -808,7 +808,7 @@ while(true){const {done,value}=await rd.read();if(done)break;buf+=dec.decode(val
 if(!src){const i=buf.indexOf('\n');if(i<0)continue;src=JSON.parse(buf.slice(0,i)).sources||[];buf=buf.slice(i+1)}
 txt+=buf;buf='';box.innerHTML=md(txt,src)}
 box.classList.remove('typing');
-out.querySelector('.panel').insertAdjacentHTML('beforeend',''<p><button class="linkbtn" data-report="answer" data-target="'+esc(text).slice(0,150)+'">Report a mistake in this answer</button></p>')}
+out.querySelector('.panel').insertAdjacentHTML('beforeend','<p><button class="linkbtn" data-report="answer" data-target="'+esc(text).slice(0,150)+'">Report a mistake in this answer</button></p>')}
 f.onsubmit=e=>{e.preventDefault();const t=q.value.trim();if(t.length>7){history.replaceState(null,'','?q='+encodeURIComponent(t));ask(t)}};
 document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{q.value=b.dataset.q;f.requestSubmit()});
 const p=new URLSearchParams(location.search).get('q');if(p){q.value=p;ask(p)}})();</script>"""
