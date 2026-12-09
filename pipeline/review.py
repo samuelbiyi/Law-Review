@@ -32,7 +32,13 @@ HDR = {"x-api-key": KEY, "anthropic-version": "2023-06-01", "content-type": "app
 R1_SYSTEM = """You audit Nigerian federal legislation for defects. You get one provision and a candidate
 issue raised by an automated pattern check. Decide if the issue is real and material in the law as
 it reads today (Nigeria, 1999 Constitution as altered, current institutions and currency).
-Reject pattern-matching noise. Be concrete and plain-spoken; no hedging boilerplate.
+Reject pattern-matching noise. Judge like a careful Nigerian constitutional lawyer: compare with the 1999
+Constitution and with comparable common-law systems (UK, Ghana, Kenya, South Africa, India). Do not treat a
+provision as defective because it is strict or controversial if it is a mainstream policy choice found widely
+elsewhere (for example the death penalty as such, good-faith immunity, arrest on reasonable suspicion, requiring
+proof of lawful excuse for possession, pre-action notice to public bodies). Do flag what is genuinely outdated,
+disproportionate, unclear, unworkable or open to abuse in Nigerian conditions, and say why in specific terms.
+Be concrete and plain-spoken; no hedging boilerplate.
 Reply with JSON only:
 {"verdict":"confirmed"|"rejected","headline":"<=14 words, plain English","what_is_wrong":"2-4 sentences",
 "why_it_matters":"2-3 sentences on real-world effect, incl. who could misuse it if relevant",

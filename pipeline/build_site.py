@@ -144,7 +144,7 @@ def page(title, body, depth=0, on=None, desc=""):
     return f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} · {NAME}</title><meta name="description" content="{e(desc or 'Nigerian law, checked section by section.')}"><meta name="theme-color" content="#f7f6f3">
 <script>try{{if(localStorage.getItem('nlc_theme')==='dark')document.documentElement.classList.add('dark')}}catch(e){{}}</script>
-<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{r}style.css"><link rel="icon" href="data:image/svg+xml,{fav}"></head>
+<link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/display.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{r}style.css"><link rel="icon" href="data:image/svg+xml,{fav}"></head>
 <body data-root="{r}"><a class="skip" href="#main">Skip to content</a><div class="app">
 <aside class="side"><a class="wm" href="{r}index.html">{LOGO}{NAME}</a>{sidebar(r, on2)}<div class="foot">Independent analysis of Nigerian law. Not legal advice.</div></aside>
 <div><div class="top"><button class="iconbtn mtop" id="menu" aria-label="Menu">{ICON['grid']}</button>
@@ -345,7 +345,7 @@ def donut(parts, total_label):
         segs += f'<circle r="{r}" cx="70" cy="70" fill="none" stroke="{col}" stroke-width="16" stroke-dasharray="{L:.1f} {c - L:.1f}" stroke-dashoffset="{-off:.1f}" transform="rotate(-90 70 70)"><title>{lab}: {v}</title></circle>'
         off += L
     leg = "".join(f'<span><i style="background:{col}"></i>{lab} · {v:,}</span>' for lab, v, col in parts)
-    return f'<div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap"><svg class="chart" viewBox="0 0 140 140" width="150" role="img" aria-label="Donut chart"><circle r="{r}" cx="70" cy="70" fill="none" stroke="var(--soft)" stroke-width="16"/>{segs}<text x="70" y="68" text-anchor="middle" style="font-size:20px;font-weight:600;fill:var(--ink)">{tot:,}</text><text x="70" y="86" text-anchor="middle">{total_label}</text></svg><div class="legend" style="flex-direction:column;gap:8px">{leg}</div></div>'
+    return f'<div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap"><svg class="chart" viewBox="0 0 140 140" width="150" role="img" aria-label="Donut chart"><circle r="{r}" cx="70" cy="70" fill="none" stroke="var(--soft)" stroke-width="16"/>{segs}<text x="70" y="70" text-anchor="middle" style="font:400 26px var(--display);fill:var(--ink)">{tot:,}</text><text x="70" y="86" text-anchor="middle">{total_label}</text></svg><div class="legend" style="flex-direction:column;gap:8px">{leg}</div></div>'
 
 
 def link_xrefs(text, law_id, nums, r):
@@ -378,7 +378,12 @@ def main():
         n_sch = sum(1 for x in law["sections"] if x["num"].startswith("Sch."))
         if "code" in law["title"].lower() and n_sch > 50 and n_sch > 5 * (len(law["sections"]) - n_sch):
             CODE_LAWS.add(lid)
-    F = [f for f in load_json(DATA / "findings.json", []) if f["status"] in LIVE and f["law_id"] in reg]
+    ALLF = [f for f in load_json(DATA / "findings.json", []) if f["status"] in LIVE and f["law_id"] in reg]
+    F = [f for f in ALLF if f.get("kind", "issue") == "issue"]
+    feat_by_sec = defaultdict(list)
+    for f in ALLF:
+        if f.get("kind") == "feature" and f["section"]:
+            feat_by_sec[(f["law_id"], f["section"])].append(f)
     F.sort(key=lambda f: (f["status"] not in ("cross_checked", "verified"), -f["scores"]["urgency"]))
     by_law, by_cat, by_sec = defaultdict(list), defaultdict(list), defaultdict(list)
     for f in F:
@@ -451,7 +456,8 @@ def main():
 <div id="tm" data-start="{meta.get('year') or ''}" data-base="{2004 if law.get('collection') == 'LFN 2004' else (meta.get('year') or '')}" data-amend="{','.join(str(a['year']) for a in V.get(lid, {}).get('provisions', {}).get(re.sub(r'^Sch\.', '', s['num']), []) if a.get('year'))}"></div>
 <h2>What the law says</h2><div class="statute">{txt or '<span class="mut">No text captured for this provision.</span>'}</div>
 <p class="meta">Text from: {", ".join(f'<a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a>' for x in law["sources"][:1])}</p>
-<h2>Findings on this provision</h2>{''.join(item(f, '../../') for f in sf) or '<p class="empty">None detected.</p>'}
+<h2>Findings on this provision</h2>{''.join(item(f, '../../') for f in sf if f.get("kind", "issue") == "issue") or '<p class="empty">No issues found.</p>'}
+{('<h3 class="rule">Characteristics</h3><p class="meta" style="margin-bottom:8px">Notable features of this provision. These are policy choices or common legal standards, not defects.</p><div class="chips">' + ''.join(f'<span class="chip" title="{e(x.get("detail") or "")}">{e(x["label"])}</span>' for x in feat_by_sec.get((lid, s["num"]), [])) + '</div>') if feat_by_sec.get((lid, s["num"])) else ''}
 {history_block(lid, s, law, V.get(lid, {}), meta, reg)}
 {power_block(p_by_sec.get((lid, s["num"]), []), "../../")}
 {rel_block(lid, s, inbound, outbound_ext, uses, terms_at, G["defs"].get(lid, {}), reg)}
@@ -832,6 +838,7 @@ const q=new URLSearchParams(location.search);if(q.get('act')){{A.value=q.get('ac
     (SITE / "method.html").write_text(page("Methodology", """<p class="kick">Methodology</p><h1>How findings are made</h1>
 <p><b>Collect.</b> Federal Acts from the Laws of the Federation of Nigeria 2004 and Acts passed since, from official PDFs where available. Each page links the text used.</p>
 <p><b>Detect.</b> Rules check every provision for dead cross-references, military and colonial-era institutions, obsolete currency, fines eroded by inflation, deadlines already passed, offences built on undefined words, open-ended discretion, warrantless powers, reversed burdens of proof, immunity and ouster clauses.</p>
+<p><b>Judge.</b> Not every notable provision is a defect. The death penalty, good-faith immunity for officials and arrest on reasonable suspicion are policy choices shared by many countries, so they are shown as characteristics, not issues. Whipping, hard labour, immunity without good faith, very short deadlines to sue public bodies and offences built on undefined words are treated as issues.</p>
 <p><b>Read.</b> A first AI reading checks each detected issue against the full provision, rejects noise and writes up what remains.</p>
 <p><b>Challenge.</b> A second, separate AI reading tries to disprove it. Only issues that survive are marked machine cross-checked. Serious rights issues get a stronger model and are marked for heightened review.</p>
 <p><b>Human review.</b> No finding is marked human-reviewed until a qualified Nigerian lawyer has approved it. AI checks are never described as legal review.</p>

@@ -20,3 +20,9 @@ v1 has four measured dimensions (consequence, abuse risk, vagueness, obsolescenc
 
 ## Critical-risk escalation (§24)
 Escalated if a finding involves deprivation of liberty, warrantless search or arrest, criminal punishment of expression, ouster of courts, or immunity from suit, and Reader 1 scores abuse ≥ 7. Escalated findings get Opus as Reader 2 and a "Heightened review" label.
+
+## Issues and characteristics (9 Dec 2026)
+Not every notable provision is a defect. Patterns are judged in context:
+- **Characteristics, not issues** (recorded and shown, never scored): death penalty as such; good-faith immunity for officials; police arrest of a person caught in the act; arrest or search on reasonable suspicion by police; offences classed as arrestable without warrant; requiring proof of lawful excuse for possession; pre-action notice before suing a public body; references to laws not yet held.
+- **Issues**: corporal punishment; hard labour; immunity without a good-faith condition; very short limitation periods for suing public bodies (3–6 months); warrantless powers given to officials other than the police; arrest on bare suspicion; open-ended discretion over rights, property, licences or penalties (administrative discretion such as appointments or borrowing is ignored); offences built on undefined subjective words, excluding settled legal concepts such as breach of the peace and indecent assault; fines worn away by inflation (thresholds by era); dead references, spent deadlines, military and colonial-era references.
+- The AI reviewer is told to compare with the 1999 Constitution and comparable common-law systems, and to reject provisions that are strict but mainstream.

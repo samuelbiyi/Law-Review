@@ -20,26 +20,43 @@ CATS = {
     "broken_xref": ("Cross-reference to a section that does not exist", 6, 2, 3, 4),
     "unresolved_law": ("Refers to laws we do not yet hold", 4, 1, 2, 5),
     "vague_offence": ("Offence built on an undefined, subjective standard", 8, 9, 9, 5),
-    "unfettered_discretion": ("Open-ended discretion with no stated limits", 6, 7, 7, 3),
+    "unfettered_discretion": ("Open-ended discretion over rights, property or penalties", 6, 7, 7, 3),
     "ouster": ("Ousts the jurisdiction of the courts", 8, 8, 3, 4),
-    "warrantless_power": ("Arrest, search or seizure without a warrant", 8, 9, 4, 3),
-    "reverse_burden": ("Shifts the burden of proof to the accused", 7, 7, 3, 3),
-    "immunity": ("Shields officials or bodies from suit", 6, 7, 3, 3),
-    "corporal_punishment": ("Provides for whipping, flogging or caning", 8, 6, 1, 8),
-    "hard_labour": ("Provides for hard labour", 5, 4, 1, 8),
-    "death_penalty": ("Carries the death penalty", 9, 5, 1, 3),
+    "warrantless_power": ("Non-police officials may arrest, search or seize without a warrant", 8, 8, 4, 3),
+    "reverse_burden": ("Shifts the burden of proof to the accused", 7, 6, 3, 2),
+    "immunity": ("Shields officials from suit without a good-faith condition", 7, 7, 3, 3),
+    "corporal_punishment": ("Provides for whipping, flogging or caning", 8, 7, 1, 9),
+    "hard_labour": ("Provides for imprisonment with hard labour", 4, 3, 1, 8),
+    "death_penalty": ("Carries the death penalty", 0, 0, 0, 0),
+    "goodfaith_immunity": ("Good-faith immunity for officials", 0, 0, 0, 0),
+    "flagrante_arrest": ("Arrest without warrant of a person caught in the act", 0, 0, 0, 0),
+    "suspicion_arrest": ("Arrest or search without warrant on suspicion", 7, 8, 5, 2),
+    "lawful_excuse_burden": ("Accused must prove a lawful excuse", 0, 0, 0, 0),
+    "arrestable_offence": ("Offence classed as arrestable without warrant", 0, 0, 0, 0),
+    "reasonable_suspicion": ("Police power based on reasonable suspicion", 0, 0, 0, 0),
+    "pre_action_notice": ("Notice required before suing a public body", 0, 0, 0, 0),
+    "short_limitation": ("Short deadline to sue a public body", 6, 5, 2, 4),
     "spent_deadline": ("Deadline in the text has already passed", 4, 1, 1, 7),
     "unused_definition": ("Defined term never used in the Act", 2, 1, 2, 3),
     "duplicate_section": ("Duplicate section number", 4, 1, 2, 2),
     "text_slip": ("Repeated word or drafting slip", 1, 0, 1, 1),
 }
 
+FEATURES = {"death_penalty", "goodfaith_immunity", "flagrante_arrest", "lawful_excuse_burden", "arrestable_offence", "reasonable_suspicion", "pre_action_notice", "unresolved_law"}
+ADMIN = re.compile(r"\b(appoint|committee|meeting|remuneration|allowance|quorum|seal of|standing orders|pension|gratuity|leave of absence|staff|secretary|financial year|accounts|annual report|estimates)\b", re.I)
+COERCIVE = re.compile(r"\b(revoke|suspend|cancel|refuse|deny|arrest|detain|seize|search|forfeit|close|prohibit|penalty|fine|licen[cs]e|permit|deport|demolish|acquire|compensation|right|property)\b", re.I)
+POLICE = re.compile(r"police officer|constable", re.I)
+FLAGRANTE = re.compile(r"finds? (?:him |any person )?committing|in (?:his|the) (?:presence|view)|caught in the act|found committing", re.I)
+SUSPICION = re.compile(r"suspect|reason to believe|reasonable grounds", re.I)
+GOODFAITH = re.compile(r"good faith|bona fide|bonâ fide", re.I)
+LAWFUL_EXCUSE = re.compile(r"lawful (?:excuse|authority)[^.]{0,60}(?:proof|burden)|(?:proof|burden)[^.]{0,60}lawful (?:excuse|authority)", re.I)
+
 PAT = {
     "military_era": re.compile(r"Federal Military Government|Military Governor|Military Administrator|Supreme Military Council|Armed Forces Ruling Council|Provisional Ruling Council|Head of the Federal Military Government|Chief of General Staff", re.I),
     "colonial_era": re.compile(r"Governor[- ]General|Her Majesty|His Majesty|\bthe Crown\b|Colony of Lagos|Protectorate|(Northern|Eastern|Western|Mid-Western) Region\b|Regional Government|Privy Council|Secretary of State for the Colonies", re.I),
     "old_instrument": re.compile(r"\bDecree(?: No\.?)?\s*\d+\s*of\s*\d{4}|\bOrdinance\b", re.I),
     "obsolete_currency": re.compile(r"£\s?\d|\b\d+\s*(pounds?|shillings?|pence)\b|\bshillings?\b", re.I),
-    "vague": re.compile(r"\b(annoyance|annoy|insult|indecent|immoral|obscene|offensive(?! (weapon|or dangerous|instrument))|public morality|good morals|disaffection|ill[- ]will|hatred or contempt|prejudicial to (the )?(public|security|interest)|likely to (cause|occasion) a breach of the peace|idle and disorderly|rogue and vagabond|disrepute|ridicule|false news|disturb the public peace|economic sabotage|inconvenience)\b", re.I),
+    "vague": re.compile(r"\b(annoyance|annoy|insult|immoral|offensive(?! (weapon|or dangerous|instrument))|public morality|good morals|disaffection|ill[- ]will|hatred or contempt|prejudicial to (the )?(public|security|interest|safety)|idle and disorderly|rogue and vagabond|disrepute|ridicule|false news|rumour or report|disturb the public peace|economic sabotage|inconvenience)\b", re.I),
     "unfettered_discretion": re.compile(r"(absolute discretion|as (he|it|the \w+) (may )?(thinks?|deems?|considers?) (fit|necessary|expedient)|as (he|it) may in (his|its) discretion)", re.I),
     "ouster": re.compile(r"shall not be (called in question|questioned|inquired into) in any court|no court shall (have jurisdiction|entertain)|shall not be subject to (review|challenge) (by|in) any court", re.I),
     "warrantless_power": re.compile(r"without (a )?warrant", re.I),
@@ -94,6 +111,7 @@ def run():
             "category": cat, "label": label, "detail": detail, "quote": q,
             "offence": offence, "scores": score(cat, offence, extra),
             "method": "mechanical", "checks": {"detected": True}, "status": "candidate",
+            "kind": "feature" if cat in FEATURES else "issue",
         })
 
     for lid, meta in reg.items():
@@ -128,17 +146,62 @@ def run():
                 continue
             off = bool(OFFENCE.search(t))
             for cat in ("military_era", "colonial_era", "old_instrument", "obsolete_currency",
-                        "ouster", "warrantless_power", "reverse_burden", "immunity",
-                        "corporal_punishment", "hard_labour", "death_penalty"):
+                        "ouster", "corporal_punishment", "hard_labour"):
                 m = PAT[cat].search(t)
                 if m:
                     add(law, s, cat, t, m, offence=off)
+            m = PAT["death_penalty"].search(t)
+            if m:  # a policy choice shared by many countries: recorded, not scored as a defect
+                add(law, s, "death_penalty", t, m, offence=off)
+            m = PAT["warrantless_power"].search(t)
+            if m:
+                ctx = t[max(0, m.start() - 300):m.end() + 200]
+                near = t[max(0, m.start() - 60):m.end()]
+                if re.search(r"cannot be arrested without", near, re.I):
+                    pass  # a safeguard, not a power
+                elif re.search(r"offender may be arrested without", near, re.I):
+                    add(law, s, "arrestable_offence", t, m, offence=off)
+                elif SUSPICION.search(ctx) and re.search(r"reasonabl[ey]", ctx, re.I) and (POLICE.search(ctx) or re.search(r"private person", ctx, re.I)):
+                    add(law, s, "reasonable_suspicion", t, m, offence=off,
+                        detail="Reasonable suspicion is the usual standard for police arrest and search in most legal systems.")
+                elif POLICE.search(ctx) and FLAGRANTE.search(ctx):
+                    add(law, s, "flagrante_arrest", t, m, offence=off,
+                        detail="Arrest of someone caught committing an offence is a standard police power in most legal systems.")
+                elif SUSPICION.search(ctx):
+                    add(law, s, "suspicion_arrest", t, m, offence=off,
+                        detail="The power is triggered by suspicion alone, with no prior check by a court.")
+                elif not POLICE.search(ctx):
+                    add(law, s, "warrantless_power", t, m, offence=off,
+                        detail="The power is given to officials other than the police, with no warrant.")
+                else:
+                    add(law, s, "flagrante_arrest", t, m, offence=off)
+            m = PAT["reverse_burden"].search(t)
+            if m:
+                if LAWFUL_EXCUSE.search(t):
+                    add(law, s, "lawful_excuse_burden", t, m, offence=off,
+                        detail="Requiring the accused to show a lawful excuse for possession is common and usually upheld.")
+                elif off:
+                    add(law, s, "reverse_burden", t, m, offence=True)
+            m = PAT["immunity"].search(t)
+            if m:
+                ctx = t[m.start():m.end() + 260]
+                lim = re.search(r"within (three|3|six|6) months|(three|3|six|6) months (next )?after", ctx, re.I)
+                if lim:
+                    add(law, s, "short_limitation", t, m, offence=off,
+                        detail=f"Claims must be brought within {lim.group(1) or lim.group(3)} months, which can bar valid claims against public bodies.")
+                elif re.search(r"notice|expiration of", ctx, re.I):
+                    add(law, s, "pre_action_notice", t, m, offence=off)
+                else:
+                    add(law, s, "goodfaith_immunity" if GOODFAITH.search(t) else "immunity", t, m, offence=off)
             m = PAT["unfettered_discretion"].search(t)
             if m:
-                add(law, s, "unfettered_discretion", t, m, offence=off)
+                sent = t[max(0, t.rfind(".", 0, m.start()) + 1):t.find(".", m.end()) + 1 or len(t)]
+                near = t[max(0, m.start() - 160):m.end() + 40]
+                if COERCIVE.search(near) and not ADMIN.search(sent) and not re.search(r"\bborrow|invest|lease|contract|employ", near, re.I):
+                    add(law, s, "unfettered_discretion", t, m, offence=off)
             if off:
                 m = PAT["vague"].search(t)
-                if m:
+                if m and not re.search(r"[\"“']" + re.escape(m.group(0)) + r"[\"”']\s+(?:means|includes)", full, re.I):
                     add(law, s, "vague_offence", t, m, offence=True,
                         detail=f"The offence turns on “{m.group(0)}”, which the Act does not define.")
             m = PAT["slip"].search(t)
@@ -149,11 +212,12 @@ def run():
                 if y < TODAY.year and re.search(r"\bshall\b", t):
                     add(law, s, "spent_deadline", t, m, detail=f"Date {m.group(3)} {m.group(6)} {y} has passed.")
                     break
-            if FINE_CTX.search(t) and year and year < 2015:
+            if FINE_CTX.search(t) and year and year < 2010:
                 amts = []
                 for m in NAIRA.finditer(t):
                     v = float(re.sub(r"[,\s]", "", m.group(1) or m.group(2)) or 0)
-                    if 0 < v <= 100000:
+                    limit = 1000 if year >= 2000 else 5000 if year >= 1990 else 20000
+                    if 0 < v <= limit:
                         amts.append((v, m))
                 if amts:
                     v, m = min(amts, key=lambda x: x[0])

@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2026-12-09 · Judgement and type
+- Checks now judge context: characteristics (death penalty, good-faith immunity, reasonable-suspicion arrest, arrestable-offence classes, lawful-excuse burdens, pre-action notice) are recorded but not counted as issues; short limitation periods and immunity without good faith are issues; administrative discretion ignored; settled legal terms dropped from the vague-word list; inflation thresholds set by era. Issues fell from 2,132 to 600.
+- Reviewer prompt asks for comparison with the Constitution and comparable common-law systems.
+- Type: Instrument Serif for headings and figures, Geist for the interface, Newsreader for the wording of laws.
+
 ## 2026-12-09 · Design v2
 - Full redesign after owner feedback: self-hosted Inter and Source Serif, new mark and favicon, search-first homepage, entry and tool cards with line icons, varied plain-English finding headlines, status dots instead of uppercase pills, soft statute panels, pill tabs.
 
