@@ -808,7 +808,7 @@ while(true){const {done,value}=await rd.read();if(done)break;buf+=dec.decode(val
 if(!src){const i=buf.indexOf('\n');if(i<0)continue;src=JSON.parse(buf.slice(0,i)).sources||[];buf=buf.slice(i+1)}
 txt+=buf;buf='';box.innerHTML=md(txt,src)}
 box.classList.remove('typing');
-out.querySelector('.panel').insertAdjacentHTML('beforeend','<div class="srcs"><h3 class="rule">Sources</h3>'+(src||[]).map(s=>`<div class="src"><b>${s.n}</b><div><a href="${s.url}">${esc(s.title)}, s. ${esc(s.num)}</a>${/repeal|supersed/i.test(s.status||'')?' <span class="pill st-warn">'+esc(s.status)+'</span>':''}${s.issues.length?'<div class="meta">Known issues: '+s.issues.map(x=>`<a href="${x.url}">${esc(x.label)}</a>`).join('; ')+'</div>':''}</div></div>`).join('')+'</div><p><button class="linkbtn" data-report="answer" data-target="'+esc(text).slice(0,150)+'">Report a mistake in this answer</button></p>')}
+out.querySelector('.panel').insertAdjacentHTML('beforeend',''<p><button class="linkbtn" data-report="answer" data-target="'+esc(text).slice(0,150)+'">Report a mistake in this answer</button></p>')}
 f.onsubmit=e=>{e.preventDefault();const t=q.value.trim();if(t.length>7){history.replaceState(null,'','?q='+encodeURIComponent(t));ask(t)}};
 document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{q.value=b.dataset.q;f.requestSubmit()});
 const p=new URLSearchParams(location.search).get('q');if(p){q.value=p;ask(p)}})();</script>"""
@@ -1438,7 +1438,7 @@ render()}})();
     examples = ["Can the police search my phone without a warrant?", "How long can I be detained before I am charged?", "What does a fintech need to register with the CBN?",
                 "Can my employer sack me for being pregnant?", "Wetin law talk about landlord wey lock my shop?", "What are the penalties for cyberstalking?"]
     (SITE / "ask.html").write_text(page("Ask the Law", f"""<div class="phead"><div><p class="kick">Ask the Law</p><h1>Ask a question about Nigerian law</h1>
-<p class="lede">Answers come only from the laws we hold, with each point linked to the section it rests on. English, Pidgin, Hausa, Yorùbá or Igbo.</p></div></div>
+<p class="lede">A straight answer on where you stand under Nigerian law, and what you can do.</p></div></div>
 <form id="askf" class="askbox"><textarea id="aq" name="q" maxlength="600" placeholder="Can the police search my phone without a warrant?" required></textarea>
 <p class="actions"><button class="btn" type="submit">{ICON['search']}Ask</button></p><div class="chips">{''.join(f'<button type="button" class="chip" data-q="{e(x)}">{e(x)}</button>' for x in examples)}</div></form>
 <div id="ans" class="askbox"></div>
