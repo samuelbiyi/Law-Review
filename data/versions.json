@@ -2534,23 +2534,6 @@
      "source": "Act's commencement line"
     },
     {
-     "year": null,
-     "type": "replaced",
-     "label": "Superseded by cyber crime prohibition preventionetc act 2015",
-     "source": "registry"
-    }
-   ],
-   "provisions": {}
-  },
-  "cybercrimes-prohibition-prevention-etc-act-2015": {
-   "events": [
-    {
-     "year": 2015,
-     "type": "commencement",
-     "label": "Commencement",
-     "source": "Act's commencement line"
-    },
-    {
      "year": 2024,
      "type": "amendment",
      "label": "Amended by Cybercrimes Prohibition Prevention Etc Amendment Act 2024",
@@ -2644,8 +2627,8 @@
     {
      "year": 2024,
      "type": "amends",
-     "label": "Amends Cybercrimes (Prohibition, Prevention, Etc.) Act, 2015",
-     "by_law": "cybercrimes-prohibition-prevention-etc-act-2015",
+     "label": "Amends Cybercrimes (Prohibition, Prevention, etc.) Act 2015",
+     "by_law": "cyber-crime-prohibition-prevention-etc-act-2015",
      "source": "this Act"
     }
    ],

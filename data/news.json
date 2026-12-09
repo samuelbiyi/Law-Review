@@ -317,7 +317,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ea52aed1f40f6e34": {
    "headline": "The Advocate, Not The Accomplice: Reconceptualizing The Role Of The Criminal Defence Counsel In The Administration Of Justice In Nigeria -By Ishie-Johnson Emmanuel",
@@ -1080,7 +1083,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "7433cc855699b466": {
    "headline": "CSLS:Terrorism, Kidnap for Ransom, Financial Crimes Transcend Traditional Investigation, Prosecution Methods",
@@ -1586,7 +1592,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "01479f47f144a1c3": {
    "headline": "Federal Ministry Of Justice Unveils Two Landmark Documents In Quest To Deepen Criminal Justice Reform",
@@ -5446,7 +5455,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "2262ab521797a4d5": {
    "headline": "‘He was like a scarecrow; he could hardly walk’ – Nigerian police brutality goes unchecked",
@@ -6174,7 +6186,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "4e37a81e8084bb4f": {
    "headline": "Nigeria’s fintech industry faces tighter regulation as Reps pass BOFIA amendment bill",
@@ -6219,7 +6234,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "9c4648a843fb7c02": {
    "headline": "LegiShield pushes amendments to close key gaps in Nigeria’s BOFIA 2025 Bill",
@@ -6945,7 +6963,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Bing News)"
+   "method": "named in article text (search match) (Bing News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "163922210b248284": {
    "headline": "BOFIA 2020 bars banks from hiring dismissed govt workers",
@@ -7212,7 +7233,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "883b24e3bb007748": {
    "headline": "An Overview Of The Central Bank Of Nigeria's Regulatory Framework For Non-Bank Acquiring",
@@ -7281,7 +7305,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "4bd345fc1b3f0f21": {
    "headline": "Financial Services Sector: Key Regulatory Updates",
@@ -7707,7 +7734,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "60443a229fca1198": {
    "headline": "[Nigeria] CBN withdraws 46 bank licenses",
@@ -7807,7 +7837,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "2e068e3f8ec65883": {
    "headline": "CBN Revokes Creditville, NOW NOW Digital, Gold MFB, 43 Other Microfinance Banks’ Licences",
@@ -8008,7 +8041,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "050c4030ca481c4b": {
    "headline": "CBN may impose tougher rules on OPay, Moniepoint, PalmPay and other fintechs under new bill",
@@ -9372,7 +9408,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "a4801e5403193bd6": {
    "headline": "FG, ILO Move To Strengthen Child Protection Against Abuse, Trafficking, Exploitation",
@@ -9574,7 +9613,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "a9a4a10b7b20f290": {
    "headline": "Nigeria Moves to Strengthen Protection, Welfare Rights of Children",
@@ -9600,7 +9642,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "669896a034221bc7": {
    "headline": "Child Rights Committee Seeks Stronger Data, Action Against Violence",
@@ -9613,7 +9658,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "74343bb85753ec71": {
    "headline": "Children’s Parliament Seeks Better Funding, Recognition",
@@ -9753,7 +9801,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "fba4a3d8eca83e61": {
    "headline": "FG Reviews Child Rights Act, VAPP Law, Unveils 40 New Social Protection Policies",
@@ -11178,7 +11229,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "360d474eb130261e": {
    "headline": "Court remands ex-CCT chair Danladi Umar over alleged abuse of office",
@@ -13041,7 +13095,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "df21da07f3f44f7f": {
    "headline": "Tinubu-Shettima Absence From Nigeria Is ‘Brazen Violation Of The Constitution,' Says Lawyer",
@@ -19225,7 +19282,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "62cd2b88d3b74ff8": {
    "headline": "Jailing of law professor, Nigeria’s watershed win against sexual abuse – ICPC",
@@ -19936,7 +19996,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "83f19d0bfcd2e5f6": {
    "headline": "ICPC docks NPC official over alleged financial impropriety",
@@ -19965,7 +20028,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "cc2fe5cc416a5d06": {
    "headline": "ICPC Secures Conviction for Ex-Lawmaker Over N68.7m Contracts",
@@ -20622,7 +20688,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "51178f94b0d4856c": {
    "headline": "NAGAFF Writes NPA, Threatens Port Strike Over Alleged Harassment by Maritime Police – First with the news",
@@ -23063,7 +23132,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "8488a3f273400b88": {
    "headline": "Nigeria moves to decriminalise attempted suicide",
@@ -28806,7 +28878,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "3d98ffd5fa864940": {
    "headline": "Court fines EFCC N10m for unlawfully declaring Christ Embassy pastor wanted",
@@ -29670,7 +29745,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "239e2bfcba0bb58f": {
    "headline": "Child labour : From Benin Republic to Lagos construction site",
@@ -30233,7 +30311,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "3b177bee3327b4d9": {
    "headline": "Anthem row : Fashola faults Obi handling of supporters",
@@ -30357,7 +30438,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "cdc40671fc9cf5f7": {
    "headline": "2027 : Enugu ADC guber candidate , Ocho resurrects Gov Mbah NYSC certificate controversy",
@@ -30383,7 +30467,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "8cdcef8b7b881f1e": {
    "headline": "Fani - Kayode , Seyi Tinubu , three others receive Senior Counsel rank",
@@ -30396,7 +30483,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "3de1c9fba7ef8742": {
    "headline": "2027 polls : Sokoto ADC faction affirms Zaki Mohammed as governorship candidate",
@@ -30576,7 +30666,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f82144e9e8dfdd41": {
    "headline": "State police will benefit young Nigerians most , says City Boy Movement",
@@ -30871,7 +30964,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "59032ea7faf513f8": {
    "headline": "Anambra Assembly passes State Police Bill",
@@ -30884,7 +30980,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ecbd9635b9a05dd5": {
    "headline": "Sowore : Sticks , Stones and the Test of Consistency - By Victor Sunday",
@@ -31050,7 +31149,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "5cde58b660eed9fa": {
    "headline": "Plateau Assembly approves state police bill",
@@ -31089,7 +31191,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "6b27e698f71abb98": {
    "headline": "Reps probe FG circular on foreign trips for lawmakers",
@@ -31180,7 +31285,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "488aa8a2739449fa": {
    "headline": "Adedibu Biopic : Producer petitions IGP over alleged death threats",
@@ -31305,7 +31413,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "0b2e52f4de68b0f8": {
    "headline": "2027 : Vote for competence , reject gamblers , Wike tells Niger",
@@ -31357,7 +31468,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "2125c2d7a8d06f50": {
    "headline": "Independence : Gov Mbah pardons , commutes sentences of 13 inmates",
@@ -31370,7 +31484,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "52033036747e120d": {
    "headline": "CJN : Judiciary Committed to Impartial , Fair and Timely Administration of Justice – THISDAYLIVE",
@@ -31513,7 +31630,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "c6e3712b9b7351fe": {
    "headline": "Unexplained Wealth : Experts call for stronger institutions",
@@ -31539,7 +31659,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "2be13b3489e83099": {
    "headline": "Electoral Act 2026 : Sections 77 ( 7 ), 85 Do Not Conflict Itodo",
@@ -31619,7 +31742,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "db52b0f608649772": {
    "headline": "Senate , House extend 2025 budget capital vote till Dec . ",
@@ -31645,7 +31771,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "a0af8780152c75fb": {
    "headline": "Tinubu asks Reps to pass NDDC 2026 Appropriation Bill",
@@ -31658,7 +31787,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "33d81b4417d3293d": {
    "headline": "Tinubu sends FRC , ambassador , FCC member nominees to Senate",
@@ -33736,7 +33868,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f2ae68d8e448c27b": {
    "headline": "Insider lending in banks needs regulatory change",
@@ -33861,7 +33996,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "c3936f6bfb0de5bf": {
    "headline": "“Many Petitioners Are After Him” — ICPC Urges Court To Keep Alleged Fake Agency DG In Custody Over Safety Concerns, ₦27bn Fraud Charges",
@@ -34762,7 +34900,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "cc7042f30134df26": {
    "headline": "An Overview Of Key Innovations In The Electoral Act, 2026",
@@ -34788,7 +34929,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "56183bd2f8192964": {
    "headline": "CAPPA Report: 87.8% Of Nigerians Fear Electoral Violence, Only 36.9% Trust 2027 Polls",
@@ -34959,7 +35103,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "2e066cdb01bf1c7d": {
    "headline": "The Electoral Act 2026: Progress, Gaps, And The Legal Landscape For 2027",
@@ -35001,7 +35148,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ef83a8b09a19325a": {
    "headline": "Is INEC The Primary Constitutional Regulator Of Elections In Nigeria?",
@@ -35065,7 +35215,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "268f9dc5fa706a24": {
    "headline": "Grounds For Election Petition And Time Bound Nature",
@@ -35091,7 +35244,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "2968322f13243c50": {
    "headline": "Election Watch 2027: New Electoral Act Narrows Atiku’s Grounds to Challenge President Tinubu",
@@ -35104,7 +35260,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "bbf91977519c4d64": {
    "headline": "Chinda Ogundu: Wetin Supreme Court judgement on electoral act mean for Rivers APC Govnorship candidate and odas?",
@@ -35196,7 +35355,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f69cc54dcb19a4b4": {
    "headline": "Supreme Court Upholds INEC Appeal, Says Electoral Act Provisions Constitutional",
@@ -35265,7 +35427,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "871bc65a73d2b7f3": {
    "headline": "Governorship election campaign rules in Nigeria: Wetin governorship election candidates fit do and no fit do as campaign start",
@@ -35291,7 +35456,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "64ab0746965cf6c5": {
    "headline": "2027 Elections: SERAP sues INEC over failure to disclose political donation limits, party finances",
@@ -35395,7 +35563,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "05a1fe07ac2c122d": {
    "headline": "Supreme Court Upholds INEC’s Electoral Act Appeal",
@@ -35446,7 +35617,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "c9a4e833df939052": {
    "headline": "Nigeria Ports Economic Regulatory Agency Act, 2026: Nigerian Shippers’ Council’s Long Journey To Economic Regulation Of Nigeria’s Ports",
@@ -35601,7 +35775,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "9c4c608dca2bd1a6": {
    "headline": "Clarification on Amended Electoral Law 2026 Section 138",
@@ -35795,7 +35972,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "7888002f9c03a88c": {
    "headline": "Electoral Act: INEC Takes Final Position On Parties, Candidates Over Supreme Court Verdict Next Tuesday",
@@ -35878,7 +36058,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "9e2bd8e9f161cf05": {
    "headline": "ITUC-Africa Urges Peaceful 2027 Elections in Nigeria",
@@ -35891,7 +36074,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "895792098e3e1ae1": {
    "headline": "Nigerian Newspapers October 10: Rescued Corps Members, Teacher Scarcity, 2027 Election, Others",
@@ -35904,7 +36090,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "35bb2cbc55fe0c4c": {
    "headline": "After s’court ruling, reps panel asks INEC to disqualify candidates not in parties’ registers",
@@ -36068,7 +36257,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "2ab8ccaf866e3964": {
    "headline": "2027: Obi, Kwankwaso Will Win This Election If It Is Free, Fair, Transparent - Galadima",
@@ -36133,7 +36325,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ca24651165cd1cf1": {
    "headline": "2027 Polls: Group Seeks INEC’s Clarification on Candidates Selection",
@@ -36146,7 +36341,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "1d0208857e8bf5cd": {
    "headline": "Nigerian Newspapers September 28: Tinubu, 2027, Others",
@@ -36172,7 +36370,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "eb3e255e02080bd3": {
    "headline": "The NIMC Act 2026 Explained: What Nigeria’s New Identity Law Means For You",
@@ -36376,7 +36577,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "18de8f5f7a85bc0e": {
    "headline": "Senate Rules Out Electoral Act Review Before 2027 Elections",
@@ -36389,7 +36593,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f6dc92d698c1fca6": {
    "headline": "Parties Fight Back As INEC Bars PDP, NDC Governorship Candidates",
@@ -36402,7 +36609,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "39876df240972369": {
    "headline": "Supreme court verdict: 2027 party tickets in danger",
@@ -36506,7 +36716,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "0a4c36c89b03722f": {
    "headline": "BREAKING: Nigerian Voters Hit 103 Million – INEC",
@@ -36519,7 +36732,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "97847102026b4675": {
    "headline": "Electoral Act: Supreme Court Ruling Raises Fresh Questions Over PDP, Opposition Candidates",
@@ -36574,7 +36790,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f468f567150c768d": {
    "headline": "Supreme Court Judgment Triggers Disqualification Fears Among Parties",
@@ -36665,7 +36884,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "3732c758e473777b": {
    "headline": "Advancing disability inclusion in Nigeria’s elections",
@@ -36691,7 +36913,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "56c9609765c8400c": {
    "headline": "Electoral Act: Lawyers Warn Politicians To Comply With Supreme Court Judgment",
@@ -36817,7 +37042,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "d6f73795077cf51e": {
    "headline": "Nigeria 2027 Election Watch: INEC Explains The Exclusions And Sets A Deadline",
@@ -36830,7 +37058,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "b6fa36056cb1dfce": {
    "headline": "We’re reviewing S’Court judgment on electoral act – INEC",
@@ -36895,7 +37126,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "b37e09a7a4403671": {
    "headline": "Supreme Court ruling puts 2027 candidates, party primaries under fresh legal scrutiny",
@@ -37198,7 +37432,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "19425bbd6c5cbffb": {
    "headline": "Samson Itodo: Supreme Court Ruling Restoring Electoral Act Provisions Averted 2027 Confusion",
@@ -37249,7 +37486,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "04fe342fd70542b7": {
    "headline": "Appeal Court voids key Electoral Act provisions on parties' primary election, membership register",
@@ -37380,7 +37620,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f520d9791870953d": {
    "headline": "Inec deadline to submit candidates lists: Nigeria electoral body extend deadline for submission of candidates details for 2027 general elections",
@@ -38965,7 +39208,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "95fbc10649d1a496": {
    "headline": "Electricity Act Makes Coordinated Energy Planning Imperative – NISO",
@@ -39010,7 +39256,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "893e67e9d81443c8": {
    "headline": "Shettima to Governors: End states’ reliance on FG over electricity issues",
@@ -39023,7 +39272,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "c576ede3d5758e1e": {
    "headline": "Power: FG Urges States To Leverage Electricity Act",
@@ -39036,7 +39288,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "22b9ce060945a283": {
    "headline": "Shettima proposes peer review framework to accelerate implementation 2023 Electricity Act",
@@ -39049,7 +39304,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "b054ebcb4d792193": {
    "headline": "Electricity Act 2023: Nigeria's Most Important Economic Reform - Church Times Nigeria - News, features",
@@ -39075,7 +39333,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "a707f0ac02b70c80": {
    "headline": "A New Dawn For Nigeria's Power Sector: Highlights Of The Electricity Act, 2023",
@@ -39088,7 +39349,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "9fb8dee33ebb9c6d": {
    "headline": "Tegbe: Electricity Act ended federal monopoly, created 37 emerging power markets",
@@ -39127,7 +39391,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f00356aaad85119d": {
    "headline": "The Lagos State Electricity Law, 2024: A Synopsis",
@@ -39153,7 +39420,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f0cd85cc48592b15": {
    "headline": "The National Integrated Electricity Policy 2024",
@@ -39166,7 +39436,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "006031fe1249280d": {
    "headline": "Power Sector Reform Implementation Series (2) : Electricity Consumers Protection Framework",
@@ -39218,7 +39491,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "59c01c29166ea110": {
    "headline": "FG urged to strengthen power ministry",
@@ -39247,7 +39523,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "776c8af0de80387a": {
    "headline": "Pathways To Resolving Disputes In Nigeria’s Electricity Sector",
@@ -39273,7 +39552,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "54950eb09ba01827": {
    "headline": "Electricity Act review: Govs demand protection of states’ regulatory powers",
@@ -39286,7 +39568,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "a8d023b8c19e0942": {
    "headline": "NISO Calls For Coordination As Nigeria’s Electricity Market Expands",
@@ -39299,7 +39584,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "2198e416acb21cb3": {
    "headline": "Abba Aliyu: Why the proposed electricity act amendment risks setting back Nigeria’s renewable energy revolution",
@@ -39312,7 +39600,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "a06ed976286147bb": {
    "headline": "Shettima proposes annual review of states’ electricity reforms",
@@ -39325,7 +39616,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "0db59fc5d9532952": {
    "headline": "Electricity Reforms: Governors Seek Protection Of States’ Regulatory Powers",
@@ -39338,7 +39632,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ea42c11abd0acec3": {
    "headline": "Consumer Group Faults FG Over Exclusion From Power Sector Decentralisation Committee",
@@ -39364,7 +39661,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "1f3c0a57691579dd": {
    "headline": "Will State Electricity Regulators Have The Courage To Hold DisCos Accountable?",
@@ -39455,7 +39755,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "5f9fa2ae24dcff46": {
    "headline": "NERC transfers Akwa Ibom electricity market regulation rights to AKSERC",
@@ -39494,7 +39797,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "364161abffdb2cf9": {
    "headline": "The plot against the Electricity Act 2023 (Concluding part)",
@@ -39559,7 +39865,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "a5ef4b97293312f9": {
    "headline": "Power Minister Sets 9-man Panel To Tackle Regulatory Gaps Blocking Electricity Act Rollout",
@@ -39892,7 +40201,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "b816c0066230a2be": {
    "headline": "‘Tinubu’s Electricity Act gives states power to develop markets’",
@@ -39905,7 +40217,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "645b5f47e89e8391": {
    "headline": "Why proposed electricity act amendment risks setting back Nigeria’s renewable energy revolution",
@@ -39918,7 +40233,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ebc7128a26d24f3f": {
    "headline": "Shettima Tells States to Build Their Own Electricity Markets and Attract Investors",
@@ -39931,7 +40249,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "9c8cd863a0a6fece": {
    "headline": "Fix your electricity supply problems, stop relying on FG — Shettima tells state govs",
@@ -39944,7 +40265,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "bd1bbf7bb957935c": {
    "headline": "Why creating NARE risks derailing Nigeria’s electricity momentum",
@@ -39957,7 +40281,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "d7e0d2182168dac6": {
    "headline": "Electricity Act 2023: Nigeria’s Most Important Economic Reform",
@@ -39983,7 +40310,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "e4cb33b6aca2c2d5": {
    "headline": "Ogun electricity regulator seeks NERC support ahead of market takeover",
@@ -40025,7 +40355,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "a77b34d0b23a17e7": {
    "headline": "Stop dependence on FG—fix your power problems, Shettima urges states",
@@ -40038,7 +40371,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "8467f06f85cb9ad6": {
    "headline": "Edo moves to harness 450MW NDPHC plant",
@@ -40051,7 +40387,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "cce162cc89398b3b": {
    "headline": "Shettima: governors should stop waiting for Abuja to solve electricity problems",
@@ -40064,7 +40403,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f98293d167ff2b8c": {
    "headline": "Aiyedatiwa approves landmark legislation for Ondo power sector",
@@ -40090,7 +40432,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "d5be995b5b881159": {
    "headline": "Power Privatisation 2.0: Inside Nigeria’s Emerging Parallel Electricity Market",
@@ -40129,7 +40474,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "08bd1d80acf3c43b": {
    "headline": "Lagos Electricity Market: Eko Power Clarifies Its Regulatory Status",
@@ -40142,7 +40490,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "8c4ef1af16e3d459": {
    "headline": "FCCPC intensifies effort to protect rights of consumers in electricity sector",
@@ -40992,7 +41343,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ae1e012b2e8f71f2": {
    "headline": "Journalist demands probe over break - in , removal of documents from NFF office in Lagos",
@@ -41018,7 +41372,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "aef1ee71ab4a3f89": {
    "headline": "Dear Senator Akpabio , They Need Help , Not Jail - By Abdulkadir Salaudeen",
@@ -41109,7 +41466,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "6f956a33e534e76c": {
    "headline": "Africa : All of Africa Today - October 2 , 2026",
@@ -41655,7 +42015,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "acfde177ab06ba8f": {
    "headline": "FG To Amend 23-Year-Old Child Rights Act",
@@ -41668,7 +42031,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "84fb80e4a93d1ff7": {
    "headline": "President Tinubu Approves New Agency to Protect Nigerian Children",
@@ -41681,7 +42047,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "c98904574aa0ce1a": {
    "headline": "The 1999 Constitution is Not a Fake Document!",
@@ -42385,7 +42754,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "418d32edfa2092a4": {
    "headline": "Dont kill yourselves for political parties , candidates , Bamidel",
@@ -42398,7 +42770,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "4cf75cc02c782f5c": {
    "headline": "SERAP Gives INEC 7 Days To Disclose Electoral Technology Audit ReportsSERAP Gives INEC 7 Days To Disclose Electoral Technology Audit Reports",
@@ -42450,7 +42825,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "2485b9f96f9ca712": {
    "headline": "INEC : Leave The Umpire Alone",
@@ -42611,7 +42989,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "097481e77022b5bd": {
    "headline": "SWest ADC stakeholders demand Aregbesola suspension",
@@ -42733,7 +43114,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "436fd528c7e79cd6": {
    "headline": "Nigeria Political Stability Rests More on Courageous , Transparent Verdicts , Amupitan Tells Election Petition Judges – THISDAYLIVE",
@@ -42845,7 +43229,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "996518e385ccd4c0": {
    "headline": "APM asks court to disqualify Shehu Buba over alleged PRP membership breach",
@@ -42915,7 +43302,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "1335ec96056799ad": {
    "headline": "Reps Minority Leader Raises Alarm Over Threat To 2027 Polls Integrity",
@@ -42928,7 +43318,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "605d4a991df751ed": {
    "headline": "Bauchi NDC Governorship Candidate Ibrahim Kashim Resigns As Party Accuses APC Of Bribing Defectors",
@@ -42941,7 +43334,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f2784bd893756c46": {
    "headline": "Bauchi NDC gov candidate quits as party promises fresh prima",
@@ -43030,7 +43426,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "81e689f4c4a67aad": {
    "headline": "Ogun Gov Poll : Lawyers petition INEC over omission of PDP candidate",
@@ -43043,7 +43442,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "5faefc05ce29f7cd": {
    "headline": "APM unaffected by Supreme Court judgment , Osun chairman assures members",
@@ -43623,7 +44025,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f50ccb09a6d7cc7b": {
    "headline": "Security Reports : Electoral Violence Claims 140 Lives In 26 States – IPAC",
@@ -43662,7 +44067,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "4dd3d37635317e20": {
    "headline": "The Gods Do Not Vote , Nigerians Do : Will History Repeat Itself ? Is Tinubu Facing the Same Political Storm That Swept Away Goodluck Jonathan in 2015 ? - By Daniel Nduka Okonkwo",
@@ -43872,7 +44280,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "bf0604d451b18dbd": {
    "headline": "Urgent Need To End Campaign Violence",
@@ -43976,7 +44387,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "cec14fb2bbcb607d": {
    "headline": "2027 : INEC Dismisses Reports Of Removing Atiku , Amaechi Names From Candidate Portal",
@@ -43989,7 +44403,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "9c5d09b00cf380c6": {
    "headline": "INEC Yet To Receive CTC Of Judgment Nullifying Atiku ADC Candidacy",
@@ -44092,7 +44509,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "1391850da8f96523": {
    "headline": "INEC risks prosecution for failing to publish voter register online",
@@ -44170,7 +44590,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "1d5e678c026ff38c": {
    "headline": "Court dismisses suit seeking registration of new political party",
@@ -44341,7 +44764,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "5dae7e3f5d570af4": {
    "headline": "2027 : THERE MAY BE CONSEQUENCES FOR ELECTORAL OFFENSES , ELECTIONS OBSERVER WARNS RIVERS POLITICIANS",
@@ -44393,7 +44819,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "3a7c63b7541303ca": {
    "headline": "2027 : Ex - INEC commissioner raises concerns over AI use in results management",
@@ -44419,7 +44848,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "5c73d52ff8ad2c6f": {
    "headline": "Nigeria @ 66 : Why the Judiciary is being crucified PROF Yadudu",
@@ -44432,7 +44864,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "55f63cee088fd496": {
    "headline": "2027 Elections : Kano CP Urges Police Commanders to Uphold Professionalism , Human Rights",
@@ -44445,7 +44880,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "7e0607e5ca8c8fe4": {
    "headline": "Ogun PDP Dismisses Claims Against Adebutu 2027 Eligibility - Latest News In Nigeria , Nigeria News Today , Your Online Nigerian Newspaper",
@@ -44458,7 +44896,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "69b33e847a627065": {
    "headline": "Ogun 2027 : PDP rejects claims on Adebutu eligibility",
@@ -44958,7 +45399,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "d123bb6466ce19b6": {
    "headline": "“Customers’ Deposits Remain Secure” — CBN Replaces Keystone Bank CEO Hassan Imam With Murtala Mohammed",
@@ -44971,7 +45415,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "9cfc32a6651c057b": {
    "headline": "Inside landmark court cases facing listed companies",
@@ -44997,7 +45444,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "4f55c74ebb6b8204": {
    "headline": "Senate passes bill to strengthen CBN regulation of fintechs",
@@ -45010,7 +45460,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "da5aba32346b7cd2": {
    "headline": "CBN Caps Troubled Bank Payment Suspensions at Two Business Days",
@@ -45049,7 +45502,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "72ca15cdcd2a6a98": {
    "headline": "NDIC begins liquidation of 46 microfinance banks after CBN revoked licences",
@@ -45088,7 +45544,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "82756d01a926555a": {
    "headline": "CBN rolls out cybersecurity audit tool for banks, fintechs",
@@ -45114,7 +45573,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "14682590b729a2d3": {
    "headline": "Nigeria Moves to Put OPay, Moniepoint and Other Fintechs Under Tighter CBN Control - innovation-village.com",
@@ -45127,7 +45589,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "bd4e35fefe8815bb": {
    "headline": "CBN revokes operating licenses of 46 MfBs for regulatory requirements failure",
@@ -45166,7 +45631,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ee7abff92b8daa14": {
    "headline": "NHRC calls for adoption of Child Rights Act, Trafficking in Persons Act in States to protect citizens",
@@ -45455,7 +45923,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "694a0629facf9405": {
    "headline": "“Electoral Act 2026 Barred The Suit” — ADC Appeals Justice Lifu’s Gombe Judgment On 17 Grounds, Faults Amendment After Supreme Court Order",
@@ -45482,7 +45953,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "4ece34734615962a": {
    "headline": "2027 elections: SERAP gives INEC 7 days to prosecute electoral violence suspects or face legal action",
@@ -45508,7 +45982,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "d834631b96fcf96c": {
    "headline": "2027 Polls: S’Court allows INEC’s appeal, restores voided portions of Electoral Act",
@@ -45561,7 +46038,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "26538d018acd9ebf": {
    "headline": "Electoral Act: No conflict between Sections 77(7), 85 — Itodo",
@@ -45574,7 +46054,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "a644d9a9883ff306": {
    "headline": "2027 will test clarity of Nigeria’s legal framework on electoral justice – INEC",
@@ -45600,7 +46083,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "c79191b0549ec368": {
    "headline": "“Supreme Court Restores Sections 77(5), (6), (7) And 84(2) Of Electoral Act” — Questions Remain Over Application To Primaries Already Concluded",
