@@ -139,8 +139,8 @@ def page(title, body, depth=0, on=None, desc=""):
         on2 = "Impact simulator"
     if title == "Understand Nigerian law":
         on2 = "Overview"
-    if title in ("Ask the Law", "Law in the news", "Methodology"):
-        on2 = {"Ask the Law": "Ask the Law", "Law in the news": "Law in the news", "Methodology": "Methodology"}[title]
+    if title in ("Ask the Law", "News & alerts", "Methodology"):
+        on2 = {"Ask the Law": "Ask the Law", "News & alerts": "News & alerts", "Methodology": "Methodology"}[title]
     fav = ICON_APP.replace("#", "%23").replace('"', "'")
     return f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} · {NAME}</title><meta name="description" content="{e(desc or 'Nigerian law, checked section by section.')}"><meta name="theme-color" content="#0a0d0c">
@@ -422,16 +422,43 @@ def law_cases(cs, r):
 
 
 
+ASSESS = {"appropriate": ("Appropriately applied", "st-ok"), "questionable": ("Questionable use", "st-warn"),
+          "problematic": ("Problematic use", "st-off"), "unclear": ("Not enough to judge", "st-det")}
+USE_LABEL = {"arrest": "Arrest", "charge": "Charge", "detention": "Detention", "court_ruling": "Court ruling", "conviction": "Conviction",
+             "regulatory_action": "Regulator's action", "reform": "Reform", "commentary": "Commentary", "other": "Mention"}
+
+
+def alert_card(a, r, reg, full=True):
+    rv = a.get("review") or {}
+    lid = a["law_id"]
+    secs = [x for x in rv.get("sections") or [] if x]
+    law = f'<a href="{r}laws/{lid}.html">{e(reg[lid]["title"])}</a>' + "".join(f', <a href="{r}laws/{lid}/{slug_sec(x)}.html">s. {e(x)}</a>' for x in secs[:3]) if lid in reg else ""
+    lab, cls = ASSESS.get(rv.get("assessment"), ("Mentioned", "st-det"))
+    body = ""
+    if rv.get("assessment") and full:
+        pts = "".join(f"<li>{e(x)}</li>" for x in (rv.get("useful_to_know") or [])[:5])
+        flaws = "".join(f'<span class="chip">{e(x)}</span>' for x in (rv.get("flaws_in_play") or [])[:4])
+        rights = ", ".join(e(x) for x in (rv.get("rights_at_stake") or [])[:4])
+        body = f"""<p class="aw">{e(rv.get('what_happened', ''))}</p><p>{e(rv.get('why', ''))}</p>
+{f'<div class="chips" style="margin:8px 0">{flaws}</div>' if flaws else ''}{f'<h4>Useful to know</h4><ul>{pts}</ul>' if pts else ''}{f'<p class="meta">Rights at stake: {rights}</p>' if rights else ''}
+<p class="meta">AI assessment of the report{' (headline only)' if rv.get('headline_only') else ''}; not legal advice.</p>"""
+    return f"""<article class="alert a-{rv.get('assessment', 'none')}"><div class="ah"><span class="pill {cls}">{lab}</span>{f'<span class="pill st-det">{e(USE_LABEL.get(rv.get("use"), ""))}</span>' if rv.get("use") else ''}<span class="meta">{e(a.get('date') or '')} · {e(a.get('publisher') or '')}</span></div>
+<h3><a href="{e(a['url'])}" rel="noopener">{e(a['headline'])}</a></h3><div class="meta">{law}</div>{body}</article>"""
+
+
 def news_list(arts, r, n=20, show_law=True, reg=None):
     if not arts:
         return '<p class="empty">No reporting linked yet.</p>'
     out = ""
     for a in arts[:n]:
+        rv = a.get("review") or {}
+        if rv.get("assessment") and reg:
+            out += alert_card(a, r, reg, full=False)
+            continue
         law = f' · <a href="{r}laws/{a["law_id"]}.html">{e(reg[a["law_id"]]["title"])}</a>' if show_law and reg else ""
         out += f"""<div class="item"><div class="sc" style="font-size:13px">{e((a.get('date') or '')[:7])}</div><div><h3><a href="{e(a['url'])}" rel="noopener">{e(a['headline'])}</a></h3>
 <div class="meta">{''.join(f'<span class="pill st-det">{e(k)}</span>' for k in a.get('kinds', []) if k != 'general')}{e(a.get('publisher') or '')}{law}</div></div></div>"""
     return out
-
 
 
 def inventory_block(INV):
@@ -637,6 +664,7 @@ def main():
 {history_block(lid, s, law, V.get(lid, {}), meta, reg)}
 {power_block(p_by_sec.get((lid, s["num"]), []), "../../")}
 {rel_block(lid, s, inbound, outbound_ext, uses, terms_at, G["defs"].get(lid, {}), reg)}
+{('<h2>In the news</h2>' + news_list([a for a in news_by_law.get(lid, []) if a.get("section") == s["num"] or s["num"] in ((a.get("review") or {}).get("sections") or [])], "../../", 8, False, reg)) if any(a.get("section") == s["num"] or s["num"] in ((a.get("review") or {}).get("sections") or []) for a in news_by_law.get(lid, [])) else ''}
 <h2>What the courts said</h2>{courts_block(cases_by_sec.get((lid, re.sub(r"^Sch\.", "", s["num"]) if (lid in CODE_LAWS or not s["num"].startswith("Sch.")) else "_"), []), "../../")}
 <div class="pn"><span>{f'<a href="{slug_sec(prev["num"])}.html">← {e(secl(prev["num"], lid))}</a>' if prev else ''}</span><span>{f'<a href="{slug_sec(nxt["num"])}.html">{e(secl(nxt["num"], lid))} →</a>' if nxt else ''}</span></div>"""
             (SITE / "laws" / lid / f"{slug_sec(s['num'])}.html").write_text(page(f"{law['title']} {secl(s['num'], lid)}", body, 2, "Explore Laws", s["heading"][:150]))
@@ -668,7 +696,7 @@ if(location.hash==='#document')document.querySelector('[data-tab=doc]').click();
 <h2 id="findings">Findings</h2>{f'<p class="meta">{e(overview)}</p>' if overview else ''}{''.join(item(f, '../') for f in fs[:40]) or '<p class="empty">None detected.</p>'}
 <h2 id="text">Contents</h2><div class="toc">{toc}</div>
 <h2 id="cases">Cases &amp; Enforcement</h2>{law_cases(cases_by_law.get(lid, []), "../")}
-<h2 id="news">Law in the news</h2>{news_list(news_by_law.get(lid, []), "../", 20, False)}
+<h2 id="news">Law in the news</h2>{news_list(news_by_law.get(lid, []), "../", 20, False, reg)}
 <h2 id="history">History</h2>{timeline(V.get(lid, {}), reg, news_by_law.get(lid, []))}
 <h2 id="related">Related laws</h2>{related_laws(lid, law_out, law_in, reg)}
 <h2 id="sources">Sources</h2><ul>{src}</ul>"""
@@ -876,7 +904,7 @@ q.oninput=f;f();if(d)document.getElementById('all').scrollIntoView()}})();</scri
 <p class="meta" style="margin-top:14px">Federal law is furthest along. State laws, regulations and case law are being added with every run. <a href="coverage.html">Full coverage</a></p></div>
 <div class="panel"><h2>Most in the news</h2><div class="sub">Laws named in reporting over the last six years</div><div class="bars">{''.join(f'<a class="brow" href="laws/{l}.html#news"><span>{e(reg[l]["title"][:44])}</span><span class="b" style="--w:{100 * n / max(1, news_top[0][1]):.0f}%"></span><span>{n:,}</span></a>' for l, n in news_top) or '<p class="empty">News is gathered on each run.</p>'}</div></div></div>
 <h2>Tools</h2><div class="grid3">{''.join(f'<a class="card" href="{u}"><div class="ic">{ICON[i]}</div><h3>{n}</h3><p>{d}</p></a>' for i, n, d, u in tools)}</div>
-{f'<h2>The law in the news</h2><div class="panel">{news_list(NEWS, "", 6, True, reg)}</div>' if NEWS else ''}
+{f'<div class="sechead"><h2>News &amp; alerts</h2><a href="news.html">All alerts →</a></div><div class="panel">{news_list([a for a in NEWS if (a.get("review") or {}).get("assessment") in ("problematic", "questionable")][:4] + [a for a in NEWS if (a.get("review") or {}).get("assessment") not in ("problematic", "questionable")][:2], "", 6, True, reg)}</div>' if NEWS else ''}
 <h2>Browse by subject</h2><div class="chips">{''.join(f'<a class="chip" href="subjects/{s}.html">{e(SUBJ_LABEL[s])} · {len(by_subj[s])}</a>' for s in sorted(by_subj, key=lambda s: -len(by_subj[s])) if s != "other")}</div>"""
     (SITE / "index.html").write_text(page("Understand Nigerian law", home))
 
@@ -1077,10 +1105,30 @@ const q=new URLSearchParams(location.search);if(q.get('act')){{A.value=q.get('ac
     (SITE / "reform" / "simulator.html").write_text(page("Legislative Impact Simulator", simb, 1, "Bills & Reform"))
     # ---------- Law in the news ----------
     kinds = Counter(k for a in NEWS for k in a.get("kinds", []))
-    nb = f"""<p class="kick">Law in the news</p><h1>The law behind the headlines</h1>
-<p class="lede">Reporting that names a federal Act, matched by headline and linked to the law. Headlines and links only; read the full story at the source.</p>
-<p class="meta">{len(NEWS):,} reports · {' · '.join(f'{k}: {n}' for k, n in kinds.most_common() if k != 'general')}</p>{news_list(NEWS, '', 150, True, reg)}"""
-    (SITE / "news.html").write_text(page("Law in the news", nb, 0, None))
+    ALERTS = [a for a in NEWS if a["law_id"] in reg and (a.get("review") or {}).get("assessment") and (a["review"].get("relevant", True))]
+    acount = Counter(a["review"]["assessment"] for a in ALERTS)
+    alerts_html = "".join(f'<div class="alertrow" data-a="{a["review"]["assessment"]}" data-u="{a["review"].get("use", "")}">{alert_card(a, "", reg)}</div>' for a in ALERTS[:400])
+    filt = "".join(f'<a href="#" data-f="{k}">{ASSESS[k][0]} · {acount.get(k, 0)}</a>' for k in ("problematic", "questionable", "appropriate", "unclear") if acount.get(k))
+    nb = f"""<div class="phead"><div><p class="kick">News &amp; alerts</p><h1>When the law is used</h1>
+<p class="lede">Reports of arrests, charges, rulings and regulators' actions that rely on a law, with an assessment of whether the law was appropriately applied, the known flaws in play and what someone affected should know.</p></div>
+<div class="chips"><a class="chip" href="alerts.xml">{ICON['news']} Subscribe (RSS)</a></div></div>
+<div class="kpis k4"><div class="kpi"><div class="l"><i></i>Reports linked to laws</div><div class="v">{len(NEWS):,}</div></div><div class="kpi"><div class="l"><i></i>Assessed</div><div class="v">{len(ALERTS):,}</div></div>
+<div class="kpi"><div class="l"><i style="background:var(--red)"></i>Problematic use</div><div class="v">{acount.get('problematic', 0):,}</div></div><div class="kpi"><div class="l"><i style="background:var(--amb)"></i>Questionable use</div><div class="v">{acount.get('questionable', 0):,}</div></div></div>
+<h2>Alerts</h2>{f'<nav class="tabs seg"><a href="#" class="on" data-f="">All · {len(ALERTS)}</a>{filt}</nav>' if ALERTS else ''}
+<div id="alerts">{alerts_html or '<p class="empty">Reports are assessed on each run, starting with arrests, charges and rulings.</p>'}</div>
+<h2>All reporting</h2><p class="meta">{len(NEWS):,} reports · {' · '.join(f'{k}: {n}' for k, n in kinds.most_common() if k != 'general')}</p>{news_list([a for a in NEWS if not (a.get("review") or {}).get("assessment")], '', 150, True, reg)}
+<script>document.querySelectorAll('[data-f]').forEach(t=>t.onclick=ev=>{{ev.preventDefault();document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===t));document.querySelectorAll('.alertrow').forEach(r=>r.style.display=!t.dataset.f||r.dataset.a===t.dataset.f?'':'none')}})</script>"""
+    from email.utils import format_datetime
+    from datetime import datetime, timezone
+    def rfc(d):
+        try:
+            return format_datetime(datetime.fromisoformat(d).replace(tzinfo=timezone.utc))
+        except Exception:
+            return ""
+    items = "".join(f"""<item><title>{e(ASSESS.get(a['review']['assessment'], ('',))[0] + ': ' + a['headline'])}</title><link>{e(a['url'])}</link><guid isPermaLink="false">{a['id']}</guid><pubDate>{rfc(a.get('date') or '')}</pubDate>
+<description>{e(reg[a['law_id']]['title'] + '. ' + a['review'].get('what_happened', '') + ' ' + a['review'].get('why', ''))}</description></item>""" for a in ALERTS[:100])
+    (SITE / "alerts.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{NAME}: news and alerts</title><link>https://nigerialawcheck.netlify.app/news.html</link><description>When Nigerian laws are used, and whether they were applied appropriately.</description>{items}</channel></rss>')
+    (SITE / "news.html").write_text(page("News & alerts", nb, 0, None))
 
     # ---------- coverage ----------
     ST = load_json(DATA / "states.json", {"jurisdictions": [], "topics": []})

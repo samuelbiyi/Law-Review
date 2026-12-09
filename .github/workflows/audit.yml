@@ -118,6 +118,12 @@ jobs:
         continue-on-error: true
         run: set -o pipefail; python pipeline/review.py 2>&1 | tee -a data/run_log.txt
 
+      - name: News alerts (how each law was used)
+        if: env.ANTHROPIC_API_KEY != ''
+        continue-on-error: true
+        timeout-minutes: 75
+        run: set -o pipefail; python pipeline/news_review.py 2>&1 | tee -a data/run_log.txt
+
       - name: Legal repercussions for the simulator
         if: env.ANTHROPIC_API_KEY != ''
         continue-on-error: true

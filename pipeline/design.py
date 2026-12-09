@@ -219,7 +219,7 @@ def sidebar(r, on):
     groups = [("", [("Overview", "index.html", "grid")]),
               ("Law", [("Explore laws", "laws/index.html", "book"), ("Issues", "issues/index.html", "issues"), ("Findings", "findings/index.html", "alert"), ("Ask the Law", "ask.html", "search")]),
               ("Intelligence", [("Time Machine", "intelligence/time-machine.html", "clock"), ("Powers & safeguards", "intelligence/powers.html", "shield"),
-                                ("Cases & enforcement", "cases.html", "court"), ("Law in the news", "news.html", "news"), ("States", "intelligence.html#states", "map")]),
+                                ("Cases & enforcement", "cases.html", "court"), ("News & alerts", "news.html", "news"), ("States", "intelligence.html#states", "map")]),
               ("Reform", [("Impact simulator", "reform/simulator.html", "edit"), ("Bills & reform", "reform.html", "layers")]),
               ("About", [("Coverage", "coverage.html", "info"), ("Methodology", "method.html", "info")])]
     out = ""
@@ -434,6 +434,13 @@ tr.rowlink{cursor:pointer}tr:hover td{background:var(--acc2)}
 .statute mark u,.ftext mark u{text-decoration:underline 2px var(--red);text-underline-offset:4px;font-weight:600}
 .statute a.hl,.ftext a.hl{border:0!important;color:inherit!important;text-decoration:none!important}.statute a.hl:hover mark{background:color-mix(in srgb,var(--amb) 38%,transparent)}
 .statute.focus{max-height:440px;overflow:auto;position:relative}
+.chip{display:inline-flex;align-items:center;gap:6px}.chip svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.7}
+/* news alerts */
+.alert{background:var(--glass);border:1px solid var(--edge);border-radius:14px;box-shadow:var(--sh1);padding:16px 18px;margin:10px 0;position:relative;overflow:hidden}
+.alert::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--line2)}.a-problematic::before{background:var(--red)}.a-questionable::before{background:var(--amb)}.a-appropriate::before{background:var(--acc)}
+.alert .ah{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:6px}.alert h3{font-size:15.5px;margin:2px 0 4px}.alert h3 a{color:var(--ink)!important}
+.alert p{font-size:13.5px;color:var(--ink2);margin:8px 0 0}.alert .aw{color:var(--ink)}.alert h4{font:600 12.5px var(--sans);margin:12px 0 4px}.alert ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink2)}
+.panel .alert{background:transparent;box-shadow:none;border-width:0 0 1px;border-radius:0;margin:0;padding:12px 4px 12px 14px}.panel .alert:last-child{border:0}
 /* headline type: Geist throughout (owner choice A, 9 Dec 2026) */
 :root,:root.dark{--display:Geist,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 h1{font-weight:620;letter-spacing:-.045em;line-height:1.02}h2{font-weight:600;letter-spacing:-.03em}

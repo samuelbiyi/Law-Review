@@ -87,3 +87,5 @@
 - Impact Simulator: legal repercussions, good and bad, of repealing or amending each important provision (`pipeline/impact.py`), also shown on provision pages.
 - Full text reader for every law with section finder, print, and the original PDF where the source is a PDF.
 - Design v4: default dark, glass, depth, duotone icons, motion, clickable charts, designed timelines, rebuilt Time Machine (year slider over a histogram of laws, play-through, lists by year).
+
+- News & alerts (`pipeline/news_review.py`): reports of arrests, charges, rulings and regulators' actions are read beside the provision and its known issues; each gets an assessment (appropriately applied, questionable, problematic, not enough to judge), the flaws in play, rights at stake and practical points for someone affected. Reports are read, not stored. RSS feed at /alerts.xml. Problem passages are now highlighted in the law text.
