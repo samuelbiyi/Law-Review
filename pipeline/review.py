@@ -230,9 +230,10 @@ def main():
     if still:
         print("Batches still running; will collect next run."); return
     # 2. second reader for anything reader 1 confirmed
-    r2 = [r2_request(f) for f in findings if f["status"] == "r1_confirmed"]
+    from common import workable
+    r2 = [r2_request(f) for f in findings if f["status"] == "r1_confirmed" and workable(f["law_id"])]
     # 3. reader 1 for the most urgent unreviewed candidates
-    todo = sorted((f for f in findings if f["status"] == "candidate"), key=lambda f: -f["scores"]["urgency"])
+    todo = sorted((f for f in findings if f["status"] == "candidate" and workable(f["law_id"])), key=lambda f: -f["scores"]["urgency"])
     r1 = [r1_request(f) for f in todo[:LIMIT]]
     for reqs in (fit_budget(r2), fit_budget(r1)):
         if not reqs:

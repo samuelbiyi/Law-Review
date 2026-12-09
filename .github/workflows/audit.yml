@@ -151,6 +151,18 @@ jobs:
       - name: Knowledge graph and statutory powers
         run: set -o pipefail; (python pipeline/graph.py && python pipeline/powers.py && python pipeline/versions.py) 2>&1 | tee -a data/run_log.txt
 
+      - name: Confirm each law is still in force
+        if: env.ANTHROPIC_API_KEY != ''
+        continue-on-error: true
+        timeout-minutes: 90
+        run: set -o pipefail; python pipeline/status.py 2>&1 | tee -a data/run_log.txt
+
+      - name: Apply amendments to principal Acts (current wording)
+        if: env.ANTHROPIC_API_KEY != ''
+        continue-on-error: true
+        timeout-minutes: 90
+        run: set -o pipefail; (python pipeline/consolidate.py && python pipeline/checks.py && python pipeline/powers.py) 2>&1 | tee -a data/run_log.txt
+
       - name: Deep read of every provision
         if: env.ANTHROPIC_API_KEY != ''
         continue-on-error: true

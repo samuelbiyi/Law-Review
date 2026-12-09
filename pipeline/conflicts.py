@@ -48,7 +48,8 @@ def phrases(text):
 
 
 def candidates(reg):
-    ids = [k for k, v in reg.items() if v.get("jurisdiction", "Federal") == "Federal" and not LIVE.search(f"{k} {v.get('status','')}")
+    from common import workable
+    ids = [k for k, v in reg.items() if v.get("jurisdiction", "Federal") == "Federal" and workable(k) and not LIVE.search(f"{k} {v.get('status','')}")
            and v.get("sections", 0) >= 3]
     secs, law_df = {}, Counter()
     for lid in ids:

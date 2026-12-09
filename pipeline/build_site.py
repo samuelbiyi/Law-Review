@@ -1,5 +1,5 @@
 """Generate the static site into site/. Design system: DESIGN_SYSTEM.md."""
-import json, re, shutil
+import json, math, re, shutil
 from collections import defaultdict, Counter
 from datetime import date
 from html import escape as e
@@ -149,12 +149,12 @@ def page(title, body, depth=0, on=None, desc="", ld=None):
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><!--SEO-->{'<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + '</script>' if ld else ''}</head>
 <body data-root="{r}"><a class="skip" href="#main">Skip to content</a>
-<header class="mbar"><a href="{r}index.html" style="display:flex;align-items:center;gap:10px">{LOGO}<span class="mt">nigeria<b>law</b>check</span></a><button id="msearch" aria-label="Search">{ICON['search']}</button></header>
+<header class="mbar"><a href="{r}index.html" style="display:flex;align-items:center;gap:10px">{LOGO}<span class="mt">nigeria<b>law</b>check</span></a><label class="langpick mlang" title="Language for plain summaries">{ICON['globe']}<select class="langsel" data-langsel aria-label="Language"><option value="en">EN</option><option value="pcm">Pidgin</option><option value="ha">Hausa</option><option value="yo">Yorùbá</option><option value="ig">Igbo</option></select></label><button id="msearch" aria-label="Search">{ICON['search']}</button></header>
 <div class="app">
 <aside class="side"><a class="wm" href="{r}index.html" aria-label="{NAME}">{LOGO}<span class="wt">nigeria<b>law</b>check</span></a>{sidebar(r, on2)}<div class="foot">Not legal advice.</div></aside>
 <div><div class="top"><button class="iconbtn mtop" id="menu" aria-label="Menu">{ICON['grid']}</button>
 <label class="tsearch">{ICON['search']}<input id="tq" type="search" placeholder="Search laws, sections, findings, institutions" aria-label="Search"><span class="kbd">⌘K</span></label>
-<button class="mclose" id="mclose">Cancel</button><div id="tres" class="tres"></div><div class="tright"><label class="langpick" title="Language for plain summaries">{ICON['globe']}<select id="lang" class="langsel" aria-label="Language"><option value="en">English</option><option value="pcm">Pidgin</option><option value="ha">Hausa</option><option value="yo">Yorùbá</option><option value="ig">Igbo</option></select></label><button class="iconbtn" id="theme" aria-label="Switch theme">{ICON['sun']}</button><a class="btn" href="{r}ask.html">{ICON['search']}<span class="lbl">Ask the Law</span></a></div></div>
+<button class="mclose" id="mclose">Cancel</button><div id="tres" class="tres"></div><div class="tright"><label class="langpick" title="Language for plain summaries">{ICON['globe']}<select id="lang" class="langsel" data-langsel aria-label="Language"><option value="en">English</option><option value="pcm">Pidgin</option><option value="ha">Hausa</option><option value="yo">Yorùbá</option><option value="ig">Igbo</option></select></label><button class="iconbtn" id="theme" aria-label="Switch theme">{ICON['sun']}</button><a class="btn" href="{r}ask.html">{ICON['search']}<span class="lbl">Ask the Law</span></a></div></div>
 <main id="main">{body}</main></div></div>
 <nav class="tabbar" aria-label="Main">{tabbar(r, on2)}</nav>
 <div class="msheet" id="msheet"><div><div class="grab"></div>{sidebar(r, on2)}<a class="nl" id="mtheme" href="javascript:void 0">{ICON['sun']}Light or dark</a></div></div><script src="/app.js" defer></script></body></html>"""
@@ -279,6 +279,24 @@ def ml(d, tag="span"):
     if not d:
         return ""
     return "".join(f'<{tag} data-l="{k}"{" data-fb" if k == "en" else ""}>{e(d.get(k) or d.get("en", ""))}</{tag}>' for k in LANG_NAMES if d.get(k) or k == "en")
+
+
+def amend_note(s, reg, r):
+    by = s.get("amended_by")
+    if not by:
+        return ""
+    t = (reg.get(by) or {}).get("title", "a later Act")
+    verb = {"substituted": "Substituted", "inserted": "Inserted", "repealed": "Repealed"}.get(s.get("amend_action"), "Amended")
+    return f'<p class="amn"><span class="pill st-ok">{verb} {s.get("amended_year") or ""}</span><a href="{r}laws/{by}.html">{e(t)}</a></p>'
+
+
+def purpose_block(secs):
+    """Until a plain summary exists, show the Act's own statement of purpose."""
+    for x in secs[:6]:
+        if re.search(r"objective|purpose|object of|aims", (x.get("heading") or "") + " " + x["text"][:120], re.I):
+            t = re.sub(r"\s+", " ", x["text"]).strip()
+            return f'<div class="plain glass"><div class="ph"><span class="kick">What it is for</span></div><p class="pw">{e(t[:420])}{"…" if len(t) > 420 else ""}</p><p class="meta">From the Act, {e(secl(x["num"]))}</p></div>'
+    return ""
 
 
 def plain_law_block(pl):
@@ -483,6 +501,61 @@ def rel_block(lid, s, inbound, outbound_ext, uses, terms_at, defs, reg):
         names = [t for t, n in defs.items() if n in used]
         out.append("<h3 class='rule'>Defined terms used here</h3>" + ", ".join(f'<a href="{slug_sec(defs[t])}.html">{e(t)}</a>' for t in sorted(names)[:30]))
     return "<h2>Connections</h2>" + "".join(f"<div style='margin-bottom:14px'>{x}</div>" for x in out) if out else ""
+
+
+REL = [("amended_by", "Amended by", "#5ec08d"), ("amends", "Amends", "#5ec08d"), ("replaced_by", "Replaced by", "#f2796c"),
+       ("replaces", "Replaces", "#f2796c"), ("conflicts", "May conflict with", "#f0a64a"), ("cites", "Refers to", "#8fa7c4"),
+       ("cited_by", "Referred to by", "#b59fd8")]
+
+
+def stitle(t, n=30):
+    t = re.sub(r"\s*\([^)]*\)", "", t)
+    t = re.sub(r",?\s*(Cap\.?|No\.)\s*[\w.]+.*$", "", t, flags=re.I).strip(" ,")
+    return t if len(t) <= n else t[:n - 1].rstrip() + "…"
+
+
+def conn_map(lid, links, reg, r):
+    """Radial map of the laws this one connects to. links: [(rel, other_lid, weight)]."""
+    seen, nodes = set(), []
+    for rel, _, _ in REL:
+        for rl, o, w in sorted((x for x in links if x[0] == rel), key=lambda x: -x[2]):
+            if o != lid and o in reg and o not in seen:
+                seen.add(o); nodes.append((rel, o, w))
+    nodes = nodes[:16]
+    if not nodes:
+        return '<p class="empty">No links to other laws found yet.</p>'
+    W, H, cx, cy = 1040, 500, 520, 250
+    rx, ry = 255, 185
+    col = {k: c for k, _, c in REL}
+    out = [f'<svg class="cmap" viewBox="0 0 {W} {H}" role="img" aria-label="Laws connected to this one">']
+    pos = []
+    for i, (rel, o, w) in enumerate(nodes):
+        a = (0 if len(nodes) <= 2 else -math.pi / 2) + 2 * math.pi * i / len(nodes)
+        pos.append((cx + rx * math.cos(a), cy + ry * math.sin(a), rel, o, w))
+    for x, y, rel, o, w in pos:
+        dash = ' stroke-dasharray="5 5"' if rel in ("cites", "cited_by") else ""
+        out.append(f'<line x1="{cx}" y1="{cy}" x2="{x:.0f}" y2="{y:.0f}" stroke="{col[rel]}" stroke-opacity=".55" stroke-width="{1.2 + min(w, 10) * .25:.1f}"{dash}/>')
+    out.append(f'<g class="cmid"><circle cx="{cx}" cy="{cy}" r="72"/><text x="{cx}" y="{cy - 4}" text-anchor="middle">{e(stitle(reg[lid]["title"], 22))}</text><text x="{cx}" y="{cy + 15}" text-anchor="middle" class="cy">{reg[lid].get("year") or ""}</text></g>')
+    for x, y, rel, o, w in pos:
+        anc = "start" if x > cx + 20 else "end" if x < cx - 20 else "middle"
+        dx = 12 if anc == "start" else -12 if anc == "end" else 0
+        dy = 4 if anc != "middle" else (-14 if y < cy else 22)
+        out.append(f'<a href="{r}laws/{o}.html"><g class="cn"><title>{e(reg[o]["title"])}: {dict((k, l) for k, l, _ in REL)[rel].lower()}</title><circle cx="{x:.0f}" cy="{y:.0f}" r="8" fill="{col[rel]}"/>'
+                   f'<text x="{x + dx:.0f}" y="{y + dy:.0f}" text-anchor="{anc}">{e(stitle(reg[o]["title"]))}</text></g></a>')
+    out.append("</svg>")
+    used = [k for k, _, _ in REL if any(n[0] == k for n in nodes)]
+    leg = "".join(f'<span><i style="background:{col[k]}"></i>{l}</span>' for k, l, _ in REL if k in used)
+    lab = dict((k, l) for k, l, _ in REL)
+    mh = 92 + 50 * len(nodes)
+    m = [f'<svg class="cmap-m" viewBox="0 0 380 {mh}" role="img" aria-label="Laws connected to this one">',
+         f'<g class="cmid"><rect x="20" y="10" width="340" height="50" rx="14"/><text x="190" y="34" text-anchor="middle">{e(stitle(reg[lid]["title"], 34))}</text><text x="190" y="51" text-anchor="middle" class="cy">{reg[lid].get("year") or ""}</text></g>']
+    for i, (rel, o, w) in enumerate(nodes):
+        y = 96 + 50 * i
+        dash = ' stroke-dasharray="4 4"' if rel in ("cites", "cited_by") else ""
+        m.append(f'<path d="M40 60 V{y - 10} Q40 {y} 50 {y} H58" fill="none" stroke="{col[rel]}" stroke-opacity=".6" stroke-width="1.6"{dash}/>')
+        m.append(f'<a href="{r}laws/{o}.html"><g class="cn"><circle cx="64" cy="{y}" r="6" fill="{col[rel]}"/><text x="78" y="{y - 3}">{e(stitle(reg[o]["title"], 36))}</text><text x="78" y="{y + 13}" class="cy">{lab[rel]}</text></g></a>')
+    m.append("</svg>")
+    return f'<div class="cmapwrap panel">{"".join(out)}{"".join(m)}<div class="cleg">{leg}</div></div>'
 
 
 def related_laws(lid, law_out, law_in, reg):
@@ -837,7 +910,9 @@ def main():
         n_sch = sum(1 for x in law["sections"] if x["num"].startswith("Sch."))
         if "code" in law["title"].lower() and n_sch > 50 and n_sch > 5 * (len(law["sections"]) - n_sch):
             CODE_LAWS.add(lid)
-    ALLF = [f for f in load_json(DATA / "findings.json", []) if f["status"] in LIVE and f["law_id"] in reg]
+    STC = load_json(DATA / "status_check.json", {})
+    dead = {k for k, c in STC.items() if c.get("final") in ("repealed", "replaced", "spent")}
+    ALLF = [f for f in load_json(DATA / "findings.json", []) if f["status"] in LIVE and f["law_id"] in reg and f["law_id"] not in dead]
     F = [f for f in ALLF if f.get("kind", "issue") == "issue"]
     MERGED = load_json(DATA / "merged_ids.json", {})
     NEWS = []
@@ -891,6 +966,21 @@ def main():
             l, n = k.split("|", 1)
             if l in reg:
                 cases_by_sec[(l, n)].append((c, snip))
+    LINKS = defaultdict(list)
+    for l_, vv in V.items():
+        for ev in vv.get("events", []):
+            if ev.get("type") == "amendment" and ev.get("by_law"):
+                LINKS[l_].append(("amended_by", ev["by_law"], 5)); LINKS[ev["by_law"]].append(("amends", l_, 5))
+    tnorm = {re.sub(r"[^a-z0-9]+", " ", v["title"].lower()).strip(): k for k, v in reg.items() if not v.get("regulator")}
+    for k, v in reg.items():
+        m_ = re.match(r"(?:repealed|superseded|replaced) by (?:the )?(.+?)(?: from .*)?$", str(v.get("status", "")), re.I)
+        if m_:
+            t_ = tnorm.get(re.sub(r"[^a-z0-9]+", " ", m_.group(1).lower()).strip())
+            if t_ and t_ != k:
+                LINKS[k].append(("replaced_by", t_, 5)); LINKS[t_].append(("replaces", k, 5))
+    for f in ALLF:
+        if f.get("other_law") in reg and f["category"] in ("inter_law_conflict", "clashing_authorities", "competence_conflict"):
+            LINKS[f["law_id"]].append(("conflicts", f["other_law"], 3)); LINKS[f["other_law"]].append(("conflicts", f["law_id"], 3))
     news_by_law = defaultdict(list)
     for a in NEWS:
         if a["law_id"] in reg:
@@ -935,7 +1025,8 @@ def main():
 <p><span class="cite" id="c">{e(cite)}, {e(secl(s['num'], lid))}</span> <button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('c').textContent);this.textContent='Copied'">Copy citation</button> <button class="copy" data-follow="{lid}" data-section="{e(s['num'])}" data-title="{e(law['title'])}, {e(secl(s['num'], lid))}">Follow this section</button></p>
 <div id="tm" data-start="{meta.get('year') or ''}" data-base="{2004 if law.get('collection') == 'LFN 2004' else (meta.get('year') or '')}" data-amend="{','.join(str(a['year']) for a in V.get(lid, {}).get('provisions', {}).get(re.sub(r'^Sch\.', '', s['num']), []) if a.get('year'))}"></div>
 {f'<div class="plain glass"><div class="ph"><span class="kick">In plain words</span></div><p class="pw">{ml(psec)}</p></div>' if psec and psec.get("en") else ''}
-<h2>What the law says</h2><div class="statute">{txt or '<span class="mut">No text captured for this provision.</span>'}</div>
+<h2>What the law says</h2>{amend_note(s, reg, "../../")}<div class="statute">{txt or '<span class="mut">No text captured for this provision.</span>'}</div>
+{f'<details class="orig"><summary>Wording before {s.get("amended_year") or "the amendment"}</summary><div class="statute" style="font-size:15px">{e(s["text_original"])}</div></details>' if s.get("text_original") else ''}
 <p class="meta">Text from: {", ".join(f'<a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a>' for x in law["sources"][:1])}</p>
 <h2>Findings on this provision</h2>{''.join(item(f, '../../') for f in sf if f.get("kind", "issue") == "issue") or '<p class="empty">No issues found.</p>'}
 {('<h3 class="rule">Characteristics</h3><p class="meta" style="margin-bottom:8px">Notable features of this provision. These are policy choices or common legal standards, not defects.</p><div class="chips">' + ''.join(f'<span class="chip" title="{e(x.get("detail") or "")}">{e(x["label"])}</span>' for x in feat_by_sec.get((lid, s["num"]), [])) + '</div>') if feat_by_sec.get((lid, s["num"])) else ''}
@@ -956,7 +1047,7 @@ def main():
         pdf = next((x["url"] for x in law["sources"] if re.search(r"\.pdf($|\?)|/bitstreams/|/download/", x["url"], re.I)), None)
         ftoc = "".join(f'<a href="#s-{slug_sec(x["num"])}"><b>{e(secl(x["num"], lid))}</b> {e(real_heading(x)[:60] or x["text"][:50])}</a>' for x in secs)
         fbody = "".join(f"""<section class="fsec" id="s-{slug_sec(x['num'])}"><div class="fsh"><a class="fnum" href="{slug_sec(x['num'])}.html">{e(secl(x['num'], lid))}</a>{f'<h3>{e(real_heading(x))}</h3>' if real_heading(x) else ''}{f'<a class="fbadge" href="{slug_sec(x["num"])}.html">{len(by_sec[(lid, x["num"])])} issue{"s" if len(by_sec[(lid, x["num"])]) != 1 else ""}</a>' if by_sec.get((lid, x["num"])) else ''}</div>
-{('<p class="fplain">' + ml(((PLAIN.get(lid) or {}).get("sections") or {}).get(x["num"])) + '</p>') if (((PLAIN.get(lid) or {}).get("sections") or {}).get(x["num"]) or {}).get("en") else ''}<div class="ftext">{link_xrefs(marked(x['text'], [(f["quote"] if f["law_id"] == lid else f.get("other_quote"), f.get("match"), f"../../findings/{f['id']}.html", headline(f)) for f in by_sec.get((lid, x["num"]), [])]), lid, nums, '../../')}</div></section>""" for x in secs)
+{('<p class="fplain">' + ml(((PLAIN.get(lid) or {}).get("sections") or {}).get(x["num"])) + '</p>') if (((PLAIN.get(lid) or {}).get("sections") or {}).get(x["num"]) or {}).get("en") else ''}{amend_note(x, reg, "../../")}<div class="ftext">{link_xrefs(marked(x['text'], [(f["quote"] if f["law_id"] == lid else f.get("other_quote"), f.get("match"), f"../../findings/{f['id']}.html", headline(f)) for f in by_sec.get((lid, x["num"]), [])]), lid, nums, '../../')}</div></section>""" for x in secs)
         doc_tab = (f'<div class="pdfwrap"><iframe src="{e(pdf)}#view=FitH" title="Original document" loading="lazy"></iframe></div><p class="meta">If the document does not display, <a href="{e(pdf)}" rel="noopener">open the original PDF</a>.</p>'
                    if pdf else f'<p class="empty">The text here comes from {e(law["sources"][0]["name"]) if law["sources"] else "the source listed"}, which is not a PDF. <a href="{e(law["sources"][0]["url"]) if law["sources"] else "#"}" rel="noopener">Open the source</a>.</p>')
         tbody = f"""<div class="crumbs"><a href="../index.html">Laws</a> › <a href="../{lid}.html">{e(law['title'])}</a> › Full text</div>
@@ -973,16 +1064,17 @@ if(location.hash==='#document')document.querySelector('[data-tab=doc]').click();
 <p class="kick">{e(law.get('jurisdiction') or 'Federal')} · {e(law.get('collection') or '')}{f' · c. {law["year"]}' if law.get('year') else ''}</p><h1>{e(law['title'])}</h1>
 <p><span class="pill st-det">{e(meta['status'])}</span> <span class="cite">{e(cite)}</span></p>
 <p class="meta">Subjects: {", ".join(f'<a href="../subjects/{s}.html">{e(SUBJ_LABEL[s])}</a>' for s in subj[lid])} · {len(secs)} provisions · Last checked {TODAY}</p>
-{plain_law_block((PLAIN.get(lid) or {}).get("law"))}
+{plain_law_block((PLAIN.get(lid) or {}).get("law")) or purpose_block(secs)}
+<div class="kpis glance"><div class="kpi"><div class="l"><i></i>Issues</div><div class="v">{len(fs)}</div><div class="d">{sum(1 for f in fs if f["scores"]["urgency"] >= 7)} high priority</div></div><div class="kpi"><div class="l"><i></i>In the news</div><div class="v">{len(news_by_law.get(lid, []))}</div><div class="d">reports linked</div></div><div class="kpi"><div class="l"><i></i>Court cases</div><div class="v">{len(cases_by_law.get(lid, []))}</div></div><div class="kpi"><div class="l"><i></i>Duties imposed</div><div class="v">{len(OBL.get(lid) or [])}</div></div></div>
 <div class="actions"><a class="btn" href="{lid}/text.html">{ICON['book']}Read the full text</a>{f'<a class="btn ghost" href="{lid}/text.html#document">{ICON["file"]}Original document</a>' if pdf else ''}<a class="btn ghost" href="../reform/simulator.html?act={lid}">{ICON['edit']}Simulate a change</a><button class="btn ghost" data-follow="{lid}" data-title="{e(law['title'])}">{ICON['news']}Follow</button></div>
-<nav class="tabs"><a href="#findings">Findings ({len(fs)})</a>{f'<a href="#requires">What it requires ({len(OBL[lid])})</a>' if OBL.get(lid) else ''}<a href="#text">Contents</a><a href="#cases">Cases &amp; Enforcement</a><a href="#news">News</a><a href="#history">History</a><a href="#related">Related laws</a><a href="#sources">Sources</a></nav>
+<nav class="tabs"><a href="#connections">Connections</a><a href="#findings">Findings ({len(fs)})</a>{f'<a href="#requires">What it requires ({len(OBL[lid])})</a>' if OBL.get(lid) else ''}<a href="#cases">Cases &amp; Enforcement</a><a href="#news">News</a><a href="#history">History</a><a href="#text">Contents</a><a href="#sources">Sources</a></nav>
+<h2 id="connections">How it connects</h2>{conn_map(lid, LINKS[lid] + [("cites", t, n) for t, n in law_out[lid].most_common(8)] + [("cited_by", t, n) for t, n in law_in[lid].most_common(8)], reg, "../")}
 <h2 id="findings">Findings</h2>{f'<p class="meta">{e(overview)}</p>' if overview else ''}{''.join(item(f, '../') for f in fs[:40]) or '<p class="empty">None detected.</p>'}
 {obl_block(OBL.get(lid), lid, "../") if OBL.get(lid) else ''}
-<h2 id="text">Contents</h2><div class="toc">{toc}</div>
 <h2 id="cases">Cases &amp; Enforcement</h2>{law_cases(cases_by_law.get(lid, []), "../")}
 <h2 id="news">Law in the news</h2>{news_list(news_by_law.get(lid, []), "../", 20, False, reg)}
 <h2 id="history">History</h2>{timeline(V.get(lid, {}), reg, news_by_law.get(lid, []))}
-<h2 id="related">Related laws</h2>{related_laws(lid, law_out, law_in, reg)}
+<h2 id="text">Contents</h2><details class="orig"><summary>All {len(secs)} provisions</summary><div class="toc" style="margin-top:10px">{toc}</div></details>
 <h2 id="sources">Sources</h2><ul>{src}</ul>"""
         pl_en = ((PLAIN.get(lid) or {}).get("law") or {}).get("en") or {}
         (SITE / "laws" / f"{lid}.html").write_text(page(law["title"], lb, 1, "Explore Laws",

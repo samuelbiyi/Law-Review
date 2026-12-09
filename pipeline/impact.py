@@ -67,7 +67,8 @@ def main():
     def pri(lid):
         t = f"{lid} {reg[lid].get('title','')}".lower()
         return next((i for i, p in enumerate(PRIORITY) if re.search(p, t)), len(PRIORITY))
-    ids = sorted((k for k, v in reg.items() if v.get("jurisdiction", "Federal") == "Federal"
+    from common import workable
+    ids = sorted((k for k, v in reg.items() if v.get("jurisdiction", "Federal") == "Federal" and workable(k)
                   and not re.search(r"repeal|supersed|amending", f"{k} {v.get('status','')}", re.I)), key=lambda k: (pri(k), k))
     reqs, meta = [], {}
     if not store["pending"]:

@@ -55,3 +55,45 @@ def registry():
 
 def save_registry(reg):
     save_json(DATA / "registry.json", dict(sorted(reg.items())))
+
+
+def apply_consolidation(lid, law):
+    """Overlay verified amendments (data/consolidated/<lid>.json) on a law's sections, keeping the original wording
+    in text_original. Idempotent; returns True if anything changed."""
+    store = load_json(DATA / "consolidated" / f"{lid}.json", {})
+    if not store.get("sections"):
+        return False
+    changed = False
+    have = {s["num"]: s for s in law.get("sections", [])}
+    for num, c in store["sections"].items():
+        s = have.get(num)
+        if s is None:
+            if c["action"] == "repealed":
+                continue
+            s = {"num": num, "heading": "", "text": "", "inserted": True}
+            law["sections"].append(s); have[num] = s
+            changed = True
+        if "text_original" not in s and not s.get("inserted"):
+            s["text_original"] = s["text"]
+        new = c["text"] or "[Repealed]"
+        if s["text"] != new or s.get("amended_by") != c["by_law"]:
+            s["text"], s["amended_by"], s["amended_year"], s["amend_action"] = new, c["by_law"], c.get("year"), c["action"]
+            changed = True
+    if changed:
+        def key(s):
+            m = re.match(r"(\d+)([A-Z]*)", s["num"])
+            return (0, int(m.group(1)), m.group(2)) if m else (1, 0, s["num"])
+        law["sections"].sort(key=key)
+        law["consolidated"] = store.get("by", [])
+    return changed
+
+
+_STATUS = None
+
+
+def workable(lid):
+    """Analyse a law's issues only once it is confirmed in force (pipeline/status.py)."""
+    global _STATUS
+    if _STATUS is None:
+        _STATUS = load_json(DATA / "status_check.json", {})
+    return (_STATUS.get(lid) or {}).get("final") == "in_force"

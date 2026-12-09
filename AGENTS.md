@@ -8,7 +8,8 @@ Read in this order: `MASTER_PLAN.md` → `TASK_BOARD.md` → `BLOCKERS.md` → `
 - Budget: Anthropic API spend is capped at **$100/month** (`data/spend.json`, enforced in `pipeline/review.py`). Never raise the cap without the owner's say-so.
 - Never fabricate records, counts, cases, news or progress. Empty states are honest: "Not yet verified", never "No law exists".
 - AI review is never described as human or legal review. Status labels are fixed (see SCORING_METHODOLOGY.md).
-- Primary wording of laws is never replaced with generated text. Summaries sit beside it.
+- Primary wording of laws is never replaced with generated text. Summaries sit beside it. Current (as amended) wording is assembled only from the principal and amending Acts' own words (pipeline/consolidate.py verifies this) and the original wording is kept.
+- A law's issues are analysed only once it is confirmed in force (pipeline/status.py, common.workable). Findings on laws confirmed repealed, replaced or spent are not shown.
 - British English. Plain wording. No marketing phrases.
 - Copy: never use "corpus" or stock AI wording (insights, unlock, leverage, seamless, robust, empower, harness, cutting-edge); say "the laws we hold" and similar plain words.
 - Design: serious and premium. Default dark; glass surfaces, soft shadows and quiet motion are wanted (owner, 9 Dec 2026). Keep colour to the #007345 green family; no bright "crypto dashboard" colours or loud glows (see DESIGN_SYSTEM.md). No coloured left-border bars or side stripes on cards, quotes or alerts (owner dislikes them); use tint, pill or icon instead.

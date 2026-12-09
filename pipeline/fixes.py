@@ -6,6 +6,7 @@ words or they are dropped. Stored on the finding as "fix". Paced by the monthly 
 import os, re
 from common import DATA, LAWS, load_json, save_json, sha
 import review
+from common import workable
 from review import R1, submit, collect, fit_budget, parse_json
 
 LIMIT = int(os.environ.get("FIX_LIMIT", "500"))
@@ -79,7 +80,7 @@ def main():
         del st["pending"][bid]
     reqs, meta = [], {}
     if not st["pending"]:
-        todo = sorted((f for f in findings if f.get("kind", "issue") == "issue" and f["status"] in ELIGIBLE and not f.get("fix")),
+        todo = sorted((f for f in findings if f.get("kind", "issue") == "issue" and f["status"] in ELIGIBLE and not f.get("fix") and workable(f["law_id"])),
                       key=lambda f: -f["scores"]["urgency"])
         for f in todo[:LIMIT]:
             law, txt = review.section_text(f)

@@ -71,7 +71,8 @@ def rank(reg, priority_only=False):
             if re.search(p, t):
                 return i
         return len(PRIORITY)
-    ids = [k for k, v in reg.items() if v.get("status") != "Amending Act" and v.get("sections", 0) >= 2
+    from common import workable
+    ids = [k for k, v in reg.items() if v.get("status") != "Amending Act" and v.get("sections", 0) >= 2 and workable(k)
            and not re.search(r"repeal|supersed|amendment", f"{v.get('status','')} {k}", re.I)]
     # read only the latest version where we hold several of the same Act
     def base(k):
