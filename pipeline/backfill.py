@@ -10,7 +10,14 @@ inv = load_json(DATA / "inventory.json", {}).get("remaining", 0)
 plac_failed = "PLAC LFN" not in open(DATA / "run_log.txt").read() if (DATA / "run_log.txt").exists() else True
 deep = load_json(DATA / "deep_state.json", {}).get("priority_remaining", 0)
 repos = load_json(DATA / "repos_state.json", {}).get("more", False)
-fast = sum(load_json(DATA / f"{n}_state.json", {}).get("remaining", 0) for n in ("plain", "obligations"))
+fast = sum(load_json(DATA / f"{n}_state.json", {}).get("remaining", 0) for n in ("plain", "obligations", "status", "consolidate"))
+fast += load_json(DATA / "deep_state.json", {}).get("all_remaining", 0)
+try:  # AI work only keeps the chain going while this month's budget has room
+    import review
+    if review.spent() > review.CAP_OVERRIDE.get(review.month(), review.MONTHLY_CAP) - 1.5:
+        fast = 0
+except Exception:
+    pass
 regs = load_json(DATA / "regulators_state.json", {}).get("more", False)
 repos = repos or fast > 0 or regs
 more = bool(cases or inv or deep or repos)

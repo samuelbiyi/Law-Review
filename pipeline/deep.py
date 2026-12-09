@@ -189,6 +189,7 @@ def main():
             state["done"] += [v[0] for v in m.values()]
     left = requests(reg, state, limit=10**6) if not state["pending"] else [1]
     # keep chaining runs only while this month's budget allows another batch
+    state["all_remaining"] = len(left)
     state["priority_remaining"] = len(left) if review.spent() < review.CAP_OVERRIDE.get(review.month(), review.MONTHLY_CAP) - 2 else 0
     save_json(DATA / "findings.json", findings)
     save_json(STATE, state)
