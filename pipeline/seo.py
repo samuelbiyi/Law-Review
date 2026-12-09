@@ -110,7 +110,7 @@ def finish(site, og_targets):
     """og_targets: {rel_jpg: (title, kicker, foot)}. Writes images, fills SEO tags in every page, sitemaps, robots, llms.txt."""
     site = Path(site)
     icons(site)
-    og_card(site / "og" / "default.jpg", "The state of Nigerian law", "Nigeria Law Check", TAGLINE)
+    og_card(site / "og" / "default.jpg", "The state of Nigerian law", "", TAGLINE)
     for rel, (t, k, f) in og_targets.items():
         p = site / rel
         if not p.exists():
@@ -126,6 +126,8 @@ def finish(site, og_targets):
         if not (site / img).exists():
             img = "og/default.jpg"
         title = re.search(r"<title>(.*?)</title>", html, re.S).group(1).replace(f" · {NAME}", "")
+        if rel == "index.html":
+            title = NAME
         desc = (re.search(r'<meta name="description" content="(.*?)">', html, re.S) or [None, ""])[1]
         tags = (f'<link rel="canonical" href="{url}"><meta property="og:type" content="{"article" if rel.startswith(("laws/", "findings/")) else "website"}">'
                 f'<meta property="og:site_name" content="{NAME}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">'
