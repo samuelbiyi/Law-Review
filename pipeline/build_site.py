@@ -130,7 +130,7 @@ if(q){q.addEventListener('input',run);q.form&&q.form.addEventListener('submit',e
 ON_MAP = {"Regulators": "Regulators' rules", "Compliance": "Compliance burden", "Glossary": "Glossary", "Explore Laws": "Explore laws", "Findings": "Findings", "Issues": "Issues", "Cases & Enforcement": "Cases & enforcement", "Coverage": "Coverage", "Bills & Reform": "Bills & reform"}
 
 
-def page(title, body, depth=0, on=None, desc=""):
+def page(title, body, depth=0, on=None, desc="", ld=None):
     r = "../" * depth
     on2 = ON_MAP.get(on, on)
     if on == "Intelligence":
@@ -143,9 +143,11 @@ def page(title, body, depth=0, on=None, desc=""):
         on2 = {"Ask the Law": "Ask the Law", "News & alerts": "News & alerts", "Methodology": "Methodology"}[title]
     fav = ICON_APP.replace("#", "%23").replace('"', "'")
     return f"""<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)} · {NAME}</title><meta name="description" content="{e(desc or 'Nigerian law, checked section by section.')}"><meta name="theme-color" content="#0a0d0c">
+<title>{e(title)} · {NAME}</title><meta name="description" content="{e((desc or 'Every Nigerian law, checked section by section for what is broken, outdated or open to abuse.')[:300])}"><meta name="theme-color" content="#0a0d0c">
 <script>(function(){{let t=null,l=null;try{{t=localStorage.getItem('nlc_theme');l=localStorage.getItem('nlc_lang')}}catch(e){{}}if(t!=='light')document.documentElement.classList.add('dark');document.documentElement.dataset.lang=l||'en'}})()</script>
-<link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{r}style.css"><link rel="icon" href="data:image/svg+xml,{fav}"></head>
+<link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{r}style.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><!--SEO-->{'<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + '</script>' if ld else ''}</head>
 <body data-root="{r}"><a class="skip" href="#main">Skip to content</a>
 <header class="mbar"><a href="{r}index.html" style="display:flex;align-items:center;gap:10px">{LOGO}<span class="mt">nigeria<b>law</b>check</span></a><button id="msearch" aria-label="Search">{ICON['search']}</button></header>
 <div class="app">
@@ -155,7 +157,7 @@ def page(title, body, depth=0, on=None, desc=""):
 <button class="mclose" id="mclose">Cancel</button><div id="tres" class="tres"></div><div class="tright"><select id="lang" class="langsel" aria-label="Language for plain summaries"><option value="en">English</option><option value="pcm">Pidgin</option><option value="ha">Hausa</option><option value="yo">Yorùbá</option><option value="ig">Igbo</option></select><button class="iconbtn" id="theme" aria-label="Switch theme">{ICON['sun']}</button><a class="btn" href="{r}ask.html">{ICON['search']}<span class="lbl">Ask the Law</span></a></div></div>
 <main id="main">{body}</main></div></div>
 <nav class="tabbar" aria-label="Main">{tabbar(r, on2)}</nav>
-<div class="msheet" id="msheet"><div><div class="grab"></div>{sidebar(r, on2)}<a class="nl" id="mtheme" href="javascript:void 0">{ICON['sun']}Light or dark</a></div></div>{SEARCH_JS}{TM_JS}{SHELL_JS}{SHELL_JS4}{MOBILE_JS}</body></html>"""
+<div class="msheet" id="msheet"><div><div class="grab"></div>{sidebar(r, on2)}<a class="nl" id="mtheme" href="javascript:void 0">{ICON['sun']}Light or dark</a></div></div><script src="/app.js" defer></script></body></html>"""
 
 
 CODE_LAWS = set()  # Acts whose substance is a Code in the Schedule (Criminal Code, Penal Code)
@@ -700,6 +702,34 @@ def redline(text, changes, repeal=False):
 
 
 CITER = None
+OGT = {}
+import seo
+
+
+def ld_law(law, lid, meta, n):
+    d = {"@context": "https://schema.org", "@type": "Legislation", "name": law["title"], "url": f"{seo.BASE}/laws/{lid}.html",
+         "legislationJurisdiction": {"@type": "AdministrativeArea", "name": law.get("jurisdiction") or "Nigeria"},
+         "legislationType": meta.get("instrument") or ("Act" if "Act" in law["title"] else "Law"), "inLanguage": "en",
+         "legislationLegalForce": "https://schema.org/InForce" if not re.search(r"repeal|supersed", str(meta.get("status", "")), re.I) else "https://schema.org/NotInForce",
+         "isBasedOn": [x["url"] for x in law.get("sources", [])[:2]], "numberOfPages": None}
+    if law.get("year"):
+        d["legislationDate"] = str(law["year"])
+    if law.get("cap"):
+        d["legislationIdentifier"] = f"Cap. {law['cap']} LFN 2004"
+    if meta.get("regulator"):
+        d["legislationPassedBy"] = {"@type": "GovernmentOrganization", "name": meta["regulator"]}
+    d.pop("numberOfPages")
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Laws", "item": f"{seo.BASE}/laws/index.html"},
+        {"@type": "ListItem", "position": 2, "name": law["title"], "item": f"{seo.BASE}/laws/{lid}.html"}]}
+    return [d, crumbs]
+
+
+def ld_prov(law, s, lid, meta):
+    return {"@context": "https://schema.org", "@type": "Legislation", "name": f"{law['title']}, {secl(s['num'], lid)}",
+            "url": f"{seo.BASE}/laws/{lid}/{slug_sec(s['num'])}.html", "legislationIdentifier": secl(s["num"], lid),
+            "isPartOf": {"@type": "Legislation", "name": law["title"], "url": f"{seo.BASE}/laws/{lid}.html"},
+            "legislationJurisdiction": law.get("jurisdiction") or "Nigeria", "text": s["text"][:2000]}
 
 
 def obl_block(items, lid, r):
@@ -755,6 +785,7 @@ def main():
     for d in ("findings", "laws", "subjects"):
         (SITE / d).mkdir(parents=True)
     (SITE / "style.css").write_text(CSS)
+    (SITE / "app.js").write_text("\n".join(re.sub(r"^\s*<script>|</script>\s*$", "", x.strip()) for x in (SEARCH_JS, TM_JS, SHELL_JS, SHELL_JS4, MOBILE_JS)))
     shutil.copytree(SITE.parent / "assets" / "fonts", SITE / "fonts")
     reg = registry()
     for lid in reg:
@@ -871,7 +902,9 @@ def main():
 {('<h2>In the news</h2>' + news_list([a for a in news_by_law.get(lid, []) if a.get("section") == s["num"] or s["num"] in ((a.get("review") or {}).get("sections") or [])], "../../", 8, False, reg)) if any(a.get("section") == s["num"] or s["num"] in ((a.get("review") or {}).get("sections") or []) for a in news_by_law.get(lid, [])) else ''}
 <h2>What the courts said</h2>{courts_block(cases_by_sec.get((lid, re.sub(r"^Sch\.", "", s["num"]) if (lid in CODE_LAWS or not s["num"].startswith("Sch.")) else "_"), []), "../../")}
 <div class="pn"><span>{f'<a href="{slug_sec(prev["num"])}.html">← {e(secl(prev["num"], lid))}</a>' if prev else ''}</span><span>{f'<a href="{slug_sec(nxt["num"])}.html">{e(secl(nxt["num"], lid))} →</a>' if nxt else ''}</span></div>"""
-            (SITE / "laws" / lid / f"{slug_sec(s['num'])}.html").write_text(page(f"{law['title']} {secl(s['num'], lid)}", body, 2, "Explore Laws", s["heading"][:150]))
+            (SITE / "laws" / lid / f"{slug_sec(s['num'])}.html").write_text(page(f"{law['title']} {secl(s['num'], lid)}", body, 2, "Explore Laws",
+                (psec or {}).get("en") or f"{secl(s['num'], lid)} of the {law['title']}: {s['heading'][:150]}",
+                ld=ld_prov(law, s, lid, meta)))
             if s["heading"] and not s["num"].endswith(".0"):
                 search.append({"t": f"{law['title']}, {secl(s['num'], lid)}", "u": f"laws/{lid}/{slug_sec(s['num'])}.html", "k": "Provision", "s": s["heading"][:140]})
         toc = "".join(f'<div><a href="{lid}/{slug_sec(s["num"])}.html">{e(secl(s["num"], lid))}</a> {e(s["heading"][:80])}</div>' for s in secs)
@@ -906,7 +939,12 @@ if(location.hash==='#document')document.querySelector('[data-tab=doc]').click();
 <h2 id="history">History</h2>{timeline(V.get(lid, {}), reg, news_by_law.get(lid, []))}
 <h2 id="related">Related laws</h2>{related_laws(lid, law_out, law_in, reg)}
 <h2 id="sources">Sources</h2><ul>{src}</ul>"""
-        (SITE / "laws" / f"{lid}.html").write_text(page(law["title"], lb, 1, "Explore Laws"))
+        pl_en = ((PLAIN.get(lid) or {}).get("law") or {}).get("en") or {}
+        (SITE / "laws" / f"{lid}.html").write_text(page(law["title"], lb, 1, "Explore Laws",
+            (pl_en.get("what", "") + " " + pl_en.get("who", "")).strip() or f"Full text of the {law['title']} ({len(secs)} provisions), with {len(fs)} issues found, suggested changes and history.",
+            ld=ld_law(law, lid, meta, len(secs))))
+        OGT[f"og/laws/{lid}.jpg"] = (law["title"], f"{meta.get('regulator') + ' ' + meta.get('instrument', '') if meta.get('regulator') else (law.get('jurisdiction') or 'Federal') + ' law'}{' · ' + str(law['year']) if law.get('year') else ''}",
+                                     f"{len(secs):,} provisions · {len(fs)} issue{'s' if len(fs) != 1 else ''} found" + (" · plain summaries in 5 languages" if (PLAIN.get(lid) or {}).get("law") else ""))
 
     # ---------- explore laws ----------
     tiles = "".join(f'<div class="card"><h3><a href="../subjects/{s}.html">{e(l)}</a></h3><div class="meta">{len(by_subj.get(s, []))} laws</div></div>'
@@ -927,7 +965,7 @@ if(location.hash==='#document')document.querySelector('[data-tab=doc]').click();
 <h2>By jurisdiction</h2><div class="grid4">{jur_tiles}</div><h2>By subject</h2><div class="grid4">{tiles}</div><h2 id="all">All laws <span class="meta" id="lfilt"></span></h2><div class="panel" style="padding:0"><div class="tfilter">{ICON['search']}<input id="lq" type="search" placeholder="Filter by title"></div><table class="sortable"><thead><tr><th>Law</th><th>Year</th><th>Cap.</th><th class="n">Issues</th></tr></thead><tbody id="lrows">{rows}</tbody></table></div>
 <script>(function(){{const p=new URLSearchParams(location.search),d=+p.get('decade')||0,rows=[...document.querySelectorAll('#lrows tr')],q=document.getElementById('lq'),lab=document.getElementById('lfilt');
 function f(){{const t=(q.value||'').toLowerCase();let n=0;rows.forEach(r=>{{const y=+r.dataset.y||0;const ok=(!d||(y>=d&&y<d+10))&&r.dataset.t.includes(t);r.style.display=ok?'':'none';n+=ok}});lab.innerHTML=d?`· made in the ${{d}}s (${{n}}) <a href="index.html#all">clear</a>`:''}}
-q.oninput=f;f();if(d)document.getElementById('all').scrollIntoView()}})();</script>""", 1, "Explore Laws"))
+if(p.get('q'))q.value=p.get('q');q.oninput=f;f();if(d||p.get('q'))document.getElementById('all').scrollIntoView()}})();</script>""", 1, "Explore Laws"))
     for s, ids in by_subj.items():
         lst = "".join(f'<div class="item"><div class="sc">{len(by_law.get(i, []))}</div><div><h3><a href="../laws/{i}.html">{e(reg[i]["title"])}</a></h3><div class="meta">{reg[i].get("year") or ""} · {reg[i]["sections"]} provisions</div></div></div>'
                       for i in sorted(ids, key=lambda i: -len(by_law.get(i, []))))
@@ -972,7 +1010,9 @@ q.oninput=f;f();if(d)document.getElementById('all').scrollIntoView()}})();</scri
 <h3 class="rule">How sure we are</h3><div class="checks">{chks}</div>
 <h3 class="rule">Check the source</h3><ul>{"".join(f'<li><a href="{e(x["url"])}" rel="noopener">{e(x["name"])}</a></li>' for x in law["sources"])}</ul>
 <h3 class="rule">More in this law</h3>{''.join(item(x, '../') for x in same) or '<p class="empty">None.</p>'}</aside></div>"""
-        return page(headline(f), body, 1, "Findings")
+        return page(headline(f), body, 1, "Findings", f"{law['title']}{', ' + secl(f['section'], f['law_id']) if f['section'] else ''}: {rv.get('what_is_wrong') or f.get('detail') or f['label']}",
+                    ld={"@context": "https://schema.org", "@type": "Article", "headline": headline(f)[:110], "about": {"@type": "Legislation", "name": law["title"]},
+                        "author": {"@type": "Organization", "name": NAME}, "dateModified": date.today().isoformat(), "description": (rv.get("what_is_wrong") or f.get("detail") or "")[:300]})
 
     for f in F:
         (SITE / "findings" / f"{f['id']}.html").write_text(fpage(f))
@@ -1010,7 +1050,8 @@ q.oninput=f;f();if(d)document.getElementById('all').scrollIntoView()}})();</scri
 <div class="panel" style="margin-top:14px;padding:0"><div class="tfilter">{ICON['search']}<input type="search" placeholder="Filter these laws" oninput="const q=this.value.toLowerCase();this.closest('.panel').querySelectorAll('tr[data-t]').forEach(r=>r.style.display=r.dataset.t.includes(q)?'':'none')"></div>
 <table class="sortable"><thead><tr><th>Law</th><th>Where</th><th class="n">Provisions</th><th class="n">Fix drafted</th><th class="n">Attention</th><th class="n">Priority</th></tr></thead><tbody>{rows}</tbody></table></div>
 {f'<h2>Related issues</h2><div class="grid3">{others}</div>' if others else ''}"""
-        (SITE / "issues" / f"{c}.html").write_text(page(CATS[c][0], body, 1, "Issues", ISSUE_DESC.get(c, "")))
+        (SITE / "issues" / f"{c}.html").write_text(page(CATS[c][0], body, 1, "Issues", f"{ISSUE_DESC.get(c, '')} {len(laws_c)} Nigerian laws affected, {len(v)} provisions."))
+        OGT[f"og/issues/{c}.jpg"] = (CATS[c][0], theme_of(c), f"{len(laws_c):,} laws affected · {len(v):,} provisions")
         search.append({"t": CATS[c][0], "u": f"issues/{c}.html", "k": "Issue", "s": f"{len(laws_c)} laws"})
     themes_html = ""
     for t, cs in THEMES:
@@ -1112,7 +1153,14 @@ q.oninput=f;f();if(d)document.getElementById('all').scrollIntoView()}})();</scri
 <h2>Tools</h2><div class="grid3">{''.join(f'<a class="card" href="{u}"><div class="ic">{ICON[i]}</div><h3>{n}</h3><p>{d}</p></a>' for i, n, d, u in tools)}</div>
 {f'<div class="sechead"><h2>News &amp; alerts</h2><a href="news.html">All alerts →</a></div><div class="panel">{news_list([a for a in NEWS if (a.get("review") or {}).get("assessment") in ("problematic", "questionable")][:4] + [a for a in NEWS if (a.get("review") or {}).get("assessment") not in ("problematic", "questionable")][:2], "", 6, True, reg)}</div>' if NEWS else ''}
 <h2>Browse by subject</h2><div class="chips">{''.join(f'<a class="chip" href="subjects/{s}.html">{e(SUBJ_LABEL[s])} · {len(by_subj[s])}</a>' for s in sorted(by_subj, key=lambda s: -len(by_subj[s])) if s != "other")}</div>"""
-    (SITE / "index.html").write_text(page("Understand Nigerian law", home))
+    (SITE / "index.html").write_text(page("Understand Nigerian law", home, 0, None, None, ld=[
+        {"@context": "https://schema.org", "@type": "Organization", "name": NAME, "url": seo.BASE + "/", "logo": seo.BASE + "/icon-512.png",
+         "description": "Independent analysis of Nigerian legislation."},
+        {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": seo.BASE + "/",
+         "potentialAction": {"@type": "SearchAction", "target": seo.BASE + "/laws/index.html?q={search_term_string}", "query-input": "required name=search_term_string"}},
+        {"@context": "https://schema.org", "@type": "Dataset", "name": "Nigerian legislation checked section by section", "url": seo.BASE + "/",
+         "description": f"{len(reg):,} Nigerian laws and regulators' instruments, {nsec:,} provisions and {len(F):,} issues found, with suggested amendments.",
+         "creator": {"@type": "Organization", "name": NAME}, "spatialCoverage": "Nigeria", "inLanguage": ["en", "pcm", "ha", "yo", "ig"]}]))
 
 
     # ---------- Discretion & Safeguards Index ----------
@@ -1349,7 +1397,9 @@ function f(){{const t=q.value.toLowerCase();let n=0;rows.forEach(r=>{{const ok=(
 q.oninput=f;document.querySelectorAll('[data-ft]').forEach(a=>a.onclick=ev=>{{ev.preventDefault();ft=ft===a.dataset.ft?'':a.dataset.ft;document.querySelectorAll('[data-ft]').forEach(x=>x.classList.toggle('on',x.dataset.ft===ft));f()}});
 document.querySelectorAll('[data-ff]').forEach(a=>a.onclick=ev=>{{ev.preventDefault();ff=ff===a.dataset.ff?'':a.dataset.ff;document.querySelectorAll('[data-ff]').forEach(x=>x.classList.toggle('on',x.dataset.ff===ff));f()}});
 document.getElementById('csv').onclick=()=>{{const out=[[...document.querySelectorAll('#ct th')].map(x=>x.innerText)].concat(rows.filter(r=>r.style.display!=='none').map(r=>[...r.cells].map(x=>x.innerText.replace(/\n/g,' '))));const b=new Blob([out.map(r=>r.map(x=>'"'+x.replace(/"/g,'""')+'"').join(',')).join('\n')],{{type:'text/csv'}});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='{b}-obligations.csv';a.click()}};f()}})();</script>"""
-        (SITE / "compliance" / f"{b}.html").write_text(page(f"Compliance: {COMP_LABEL.get(b, b)}", body, 1, "Compliance"))
+        (SITE / "compliance" / f"{b}.html").write_text(page(f"Compliance: {COMP_LABEL.get(b, b)}", body, 1, "Compliance",
+            f"What Nigerian law requires of {COMP_LABEL.get(b, b).lower()}: {len(items):,} obligations across {nl} laws, with penalties, deadlines and regulators."))
+        OGT[f"og/compliance/{b}.jpg"] = (f"What the law requires of {COMP_LABEL.get(b, b).lower()}", "Compliance burden", f"{len(items):,} obligations · {nl} laws · {yearly:,} recurring filings a year")
     cards = "".join(f"""<a class="card icard" href="{b}.html"><div class="ihead"><span class="ic">{ICON['layers']}</span><span class="meta">{len({o['law_id'] for o in v})} laws</span></div><h3>{e(COMP_LABEL.get(b, b))}</h3>
 <div class="inum"><b>{len(v):,}</b> obligations<span>{sum(FREQ.get(o.get('frequency'), 0) for o in v):,} filings a year</span></div><div class="meter"><i style="--w:{100 * burden(v) / max(burden(x) for x in by_bearer.values()):.0f}%"></i></div></a>"""
                     for b, v in sorted(by_bearer.items(), key=lambda kv: -burden(kv[1])) if b != "any_person")
@@ -1387,7 +1437,8 @@ document.getElementById('csv').onclick=()=>{{const out=[[...document.querySelect
 <div class="panel" style="padding:0"><div class="tfilter">{ICON['search']}<input id="rq" type="search" placeholder="Filter by title"></div><table class="sortable" id="rt"><thead><tr><th>Instrument</th><th>Type</th><th class="n">Year</th><th class="n">Obligations</th><th class="n">Issues</th></tr></thead><tbody>{reg_rows(ids, "../")}</tbody></table></div>
 <script>(function(){{let k='';const q=document.getElementById('rq'),rows=[...document.querySelectorAll('#rt tbody tr')];function f(){{const t=q.value.toLowerCase();rows.forEach(r=>r.style.display=(!k||r.dataset.k===k)&&r.dataset.t.includes(t)?'':'none')}}
 q.oninput=f;document.querySelectorAll('[data-k]').forEach(a=>{{if(a.tagName!=='A')return;a.onclick=ev=>{{ev.preventDefault();k=a.dataset.k;document.querySelectorAll('a[data-k]').forEach(x=>x.classList.toggle('on',x===a));f()}}}})}})();</script>"""
-        (SITE / "regulators" / f"{code}.html").write_text(page(RNAME.get(code, code), body, 1, "Regulators"))
+        (SITE / "regulators" / f"{code}.html").write_text(page(RNAME.get(code, code), body, 1, "Regulators", f"Circulars, regulations and guidelines of the {RNAME.get(code, code)}: {len(ids):,} instruments, what they require and whether they stay within their Act."))
+        OGT[f"og/regulators/{code}.jpg"] = (RNAME.get(code, code), "Regulators' rules", f"{len(ids):,} instruments · {sum(len(OBL.get(i, [])) for i in ids):,} obligations")
     rcards = "".join(f'<a class="card icard" href="{c}.html"><div class="ihead"><span class="ic">{ICON["court"]}</span><span class="meta">{e(c)}</span></div><h3>{e(RNAME.get(c, c))}</h3><div class="inum"><b>{len(ids):,}</b> instruments<span>{sum(len(OBL.get(i, [])) for i in ids):,} obligations</span></div></a>'
                      for c, ids in sorted(by_reg.items(), key=lambda kv: -len(kv[1])))
     (SITE / "regulators" / "index.html").write_text(page("Regulators' rules", f"""<div class="phead"><div><p class="kick">Regulators' rules</p><h1>Circulars, regulations and guidelines</h1>
@@ -1437,7 +1488,7 @@ q.oninput=f;document.querySelectorAll('[data-k]').forEach(a=>{{if(a.tagName!=='A
             return ""
     items = "".join(f"""<item><title>{e(ASSESS.get(a['review']['assessment'], ('',))[0] + ': ' + a['headline'])}</title><link>{e(a['url'])}</link><guid isPermaLink="false">{a['id']}</guid><pubDate>{rfc(a.get('date') or '')}</pubDate>
 <description>{e(reg[a['law_id']]['title'] + '. ' + a['review'].get('what_happened', '') + ' ' + a['review'].get('why', ''))}</description></item>""" for a in ALERTS[:100])
-    (SITE / "alerts.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{NAME}: news and alerts</title><link>https://nigerialawcheck.netlify.app/news.html</link><description>When Nigerian laws are used, and whether they were applied appropriately.</description>{items}</channel></rss>')
+    (SITE / "alerts.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{NAME}: news and alerts</title><link>{seo.BASE}/news.html</link><description>When Nigerian laws are used, and whether they were applied appropriately.</description>{items}</channel></rss>')
     (SITE / "news.html").write_text(page("News & alerts", nb, 0, None))
 
     # ---------- coverage ----------
@@ -1486,7 +1537,10 @@ q.oninput=f;document.querySelectorAll('[data-k]').forEach(a=>{{if(a.tagName!=='A
     prov = [{"t": x["t"], "u": x["u"], "k": x["k"], "s": x["s"][:70]} for x in search if x["k"] == "Provision"]
     (SITE / "search.json").write_text(json.dumps(core, ensure_ascii=False, separators=(",", ":")))
     (SITE / "search-prov.json").write_text(json.dumps(prov, ensure_ascii=False, separators=(",", ":")))
-    print(f"site: {len(reg)} laws, {nsec} provisions, {len(F)} findings ({len(checked)} cross-checked), {len(search)} search entries")
+    n_urls = seo.finish(SITE, OGT)
+    top = [l for l, _ in sorted(by_law.items(), key=lambda kv: -max(x["scores"]["urgency"] for x in kv[1]))[:25]]
+    seo.llms_txt(SITE, reg, len(reg), nsec, len(F), top, [(c, CATS[c][0]) for c in sorted(by_cat, key=lambda c: -len(by_cat[c]))])
+    print(f"site: {len(reg)} laws, {nsec} provisions, {len(F)} findings ({len(checked)} cross-checked), {len(search)} search entries, {n_urls} pages in sitemaps, {len(OGT)} preview images")
 
 
 if __name__ == "__main__":
