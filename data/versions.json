@@ -14898,6 +14898,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by quality policy document (nitda)",
+     "source": "registry"
     }
    ],
    "provisions": {}
@@ -14920,6 +14926,12 @@
      "type": "commencement",
      "label": "Commencement",
      "source": "Act's commencement line"
+    },
+    {
+     "year": null,
+     "type": "replaced",
+     "label": "Superseded by srap .o (nitda)",
+     "source": "registry"
     }
    ],
    "provisions": {}

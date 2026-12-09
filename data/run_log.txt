@@ -258,3 +258,39 @@ news: +49, total 1983, 40.1 min
 dedupe: 2 duplicate records merged
 repeal notes applied: 3
 reparse: 0 laws re-split with more sections
+=== analysis Wed Dec  9 18:29:34 UTC 2026 ===
+3935 candidate findings
+[('broken_xref', 955), ('unresolved_law', 460), ('text_slip', 420), ('eroded_penalty', 337), ('unused_definition', 284), ('colonial_era', 249), ('old_instrument', 170), ('other', 143), ('obsolete_currency', 133), ('unfettered_discretion', 114), ('spent_deadline', 85), ('gender_bias', 64), ('death_penalty', 60), ('military_era', 58), ('pre_action_notice', 56), ('vague_offence', 50), ('immunity', 37), ('warrantless_power', 33), ('fine_excessive', 31), ('reverse_burden', 27), ('drafting_error', 27), ('suspicion_arrest', 22), ('corporal_punishment', 19), ('flagrante_arrest', 19), ('reasonable_suspicion', 13), ('obsolete_body', 10), ('hard_labour', 9), ('arrestable_offence', 9), ('clashing_authorities', 9), ('inter_law_conflict', 8), ('ouster', 7), ('short_limitation', 3), ('goodfaith_immunity', 3), ('contradiction', 3), ('disproportionate_penalty', 2), ('rights_conflict', 2), ('excessive_delegation', 2), ('ultra_vires', 1), ('privacy_intrusion', 1)]
+15334 edges Counter({'ref_internal': 5941, 'uses_term': 5250, 'ref_external': 4143})
+321 powers [('licensing', 105), ('rule_making', 61), ('designation', 46), ('search_entry', 40), ('sanctions', 22), ('property', 21), ('information', 15), ('liberty', 11)]
+[('Minister (as designated in the Act)', 46), ('President', 20), ('State Governors', 15), ('Investments and Securities (Commission)', 13), ('Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)', 13), ('INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)', 13), ('Companies Income Tax (Board)', 6), ('Nigeria Police', 5), ('Commissioner', 5), ('Hydrocarbon Oil Refineries (Board)', 4), ('Nigeria Customs Service , no. 35 of', 4), ('Pharmacy Council of Nigeria', 4), ('Nigerian Communications (Commission)', 4), ('Excise Control of Distillation (Board)', 3), ('NATIONAL IDENTITY MANAGEMENT COMMISSION ACT,  LICENCING OF THE FRONTEND SERVICES OF THE NATIONAL IDENTITY MANAGEMENT COMMISSION, REGULATIONS', 3)]
+amendment links to 109 provisions; unmatched amending Acts: 35
+Traceback (most recent call last):
+  File "/home/runner/work/Law-Review/Law-Review/pipeline/plain.py", line 84, in <module>
+    batchjob.run("plain", build, apply, int(os.environ.get("PLAIN_LIMIT", "6000")))
+  File "/home/runner/work/Law-Review/Law-Review/pipeline/batchjob.py", line 30, in run
+    bid = submit(reqs)
+          ^^^^^^^^^^^^
+  File "/home/runner/work/Law-Review/Law-Review/pipeline/review.py", line 154, in submit
+    r = http("POST", API, json={"requests": reqs})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Law-Review/Law-Review/pipeline/review.py", line 70, in http
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://api.anthropic.com/v1/messages/batches
+deep read: submitted 500 requests (99 laws)
+deep read: 5666 passages still to read across all laws; deep read: 62 findings added; 2000 passages read so far
+Budget: $1.31 left this month; sending 253 of 400 requests (est $1.31).
+conflicts: submitted 253 pairs of provisions
+conflicts: 0 conflicts between laws added; 1053 pairs read so far
+Budget: $-0.27 left this month; sending 0 of 380 requests (est $0.00).
+Budget: $-0.27 left this month; sending 0 of 1000 requests (est $0.00).
+Counter({'candidate': 2525, 'rejected': 789, 'r1_confirmed': 380, 'cross_checked': 206, 'disputed': 97})
+Budget: $-0.27 left this month; sending 0 of 300 requests (est $0.00).
+news review: +0; 449 reports assessed
+Budget: $-0.27 left this month; sending 0 of 500 requests (est $0.00).
+fixes: +0; 22 issues have a suggested change
+Budget: $-0.27 left this month; sending 0 of 400 requests (est $0.00).
+impacts: +0; 1 provisions analysed so far
+backfill: cases_more=False inventory_remaining=0 deep_remaining=0 repositories_more=True chain=4 continue=True

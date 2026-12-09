@@ -98,7 +98,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "0a54c4d038ad6254": {
    "headline": "Verdict before trial: How Nigeria condemns before it judges (I)",
@@ -793,7 +796,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "d5bd860d7deb79e9": {
    "headline": "Magistrate orders police to probe senator over ‘kill Accord members’ comment",
@@ -5526,7 +5532,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "dd93ff2e357c432a": {
    "headline": "Nigerian lawmakers clear bill to put OPay, Moniepoint, others under bank-style CBN supervision",
@@ -5539,7 +5548,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "4d936b82a1785089": {
    "headline": "BOFIA 2020: Impact On The Financial Services Industry",
@@ -5604,7 +5616,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "298f7269921b4de3": {
    "headline": "Senate hearing uncovers ₦1.3 trillion crypto scam as lawmakers move to toughen BOFIA laws",
@@ -6140,7 +6155,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "0e652b47ce6db48c": {
    "headline": "BREAKING: CBN revokes operating licence of Heritage Bank with immediate effect",
@@ -6335,7 +6353,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "cf1907446037f933": {
    "headline": "Casual Labour: Nigeria’s Banks and the Stains of Social Washing (1)",
@@ -6348,7 +6369,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "d9d5b070d69b1a47": {
    "headline": "Senate Passes Bill to Regulate Systemically Important Fintechs",
@@ -6361,7 +6385,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "6fb097d55bcd4cb2": {
    "headline": "Central bank revoke licenses of microfinance banks: List of microfinance banks CBN revoke dia licenses",
@@ -6387,7 +6414,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "dcfa5314bd3f0efc": {
    "headline": "CBN Appoints Murtala Mohammed as Keystone Bank Acting MD",
@@ -6400,7 +6430,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "435b1d40c1ebe51f": {
    "headline": "CBN Appoints Murtala Mohammed Acting Keystone Bank CEO",
@@ -6413,7 +6446,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "3e7c3021277aa420": {
    "headline": "EXPLAINER: Nigeria’s central bank revoked 46 microfinance bank licences. What happens to customers’ money?",
@@ -6439,7 +6475,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "9809871969c06a94": {
    "headline": "Business Rescue Tools For Failing Banks In Nigeria",
@@ -6560,7 +6599,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "9642c266e3134335": {
    "headline": "CBN appoints Murtala Mohammed as acting Keystone Bank CEO",
@@ -6573,7 +6615,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "0a1b225a4cb61b38": {
    "headline": "CBN Appoints Ag Chief Executive For Keystone Bank",
@@ -6586,7 +6631,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ee95dc9386eed663": {
    "headline": "CBN Appoints Murtala Mohammed Acting Keystone Bank CEO, Assures Depositors of Funds’ Safety",
@@ -6599,7 +6647,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "103c56152ff447f8": {
    "headline": "CBN Digitalises Fiscal Data Collection As Senate Moves To Tighten Fintech Regulation",
@@ -6612,7 +6663,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "eb96c3ca5bd13ea4": {
    "headline": "CBN revokes operating licenses of 46 microfinance banks",
@@ -6651,7 +6705,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "5e984b008f0df53b": {
    "headline": "Freezing Orders And Account Restrictions In Nigeria : Balancing Bankers Liability And Consumer Rights",
@@ -6703,7 +6760,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "dd63248dc21b1a91": {
    "headline": "Senate passes bill to strengthen CBN’s oversight of fintechs",
@@ -6716,7 +6776,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "76a730a50e06ca72": {
    "headline": "CBN Replaces Imam, Appoints Mohammed Acting Keystone Bank MD",
@@ -6729,7 +6792,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "e957f7ce53037144": {
    "headline": "CBN issues fresh guidance on troubled banks’ contract suspensions",
@@ -6768,7 +6834,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f1d22b3023d19469": {
    "headline": "Senate fintech bill: what it means for your money app",
@@ -6781,7 +6850,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ce060d394f8321e8": {
    "headline": "Senate Passes Bill To Tighten Regulation Of Fintech Firms",
@@ -6794,7 +6866,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "32e85ebd7855c2f0": {
    "headline": "CBN: Strengthening Nigeria’s financial system via regulatory coordination",
@@ -6807,7 +6882,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ac640187a9d1263c": {
    "headline": "CBN appoints Murtala Mohammed to head Keystone Bank",
@@ -6820,7 +6898,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "c249236a2f935c8f": {
    "headline": "Senate moves to tighten CBN oversight of major fintech operators",
@@ -6833,7 +6914,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "d0b71e893010f40d": {
    "headline": "CBN revokes licences of 46 microfinance banks",
@@ -7229,7 +7313,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "cf46b23c301ecfc1": {
    "headline": "NDIC takes over 46 delicensed microfinance banks",
@@ -7377,7 +7464,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ea004c679159da8e": {
    "headline": "Access Holdings targets March 2027 to clear regulatory hurdle",
@@ -7390,7 +7480,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "e90982ae880c530f": {
    "headline": "NDIC Takes Over 46 Revoked Microfinance Banks For Liquidation",
@@ -7973,7 +8066,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "7b675972bca80089": {
    "headline": "Violations:​‌‌‌⁠⁠‍‍⁠⁠‍⁠⁠​​​‌⁠⁠‌​ NHRC to unveil dedicated child rights dashboard",
@@ -7986,7 +8082,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "7c66e11a5ce9032f": {
    "headline": "IDEA, stakeholders push review of Nigeria’s Child Rights Act",
@@ -7999,7 +8098,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "1962f346c2776e84": {
    "headline": "17 States Domesticate Electricity Act, But Weak Regulation Threatens Power Market Reforms",
@@ -8012,7 +8114,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "491976fdd1a530bc": {
    "headline": "International IDEA Pledges Support For Review Of Child Rights Act",
@@ -8025,7 +8130,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "45321f676f98005f": {
    "headline": "FG moves to review Child Rights Act 2003, strengthen child protection – FRCN HQ",
@@ -8038,7 +8146,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "af65650e64302cd9": {
    "headline": "NHRC records 1,439 child sexual abuse cases, targets nationwide tracking in January",
@@ -8168,7 +8279,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "cc02e24438d30a2b": {
    "headline": "Prof. MT Ladan: Nigeria Records Landmark Reforms in Child Justice, Child Rights Protection in 2025–2026",
@@ -8279,7 +8393,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "102aed7824b35610": {
    "headline": "Traditional Rulers Advocate Reforms to Strengthen Child Rights",
@@ -8292,7 +8409,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "899b5514bed667d0": {
    "headline": "Nigerian Children’s Parliament Demands Stronger Child Rights Protection",
@@ -8305,7 +8425,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "778c122b1042abc7": {
    "headline": "Nigeria’s Chief Justice Calls for Stronger Child Protection",
@@ -8355,7 +8478,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "5bdb0c5369740596": {
    "headline": "Nigeria Strengthens Legal Framework For Child Protection",
@@ -8368,7 +8494,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "6f26376f89b573d8": {
    "headline": "Expert Urges Violence Prevention in Child Rights Bill",
@@ -8381,7 +8510,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "fed06c11bee72378": {
    "headline": "Nigeria Moves to Overhaul Child Rights Law",
@@ -8581,7 +8713,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "2d5185d0ccd867a7": {
    "headline": "CRA 2003 Review: Stakeholders Seek Stronger Child Protection",
@@ -8673,7 +8808,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "8b570ad474673d90": {
    "headline": "Despite child rights act, underage labour drives agro-enterprise in Nigeria",
@@ -17132,7 +17270,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "2bc03986a44fdcae": {
    "headline": "Court affirms ICPC’s power to freeze bank accounts during investigation",
@@ -17187,7 +17328,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "605b517707916c85": {
    "headline": "Nigeria's Anti-Bribery & Corruption (ABC) And Anti-Money Laundering (AML) Landscape: A Q&A",
@@ -17213,7 +17357,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "5d7362048fad7bff": {
    "headline": "Alleged fake agency: ICPC re-arraigns Adeyemi, 4 civil servants",
@@ -17343,7 +17490,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "85f17949e877c856": {
    "headline": "ICPC Secures Seven-Year Jail Term for Ex-Health Ministry Official Over ₦29.9m Fraud",
@@ -25899,7 +26049,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "4dce490c54dd2a84": {
    "headline": "Prosecution Of Criminal Cases By The Nigeria Police: Issues, Problems And Prospects By Zebedee Arekhandia, Esq",
@@ -26334,7 +26487,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "42c4a7ab77a91d8d": {
    "headline": "Court set to deliver judgement on Pipeline Surveillance contracts - Blueprint Newspapers Limited",
@@ -26462,7 +26618,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f34f374debb02b17": {
    "headline": "Breaking : Federal Character Commission lifts suspension on Nigeria Customs recruitment training",
@@ -29477,7 +29636,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "bd770eb449f5334d": {
    "headline": "Expedited terrorism trials in Nigeria: A model of inter-agency collaboration, judicial leadership, criminal justice reform",
@@ -30182,7 +30344,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "53e2f9e91c3243d0": {
    "headline": "FG sets to review child rights act",
@@ -31025,7 +31190,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "43a3cd8160a11ea0": {
    "headline": "Electoral Act 2026: Equity Cannot Compel The Impossible",
@@ -31038,7 +31206,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "4cea0ac69d57dbd9": {
    "headline": "Three lessons from Gambia’s election for Nigeria’s future electoral reform",
@@ -31051,7 +31222,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f719c681e1819e02": {
    "headline": "Election Watch 2027: New Electoral Act and Expectations for 2027",
@@ -31103,7 +31277,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "836392de262fb355": {
    "headline": "Voters Shut Out of Election Tribunals Under Electoral Act 2026 — Jibrin Okutepa, SAN",
@@ -31116,7 +31293,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f763bfec29fd95c2": {
    "headline": "INEC Urges Police to Prosecute Political Violence Offenders",
@@ -31169,7 +31349,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "8d5951aea1acdc80": {
    "headline": "Nigerians Report 11 Electoral Violence Incidents in 3 Months, Yet INEC Prosecutes None",
@@ -31236,7 +31419,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "7c1cbabf7be0e5ff": {
    "headline": "Nigeria 2027 election: Inec violate electoral law as dem neva publish voters register ontop dia website?",
@@ -31275,7 +31461,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "200dff47b6dc9ddf": {
    "headline": "Some Distinctive Features Of Nigeria's Electoral Act, 2022",
@@ -31536,7 +31725,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "d8267d077f700ecf": {
    "headline": "2027 nigeria election: List of governorship candidates Inec clear for poll",
@@ -31756,7 +31948,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "dba70551bf0e5847": {
    "headline": "2027: INEC Gets Seven Days To Prosecute Electoral Violence Suspects",
@@ -33312,7 +33507,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Bing News)"
+   "method": "named in headline or summary (Bing News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "4abd24578598f1ae": {
    "headline": "Nigeria’s Electoral Act 2026: What Really Changed, and What Didn’t",
@@ -33390,7 +33588,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "a70dba338340ffc5": {
    "headline": "Senate Calls For Sanctions Over Electoral Violence",
@@ -33403,7 +33604,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "66659a582011887c": {
    "headline": "Lawyer Urges N’Assembly to Amend Electoral Act over Gaps in Campaign Financing, Party Primaries",
@@ -33416,7 +33620,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "07f7017536ae2804": {
    "headline": "Ex-appeal court justice urges judges to hold political parties accountable for violating their constitution, Electoral Act",
@@ -35162,7 +35369,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "985838277f7fd9fb": {
    "headline": "2027 polls: Power sector assessment under Tinubu",
@@ -35175,7 +35385,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "9d7170806f848b47": {
    "headline": "Review Of The Electricity Act 2023 And Its Implication On The Nigerian Electricity Supply Industry (NESI)",
@@ -35409,7 +35622,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "14b7d34c07b70330": {
    "headline": "Shettima to States: End Dependence on FG, Unlock Electricity Investment",
@@ -36019,7 +36235,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "07f3abfed4e6c7ad": {
    "headline": "Electricity Act: 17 States Domesticate Law But Implementation Remains Weak",
@@ -36032,7 +36251,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ac3fa6bdd95573d3": {
    "headline": "₦30bn metering fund: A litmus test for the Electricity Act 2023",
@@ -36045,7 +36267,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "2f1d736b72088ea0": {
    "headline": "Shettima to governors: Take full advantage of Electricity Act 2023",
@@ -36162,7 +36387,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "4622578a3661f1ce": {
    "headline": "FG Stops Electricity Subsidy Payments In States With Market Autonomy, Cuts Annual Bill",
@@ -36487,7 +36715,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "1d37db2135019219": {
    "headline": "FG inaugurates 3MW solar hybrid power plant at Abia varsity",
@@ -36526,7 +36757,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "753ec1750d391a95": {
    "headline": "Nigeria Economy Improves , but Household , Business Relief Remains Limited - Oyedele",
@@ -36565,7 +36799,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "6c4c19d3fcf72796": {
    "headline": "Tinubu Electricity Vow Meets 10 , 000MW Test - By Isaac Asabor",
@@ -36891,7 +37128,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "846672279007c326": {
    "headline": "Whether Defence of Accident Avails Acts done Unlawfully , Wilfully and Recklessly – THISDAYLIVE",
