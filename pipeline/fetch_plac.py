@@ -38,7 +38,10 @@ def list_pdfs():
 def title_from_url(url):
     t = unquote(Path(url).stem)
     t = re.sub(r"[-_]+", " ", t)
-    t = re.sub(r"\b(Official Gazette|Gazette|signed|final|copy|\d{1,2})\b", " ", t, flags=re.I)
+    no = re.search(r"\bNo\.?\s*(\d{1,2})\b", t, re.I)
+    t = re.sub(r"\b(Official Gazette|Gazette|signed|final|copy|No\.?\s*\d{1,2}|\d{1,2})\b", " ", t, flags=re.I)
+    if no:
+        t += f" No. {no.group(1)}"
     t = re.sub(r"([a-z])([A-Z])", r"\1 \2", t)
     t = re.sub(r"(Act)(\d{4})", r"\1 \2", t)
     return re.sub(r"\s+", " ", t).strip().title().replace(" Of ", " of ").replace(" And ", " and ").replace(" The ", " the ")
@@ -76,6 +79,8 @@ def main():
         except Exception as e:
             print("fetch failed", url, e); continue
         lid = slugify(title)
+        if lid in reg and reg[lid].get("source_url") != url:
+            lid = f"{lid}-{sha(url)[:5]}"
         (RAW / f"{lid}.txt").write_text(text)
         secs = parse_sections(text)
         yr = re.search(r"(19|20)\d\d", title)

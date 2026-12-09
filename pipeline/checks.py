@@ -43,7 +43,7 @@ CATS = {
     "text_slip": ("Repeated word or drafting slip", 1, 0, 1, 1),
 }
 
-FEATURES = {"death_penalty", "goodfaith_immunity", "flagrante_arrest", "lawful_excuse_burden", "arrestable_offence", "reasonable_suspicion", "pre_action_notice", "unresolved_law"}
+FEATURES = {"death_penalty", "goodfaith_immunity", "flagrante_arrest", "lawful_excuse_burden", "arrestable_offence", "reasonable_suspicion", "pre_action_notice", "unresolved_law", "text_slip"}  # text slips are mostly extraction artefacts from PDFs
 ADMIN = re.compile(r"\b(appoint|committee|meeting|remuneration|allowance|quorum|seal of|standing orders|pension|gratuity|leave of absence|staff|secretary|financial year|accounts|annual report|estimates)\b", re.I)
 COERCIVE = re.compile(r"\b(revoke|suspend|cancel|refuse|deny|arrest|detain|seize|search|forfeit|close|prohibit|penalty|fine|licen[cs]e|permit|deport|demolish|acquire|compensation|right|property)\b", re.I)
 POLICE = re.compile(r"police officer|constable", re.I)

@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 2026-12-09 · First full run
+- Run #3 completed and deployed: 832 laws (500 → 832): +67 post-2002 Acts (incl. ACJA 2015, Evidence Act 2011, Police Act 2020, Cybercrimes 2015, Electoral Act 2022, PIA 2021, Terrorism 2022, FCCPA 2018), +71 LFN Acts from PLAC, 10 empty texts filled, the Constitution (482 sections), +193 texts from FAOLEX incl. first state laws. Inventory: 900 known titles, 621 held.
+- AI review: 100 findings read for $0.77 (37 rejected, 16 written up).
+- Failures: NigeriaLII 403 (0 judgments), Lagos MoJ 500, 8 PLAC links 404, Fifth Alteration Acts collided on one title.
+- Fixes: unique IDs for same-titled Acts; review limit raised to 1,000 per run (cost far below the cap).
+- Wordmark: option 4, "nigerialawcheck" in Geist with "law" in green.
+
 ## 2026-12-09 · Logo and primary green
 - New logo: N-check monogram in an open frame; white-on-green app icon and favicon.
 - Primary green #007345 used throughout, with a matching chart ramp.

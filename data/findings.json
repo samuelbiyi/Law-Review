@@ -32117,56 +32117,6 @@
   "kind": "issue"
  },
  {
-  "id": "0279c521a6e796af",
-  "law_id": "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011",
-  "law_title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011)",
-  "section": "2",
-  "section_heading": "In this Law:           • l               I",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“regionalptan” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "65e773d631e2708b",
-  "law_id": "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011",
-  "law_title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011)",
-  "section": "2",
-  "section_heading": "In this Law:           • l               I",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Commercial development” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "7bffd6df419c56ae",
   "law_id": "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011",
   "law_title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011)",
@@ -32176,6 +32126,31 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“larid” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "0279c521a6e796af",
+  "law_id": "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011",
+  "law_title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011)",
+  "section": "2",
+  "section_heading": "In this Law:           • l               I",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“regionalptan” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -32217,6 +32192,31 @@
   "kind": "issue"
  },
  {
+  "id": "65e773d631e2708b",
+  "law_id": "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011",
+  "law_title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011)",
+  "section": "2",
+  "section_heading": "In this Law:           • l               I",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Commercial development” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "d732b915ed79a727",
   "law_id": "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011",
   "law_title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011)",
@@ -32226,106 +32226,6 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“physicaldevelcpment” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "850b75e63aeb42f9",
-  "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
-  "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
-  "section": "2",
-  "section_heading": "In this Law, unless the context otherwise requires -",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“air pollution” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "b367d37831596fd0",
-  "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
-  "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
-  "section": "2",
-  "section_heading": "In this Law, unless the context otherwise requires -",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“sanitary landfill” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "6303fd450c4977a2",
-  "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
-  "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
-  "section": "2",
-  "section_heading": "In this Law, unless the context otherwise requires -",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“secured landfill” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "be538474668f5669",
-  "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
-  "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
-  "section": "2",
-  "section_heading": "In this Law, unless the context otherwise requires -",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“contaminant” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -32367,6 +32267,31 @@
   "kind": "issue"
  },
  {
+  "id": "b367d37831596fd0",
+  "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
+  "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
+  "section": "2",
+  "section_heading": "In this Law, unless the context otherwise requires -",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“sanitary landfill” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "c5d3bb5e00cce912",
   "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
   "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
@@ -32376,6 +32301,56 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“refuse disposal” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "be538474668f5669",
+  "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
+  "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
+  "section": "2",
+  "section_heading": "In this Law, unless the context otherwise requires -",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“contaminant” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "850b75e63aeb42f9",
+  "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
+  "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
+  "section": "2",
+  "section_heading": "In this Law, unless the context otherwise requires -",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“air pollution” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -32417,6 +32392,31 @@
   "kind": "issue"
  },
  {
+  "id": "6303fd450c4977a2",
+  "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
+  "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
+  "section": "2",
+  "section_heading": "In this Law, unless the context otherwise requires -",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“secured landfill” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "7a62d91ba333710f",
   "law_id": "advisory-council-on-religious-affairs-act-cap-a8",
   "law_title": "Advisory Council on Religious Affairs Act",
@@ -32426,81 +32426,6 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“Minister” is defined in section 9 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "37d4c606b580d5f2",
-  "law_id": "anambra-state-water-corporation-law-chapter-150-of-1976",
-  "law_title": "Anambra State Water Corporation Law, Chapter 150 of 1976",
-  "section": "2",
-  "section_heading": "In this Law-                                                             Interpretation.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“domestic supply” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "2b54e6d17d8b0fce",
-  "law_id": "anambra-state-water-corporation-law-chapter-150-of-1976",
-  "law_title": "Anambra State Water Corporation Law, Chapter 150 of 1976",
-  "section": "2",
-  "section_heading": "In this Law-                                                             Interpretation.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Commissioner” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "efc47bdc91a31a38",
-  "law_id": "anambra-state-water-corporation-law-chapter-150-of-1976",
-  "law_title": "Anambra State Water Corporation Law, Chapter 150 of 1976",
-  "section": "2",
-  "section_heading": "In this Law-                                                             Interpretation.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“dwelling house” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -32567,6 +32492,81 @@
   "kind": "issue"
  },
  {
+  "id": "efc47bdc91a31a38",
+  "law_id": "anambra-state-water-corporation-law-chapter-150-of-1976",
+  "law_title": "Anambra State Water Corporation Law, Chapter 150 of 1976",
+  "section": "2",
+  "section_heading": "In this Law-                                                             Interpretation.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“dwelling house” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "2b54e6d17d8b0fce",
+  "law_id": "anambra-state-water-corporation-law-chapter-150-of-1976",
+  "law_title": "Anambra State Water Corporation Law, Chapter 150 of 1976",
+  "section": "2",
+  "section_heading": "In this Law-                                                             Interpretation.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Commissioner” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "37d4c606b580d5f2",
+  "law_id": "anambra-state-water-corporation-law-chapter-150-of-1976",
+  "law_title": "Anambra State Water Corporation Law, Chapter 150 of 1976",
+  "section": "2",
+  "section_heading": "In this Law-                                                             Interpretation.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“domestic supply” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "87d35b893fbffb66",
   "law_id": "anambra-state-water-corporation-law-chapter-150-of-1976",
   "law_title": "Anambra State Water Corporation Law, Chapter 150 of 1976",
@@ -32592,7 +32592,7 @@
   "kind": "issue"
  },
  {
-  "id": "27a3acdffdf40899",
+  "id": "b8d7f89e9fc8b9aa",
   "law_id": "business-facilitation-miscellaneous-provisions-act-no-5-of-2022",
   "law_title": "Business Facilitation (Miscellaneous Provisions) Act, no. 5 of 2022",
   "section": "10",
@@ -32600,7 +32600,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“financial instruments” is defined in section 10 but not used anywhere else in the Act.",
+  "quote": "“financial collateral” is defined in section 10 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -32667,7 +32667,7 @@
   "kind": "issue"
  },
  {
-  "id": "b8d7f89e9fc8b9aa",
+  "id": "27a3acdffdf40899",
   "law_id": "business-facilitation-miscellaneous-provisions-act-no-5-of-2022",
   "law_title": "Business Facilitation (Miscellaneous Provisions) Act, no. 5 of 2022",
   "section": "10",
@@ -32675,7 +32675,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“financial collateral” is defined in section 10 but not used anywhere else in the Act.",
+  "quote": "“financial instruments” is defined in section 10 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -32767,31 +32767,6 @@
   "kind": "issue"
  },
  {
-  "id": "af751380848f27df",
-  "law_id": "counterfeit-and-fake-drugs-and-unwholesome-processed-foods-miscellaneous-provisions-act-cap-c34",
-  "law_title": "Counterfeit and Fake Drugs and Unwholesome Processed Foods Miscellaneous Provisions Act",
-  "section": "12",
-  "section_heading": "Interpretation",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Law enforcement officer” is defined in section 12 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "f69077a79982c3c7",
   "law_id": "counterfeit-and-fake-drugs-and-unwholesome-processed-foods-miscellaneous-provisions-act-cap-c34",
   "law_title": "Counterfeit and Fake Drugs and Unwholesome Processed Foods Miscellaneous Provisions Act",
@@ -32842,15 +32817,15 @@
   "kind": "issue"
  },
  {
-  "id": "0c25ba3395efb183",
-  "law_id": "credit-reporting-act-2017",
-  "law_title": "Credit Reporting Act 2017",
-  "section": "27",
-  "section_heading": "In this Act:",
+  "id": "af751380848f27df",
+  "law_id": "counterfeit-and-fake-drugs-and-unwholesome-processed-foods-miscellaneous-provisions-act-cap-c34",
+  "law_title": "Counterfeit and Fake Drugs and Unwholesome Processed Foods Miscellaneous Provisions Act",
+  "section": "12",
+  "section_heading": "Interpretation",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“CRMS” is defined in section 27 but not used anywhere else in the Act.",
+  "quote": "“Law enforcement officer” is defined in section 12 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -32892,15 +32867,15 @@
   "kind": "issue"
  },
  {
-  "id": "1791210ac5f7125a",
-  "law_id": "custom-duties-dumped-and-subsidized-goods-act-cap-c48",
-  "law_title": "Custom Duties Dumped and Subsidized Goods Act",
-  "section": "2",
-  "section_heading": "Interpretation",
+  "id": "0c25ba3395efb183",
+  "law_id": "credit-reporting-act-2017",
+  "law_title": "Credit Reporting Act 2017",
+  "section": "27",
+  "section_heading": "In this Act:",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Producinggoods” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“CRMS” is defined in section 27 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -32917,15 +32892,15 @@
   "kind": "issue"
  },
  {
-  "id": "e7f7e4b8767033a0",
-  "law_id": "customary-court-of-appeal-of-the-fct-abuja-jurisdiction-on-chieftaincy-matters-act-2011",
-  "law_title": "Customary Court of Appeal of the Fct Abuja Jurisdiction On Chieftaincy Matters Act 2011",
-  "section": "3",
-  "section_heading": "In this Act->-",
+  "id": "1791210ac5f7125a",
+  "law_id": "custom-duties-dumped-and-subsidized-goods-act-cap-c48",
+  "law_title": "Custom Duties Dumped and Subsidized Goods Act",
+  "section": "2",
+  "section_heading": "Interpretation",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Customary    Court of Appeal” is defined in section 3 but not used anywhere else in the Act.",
+  "quote": "“Producinggoods” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -32967,15 +32942,15 @@
   "kind": "issue"
  },
  {
-  "id": "faf4c5b1b50a6022",
-  "law_id": "customs-duties-dumped-and-subsidized-goods-act",
-  "law_title": "Customs Duties (Dumped and Subsidized Goods) Act",
-  "section": "2",
-  "section_heading": "Interpretation",
+  "id": "e7f7e4b8767033a0",
+  "law_id": "customary-court-of-appeal-of-the-fct-abuja-jurisdiction-on-chieftaincy-matters-act-2011",
+  "law_title": "Customary Court of Appeal of the Fct Abuja Jurisdiction On Chieftaincy Matters Act 2011",
+  "section": "3",
+  "section_heading": "In this Act->-",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“producing goods” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“Customary    Court of Appeal” is defined in section 3 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -32992,15 +32967,15 @@
   "kind": "issue"
  },
  {
-  "id": "49998ba36caf6e6d",
-  "law_id": "endangered-species-control-of-international-trade-and-traffic-act-cap-e9",
-  "law_title": "Endangered Species Control of International Trade and Traffic Act",
-  "section": "8",
+  "id": "faf4c5b1b50a6022",
+  "law_id": "customs-duties-dumped-and-subsidized-goods-act",
+  "law_title": "Customs Duties (Dumped and Subsidized Goods) Act",
+  "section": "2",
   "section_heading": "Interpretation",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“flora” is defined in section 8 but not used anywhere else in the Act.",
+  "quote": "“producing goods” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -33042,7 +33017,32 @@
   "kind": "issue"
  },
  {
-  "id": "51fe24ba7db5349b",
+  "id": "49998ba36caf6e6d",
+  "law_id": "endangered-species-control-of-international-trade-and-traffic-act-cap-e9",
+  "law_title": "Endangered Species Control of International Trade and Traffic Act",
+  "section": "8",
+  "section_heading": "Interpretation",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“flora” is defined in section 8 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "f4a6cfd353d6de9d",
   "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
   "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
   "section": "2",
@@ -33050,7 +33050,132 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“operator” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“effluent limitation” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "bf7d9a5fd330d169",
+  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
+  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
+  "section": "2",
+  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“point source” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "67c1dc1960d83d4d",
+  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
+  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
+  "section": "2",
+  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“appropriate agencies” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "d280f9e6d13c7813",
+  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
+  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
+  "section": "2",
+  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“offshore facility” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "abf1d66ed9b2bb9e",
+  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
+  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
+  "section": "2",
+  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“new source” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "f187d176b3429ded",
+  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
+  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
+  "section": "2",
+  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“disposal” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -33117,7 +33242,7 @@
   "kind": "issue"
  },
  {
-  "id": "67c1dc1960d83d4d",
+  "id": "51fe24ba7db5349b",
   "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
   "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
   "section": "2",
@@ -33125,132 +33250,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“appropriate agencies” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "f4a6cfd353d6de9d",
-  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
-  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
-  "section": "2",
-  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“effluent limitation” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "f187d176b3429ded",
-  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
-  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
-  "section": "2",
-  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“disposal” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "abf1d66ed9b2bb9e",
-  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
-  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
-  "section": "2",
-  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“new source” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "d280f9e6d13c7813",
-  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
-  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
-  "section": "2",
-  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“offshore facility” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "bf7d9a5fd330d169",
-  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
-  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
-  "section": "2",
-  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“point source” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“operator” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -33367,56 +33367,6 @@
   "kind": "issue"
  },
  {
-  "id": "b719fb6675e47ba5",
-  "law_id": "finance-act-2019",
-  "law_title": "Finance Act 2019",
-  "section": "22",
-  "section_heading": ". Section 105 (1) of CITA is amended by -                                             Am",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“moratorium” is defined in section 22 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "89ec994358306988",
-  "law_id": "finance-act-2019",
-  "law_title": "Finance Act 2019",
-  "section": "22",
-  "section_heading": ". Section 105 (1) of CITA is amended by -                                             Am",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“repayment period” is defined in section 22 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "54f299067d26c286",
   "law_id": "finance-act-2019",
   "law_title": "Finance Act 2019",
@@ -33426,31 +33376,6 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“financial services” is defined in section 22 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "f43f1c9d593fd115",
-  "law_id": "finance-act-2019",
-  "law_title": "Finance Act 2019",
-  "section": "22",
-  "section_heading": ". Section 105 (1) of CITA is amended by -                                             Am",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“connected persons” is defined in section 22 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -33492,6 +33417,81 @@
   "kind": "issue"
  },
  {
+  "id": "f43f1c9d593fd115",
+  "law_id": "finance-act-2019",
+  "law_title": "Finance Act 2019",
+  "section": "22",
+  "section_heading": ". Section 105 (1) of CITA is amended by -                                             Am",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“connected persons” is defined in section 22 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "89ec994358306988",
+  "law_id": "finance-act-2019",
+  "law_title": "Finance Act 2019",
+  "section": "22",
+  "section_heading": ". Section 105 (1) of CITA is amended by -                                             Am",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“repayment period” is defined in section 22 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "b719fb6675e47ba5",
+  "law_id": "finance-act-2019",
+  "law_title": "Finance Act 2019",
+  "section": "22",
+  "section_heading": ". Section 105 (1) of CITA is amended by -                                             Am",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“moratorium” is defined in section 22 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "13c82fc8f219be7f",
   "law_id": "food-additives-regulations-2021-s-i-no-66-of-2021",
   "law_title": "Food Additives Regulations 2021. S.I. no. 66 of 2021",
@@ -33501,56 +33501,6 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“Contaminant” is defined in section 18 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "a61fab8559a3f94e",
-  "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
-  "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
-  "section": "2",
-  "section_heading": "In this Law-                                                            I n1cq.1rclal ion.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“timber” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "c0f8830403c66d81",
-  "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
-  "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
-  "section": "2",
-  "section_heading": "In this Law-                                                            I n1cq.1rclal ion.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“cattle” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -33592,56 +33542,6 @@
   "kind": "issue"
  },
  {
-  "id": "5073de3ffee3bf55",
-  "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
-  "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
-  "section": "2",
-  "section_heading": "In this Law-                                                            I n1cq.1rclal ion.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Assistant Conservator” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "d3c4dfcd20c4229c",
-  "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
-  "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
-  "section": "2",
-  "section_heading": "In this Law-                                                            I n1cq.1rclal ion.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Chief Conservator” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "e73a61c2207aac75",
   "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
   "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
@@ -33651,6 +33551,31 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“communal lands” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "a61fab8559a3f94e",
+  "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
+  "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
+  "section": "2",
+  "section_heading": "In this Law-                                                            I n1cq.1rclal ion.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“timber” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -33717,6 +33642,56 @@
   "kind": "issue"
  },
  {
+  "id": "c0f8830403c66d81",
+  "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
+  "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
+  "section": "2",
+  "section_heading": "In this Law-                                                            I n1cq.1rclal ion.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“cattle” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "d3c4dfcd20c4229c",
+  "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
+  "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
+  "section": "2",
+  "section_heading": "In this Law-                                                            I n1cq.1rclal ion.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Chief Conservator” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "093e3a8ca3d45226",
   "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
   "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
@@ -33726,6 +33701,31 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“protected minor forest produce” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "5073de3ffee3bf55",
+  "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
+  "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
+  "section": "2",
+  "section_heading": "In this Law-                                                            I n1cq.1rclal ion.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Assistant Conservator” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -33792,31 +33792,6 @@
   "kind": "issue"
  },
  {
-  "id": "f83dadc1366e83ef",
-  "law_id": "land-instruments-preparation-and-registration-law-chapter-75-of-1917",
-  "law_title": "Land Instruments (Preparation and Registration) Law, chapter 75 of 1917",
-  "section": "2",
-  "section_heading": "In this u1w-",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“office” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "6851cdc43345c86e",
   "law_id": "land-instruments-preparation-and-registration-law-chapter-75-of-1917",
   "law_title": "Land Instruments (Preparation and Registration) Law, chapter 75 of 1917",
@@ -33851,6 +33826,31 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“local juclgnwnt” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "f83dadc1366e83ef",
+  "law_id": "land-instruments-preparation-and-registration-law-chapter-75-of-1917",
+  "law_title": "Land Instruments (Preparation and Registration) Law, chapter 75 of 1917",
+  "section": "2",
+  "section_heading": "In this u1w-",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“office” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -33967,31 +33967,6 @@
   "kind": "issue"
  },
  {
-  "id": "5f34d941a32c5307",
-  "law_id": "national-crop-varieties-and-livestock-breeds-registration-etc-act-cap-n27",
-  "law_title": "National Crop Varieties and Livestock Breeds Registration etc. Act",
-  "section": "10",
-  "section_heading": "Interpretation",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Crop variety and livestock breed” is defined in section 10 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "bcfebc131284a40e",
   "law_id": "national-crop-varieties-and-livestock-breeds-registration-etc-act-cap-n27",
   "law_title": "National Crop Varieties and Livestock Breeds Registration etc. Act",
@@ -34017,15 +33992,15 @@
   "kind": "issue"
  },
  {
-  "id": "6590a68c74c469c5",
-  "law_id": "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011",
-  "law_title": "National Environmental (Standards for telecommunications and broadcast facilities) Regulations 2011. S.I. no. 11/2011",
-  "section": "13",
-  "section_heading": "Interpretations.",
+  "id": "5f34d941a32c5307",
+  "law_id": "national-crop-varieties-and-livestock-breeds-registration-etc-act-cap-n27",
+  "law_title": "National Crop Varieties and Livestock Breeds Registration etc. Act",
+  "section": "10",
+  "section_heading": "Interpretation",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Premises” is defined in section 13 but not used anywhere else in the Act.",
+  "quote": "“Crop variety and livestock breed” is defined in section 10 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -34067,6 +34042,81 @@
   "kind": "issue"
  },
  {
+  "id": "e07ef9d0ae8ae967",
+  "law_id": "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011",
+  "law_title": "National Environmental (Standards for telecommunications and broadcast facilities) Regulations 2011. S.I. no. 11/2011",
+  "section": "13",
+  "section_heading": "Interpretations.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Director General” is defined in section 13 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "6590a68c74c469c5",
+  "law_id": "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011",
+  "law_title": "National Environmental (Standards for telecommunications and broadcast facilities) Regulations 2011. S.I. no. 11/2011",
+  "section": "13",
+  "section_heading": "Interpretations.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Premises” is defined in section 13 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "962887fd1c34e3fd",
+  "law_id": "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011",
+  "law_title": "National Environmental (Standards for telecommunications and broadcast facilities) Regulations 2011. S.I. no. 11/2011",
+  "section": "13",
+  "section_heading": "Interpretations.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Agency” is defined in section 13 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "1b9e17d99bf54acb",
   "law_id": "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011",
   "law_title": "National Environmental (Standards for telecommunications and broadcast facilities) Regulations 2011. S.I. no. 11/2011",
@@ -34076,6 +34126,56 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“Destgnated Areas” is defined in section 13 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "a6a9c3ee2fb06717",
+  "law_id": "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011",
+  "law_title": "National Environmental (Standards for telecommunications and broadcast facilities) Regulations 2011. S.I. no. 11/2011",
+  "section": "13",
+  "section_heading": "Interpretations.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Host community” is defined in section 13 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "f32c93968a2ba098",
+  "law_id": "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011",
+  "law_title": "National Environmental (Standards for telecommunications and broadcast facilities) Regulations 2011. S.I. no. 11/2011",
+  "section": "13",
+  "section_heading": "Interpretations.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Person” is defined in section 13 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -34142,15 +34242,15 @@
   "kind": "issue"
  },
  {
-  "id": "e07ef9d0ae8ae967",
-  "law_id": "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011",
-  "law_title": "National Environmental (Standards for telecommunications and broadcast facilities) Regulations 2011. S.I. no. 11/2011",
-  "section": "13",
-  "section_heading": "Interpretations.",
+  "id": "269acbb2bc95dafc",
+  "law_id": "national-intelligence-agency-pensions-establishment-act-2017",
+  "law_title": "National Intelligence Agency Pensions Establishment Act 2017",
+  "section": "14",
+  "section_heading": "In this Act",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Director General” is defined in section 13 but not used anywhere else in the Act.",
+  "quote": "“lodging” is defined in section 14 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -34167,65 +34267,15 @@
   "kind": "issue"
  },
  {
-  "id": "f32c93968a2ba098",
-  "law_id": "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011",
-  "law_title": "National Environmental (Standards for telecommunications and broadcast facilities) Regulations 2011. S.I. no. 11/2011",
-  "section": "13",
-  "section_heading": "Interpretations.",
+  "id": "c88873ebe336afd0",
+  "law_id": "national-intelligence-agency-pensions-establishment-act-2017",
+  "law_title": "National Intelligence Agency Pensions Establishment Act 2017",
+  "section": "14",
+  "section_heading": "In this Act",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Person” is defined in section 13 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "962887fd1c34e3fd",
-  "law_id": "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011",
-  "law_title": "National Environmental (Standards for telecommunications and broadcast facilities) Regulations 2011. S.I. no. 11/2011",
-  "section": "13",
-  "section_heading": "Interpretations.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Agency” is defined in section 13 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "a6a9c3ee2fb06717",
-  "law_id": "national-environmental-standards-for-telecommunications-and-broadcast-facilities-regulations-2011-s-i-no-11-2011",
-  "law_title": "National Environmental (Standards for telecommunications and broadcast facilities) Regulations 2011. S.I. no. 11/2011",
-  "section": "13",
-  "section_heading": "Interpretations.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Host community” is defined in section 13 but not used anywhere else in the Act.",
+  "quote": "“nensionable service” is defined in section 14 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -34276,56 +34326,6 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“basic pay” is defined in section 14 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "269acbb2bc95dafc",
-  "law_id": "national-intelligence-agency-pensions-establishment-act-2017",
-  "law_title": "National Intelligence Agency Pensions Establishment Act 2017",
-  "section": "14",
-  "section_heading": "In this Act",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“lodging” is defined in section 14 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "c88873ebe336afd0",
-  "law_id": "national-intelligence-agency-pensions-establishment-act-2017",
-  "law_title": "National Intelligence Agency Pensions Establishment Act 2017",
-  "section": "14",
-  "section_heading": "In this Act",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“nensionable service” is defined in section 14 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -34492,31 +34492,6 @@
   "kind": "issue"
  },
  {
-  "id": "a1cc3c5b07dd1033",
-  "law_id": "oil-palm-development-agency-law-a-s-n-no-9-of-1989-chapter-99",
-  "law_title": "Oil Palm Development Agency Law, A.S.N. no. 9 of 1989, Chapter 99",
-  "section": "2",
-  "section_heading": "ln this Law unk.,, 1hc context otht.:rwisc requircs-",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Small-holders” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "5b14959ffc9f6457",
   "law_id": "oil-palm-development-agency-law-a-s-n-no-9-of-1989-chapter-99",
   "law_title": "Oil Palm Development Agency Law, A.S.N. no. 9 of 1989, Chapter 99",
@@ -34551,6 +34526,31 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“State” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "a1cc3c5b07dd1033",
+  "law_id": "oil-palm-development-agency-law-a-s-n-no-9-of-1989-chapter-99",
+  "law_title": "Oil Palm Development Agency Law, A.S.N. no. 9 of 1989, Chapter 99",
+  "section": "2",
+  "section_heading": "ln this Law unk.,, 1hc context otht.:rwisc requircs-",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Small-holders” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -34617,7 +34617,7 @@
   "kind": "issue"
  },
  {
-  "id": "fa3f730ad9528932",
+  "id": "c901494900ac4fb8",
   "law_id": "pesticide-registration-regulations-2021-s-i-no-83-of-2021",
   "law_title": "Pesticide Registration Regulations 2021. S.I. no. 83 of 2021",
   "section": "17",
@@ -34625,32 +34625,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Growth Regulator” is defined in section 17 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "7f9026580ab65fca",
-  "law_id": "pesticide-registration-regulations-2021-s-i-no-83-of-2021",
-  "law_title": "Pesticide Registration Regulations 2021. S.I. no. 83 of 2021",
-  "section": "17",
-  "section_heading": "The Agency shall be responsible for the enforcement of these",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Container” is defined in section 17 but not used anywhere else in the Act.",
+  "quote": "“Advertising” is defined in section 17 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -34692,7 +34667,7 @@
   "kind": "issue"
  },
  {
-  "id": "c901494900ac4fb8",
+  "id": "7f9026580ab65fca",
   "law_id": "pesticide-registration-regulations-2021-s-i-no-83-of-2021",
   "law_title": "Pesticide Registration Regulations 2021. S.I. no. 83 of 2021",
   "section": "17",
@@ -34700,7 +34675,32 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Advertising” is defined in section 17 but not used anywhere else in the Act.",
+  "quote": "“Container” is defined in section 17 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "fa3f730ad9528932",
+  "law_id": "pesticide-registration-regulations-2021-s-i-no-83-of-2021",
+  "law_title": "Pesticide Registration Regulations 2021. S.I. no. 83 of 2021",
+  "section": "17",
+  "section_heading": "The Agency shall be responsible for the enforcement of these",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Growth Regulator” is defined in section 17 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -34767,7 +34767,7 @@
   "kind": "issue"
  },
  {
-  "id": "73c2bbfd40734e61",
+  "id": "90e7d1484d3b90b8",
   "law_id": "produce-enforcement-of-export-standards-act-cap-p32",
   "law_title": "Produce Enforcement of Export Standards Act",
   "section": "2",
@@ -34775,32 +34775,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“licensing authority” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "9d802bbefac60705",
-  "law_id": "produce-enforcement-of-export-standards-act-cap-p32",
-  "law_title": "Produce Enforcement of Export Standards Act",
-  "section": "2",
-  "section_heading": "Interpretation",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“sell” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“Government” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -34842,56 +34817,6 @@
   "kind": "issue"
  },
  {
-  "id": "72cc08881671a739",
-  "law_id": "produce-enforcement-of-export-standards-act-cap-p32",
-  "law_title": "Produce Enforcement of Export Standards Act",
-  "section": "2",
-  "section_heading": "Interpretation",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“buyer” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "90e7d1484d3b90b8",
-  "law_id": "produce-enforcement-of-export-standards-act-cap-p32",
-  "law_title": "Produce Enforcement of Export Standards Act",
-  "section": "2",
-  "section_heading": "Interpretation",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Government” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "8b25edf4de7e3adf",
   "law_id": "produce-enforcement-of-export-standards-act-cap-p32",
   "law_title": "Produce Enforcement of Export Standards Act",
@@ -34917,15 +34842,65 @@
   "kind": "issue"
  },
  {
-  "id": "abc06f240b987240",
-  "law_id": "quarantine-act-cap-q2",
-  "law_title": "Quarantine Act",
+  "id": "9d802bbefac60705",
+  "law_id": "produce-enforcement-of-export-standards-act-cap-p32",
+  "law_title": "Produce Enforcement of Export Standards Act",
   "section": "2",
   "section_heading": "Interpretation",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“localarea” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“sell” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "73c2bbfd40734e61",
+  "law_id": "produce-enforcement-of-export-standards-act-cap-p32",
+  "law_title": "Produce Enforcement of Export Standards Act",
+  "section": "2",
+  "section_heading": "Interpretation",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“licensing authority” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "72cc08881671a739",
+  "law_id": "produce-enforcement-of-export-standards-act-cap-p32",
+  "law_title": "Produce Enforcement of Export Standards Act",
+  "section": "2",
+  "section_heading": "Interpretation",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“buyer” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -34951,6 +34926,31 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“dangerousinfectious disease” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "abc06f240b987240",
+  "law_id": "quarantine-act-cap-q2",
+  "law_title": "Quarantine Act",
+  "section": "2",
+  "section_heading": "Interpretation",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“localarea” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -35017,7 +35017,7 @@
   "kind": "issue"
  },
  {
-  "id": "8e77d4dfc1a1d41a",
+  "id": "53b46804f10f57e4",
   "law_id": "secured-transactions-in-movable-assets-act-2017",
   "law_title": "Secured Transactions In Movable Assets Act 2017",
   "section": "53",
@@ -35025,7 +35025,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Consumer Goods” is defined in section 53 but not used anywhere else in the Act.",
+  "quote": "“Serjal-numbered Goods” is defined in section 53 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -35042,7 +35042,7 @@
   "kind": "issue"
  },
  {
-  "id": "6a07eea2e38d95d6",
+  "id": "8e77d4dfc1a1d41a",
   "law_id": "secured-transactions-in-movable-assets-act-2017",
   "law_title": "Secured Transactions In Movable Assets Act 2017",
   "section": "53",
@@ -35050,7 +35050,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Equipment” is defined in section 53 but not used anywhere else in the Act.",
+  "quote": "“Consumer Goods” is defined in section 53 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -35092,7 +35092,7 @@
   "kind": "issue"
  },
  {
-  "id": "53b46804f10f57e4",
+  "id": "6a07eea2e38d95d6",
   "law_id": "secured-transactions-in-movable-assets-act-2017",
   "law_title": "Secured Transactions In Movable Assets Act 2017",
   "section": "53",
@@ -35100,7 +35100,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Serjal-numbered Goods” is defined in section 53 but not used anywhere else in the Act.",
+  "quote": "“Equipment” is defined in section 53 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -35392,7 +35392,7 @@
   "kind": "issue"
  },
  {
-  "id": "f5a468154bd9ad73",
+  "id": "003f47feb46d3a0e",
   "law_id": "water-board-law-chapter-142-of-1992",
   "law_title": "Water Board Law, chapter 142 of 1992",
   "section": "2",
@@ -35400,57 +35400,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Health Officer” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "fd70b40cd074dd2e",
-  "law_id": "water-board-law-chapter-142-of-1992",
-  "law_title": "Water Board Law, chapter 142 of 1992",
-  "section": "2",
-  "section_heading": "In this Law, unless the context otherwise requires:-          tion.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“private supply” is defined in section 2 but not used anywhere else in the Act.",
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "a8be6720a0a5d2ba",
-  "law_id": "water-board-law-chapter-142-of-1992",
-  "law_title": "Water Board Law, chapter 142 of 1992",
-  "section": "2",
-  "section_heading": "In this Law, unless the context otherwise requires:-          tion.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“metered supply” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“catchment area” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -35517,7 +35467,7 @@
   "kind": "issue"
  },
  {
-  "id": "003f47feb46d3a0e",
+  "id": "f5a468154bd9ad73",
   "law_id": "water-board-law-chapter-142-of-1992",
   "law_title": "Water Board Law, chapter 142 of 1992",
   "section": "2",
@@ -35525,7 +35475,57 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“catchment area” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“Health Officer” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "a8be6720a0a5d2ba",
+  "law_id": "water-board-law-chapter-142-of-1992",
+  "law_title": "Water Board Law, chapter 142 of 1992",
+  "section": "2",
+  "section_heading": "In this Law, unless the context otherwise requires:-          tion.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“metered supply” is defined in section 2 but not used anywhere else in the Act.",
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "fd70b40cd074dd2e",
+  "law_id": "water-board-law-chapter-142-of-1992",
+  "law_title": "Water Board Law, chapter 142 of 1992",
+  "section": "2",
+  "section_heading": "In this Law, unless the context otherwise requires:-          tion.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“private supply” is defined in section 2 but not used anywhere else in the Act.",
   "offence": false,
   "scores": {
    "consequence": 2,
@@ -35564,7 +35564,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "1c398d9974381ceb",
@@ -35589,7 +35589,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "e95e72131a853240",
@@ -35614,7 +35614,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "8df325ea40e9c98c",
@@ -35639,7 +35639,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "6319cd8f7637bf68",
@@ -35664,7 +35664,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "592f63546e4843d1",
@@ -35689,7 +35689,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "ae1d24dcb90edb4a",
@@ -35714,7 +35714,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "b4278ccddc9c8fca",
@@ -35739,7 +35739,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "3b6667df7b3aade7",
@@ -35764,7 +35764,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "dca84b573a680442",
@@ -35789,7 +35789,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "0200310600f68b4d",
@@ -35814,7 +35814,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "f4a7e163084d8c59",
@@ -35839,7 +35839,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "126bc7fc01ecaf6a",
@@ -35864,7 +35864,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "e33a0e87410fab90",
@@ -35889,7 +35889,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "732e4e226513e849",
@@ -35914,7 +35914,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "15fd9481024bacd7",
@@ -35939,7 +35939,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "a256d32bd05deb83",
@@ -35964,7 +35964,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "e7eaef88a69eed7f",
@@ -35989,7 +35989,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "371583ce9f4a7e24",
@@ -36014,7 +36014,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "d55dafea77145695",
@@ -36039,7 +36039,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "7324268ccba421b9",
@@ -36064,7 +36064,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "768411719c40f198",
@@ -36089,7 +36089,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "17aeaa5b3f46976e",
@@ -36114,7 +36114,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "7c2f8f878a63bc76",
@@ -36139,7 +36139,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "32dc4762b7ba3b97",
@@ -36164,7 +36164,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "e4b6238d77d1f78e",
@@ -36189,7 +36189,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "d56f0c4424c5871e",
@@ -36214,7 +36214,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "959c2e89a2ef4cee",
@@ -36239,7 +36239,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "ceefe91bcde4d606",
@@ -36264,7 +36264,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "0e225b54fe9ab0f0",
@@ -36289,7 +36289,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "663937ac72326a49",
@@ -36314,7 +36314,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "568d68d3c267f858",
@@ -36339,7 +36339,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "5f854d6ddb56e8e3",
@@ -36364,7 +36364,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "dd50ff902d3c46b0",
@@ -36389,7 +36389,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "20d46924e4e13423",
@@ -36414,7 +36414,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "978cb52b4695cb30",
@@ -36439,7 +36439,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "b50d14fa738988d2",
@@ -36464,7 +36464,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "e7cffa93f2ee0dbc",
@@ -36489,7 +36489,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "c87f2c44c4549529",
@@ -36514,7 +36514,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "65fc43b9d29dfd70",
@@ -36539,7 +36539,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "d84c1caa5db86fcd",
@@ -36564,7 +36564,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "95644475278a2799",
@@ -36589,7 +36589,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "88756654e7ac11cf",
@@ -36614,7 +36614,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "886f1e79eb2cb43d",
@@ -36639,7 +36639,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "889bd22bee19f529",
@@ -36664,7 +36664,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "95001f6d8e012ed4",
@@ -36689,7 +36689,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "bfd92bfd4abe3c9b",
@@ -36714,7 +36714,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "38070adbd9f7cc43",
@@ -36739,7 +36739,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "71d60fd9127c1958",
@@ -36764,7 +36764,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "7793041d86899033",
@@ -36789,7 +36789,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "f7a5ec50fd67aae7",
@@ -36814,7 +36814,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "884be4d0c5de4384",
@@ -36839,7 +36839,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "0968cc163e993fb2",
@@ -36864,7 +36864,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "44a49df503f3a984",
@@ -36889,7 +36889,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "e922c416432d7acd",
@@ -36914,7 +36914,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "c3cbe19b1a8471bb",
@@ -36939,7 +36939,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "c6e3309dc758629c",
@@ -36964,7 +36964,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "e05ae65144d7fbeb",
@@ -36989,7 +36989,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "8f7febe13305b50d",
@@ -37014,7 +37014,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "229fe3b514487716",
@@ -37039,7 +37039,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "9e7cb349eab99ddc",
@@ -37064,7 +37064,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "fbaf4d9f818b009c",
@@ -37089,7 +37089,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "7c7fb4a01e45162f",
@@ -37114,7 +37114,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "c8539a196190f4b2",
@@ -37139,7 +37139,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "8fbb523e03466421",
@@ -37164,7 +37164,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "b10e077a00c52531",
@@ -37189,7 +37189,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "6041382607d97833",
@@ -37214,7 +37214,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "3d29c31224fad25f",
@@ -37239,7 +37239,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "889ef337d69e132f",
@@ -37264,7 +37264,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "52b3a14e417227c6",
@@ -37289,7 +37289,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "8e7c03768bf3483a",
@@ -37314,7 +37314,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "00d210e377267363",
@@ -37339,7 +37339,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "b35c4934de853ff3",
@@ -37364,7 +37364,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "0f706cc60ad089b0",
@@ -37389,7 +37389,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "2000c78591d48e21",
@@ -37414,7 +37414,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "52685ef06f36058d",
@@ -37439,7 +37439,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "6d1c305419d75422",
@@ -37464,7 +37464,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "a2c33b24423150de",
@@ -37489,7 +37489,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "02bd9de230fb4a98",
@@ -37514,7 +37514,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "8e57ef6935a5867d",
@@ -37539,7 +37539,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "2b603c44fa6ea893",
@@ -37564,7 +37564,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "e323b2aa3107cca2",
@@ -37589,7 +37589,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "3719a976a43c0dd9",
@@ -37614,7 +37614,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "a47efb81ecc93fb9",
@@ -37639,7 +37639,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "df0a8c2708fd7aa9",
@@ -37664,7 +37664,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "95f9dcce7dfb9c58",
@@ -37689,7 +37689,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "23a947f0658e4f94",
@@ -37714,7 +37714,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "bf202153203719cd",
@@ -37739,7 +37739,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "ce138e0121a7b9bd",
@@ -37764,7 +37764,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "58271ce81905ad78",
@@ -37789,7 +37789,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "782b00a6349e02ac",
@@ -37814,7 +37814,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "238c2e7aeaa126f8",
@@ -37839,7 +37839,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "5d846b71f8da88ba",
@@ -37864,7 +37864,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "f27c30094cac669a",
@@ -37889,7 +37889,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "1db1d43e436d4cb5",
@@ -37914,7 +37914,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "96874a2db597070a",
@@ -37939,7 +37939,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "475fa1b023df8535",
@@ -37964,7 +37964,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "a2d14bf15e78c831",
@@ -37989,7 +37989,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "da96dc3299a0ae9e",
@@ -38014,7 +38014,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "f04f7421d49a1822",
@@ -38039,7 +38039,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "b6845b8990f60038",
@@ -38064,7 +38064,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "3c2d78a9cba0e2b1",
@@ -38089,7 +38089,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "c142dd7d848f3740",
@@ -38114,7 +38114,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "8e304fb24a178054",
@@ -38139,7 +38139,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "a2d3d99116804b4d",
@@ -38164,7 +38164,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "86276e0a4515902a",
@@ -38189,7 +38189,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "ba403884dd20fd99",
@@ -38214,7 +38214,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "b41e3700811ad628",
@@ -38239,7 +38239,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "a6a453d80cc45b54",
@@ -38264,7 +38264,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "bca4be51ea99d450",
@@ -38289,7 +38289,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "0eb1ce44689710da",
@@ -38314,7 +38314,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "621649f0e7039a19",
@@ -38339,7 +38339,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "e42fedb15b296d4f",
@@ -38364,7 +38364,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "58f23212186ec8b9",
@@ -38389,7 +38389,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "314264dd6a11326b",
@@ -38414,7 +38414,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "a027e3f052f0fcb4",
@@ -38439,7 +38439,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "f4944b4256a1dc21",
@@ -38464,7 +38464,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "46b2347e370df1d2",
@@ -38489,7 +38489,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "394951ab714d390a",
@@ -38514,7 +38514,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "9d339430fc2d8515",
@@ -38539,7 +38539,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "0566cdcdfa7483bd",
@@ -38564,7 +38564,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "966f3e940bdacf75",
@@ -38589,7 +38589,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "70dec3898431dd0c",
@@ -38614,7 +38614,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "82646bdf689fd429",
@@ -38639,7 +38639,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "472b3316162fdc98",
@@ -38664,7 +38664,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "cb974f8380c8aa79",
@@ -38689,7 +38689,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "222bb563e028f76e",
@@ -38714,7 +38714,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "408e1de85ca22de2",
@@ -38739,7 +38739,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "0741847c1a898985",
@@ -38764,7 +38764,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "c3ca0735689e5081",
@@ -38789,7 +38789,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "8d4ab0becf799a47",
@@ -38814,7 +38814,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "074776d6d472e20c",
@@ -38839,7 +38839,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "b52d15b83975c9b0",
@@ -38864,7 +38864,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "08593e75d9aacb53",
@@ -38889,7 +38889,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "96ef26238353f20e",
@@ -38914,7 +38914,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "c1ff52239a621110",
@@ -38939,7 +38939,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "900ba0257fad9ecf",
@@ -38964,7 +38964,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "6ebdae6c822c60ed",
@@ -38989,7 +38989,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "b61781b025797736",
@@ -39014,7 +39014,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "e0bedf2cd3f5c6bc",
@@ -39039,7 +39039,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "6c0d544ddb732033",
@@ -39064,7 +39064,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "aec9c08641d321c1",
@@ -39089,7 +39089,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "6f3966621d005f51",
@@ -39114,7 +39114,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "8f076584fb04d37e",
@@ -39139,7 +39139,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "bfd5e82b19de0134",
@@ -39164,7 +39164,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "b500bf40291efe12",
@@ -39189,7 +39189,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "70d026d61520500b",
@@ -39214,7 +39214,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "89305f8b2f6a3c1f",
@@ -39239,7 +39239,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "1c9048a6fcea92b6",
@@ -39264,7 +39264,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "a9fc5e707b1d8a46",
@@ -39289,7 +39289,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "3139825c7178a70a",
@@ -39314,7 +39314,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "686ab1d048e63a22",
@@ -39339,7 +39339,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "fd97cb3859f3d50b",
@@ -39364,7 +39364,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "0a938f212bd618c9",
@@ -39389,7 +39389,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "5a486e29a27c4447",
@@ -39414,7 +39414,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "7a25e8d6f07a8d78",
@@ -39439,7 +39439,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "35c436f4b688d150",
@@ -39464,7 +39464,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "e3dbc4fbd7a3b162",
@@ -39489,7 +39489,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "595899f5b22e3cb6",
@@ -39514,7 +39514,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "5cb508ff448d4604",
@@ -39539,7 +39539,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "816a3a337a1ed267",
@@ -39564,7 +39564,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "8037399fb5efd869",
@@ -39589,7 +39589,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "5707bab59eb76fa7",
@@ -39614,7 +39614,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "76fd58c6dd8f0bb1",
@@ -39639,7 +39639,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "8b6e8171c06d5993",
@@ -39664,7 +39664,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "60e1b21e963b9fb7",
@@ -39689,7 +39689,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "5da2aec8fade707a",
@@ -39714,7 +39714,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "a1d9ac808cd4d9c9",
@@ -39739,7 +39739,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "9003ce1f1bb67858",
@@ -39764,7 +39764,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "d7a6917fdbde37ba",
@@ -39789,7 +39789,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "516f6e8191b4fc74",
@@ -39814,7 +39814,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "717efb522618c6bb",
@@ -39839,7 +39839,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "f5152c26956698b4",
@@ -39864,7 +39864,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "d70eb036f6b00252",
@@ -39889,7 +39889,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "06331f7772c91744",
@@ -39914,7 +39914,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "6822421e89714a1b",
@@ -39939,7 +39939,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "93c5c885e1675fc9",
@@ -39964,7 +39964,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "935df11a0f0f0a5e",
@@ -39989,7 +39989,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "56061e84d08605eb",
@@ -40014,7 +40014,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "0689f073280fa151",
@@ -40039,7 +40039,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "a083e39e3149ed19",
@@ -40064,7 +40064,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "21b18eb075eebe68",
@@ -40089,7 +40089,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "5970655066d68d2c",
@@ -40114,7 +40114,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "f52bc1ed34b7b843",
@@ -40139,7 +40139,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "5489ec4ba86bed31",
@@ -40164,7 +40164,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "d679ea6195b285d5",
@@ -40189,7 +40189,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "4d0d0a7e29b76e14",
@@ -40214,7 +40214,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "3372f48e07bb9369",
@@ -40239,7 +40239,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "5885f25304f34738",
@@ -40264,7 +40264,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "bbc335f198e53e20",
@@ -40289,7 +40289,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "a5fe0e7c271e87bc",
@@ -40314,7 +40314,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "55487096b4bcde15",
@@ -40339,7 +40339,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "b76ddbc9a403dadc",
@@ -40364,7 +40364,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "4579f5288eb6a234",
@@ -40389,7 +40389,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "e4752442087d0730",
@@ -40414,7 +40414,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "acbef2e9e93d4efe",
@@ -40439,7 +40439,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "bcf90a2acecce353",
@@ -40464,7 +40464,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "d80ad470fbf7095a",
@@ -40489,7 +40489,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "deeb87396db0c697",
@@ -40514,7 +40514,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "d7edc537fa3af118",
@@ -40539,7 +40539,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "09a625ce3365791e",
@@ -40564,7 +40564,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "e7e2aa0b145d4dd2",
@@ -40589,7 +40589,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "89fc42a715166664",
@@ -40614,7 +40614,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "dec985530d59bd0d",
@@ -40639,7 +40639,7 @@
    "detected": true
   },
   "status": "candidate",
-  "kind": "issue"
+  "kind": "feature"
  },
  {
   "id": "ebd676827d0ba77f",
