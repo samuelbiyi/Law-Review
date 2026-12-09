@@ -1,8 +1,8 @@
 """Design system v2: clean, quiet, search-first. See DESIGN_SYSTEM.md."""
 
-MARK_PATH = "M12 12H14.8V36H12Z M12 12H17.6L29.4 36H23.8Z M24.2 36L37.6 3.5H40.6L27.6 36Z"
-LOGO = """<svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M31 5H5V43H43V20" fill="none" stroke="var(--acc)" stroke-width="1.15"/><path d="%s" fill="var(--acc)"/></svg>""" % MARK_PATH
-ICON_APP = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="10" fill="#007345"/><g transform="translate(1 4) scale(.92)"><path d="%s" fill="#fff"/></g></svg>""" % MARK_PATH
+MARK_PATH = "M37.55 3.83 L26.15 31.39 L15.48 12.00 L13.20 12.00 L11.20 12.00 L11.20 36.00 L15.20 36.00 L15.20 19.79 L24.12 36.00 L28.56 36.00 L41.25 5.37Z"
+LOGO = """<svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M30.5 5H5V43H43V19.5" fill="none" stroke="var(--acc)" stroke-width="1.2"/><path d="%s" fill="var(--acc)"/></svg>""" % MARK_PATH
+ICON_APP = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="10" fill="#007345"/><g transform="translate(-1.6 3.2) scale(.95)"><path d="%s" fill="#fff"/></g></svg>""" % MARK_PATH
 
 ICON = {
     "search": '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
