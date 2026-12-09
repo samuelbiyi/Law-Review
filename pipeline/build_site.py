@@ -127,7 +127,7 @@ if(q){q.addEventListener('input',run);q.form&&q.form.addEventListener('submit',e
 </script>"""
 
 
-ON_MAP = {"Compliance": "Compliance burden", "Glossary": "Glossary", "Explore Laws": "Explore laws", "Findings": "Findings", "Issues": "Issues", "Cases & Enforcement": "Cases & enforcement", "Coverage": "Coverage", "Bills & Reform": "Bills & reform"}
+ON_MAP = {"Regulators": "Regulators' rules", "Compliance": "Compliance burden", "Glossary": "Glossary", "Explore Laws": "Explore laws", "Findings": "Findings", "Issues": "Issues", "Cases & Enforcement": "Cases & enforcement", "Coverage": "Coverage", "Bills & Reform": "Bills & reform"}
 
 
 def page(title, body, depth=0, on=None, desc=""):
@@ -1321,7 +1321,8 @@ const q=new URLSearchParams(location.search);if(q.get('act')){{A.value=q.get('ac
         l = o["law_id"]
         fine = o.get("max_fine_naira")
         dl = f'<div class="meta">Deadline: {e(o["deadline"])}</div>' if o.get("deadline") else ""
-        return (f'<tr data-t="{o.get("type", "")}" data-f="{o.get("frequency", "")}"><td><a href="{r}laws/{l}.html">{e(reg[l]["title"])}</a><div class="meta"><a href="{r}laws/{l}/{slug_sec(o["section"])}.html">s. {e(o["section"])}</a></div></td>'
+        src = f'{e(reg[l]["regulator"])} {e(reg[l].get("instrument", "").lower())} · ' if reg[l].get("regulator") else "Act · "
+        return (f'<tr data-t="{o.get("type", "")}" data-f="{o.get("frequency", "")}"><td><a href="{r}laws/{l}.html">{e(reg[l]["title"])}</a><div class="meta">{src}<a href="{r}laws/{l}/{slug_sec(o["section"])}.html">{"para. " if reg[l].get("regulator") else "s. "}{e(o["section"])}</a></div></td>'
                 f'<td>{e(o.get("what") or "")}{dl}</td><td>{e(COMP_TYPE.get(o.get("type"), ""))}</td>'
                 f'<td>{e((o.get("frequency") or "").replace("_", " "))}</td><td>{e(o.get("penalty") or "–")}</td><td class="n">{("₦" + format(int(fine), ",")) if fine else "–"}</td><td>{e(o.get("regulator") or "")}</td></tr>')
 
@@ -1363,6 +1364,36 @@ document.getElementById('csv').onclick=()=>{{const out=[[...document.querySelect
 <div class="panel"><h2>Kinds of obligation</h2><div class="sub">Across all laws</div><div class="bars">{''.join(f'<div><span>{e(COMP_TYPE.get(t, t or "Other"))}</span><span class="b" style="--w:{100 * n / max(tcount.values()):.0f}%"></span><span>{n:,}</span></div>' for t, n in tcount.most_common()) if tcount else ''}</div></div></div>
 {f'<p style="margin-top:14px"><a href="any_person.html">Duties and prohibitions that apply to everyone ({len(by_bearer["any_person"]):,}) →</a></p>' if by_bearer.get("any_person") else ''}"""
     (SITE / "compliance" / "index.html").write_text(page("Compliance burden", comp, 1, "Compliance"))
+
+    # ---------- regulators' rules ----------
+    (SITE / "regulators").mkdir()
+    RNAME = {"CBN": "Central Bank of Nigeria", "SEC": "Securities and Exchange Commission", "NDPC": "Nigeria Data Protection Commission",
+             "NCC": "Nigerian Communications Commission", "PenCom": "National Pension Commission", "NAICOM": "National Insurance Commission",
+             "NRS": "Nigeria Revenue Service", "FCCPC": "Federal Competition and Consumer Protection Commission", "NITDA": "National Information Technology Development Agency"}
+    by_reg = defaultdict(list)
+    for lid, v in reg.items():
+        if v.get("regulator"):
+            by_reg[v["regulator"]].append(lid)
+    def reg_rows(ids, r):
+        return "".join(f'<tr data-t="{e(reg[i]["title"].lower())}" data-k="{e(reg[i].get("instrument", ""))}"><td><a href="{r}laws/{i}.html">{e(reg[i]["title"])}</a></td><td>{e(reg[i].get("instrument", ""))}</td><td class="n">{reg[i].get("year") or "–"}</td><td class="n">{len(OBL.get(i, [])) or "–"}</td><td class="n">{len(by_law.get(i, [])) or "–"}</td></tr>'
+                       for i in sorted(ids, key=lambda i: -(reg[i].get("year") or 0)))
+    for code, ids in by_reg.items():
+        kc = Counter(reg[i].get("instrument", "") for i in ids)
+        body = f"""<div class="crumbs"><a href="index.html">Regulators' rules</a> › {e(code)}</div><div class="phead"><div><p class="kick">Regulators' rules</p><h1>{e(RNAME.get(code, code))}</h1>
+<p class="lede">Circulars, regulations, guidelines and notices issued by the {e(RNAME.get(code, code))}, read for what they require and whether they stay within the powers of their Act.</p></div></div>
+<div class="kpis k4"><div class="kpi"><div class="l"><i></i>Instruments</div><div class="v">{len(ids):,}</div></div><div class="kpi"><div class="l"><i></i>Obligations</div><div class="v">{sum(len(OBL.get(i, [])) for i in ids):,}</div></div>
+<div class="kpi"><div class="l"><i></i>Issues found</div><div class="v">{sum(len(by_law.get(i, [])) for i in ids):,}</div></div><div class="kpi"><div class="l"><i></i>Beyond the Act</div><div class="v">{sum(1 for i in ids for f in by_law.get(i, []) if f["category"] == "ultra_vires"):,}</div></div></div>
+<nav class="tabs seg" style="margin-top:16px"><a href="#" class="on" data-k="">All</a>{''.join(f'<a href="#" data-k="{e(k)}">{e(k)} · {n}</a>' for k, n in kc.most_common())}</nav>
+<div class="panel" style="padding:0"><div class="tfilter">{ICON['search']}<input id="rq" type="search" placeholder="Filter by title"></div><table class="sortable" id="rt"><thead><tr><th>Instrument</th><th>Type</th><th class="n">Year</th><th class="n">Obligations</th><th class="n">Issues</th></tr></thead><tbody>{reg_rows(ids, "../")}</tbody></table></div>
+<script>(function(){{let k='';const q=document.getElementById('rq'),rows=[...document.querySelectorAll('#rt tbody tr')];function f(){{const t=q.value.toLowerCase();rows.forEach(r=>r.style.display=(!k||r.dataset.k===k)&&r.dataset.t.includes(t)?'':'none')}}
+q.oninput=f;document.querySelectorAll('[data-k]').forEach(a=>{{if(a.tagName!=='A')return;a.onclick=ev=>{{ev.preventDefault();k=a.dataset.k;document.querySelectorAll('a[data-k]').forEach(x=>x.classList.toggle('on',x===a));f()}}}})}})();</script>"""
+        (SITE / "regulators" / f"{code}.html").write_text(page(RNAME.get(code, code), body, 1, "Regulators"))
+    rcards = "".join(f'<a class="card icard" href="{c}.html"><div class="ihead"><span class="ic">{ICON["court"]}</span><span class="meta">{e(c)}</span></div><h3>{e(RNAME.get(c, c))}</h3><div class="inum"><b>{len(ids):,}</b> instruments<span>{sum(len(OBL.get(i, [])) for i in ids):,} obligations</span></div></a>'
+                     for c, ids in sorted(by_reg.items(), key=lambda kv: -len(kv[1])))
+    (SITE / "regulators" / "index.html").write_text(page("Regulators' rules", f"""<div class="phead"><div><p class="kick">Regulators' rules</p><h1>Circulars, regulations and guidelines</h1>
+<p class="lede">Most day-to-day duties come from regulators, not Acts. Every circular, regulation and guideline we hold from the official websites, read for what it requires and whether it stays within its Act.</p></div></div>
+<div class="grid3">{rcards or '<p class="empty">Regulators\' documents are collected on each run.</p>'}</div>
+<h2>Latest</h2><div class="panel" style="padding:0"><table class="sortable"><thead><tr><th>Instrument</th><th>Type</th><th class="n">Year</th><th class="n">Obligations</th><th class="n">Issues</th></tr></thead><tbody>{reg_rows(sorted((i for ids in by_reg.values() for i in ids), key=lambda i: -(reg[i].get("year") or 0))[:60], "../")}</tbody></table></div>""", 1, "Regulators"))
 
     # ---------- glossary ----------
     alldefs = defaultdict(list)

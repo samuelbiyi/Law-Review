@@ -220,7 +220,7 @@ def sidebar(r, on):
               ("Law", [("Explore laws", "laws/index.html", "book"), ("Issues", "issues/index.html", "issues"), ("Findings", "findings/index.html", "alert"), ("Ask the Law", "ask.html", "search")]),
               ("Intelligence", [("Time Machine", "intelligence/time-machine.html", "clock"), ("Powers & safeguards", "intelligence/powers.html", "shield"),
                                 ("Cases & enforcement", "cases.html", "court"), ("News & alerts", "news.html", "news"), ("States", "intelligence.html#states", "map")]),
-              ("Business", [("Compliance burden", "compliance/index.html", "layers")]),
+              ("Business", [("Compliance burden", "compliance/index.html", "layers"), ("Regulators' rules", "regulators/index.html", "court")]),
               ("Reform", [("Impact simulator", "reform/simulator.html", "edit"), ("Bills & reform", "reform.html", "layers")]),
               ("About", [("Glossary", "glossary.html", "book"), ("Coverage", "coverage.html", "info"), ("Methodology", "method.html", "info")])]
     out = ""

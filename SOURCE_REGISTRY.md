@@ -24,3 +24,4 @@
 | Nigeria Governors' Forum repository (ngfrepository.org.ng) | Acts and state laws (OAI-PMH) | Open |
 | Regulators and public copies (cbn.gov.ng, home.sec.gov.ng, pre.cac.gov.ng, gazettengr.com and others) | Priority Acts, `data/priority_acts.json` | Open |
 | Google News RSS, Bing News RSS, GDELT, publishers' WordPress search feeds | News headlines and links only | Open |
+| CBN, SEC, NDPC, NCC, PenCom, NAICOM, NRS/FIRS, FCCPC, NITDA official websites | Circulars, regulations, guidelines, notices (`fetch_regulators.py`) | Open; crawled politely with an honest user agent |

@@ -81,6 +81,11 @@ jobs:
         timeout-minutes: 80
         run: set -o pipefail; python pipeline/fetch_repos.py 2>&1 | tee -a data/run_log.txt
 
+      - name: Regulators' circulars, regulations and guidelines
+        continue-on-error: true
+        timeout-minutes: 110
+        run: set -o pipefail; python pipeline/fetch_regulators.py 2>&1 | tee -a data/run_log.txt
+
       - name: Judgments (NigeriaLII)
         continue-on-error: true
         timeout-minutes: 150

@@ -43,6 +43,7 @@ CATS = {
     "excessive_delegation": ("Hands law-making power to the executive without limits", 6, 6, 5, 3),
     "retroactivity": ("Takes effect retrospectively", 6, 5, 3, 3),
     "international_obligation": ("At odds with Nigeria's treaty obligations", 6, 5, 3, 5),
+    "ultra_vires": ("Regulator's rule goes beyond the powers in its Act", 7, 6, 4, 3),
     "corporal_punishment": ("Provides for whipping, flogging or caning", 8, 7, 1, 9),
     "hard_labour": ("Provides for imprisonment with hard labour", 4, 3, 1, 8),
     "death_penalty": ("Carries the death penalty", 0, 0, 0, 0),
