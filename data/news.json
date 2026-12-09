@@ -38679,7 +38679,7 @@
    }
   },
   "c39b329195aa45dc": {
-   "headline": "2027 : Court Orders INEC to Recognize Abimbola Hakeem as SDP Presidential Candidate – THISDAYLIVE",
+   "headline": "2027: Court Orders INEC to Recognize Abimbola Hakeem as SDP’s Presidential Candidate",
    "publisher": "thisdaylive.com",
    "date": "2026-12-01",
    "url": "https://www.thisdaylive.com/2026/12/01/2027-court-orders-inec-to-recognize-abimbola-hakeem-as-sdps-presidential-candidate/",
@@ -38689,34 +38689,7 @@
    "kinds": [
     "judicial"
    ],
-   "method": "named in article text (GDELT)",
-   "review": {
-    "relevant": true,
-    "use": "court_ruling",
-    "sections": [],
-    "what_happened": "A Federal High Court in Abuja held that a suit by a Gabam-led SDP faction was not a pre-election matter under s.285(14) of the Constitution. It struck out most reliefs but granted relief 4, directing INEC to process the faction's May 25, 2026 presidential nomination under the Electoral Act, 2026.",
-    "assessment": "unclear",
-    "why": "The report concerns a party-leadership and candidate-recognition dispute under the Electoral Act and Constitution. It does not mention the Schedule paragraph 22 notice-of-hearing rule, so that provision's link to this case is speculative. Whether the ruling is sound turns on the pre-election jurisdiction point and the carve-out on internal party affairs, which the report summarises only briefly. The judgment appears limited, since INEC is told only to process the nomination, not to declare a candidate.",
-    "flaws_in_play": [
-     "Sch.22 notice-board posting as sufficient notice could matter if any party claims it was not properly served in related proceedings",
-     "broken cross-reference to 'paragraph 7' makes the service rules unclear",
-     "no evidence in the report that these defects were actually engaged"
-    ],
-    "useful_to_know": [
-     "The court's finding that this is not a pre-election matter under s.285(14) of the Constitution matters because pre-election suits face strict time limits (the 14-day filing rule in s.285(9)) and appeal deadlines. A rival faction may appeal on that characterisation.",
-     "The judgment only requires INEC to 'process' the May 25 nomination under the Electoral Act, 2026. It does not by itself settle who the SDP's lawful candidate is, and the rival Gombe-faction nominee may challenge it.",
-     "Parties in rival-faction litigation should check how hearing notices were served. If a notice relied only on posting on the court notice board under Sch. para 22, check whether the cross-referenced service rule (para 7) was actually followed, given the defective wording.",
-     "Read the certified true copy of the judgment to see exactly how relief 4 is worded and what the court left undecided about the party's internal affairs.",
-     "Parallel suits by other factions could produce conflicting orders, so lawyers should watch for abuse-of-process or res judicata arguments and any appeal or stay applications."
-    ],
-    "rights_at_stake": [
-     "s.36 fair hearing",
-     "s.40 freedom of association (party autonomy)",
-     "s.131 and s.177 eligibility and nomination for office (party candidacy)"
-    ],
-    "confidence": 4,
-    "headline_only": false
-   }
+   "method": "named in article text (thisdaylive.com)"
   },
   "779b0bc7c9454d72": {
    "headline": "INEC Slams Peter Obi Over ‘Master Rigger’ Remark Against Amupitan",
@@ -38774,9 +38747,9 @@
    }
   },
   "7059af0714b9b785": {
-   "headline": "Court Hears Adebiyi Adedapo Suit against INEC , NNPP , Others Tuesday – THISDAYLIVE",
+   "headline": "Court Hears Adebiyi Adedapo’s Suit against INEC, NNPP, Others Tuesday",
    "publisher": "thisdaylive.com",
-   "date": "2026-11-30",
+   "date": "2026-11-29",
    "url": "https://www.thisdaylive.com/2026/11/29/court-hears-adebiyi-adedapos-suit-against-inec-nnpp-others-tuesday/",
    "id": "7059af0714b9b785",
    "law_id": "electoral-act-2026-8e61e",
@@ -38784,35 +38757,7 @@
    "kinds": [
     "judicial"
    ],
-   "method": "named in article text (GDELT)",
-   "review": {
-    "relevant": true,
-    "use": "other",
-    "sections": [
-     "31"
-    ],
-    "what_happened": "An NNPP governorship candidate and his running mate have sued INEC, the NNPP and their replacement candidates at the Federal High Court in Ibadan, saying their withdrawal letters and affidavits were forged. They have also petitioned the DSS and the Inspector-General of Police to investigate alleged forgery, personation and conspiracy.",
-    "assessment": "appropriate",
-    "why": "Challenging a disputed substitution in court and asking the police to investigate alleged forgery are lawful ways to use the Electoral Act. Section 31 requires a candidate to personally submit a withdrawal notice, and the plaintiffs say they never did. The petition expressly accuses no individual and asks for forensic examination and lawful investigative procedures, which is a measured approach. The report does not say whether the claims are true, so the merits remain untested.",
-    "flaws_in_play": [
-     "Sch.22 notice-board posting treated as good notice, which could affect the service of hearing notices on parties like the replacement candidates",
-     "Sch.22 cross-reference to 'paragraph 7' is wrong and the text breaks off, leaving the service rules unclear"
-    ],
-    "useful_to_know": [
-     "Section 31 requires a withdrawing candidate to personally deliver written notice to the party. Evidence that the plaintiffs did not do so, such as proof that Adedapo was abroad on the relevant dates, goes to the heart of the case.",
-     "Under Sch.22, posting on the court notice board counts as good notice even if the copies sent by other means miscarry. The named defendants should make sure they are formally served and check the court's cause list, since a hearing can go ahead without actual notice reaching them.",
-     "Because the Sch.22 cross-reference to 'paragraph 7' is defective, lawyers should rely on the court's rules and on proof of actual service, rather than on the Schedule alone.",
-     "The election is on 6 February 2027, so timing is tight. Parties should move quickly to preserve original documents and registry records, and to seek any interim orders needed.",
-     "Anyone invited for police questioning in the forgery inquiry keeps their rights to a lawyer, to bail, and to be brought before a court within the constitutional time limits (s.35 of the Constitution)."
-    ],
-    "rights_at_stake": [
-     "s.36 fair hearing",
-     "s.40 freedom of association (party membership and candidacy)",
-     "s.35 personal liberty (for anyone later arrested in the forgery inquiry)"
-    ],
-    "confidence": 6,
-    "headline_only": false
-   }
+   "method": "named in article text (thisdaylive.com)"
   },
   "98f77a1082155a27": {
    "headline": "Fifty Days to 2027 Polls, INEC Chairman Warns RECs There’s No Margin for Errors",
@@ -38841,7 +38786,7 @@
    "method": "named in article text (thisdaylive.com)"
   },
   "bf88a1ac0d1a855e": {
-   "headline": "2027 : INEC Tests BVAS , IReV in Mock Election , Vows No Repeat of 2023 Glitch – THISDAYLIVE",
+   "headline": "2027: INEC Tests BVAS, IReV in Mock Election, Vows No Repeat of 2023 Glitch",
    "publisher": "thisdaylive.com",
    "date": "2026-11-28",
    "url": "https://www.thisdaylive.com/2026/11/28/2027-inec-tests-bvas-irev-in-mock-election-vows-no-repeat-of-2023-glitch/",
@@ -38851,7 +38796,7 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (thisdaylive.com)"
   },
   "eb19fa13848018c7": {
    "headline": "To Make Democracy Outlast Politics",
@@ -44948,9 +44893,782 @@
     "general"
    ],
    "method": "named in article text (search match) (GDELT)"
+  },
+  "fadb210bd0594373": {
+   "headline": "Nigeria’s juvenile justice system under scrutiny as experts warn of rising risks to society",
+   "publisher": "Daily Trust",
+   "date": "2025-12-13",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaG9mYUlNZjB0NjcxdW5xN2txaFVqNHBLYTZPZDJxbU5Bb2FFdzFaYjFXOXN5Q2ZsYjJiMlZya3NoTER6c0J2T0RtZl9CVFJ4bGJQbUdNNlZseXI1U1ZKYjV2bE41bHU0M2FMSTZLQ2dLS2pGbl9qS3BFZVlzV0wzdkhHeGp5ZUEtd2loUzd2M21neXdXOGljYy1kbXlQMDBjVzlOd3RlMW51UmdMUjlQRVFpaXE?oc=5",
+   "id": "fadb210bd0594373",
+   "law_id": "administration-of-criminal-justice-act-2015",
+   "section": null,
+   "kinds": [
+    "judicial"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "f5e49c8111db9f26": {
+   "headline": "Lawyer Seeks Judicial Reform Over Crisis Of Interpretation In Nigerian Courts",
+   "publisher": "The Whistler Newspaper",
+   "date": "2025-10-04",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUXVqb0VNa1AwaTdQUnRSTXIyel9rbTd2VXV0bkxvSjZZVi1uYmQyRVJQN2J0UVJSV25rTmVjbVhybl9oY2NJSGJvWk5tVWFJcUFsNmQ5MzRQTzZsUi1yMHJBY1Y2c09kVFZzVzd2aklxRHdiWXFUb1JUNTl1azcwZmpLaUlRLVZNOWgwVTdheDgzZ3pqQWcxTGNHM1llOHNxc3o4?oc=5",
+   "id": "f5e49c8111db9f26",
+   "law_id": "administration-of-criminal-justice-act-2015",
+   "section": null,
+   "kinds": [
+    "judicial",
+    "reform"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "a674712281805960": {
+   "headline": "Senate passes bill to strengthen Nigerian financial system",
+   "publisher": "The Guardian Nigeria News",
+   "date": "2020-07-24",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdFFPQ0tNZVNVVFR4OHFONi1iV3VhUDhQbk1wLWhoUXlXcDFLeHlSX1MtUlFzOUJkeWFNU1ZUcnYwTnhkUFFCWFVtTXpjSVlqZElLVnljSE9TS1RfTEFmbXRqSHdRUWItb1lQcGNjRkdUX0hEZ3FCR0I4M0JjVDB4LU9XRlJTcF9XU0dvNQ?oc=5",
+   "id": "a674712281805960",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "reform"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "107663a1ad1326b7": {
+   "headline": "Bridge banks to get N10b lifeline under BOFIA 2020",
+   "publisher": "The Nation Newspaper",
+   "date": "2020-11-17",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPanVZdnZiRVFCenhhUHN0eS1XSW0wTWFuMEVMS2l5SDdFXzE1MnR5Z3ZFWVlWNG1qZUpYaUN3c2pmWWh1SXVhQ01SMFY4Z0JXcEFBbjEtdlFKOTBNMEFyQjBwQUtjaDFVc1hNbmtJcWllcnRQOVREMVlqZzNNV2ZrdXg2Yk1pMkxi0gGOAUFVX3lxTE9qRGdIQXNHamRpSXNKSjN0RlFMUnNlellPWjRDZzR5dzhXQzgtNmhjMVZSZVhDdzFCcUZMNmRvUTExeWQxY3BVZExXUzJiSWtIbERtY1BXX1ljazJWb1pkN19FUU9tTUk4bThhUGRNWDZhUTZEZlN6VTNfT1R5aUg5SzBOeTdTRjQ0b0tKSXc?oc=5",
+   "id": "107663a1ad1326b7",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in headline or summary (Google News)"
+  },
+  "f6a0ba7a1736158f": {
+   "headline": "House Advances Bill to Strengthen Financial Stability & Institution Oversight",
+   "publisher": "NALTF",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWFdVRFVZRG5UNXJIUWJMSU9sSENTMVl5X1lab0stTmNyWF9zQ2NEUkplZTNheEdCRWRNTmNwS0NReHRHbV9lZV9udm5nRnlZY0w1V1Y2VmxtbEgtTmNfTkJBZmxDWmJoeUZ1UXpTRm05VDd5bmRncDZCM19mMHU2WjhfQzI0ejJzOWlnd3pNTmdnWV9fRFZOUnZpNTVFZw?oc=5",
+   "id": "f6a0ba7a1736158f",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "reform"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "d123bb6466ce19b6": {
+   "headline": "“Customers’ Deposits Remain Secure” — CBN Replaces Keystone Bank CEO Hassan Imam With Murtala Mohammed",
+   "publisher": "TheNigeriaLawyer",
+   "date": "2026-11-27",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdGpQVk9xRUVON0t4dHdhOExRek9xcGNLWEJrbnpnanBOcUV1Q1JJaXRHdlo4NHBVNENKRXRhTmRpX3NMYS0xOWdSdWY3ZjU4T1hPS1dwRFlDRTRDNzZzTzl1NldyTVRwRmFVekR3RzJGZmhMZWxHRmtqTTRfbTBfMGVvOVl2SkV1VmlmZnA4TXhDcXBtUUxLOHVIZjQ0aFc0dEZYQ1F0cExnd1Q3ZXBjcGt2QUZ5SjI0dlowbndRc2lReUxxaVE?oc=5",
+   "id": "d123bb6466ce19b6",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "9cfc32a6651c057b": {
+   "headline": "Inside landmark court cases facing listed companies",
+   "publisher": "Nairametrics",
+   "date": "2026-11-27",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTjVlQkdEdjNTT2RiREZNZ1A2SGVzX183VTROSzk2WG9LdjVMM2drWnZESVUzZWwtcGgxTXlYQjVaX0FGWFhIZWlvRUJ5RVZlc2dSUG44X3NEUHNyTTZNTjR0UlZSeFpzNlAzVXpiN1loRkFwaE84eGFOWHdHSU1qQVhiRUhyT04zNGhsb0x2M1hEcXhxWHhVTmV0cUtyQW81N20zMHFDd0o?oc=5",
+   "id": "9cfc32a6651c057b",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "judicial"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "0709ab583b52ddd3": {
+   "headline": "Senate Passes Bill Empowering CBN To Regulate Major Fintech Companies, Systemically Important Non-Bank Financial Institutions",
+   "publisher": "TheNigeriaLawyer",
+   "date": "2026-11-11",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdGdqWjRoVW1Wc0dNX1NwLUhaRkx6blZCaEhydUgxeERWVjlqc0VqZjRITjdhWjQyVWIzaU5ZUG1waGw2cUVWeDRIUThLeUU0djlBd05YLUpWc0IzenI0WHpkbUFpVnB5RHlIUVAyS2hSMFFWUkVsRjRjMThjUkRpT3VHbmhpcEkxSUMxNFZLYlNtTVB5YmZtOG1PMXFpNXRlOFpvV0c3NG41TlEtZmVsLW1aUEttRVczVGgyVVl4dXVpUVdlekhVQzhiRTNyS2xlWERqZzJyUlg3akZPdW5Xd1prUExRR0JoaUE?oc=5",
+   "id": "0709ab583b52ddd3",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "reform"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "4f55c74ebb6b8204": {
+   "headline": "Senate passes bill to strengthen CBN regulation of fintechs",
+   "publisher": "Vanguard News",
+   "date": "2026-11-10",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2JCdnZMX004ajlHRm5ndk1jU3ptOXowX3FJSjdYQ3pJTTdoZGJoSkViLUV5U1E3cmszOTJuOExIYkZDZjFzRlQtbEluNkNIaHVHcjJVa1BRQi1HU0F4bk1fQjZfWHNfN2xfSlpzYmdFX0dza1lWZ2g4dGlZcnJiV1dYajR3VWxiUGN5R3cxZEtWSWZabkkwRElkczPSAaIBQVVfeXFMT1poSmtpYU1CLTlmbVI4QjlwbFlfelZTUVc2dUt5ZzVzVHYzd0xDQUhHN1VlX0RiVmlZTkRGQ24tQ3NTNFJpbW5iMXRXLWdNX0FkeURzdHNSdmNxWWpJaDJVRWNsTjNoOHQ5bHZvRFpic01wRl90UkhzbFlINXdpZHBfN25wVnlKTGIydzlxUmhLZXlWTWhGdlQzRHZGRTl1ckFB?oc=5",
+   "id": "4f55c74ebb6b8204",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "reform"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "da5aba32346b7cd2": {
+   "headline": "CBN Caps Troubled Bank Payment Suspensions at Two Business Days",
+   "publisher": "Per Second News",
+   "date": "2026-07-01",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ2RWMHl0QlZHTFg0b3pPX2xVZlk3RFB6eG4zbGMtQ1duWnhPclZ3TC1IQkVIY0x2d3lIRXRNWDJfOVlzSXBOb3hlYnZHSFY4OGpIUE5ERGNPNktMblBWc0dOeXVvSE5SQkVWYWlMMUswbTFtR2czRW1fTXN4ZG83anAxSGd6RGlKcUY1eWZKZFk3WUp2Wm94cGd5enNDWllvSE84?oc=5",
+   "id": "da5aba32346b7cd2",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "0ea4c0430948be6e": {
+   "headline": "Experts: Banks, fintechs must play major roles to unlock critical sectors",
+   "publisher": "The Nation Newspaper",
+   "date": "2026-11-23",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdDRHNmdqRmJNVnJlVEdERlI0N2Z5WHV2OS1fTEw4cVdNdlEwVVE1ZmQwUmpGUVI3aTNxVTlubk1lTDdJRVJjV2hIZXFBMkY2aXFBdnYzdG94OFVNZ0VqalVic2xUYzZydXFBcTdnT1RrNnVjWUxXSW5HUEFGWlVCNktHUHNNdnh1dVdZNWZZUWs4YmQtWUR0cGVXcmxaelFOb0tPTdIBqgFBVV95cUxNeklDbnZXaUVldlhlMktiMlVjc3EybjByNmRsVUtqc1BSTHhRUXBNcGI3YzZ5cFozSnhhWTVpOGs1dVF4RmlMbmxmOVdQcFJjS3lzZDI4cGY1WmMwQzh6bk9rM1RKVmxGWTFVVUZtYnBIc2dwMEtEVWU5SU5QYlp1eWxlMWNVaHpwaDMwcEIxdEdnNW92R1VOQmxjWkxycTUzRHgzeDJTMlRNZw?oc=5",
+   "id": "0ea4c0430948be6e",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "misuse"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "1df1ea2ceedf39e0": {
+   "headline": "Senate passes bill to bring Fintechs, non-bank financial firms under CBN’s control",
+   "publisher": "The Nation Newspaper",
+   "date": "2026-11-10",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZkNydURmZjY1X3hNYXRleHdkcXpKZVNVOUlxUUpkU04tUDFheUhzV2JiWndQUmQ3dGRXbWZIazZ3NjBWU1AxdnhhcXFZS0c1bmlkWnM0VzFwbTFjdGVFWnRYay1tb3JsRHRTRkV6dEVJQ1ltZ2wySEpJakduMjlwdTRjckVQTkdZaG1XREQ4YnpBbWYwbW1nV0RuR3FyUTZLMWVteGpNY1pGZnNTT3ZXZtIBtgFBVV95cUxPdjJlNTVJbTB4WWZad01EZmxvV1JlYmM2YUo0NTlqSWxJbTRCN3BRWTlMTTZiR1RoZ05OM2xocExLUmRXLUhfNTNUMGpQcHRMVnhOY0pLWUR2VjloRHFWWjBHcGtTYi1PZG1wcjBDdXI4SXJwR2dfV0lnZUVaN0Y4UF9hVlVBVmxLV2dCVFdmeUExdlBtd3Bmb050S1VkVXItZ09wajVEZ3hWdDNxendidHUyN3RBdw?oc=5",
+   "id": "1df1ea2ceedf39e0",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "reform"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "72ca15cdcd2a6a98": {
+   "headline": "NDIC begins liquidation of 46 microfinance banks after CBN revoked licences",
+   "publisher": "TheCable",
+   "date": "2026-07-01",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRHFjLXh2dFF0Ung5S1ZIRGNLNVhLTlU2eUVRSlBvQVhIenVTLURYVGdEMWNuSmpPQ2wxT3c0YUFzXzRUMGl2a3FPS3RxSVotVHFQcmpta1hTeEN0LVhkT2d0N1Vzdk5VRk1ndUlXWUlXRUZfZzJ0WmlSQVdRRmRQZWI5TkZBM3RlcVp1ek02MW9wS2FfenhaQnFjLUI0MnFDVHc?oc=5",
+   "id": "72ca15cdcd2a6a98",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "174758cebe762649": {
+   "headline": "CBN Sets Tough Timeline For Banks On Cybersecurity",
+   "publisher": "Channels Television",
+   "date": "2026-04-01",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSC1wQWZBcWtJUlFmU2ItWmlYTkZvTTF3ajhpWVJ3RTdGbWlRNXk3Y01ITUc4a1FSbTBRbldqYnVUaTBuR1JzZVpwU2xfR1MwMGdlZXdsc1Mxbmt5YklOYnQ2RFlpdmh2MHJ3eG1odF9fUkg0UG5uTnZmcDVucm9GRzZaN1NGdzd4dUtBcjlpZm83dEk?oc=5",
+   "id": "174758cebe762649",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "619fe4c880dd955d": {
+   "headline": "CBN sets licensing and capital rules for Nigeria’s stablecoins",
+   "publisher": "Innovation Village",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY2tqRzZlRVFETmt1SU1NeFRnaFdhazl2WGdRWXR2NmdZMkRIaDczUERlT1N2NmdxdVlscnNiTlFCYm43c3VsNl8wVkV3YS05dmJ0dHZFR0ppVktxdlFHTUZNUEwtYTBlQjFwLVJfUUF0bGFiMmZIaDVHdFktd2ZhN0FFNXdVV01YU1hsSS1GdlR6Mk5reEp5bA?oc=5",
+   "id": "619fe4c880dd955d",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "82756d01a926555a": {
+   "headline": "CBN rolls out cybersecurity audit tool for banks, fintechs",
+   "publisher": "TheCable",
+   "date": "2026-03-31",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQlhXWmtVQkF3SDlmRnBrTWVvVjdTMEozZ05SLTdwZDZqSmtMdnI3b2JzcmtDWXptczVWZ24yQlA0LWlKS19VZmNFY3I1UFlSdy1SZnV0ZnlpZF8wRWZwSTFmSTg0RXg5R3V4cjNHNkduOFhBZlNaSEF2U1M1ZzA0UmQwTEp6RURUaWc?oc=5",
+   "id": "82756d01a926555a",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "df45c06691ed4f78": {
+   "headline": "CBN tightens bank governance, enforces 10% offshore investment cap",
+   "publisher": "The Nation Newspaper",
+   "date": "2026-10-11",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTlN6TFNqU0w5X0xkX3pIUTV5ZmhiQ3lxMlpfcl8yTV9qVHJMSmN1dnBWQjN6djM2dmdERFNhdENkeTd3STNnTWV3c05wTXdMdUxIRUQ5RjU1dVN5cnJ4RVJxVWdGR1d6ZTR3NEdHYjhySFI5X3Z2R3VTZ3l0RHhUNjJYeW5sV3pDeDlhTVdGTnp2bHFUbFRiVDJFQdIBoAFBVV95cUxPenFEQXF0alBINGFnSklmUXZSbHVHbXpLbUgzMkFMSmdFVjJJTk9SS1E5ZEhlWEVaWW44ZUtfcXM3akU3MVcwQXFKM3YwcTBwRGlHNXc4NnYzVkxxVV9PV2hPT25RVlJaZE8yOW1BOGJ3SUl1TXFHQ2E5eFhDVWdRNDVYQkdyeDZrNzhhcU0ybEo3Smp4SjE4UjFGb1laeDd4?oc=5",
+   "id": "df45c06691ed4f78",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "14682590b729a2d3": {
+   "headline": "Nigeria Moves to Put OPay, Moniepoint and Other Fintechs Under Tighter CBN Control - innovation-village.com",
+   "publisher": "innovation-village.com",
+   "date": "2026-11-19",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzN1WWZGQVBRME9oR2Z6WmtFcVFHWHVPYWRKNm1mbUJHTmRZZkdpQlhQWWdicGRER3pPREMxMUNpLThRa3BabHk3S0xPVHZhaGJIN3MwdTgtODExRmEwZnhXdUJ5cUxUVEwzcG83TlJRM3BaY1Bmc0Q2WXM3SzJQV2tRZDA?oc=5",
+   "id": "14682590b729a2d3",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "bd4e35fefe8815bb": {
+   "headline": "CBN revokes operating licenses of 46 MfBs for regulatory requirements failure",
+   "publisher": "Vanguard News",
+   "date": "2026-07-01",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSmRaektBRnhrWmFvRjVLdXRqZ3pIdUxsU252OEE1a3kwbUhHV1F1ZVN5ZllvaWl4bFpiSkJ6QzBFZktUamprN3E3TUNOYVFqVXp0aDZVSTM4ZmNuLVFIWnQ4VjZ5aFhuT1FOMFNsV04xZDVVeHo5QVZfejJFNU4yV05qRlpPVmpqQmFqdHNrSzNVNE4wLXJEeFV4Z0pfQl9sWEttRElXWTZfTGh6Z0pnMld1bzPSAboBQVVfeXFMT3JmWWl1M1F1SkJjM2NuZnhjLXdXMnNTRzl2a3N2WDh5MVYyUlJqMHBaejN3QVU5eE1MRzVUVGp3N3o1RjZwSjRxUTR1UzJCTERIZGtHTkdIbEpzOTdtTnZlVTBON1I3YXJELS1mcDduenFreVBILWt1N3RKOTNNUTZqbk1ZTmVRVVkxMS11ZHJGV2FLSWNzeXBCVnZ3SEx4empFSHVOa21mOFR1bG0tY0I2R2pDYU1yOUlB?oc=5",
+   "id": "bd4e35fefe8815bb",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "f67b040175002517": {
+   "headline": "CBN moves to limit banks’ funding of sister companies under new rules",
+   "publisher": "Nairametrics",
+   "date": "2026-06-11",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM21UTXYwanFiYmJwbzdxVnR6akM3SHcyTW1FSHF0dEl6Z0pUa0k1TWM1VzlZaW94MlVQSXFoUkVHM1ZpSVd4SERQVEFqU0VQd3Q5XzFNTUhHSjdTUzJrWF92dDJLdkJELXNHSUZqeUxNbzlLazJiWFc2Nm9NRUpTUGRHcEZmNnpYV3FPU2M2aWc1anBkVTh3QTNvcUVhQzhhNHQ1Y3U4UEo?oc=5",
+   "id": "f67b040175002517",
+   "law_id": "banks-and-other-financial-institutions-act-cap-b3",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "6f796239dfee3432": {
+   "headline": "Nigeria plans dedicated child rights monitoring dashboard",
+   "publisher": "Digital Watch Observatory",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81eGlRRG9hdkEwOTBkNWFrZU9qcEp1Y0tLS05JS215ZjctRnNFQWFoWkFjNFJYdWVRbmFLc2RDN0ZvdXJlX3piSEh6di1FSmhkTHdXWVhURDRKTENGN0lfaC0tYTZyMkk?oc=5",
+   "id": "6f796239dfee3432",
+   "law_id": "child-s-rights-act-2003-2003",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "ee7abff92b8daa14": {
+   "headline": "NHRC calls for adoption of Child Rights Act, Trafficking in Persons Act in States to protect citizens",
+   "publisher": "Business News Nigeria",
+   "date": "2025-06-03",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY3prLXUxOFFRSk5ueS1zeldfUGJUS3NiSG5KdEV3eVg4ZmsyQlV1SDE1TTZWWl8zUzJkS0kzVmJFVkFLX0ZxLXI0aHVTUW5GbGJiUURNNGNGdmhRblhzMUt5czNaZ0lnQm80eHAyOUg2TTNDT1FISXhHcU5xdy1uUl9VU2tfN29qUDdsUFN0dlY4OWtKV0dZRlBkSDg0Y014b21pVGR0UzNhYS1QQzJ1M01aYU1pZGxmdFR6LWxYMEFycUVuREt0QVppcXRPTjBaal9R?oc=5",
+   "id": "ee7abff92b8daa14",
+   "law_id": "child-s-rights-act-2003-2003",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in headline or summary (Google News)"
+  },
+  "0ee4b6ccb4e430e6": {
+   "headline": "Tinubu calls for strict enforcement of child protection laws",
+   "publisher": "The Guardian Nigeria News",
+   "date": "2025-05-08",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlpLeHd4cmFVUi1sMkxmMVRjUmEyNFRfYl9hTGw5XzA1YzFYUnJ0SE15YWRYSkszMUZxNEtBQmVRSUY1MVhPQ2l1OTVZeEFMdE9CRkJrYkZuUWtfYjJLZkxTSFRINVhUdFBvNGU5RFNORGYyQW9qcDR2NnpZc1Ezb1NGbmxKQjUyR1IxZ3JMUQ?oc=5",
+   "id": "0ee4b6ccb4e430e6",
+   "law_id": "child-s-rights-act-2003-2003",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "bda1b3bc357b9e9f": {
+   "headline": "House advances bill to protect judicial officers from prosecution before lawful removal",
+   "publisher": "Vanguard News",
+   "date": "2025-02-06",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaXFybmxVd1Z3TmdxeGtQN0VfYWF1ZXFmMlpPZWJjeld6ajFzOEM0aGpfMkFkREJ1WFhIZGdVeVp5aWhYd3FJeUNkUDNsNkRQM3d5MnJJUVdkaTQ3dWlVWnhfaWkyTnBIVU9ISWJwYmN0dXFCTzYtVDYyUC1menRkR09NYS1jTkZsZXFGMm0xajRIRnhaM280d2h1WlJEamUySmN0UElDZDh3MzNRQ2FrWmZDVU85b0Y4YjdIemh2VFdId9IBxwFBVV95cUxNQTVvVUZiNldSYUJQYnc4Unhka3F3UHd3WVJtNWNiTWk4dlNQOTFQV1VpeGZPd3VSbkhhZGlYVjcydXp4bWRBNFZsa1Jrd2RDN0FOT1JDakRtUC1HTk81c1Y5TjFqR01Fd1ZtZUhFQWFVZjhYVkNrZm42RnduNHRzZ3lEWmJYT3FLcW8xZWdpS3RGeUF3MDlDNGt3dUFCbWctU294WEs1a1JoSEE1eWFsMXltdlpFN2otTzd0dzVFcFNuOFNOVU93?oc=5",
+   "id": "bda1b3bc357b9e9f",
+   "law_id": "code-of-conduct-bureau-and-tribunal-act-cap-c15",
+   "section": null,
+   "kinds": [
+    "enforcement",
+    "reform"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "457277eaf08d98ac": {
+   "headline": "CCB plans 53-point strategy to name, shame asset defaulters",
+   "publisher": "TheNigeriaLawyer",
+   "date": "2019-05-12",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkItdU53RVZ1QzFKY1czRnRWckZmX2J2RFRQRjY0ZHhGRTRvZWJRTDE0Wm10cUpsZm1wNzA1S2pTZVVOWnNjaVRXcWVrakdYUVJTeXdtc0RKM3RBU1JTVjhrZXYwS0w5MVVqLXFPUmZPSjlQS1hXdk5pTWxnT2NSbzBPVVBfQXhVeG9JZ18xc3pBUQ?oc=5",
+   "id": "457277eaf08d98ac",
+   "law_id": "code-of-conduct-bureau-and-tribunal-act-cap-c15",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "84cc6608e1b8ed40": {
+   "headline": "Justice Danladi Umar remains CCT Chairman…",
+   "publisher": "Vanguard News",
+   "date": "2018-06-14",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMy1Mb2ZHb3BGSmxBU2tDQmxiOXVBMV9SNlBTOHVMb1dEUG9EcFFLNFlLb2tCYUdPVG5maFVubGx3N0JiTmdqak5abldFWGdoYnZJSGhXNURSM1FwTXJOTVBmRXVKeU9laEJlYmcwcWNFNTA1akRVTFFKRGt0TVVlU2ZfdWnSAYoBQVVfeXFMUGhVYUlOWHBORmtrcWRQT1UyX1FFb1luallhcHNOeXBFN3VYQmRkeFRfdnZCUEY0X2hZSkNmWU1nWnVuaTQ0S2JjNXhJelhBQW5DNW81RE9iQmZLRkMxWGV5Y3BRYnNqWmNLT1ozRS1zQUNXN2htT0VTa1BRN2VWQjlJcndBWHRJVXNn?oc=5",
+   "id": "84cc6608e1b8ed40",
+   "law_id": "code-of-conduct-bureau-and-tribunal-act-cap-c15",
+   "section": null,
+   "kinds": [
+    "judicial"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "a2b455565c15df86": {
+   "headline": "CCT Trial: I drove Onnoghen to CCB to submit asset declaration forms- Witness",
+   "publisher": "Vanguard News",
+   "date": "2019-04-01",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbnh2eFJ4Rjk2ZENUaVZtV1hnM3NyeEFlekhDY2hmaWUxMTNYVDVNb1hhV2lid2lBTjVXanlfS0VMcHIzYVBCUmh5VWtJYnBLX2RYWHU1NWI5LUM0Wk45N1VFZjJoYjlpUlJiaTdtWkMxWFJEYnJxb21WTTlrZy1ZRzVfSkNvSWNoVnFPTTNRcG5xVld4eDBVLXg0SE1LN2c3UnBzY1paTXgxNFFrQ05NN1dB0gG3AUFVX3lxTE1SMXdXZ3hBa1FJelZRV0J5WEw4Z0llWklPQjJWUTFDSE55bTVycFJLMWZRZkplS3p2N0YxaXZ4c05pRmVYVFZDNkNfdFVwaG1wY3c0akVHeC1BcDNVc01WU0pHb3IwYW5kazJWeU5ERGd1NElOWldHaU5RUEZTX0NrSmdFTENWaXZjUVVPZXBJX3FyblljSlY4SVRwM2ZtSm5URm5kSWxON3dyWURwWUhlUVN4bUtoQQ?oc=5",
+   "id": "a2b455565c15df86",
+   "law_id": "code-of-conduct-bureau-and-tribunal-act-cap-c15",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "b5bf012e4d6e6d80": {
+   "headline": "Code of Conduct Bureau Vs Tinubu U: An anti-corruption trial for the gallery?",
+   "publisher": "Vanguard News",
+   "date": "2011-09-25",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVzNKQmFyOHZhV2pSelUxOTdDeFVzeEpwcWxFa1hVZUNMSWZNdU1NQ2ZtV2FPZEwxdGJyTVhSVklMTTZoRHQtZkl6d09NRFNqYkx2S29TM2lTMlNlWjJ0YVIwNmJ4OHRWZmsxc1dBbnUwMXBJWktwTUJ3RGdXVW1wUmpfV2ZBVml3RTNzY3V2a3ZNZGN5QU00TTJTZTN5TDREQ0tkd3prbkNZY0xuRGkxQlpR0gG3AUFVX3lxTE9YdEFra0dfQXRiUm4tVkZoOVJTUjRkSVNmQi1iSHhtYld2X3NZLVFlWUwyM3lSQUhmTVJXRy1kTS1WNnVFNk5wNW81VlhES2FMV25LeXJPWTFFcUlnU2thM0htOC1CaVotV1JEeDhVTUJiS1R0QVdDeVJ4TVJDLWVvRHF0X3dXYUhCR2d6cl9vcU9nYnVYRVJsaWFNSjY3MHludFZXRS16YnhTa0FQakc5ci1kc3JRQQ?oc=5",
+   "id": "b5bf012e4d6e6d80",
+   "law_id": "code-of-conduct-bureau-and-tribunal-act-cap-c15",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "b867ff4c7cce68b1": {
+   "headline": "Judicial updates, legislative developments: economic crimes and forfeiture of proceeds of crime",
+   "publisher": "The Nation Newspaper",
+   "date": "2021-02-02",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOODVQd1NyNWQydXFYT3VpTEIzTmhhUndxd2NtU2R2ZXRGamFkclZaVC0wVFJoTkhPanFseDlTOG0waW1xdDBpeS1ZYWlTX3VWakE2bG9na0VvX0JYbGhWN3pnbU1MbkwxcmswdURxZ0JJRFpHODFfdDQ5TDZMQzlqTFJUVkVKNkxtOThPUk5wU3VSN0xuOTd5bUpGMDR6Z2YzYWlyYXdOU285bG9Uc1FMaHFQYTk1dGYzRl9MaUFkYTk4NDNC0gHKAUFVX3lxTE12MlRfaC1wb2RzZl9BcGZzMTBxWV9OQmIwUWFkLTJvR0NmVEQ4alBXU1h1N2x1dzdIbHZjWERGWi04OUJhbThwQzIzTXJiUHNicjBlVExKb091djVCRWhNTmFudk5iVHlZYVlVbWFTRDBuUUQ4NlZGV2dvc2JnTGd2TG1VZ1kzWjlRMzJvR3JrUWFvV1BsV3RQSE9DbXppYThmMHp4X2FkbDd1M195M19uTHRXLWxNVlE5X1UwY0RUSmNyb1pGa0Vwa0E?oc=5",
+   "id": "b867ff4c7cce68b1",
+   "law_id": "code-of-conduct-bureau-and-tribunal-act-cap-c15",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "1a8534c7e051ab17": {
+   "headline": "Tinubu, Shettima urged to declare assets, that of wives, children",
+   "publisher": "Vanguard News",
+   "date": "2023-05-09",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmZKT2stY2kyYTB1YmdCUU5paFdsNHIyRDJZVTlicWswTGltaU9rZE96T2l5S0RxeVAwNVU2UVc3MzBNSmNtYkVDWjVTUU5TdERTV3dQOXBRaDVNYkg4ZFREaW9JbUUxTFd6ZGFmSmRRbnVxVEdNSWVHLWNEdHlhMXpCV2dYdUVQVXlLWlpPX3N5X0h0OGkydVdfX0ZrYlBN0gGmAUFVX3lxTE5WSFg3RmxNOEhnRUk2SmJDaUZSOVc3dmd1U1JDT2tqQ1R5dzgtT05wN3BYUWJZdUlyLXhERDVRNzhuR1FTY1hrVTlGQWhGTk90SHFEbG9helN2MnZweDZ2azJFbWJjT2xLMDFfc2dPR1dmTk9fbTd2R09hcEZZdnEtYXkzalBCTkpHRHZKbmZLMUlrbmhWMVBnX3JIaTdGbHZqTTMzc0E?oc=5",
+   "id": "1a8534c7e051ab17",
+   "law_id": "code-of-conduct-bureau-and-tribunal-act-cap-c15",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "9806388916188b64": {
+   "headline": "TINUBU’S TRIAL: Tango over charges and jurisdiction",
+   "publisher": "Vanguard News",
+   "date": "2011-10-30",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTUxERW5fU0dNOVhRbVBUMVh5LXltZW9Sem9IdWt4NjB3QzRMSTBuX3VRaTZCTlBZRlVjb0ltVFltOWFOb1FYMFZ0ZDhGX0VPc3A3MS1TcGF5anQ0cThvWFdiLXZRWlQ3V3hlUzRBNmkwN0tIa19fcTN2dmpGeHFfaDlXN0hNNmh2dzIwSno1Zld4YW14cFVwOGlBNNIBoAFBVV95cUxNdXI0Q19pNnVZTFNuNHIwS3c2ZFVibWpQaXRjc1lodE5UQ0hrSmVmc1Z3N1BBcnlxYkptaHdwUU9YbDhFNlBPU2N3bXQyN0d4TW9ybExTWWVLVUxhYjZOWHFycUFWSmg3OFVpRUlfdDlNZnhoYmhLbWszWWhoQXZOYUoxc1BUbWpYb0M4bmd2eWx1ekZ4eUpqNE01eU0wRFJ3?oc=5",
+   "id": "9806388916188b64",
+   "law_id": "code-of-conduct-bureau-and-tribunal-act-cap-c15",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "a9175b0f4345f462": {
+   "headline": "Orubebe arraigned for false asset declaration",
+   "publisher": "The Nation Newspaper",
+   "date": "2015-11-09",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRXhlbS1Ha1AwUUVhb0ZZaGJoeUoycGU5eEJIN1djbXVmM0F5OEh5bUdvWm9fWUVGdG81WUhTMEJzWnF5RkNHWmlfVVdnMk8weWJrdW4wdmlYMHlfeDJuZF9ySUhEajd3MXRLMm1OdEpCVTB4dGpNaUJKSGdFYjA1T3N30gGHAUFVX3lxTFBFcGlDSWstR0lpc2t4cFNyRXBUVVE0NktxSVF5UUpIWHlZQkV6Q0V6MnlreUdYNmpKenc2RmdDZ0VGaFJiZDlydmc5TWdGc0pURFFEWllYaDJCdnNZZ2MyYWx5Qk1wZ3VCajMxOGtZSG5saFluZFVuZTcycW5lVTZSUUJVZXVpaw?oc=5",
+   "id": "a9175b0f4345f462",
+   "law_id": "code-of-conduct-bureau-and-tribunal-act-cap-c15",
+   "section": null,
+   "kinds": [
+    "enforcement"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "f75784ae953a31ec": {
+   "headline": "We lack power for now to display Buhari, Osinbajo’s assets – CCB",
+   "publisher": "Vanguard News",
+   "date": "2015-06-02",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU0ZlQzRJblNiVGlMQnR4dXVqSmhFb2NkaHpCZkxBQVhBVUtablQybm5oQWhYMW5WN1ZkV2MwakZtRkUySlVYWWJDN0FRcW9tR2xOWmprYXB4LXB4RVJxZUp4RUx0TzM1UDFFYWxWZDJuNHhkczhCeHFNWFcwdHl5NTAwUndNUWx4SGdLMndDb2s5UmdQUUd0eExJSGg2QdIBowFBVV95cUxPWldYcXhmVEdtNlBfZzNtTjM0RE1ta00tejFmeTlGZkxKSlNEcld4eUlSYTByazF2bGxVZzhmS291RE1sV0c0aG5VMTR3ZDNUU1dST2ZkRFAtWXgyRTdGem1pSTZDbUs3WjVKLWY3QXpEZ1M3N2c2eU9wdUtJaEJzdXBlQzVwWjdoTDBuaWR2eGlvbS1tU3FRd2xIcElHampZUjU4?oc=5",
+   "id": "f75784ae953a31ec",
+   "law_id": "code-of-conduct-bureau-and-tribunal-act-cap-c15",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "9f9d097b762417cf": {
+   "headline": "CCT’s ruling dangerous to democracy, overtaken by events —Saraki",
+   "publisher": "Vanguard News",
+   "date": "2015-09-19",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcGZZMG0zcWl2eno2WVd0ZnZkZ3BvbmNxLTRtSkVfUXIycVRVTzZaTm05alhxWEJaM3N6MUN5b1pLZE92dEdvV1FjRlZNd3JCMWswd1EtMEJ3VHdWV2VVLVZLcTQ4RkRBYmVPTWFfV3dTLW1TNEdqM0lZd0JpWmlRUzVaeXFhWHZNUUFGVmpsSURqdUdXYVQ0NEJkTmllelXSAaQBQVVfeXFMTWVBRzdkeVFBOWNKMEI5cld5ZWNneVY5ZTNNNGFDZnBWNmxQSVZuZTFjZTVRTS1kS1o0NTJLdFY0NDJHeGdLbml0UmFKR09HNGVnbkpsUGtyTk9MQk1QZm01eUNHaEgzYWx2WDNvaC1laEZSYzVtak9NWG9mV2RrVlU1c1RxZDFQTWxxbFdzaHl5QjYyNk5JZUs3cnhTMWRRTEZaSGc?oc=5",
+   "id": "9f9d097b762417cf",
+   "law_id": "code-of-conduct-bureau-and-tribunal-act-cap-c15",
+   "section": null,
+   "kinds": [
+    "judicial"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "39316f9d222cf944": {
+   "headline": "Bill To Amend ICPC Act Scales Second Reading In Reps",
+   "publisher": "Channels Television",
+   "date": "2024-12-11",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWWhuUE9YZVduY0tveXppYnlKdlE3S1R5dkk3ZnRNYi12T0FBcUhsaUNmOFZ6NEVLTEgtWHM5RExqWHJRUXQ5UnBwUDBzdHNGcFdHWEk2Nk5WOGEtNXlJRDVuaG5iUlVUa1lxQ3lDYXZLZ1haV0V0YUxLNlJZVUE0S2hEbnJaV25KU3dhVm9oNHVHVDRzYnc?oc=5",
+   "id": "39316f9d222cf944",
+   "law_id": "corrupt-practices-and-other-related-offences-act-cap-c31",
+   "section": null,
+   "kinds": [
+    "reform"
+   ],
+   "method": "named in headline or summary (Google News)"
+  },
+  "74ef5ae8053987d0": {
+   "headline": "JUST IN: AGF withdraws forgery charge against Ozekhome",
+   "publisher": "Punch Newspapers",
+   "date": "2026-02-24",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SRE5JLXpwQWJtSjJ5M1ZpMzFiUG1xZHJkV0VCUGliQ0NaYWhWdU8zMnFidFdDRkRzZzNZNlJYVG43LUZpYzVZelpxeGlkbG1SbjRUUWNWOWNzMzRsVVgxeUxqVEFBMERSUmNHWjY3aE1hSXN0aElmanFNOHRpbTQ?oc=5",
+   "id": "74ef5ae8053987d0",
+   "law_id": "corrupt-practices-and-other-related-offences-act-cap-c31",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "f5030852f2a26550": {
+   "headline": "Review the Penal, Criminal Codes",
+   "publisher": "Daily Trust",
+   "date": "2023-08-02",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iNHUxSGZ0ZlJLbGs5a2NFdzl2bXpnLWNEbk5YU0FadzVrVnZPdGg0WXhMd3pfZmd6czM0RzZwX2xjUDJNSU1xY25PY1pPUDByQWxpMi1temx6bHd5MDdlTHA4R0p0dw?oc=5",
+   "id": "f5030852f2a26550",
+   "law_id": "criminal-code-act-cap-c38",
+   "section": null,
+   "kinds": [
+    "reform"
+   ],
+   "method": "named in headline or summary (Google News)"
+  },
+  "1e2acb5ac72dae7b": {
+   "headline": "Supreme Court dismisses suit by 19 States challenging constitutionality of EFCC, ICPC, NFIU",
+   "publisher": "Daily Post Nigeria",
+   "date": "2024-11-15",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQW1jM19UYTlTNjhNQ2IyWl9MODVuZlg5V1BRN0NpMlR2Z3RJYkNqU2NNODJtUWYxRm82MXBYOHREQVIzWHBHMzRuXzctLTVWTEpnNmxodXNTNWEwUU1ZRDNBV09fQmRNVE5KcGIyWEVRTlNmaEgtS25FX1J1VE56cTFHRjFWVy1vLXVLa0xESEVXWEpzdjAyek15eUU0cFJsNUpndGtYWnBvYkFzSmlJNXFkRi1oTUYtOWdnNGx5bw?oc=5",
+   "id": "1e2acb5ac72dae7b",
+   "law_id": "economic-and-financial-crimes-commission-establishment-act-2004",
+   "section": null,
+   "kinds": [
+    "judicial",
+    "constitutional"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "2abcb4fd86846eb5": {
+   "headline": "Calling The EFCC To Order",
+   "publisher": "Independent Newspaper Nigeria",
+   "date": "2022-06-16",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzU01nRFlwbzI5UlliVHZZTnVJTkJDb3J4d2JFS3ItaVl4a05zMkJPN1UtM2FpS3hFeUhZRW9xZnc3QklQZlFfZXF0aEw0MTZaZkFnUy1jdjFuUHVvZ2c?oc=5",
+   "id": "2abcb4fd86846eb5",
+   "law_id": "economic-and-financial-crimes-commission-establishment-act-2004",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "a8511b22ba5095d9": {
+   "headline": "FG arraigns Supreme Court’s Justice Ngwuta for money laundering",
+   "publisher": "Nigerian Eye",
+   "date": "2016-11-21",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPelUwTm8yeWU5Slp1WU1vc09RZnR2Rk5xeGFCVVRGQTRvNkNiQlJmS3M4MVlFWEdSSWc1SmVQNnpRUzJKWmRWV2p1SnJweV9pT0Q4cFBrT2V5QWNpdmRUWnlXcno1YlZIQ3owWmpHMzB1OVJOR3JEVGNDSUtJZ3pJeA?oc=5",
+   "id": "a8511b22ba5095d9",
+   "law_id": "economic-and-financial-crimes-commission-establishment-act-2004",
+   "section": null,
+   "kinds": [
+    "enforcement",
+    "judicial"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "93f65a7d187ccb4e": {
+   "headline": "EFCC boss Bawa, others take fresh oath of allegiance",
+   "publisher": "PM News Nigeria",
+   "date": "2021-05-18",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeVRPbW5xNFlQcXVNdmVXaE56c1hCV2pzb2YxdVljR20yWXdjQzdtandCeVlSM2J4MndET2dHdG9sVFI0eWxiZHluQ2NBcHFRdkFDaWlBQ0dSdEhPekVwYnRHeVpFMGtnVDNqQnJTdVE5N2MxWElRb3lGU1kwUGh5N29kc3NPOVEzTFhRYUVnRWdsSm8?oc=5",
+   "id": "93f65a7d187ccb4e",
+   "law_id": "economic-and-financial-crimes-commission-establishment-act-2004",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "48f36c11911d21b1": {
+   "headline": "Section 96 of electoral act 2026, Peter Obi, and imperative of equal justice before the law",
+   "publisher": "Blueprint Newspapers",
+   "date": "2026-12-04",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGNXSVQ3OTh3cFR5VHJKc1ZVS0lUZWNQVWRHdWRiS3RZVzYxRDRFTXN1NWVFU3N1cF9HOHp5Z1EtbDgxYWRWUXdPa0QxMUlaSkplUFNuTWlQbXAxRURHOV8yY2tRa1FnV19jbHJEWUZlTEllZnQ5RG1nem56NHEtMDBtOWVFT0Q1N2tnbC1PdV9LUTg3ZUhZWVFfRnBqSkVyVW5CYjdnSUFxVTB6azZEdw?oc=5",
+   "id": "48f36c11911d21b1",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": "96",
+   "kinds": [
+    "judicial"
+   ],
+   "method": "named in headline or summary (Google News)"
+  },
+  "d5da6ee8e7f32ac8": {
+   "headline": "2027 And The Electoral Fortunes Of Nigeria [3]",
+   "publisher": "TheNigeriaLawyer",
+   "date": "2026-11-17",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JcXlmMVEzc1lpc3dDZkRLRzlnTE42clpuRlA2UXNrUl9fYlg0ZjNaWHhFOXlWQ2pvMnFJNGY5WVlqdjg4WHppdlB1NHBmbUdnR3lkR1plbjNMdGw1LXREQjF6cGs0YzNHVVRuMGNMbnBJWDRzQlpTcjlxUFJBaTA?oc=5",
+   "id": "d5da6ee8e7f32ac8",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "694a0629facf9405": {
+   "headline": "“Electoral Act 2026 Barred The Suit” — ADC Appeals Justice Lifu’s Gombe Judgment On 17 Grounds, Faults Amendment After Supreme Court Order",
+   "publisher": "TheNigeriaLawyer",
+   "date": "2026-11-17",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOb2NSMEdYYU5id3p2RVhsbmNLUk8yV1RpajhKY0FjVEpjZGhHckRCaDJUMG9tbHpQLWYwOEtCbU5YbE9lNkNMM1BiUS1FRUx0WWNZdVFRRzViWDl1Y3daMjNYNDIyM3JhbHY0MDdBckc5NGUyOTB4OWEzajc0S0I0MHgxV2cxT19RNElvMzlSRjJfaDBDdU02aURTWmdobGRTZjNGamJZSTNVVGN6c3NucVVoMi11WnNOTldJbEZTVFdvY1VRaGNwNy13UURaczA5cW9JQktpdUVoMk90MmRCN0hlem9JMlBLSm82RkpUTUhrOWtC?oc=5",
+   "id": "694a0629facf9405",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "judicial",
+    "reform"
+   ],
+   "method": "named in headline or summary (Google News)"
+  },
+  "3931afda83ed5245": {
+   "headline": "“INEC Should Direct State Governments To Cancel The Expensive Campaign Fees” — Falana, SAN, Condemns ₦100m–₦200m Billboard Charges",
+   "publisher": "TheNigeriaLawyer",
+   "date": "2026-11-17",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPalNQRFFmc0pDMHlJM0tmbGdsdnpISlUtUlVHNDVlb181YVE0QllHdC1XUHgzZURsU0otZUFncG1yV1lpakhzVTRhUUVoR2tuLW5aYWVkVXBBbEdUUjJMOWtRd3IwYnVkUFpyRmVkTklJb0hrbWJsMXFzWUpQUGc0Z1lwOWowaXBtOUZlU1YtRUc1dXd1dERESnJwbVd1N0FWdDYzZk14NnhqQjVhY09YakVreVlyRGpVMElMcHlpcW5uZm14Y04zUGV2RVF0dEx1REI5UEtVMV9TUE9GRTVrUWQ0RDJYQ2g4am44cjF6UVFtX28tTDhiQ2VJZlBfb00?oc=5",
+   "id": "3931afda83ed5245",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "reform"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "4ece34734615962a": {
+   "headline": "2027 elections: SERAP gives INEC 7 days to prosecute electoral violence suspects or face legal action",
+   "publisher": "Vanguard News",
+   "date": "2026-11-15",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRngxeDNGNmViMXY0YVVjR2pZaW5NVk9zaGZMVzdhS2VGZUxtMnFTUS16MWpPakZscjZ6N19tbkw1VktiS0pqcDBKWUQzSERLUEE4SkMwUXBtMll4Ymwtbmc0b0xDWTJaVXNsdWwyeDJ5anpJdUdDYlBRSllrTmdndmttdFZDNUxRTWJpTlZRZ3pyMnRCUTAtenpUekR0ZGRkY3R0OHpWV0NxbVZ1YlllODBOVzdRQ3JwMDRneUdlZzcwS1hZX2k4UVBnQmNxUTFieUZv0gHYAUFVX3lxTE43S3N1WWgyMHdXTmdLM01iR01WYVdhLXRBd1lGZHMtQlI2YksxRkQwd3U0ZzhuNnNpQmsycFVwS21yWGdtUjV4Z1RVWEVFTjRJcXkxRTZSMFFMU0U3Qmprb2JVSHZvbGd0LWZoaHIyRVVFUkZTc2NvTEpEVlZTTy10cmlQSjVRaGZfY0t2dDViMW9aU3VscjdCQVVRcUtUdWNHaHdGMHZxNmkxbUtkZlJWckFLbnc3QUpFTmtKa005UWJQR0RyNkg0MngtZW1pZGNGVFBzdzcyTg?oc=5",
+   "id": "4ece34734615962a",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "enforcement"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "e9b125d51e29fafb": {
+   "headline": "2023 Elections Left Significant Trust Deficit, We’ve Overhauled Operations Ahead of 2027 – INEC Chair",
+   "publisher": "Nigerian Eye",
+   "date": "2026-11-18",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQXdKcFcxbk1PeDVDZlFBVXp5Mjc1OGV2TUdWcVJaOE9RQXBVS1otODFFR09oTUNGLVZIelZIZG5MRFZ6bzFyTXp4WkgxV2tkTGlJVTVINlB0bVVzaG04NlZiMGVlUXN4NktzZERkTjVPeDdhQWJ3M2VZekJBR2hhd0NrN1M?oc=5",
+   "id": "e9b125d51e29fafb",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "reform"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "d834631b96fcf96c": {
+   "headline": "2027 Polls: S’Court allows INEC’s appeal, restores voided portions of Electoral Act",
+   "publisher": "Vanguard News",
+   "date": "2026-09-24",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb0JHNWFnTEVsNHI4WEY3aXpHUFEyT0RSUF9rV3hiS0J4d2cySnBCd3QxdHFOXy12S0JxdVkxU0FqM0xwTGVTSklyZ21QeE9YWExZOURadk85R3RhTEZhR0VEOGxvXzRIc25SX0ZBNjc5d2dBTVlSZEgydEs0V1l2UldXeG9BMXhZd19SNHVuY0dFY3I0b0ZfYmVIWF9PZVowYWJIRDhXZnJHbkJNMXJneDJPZWYxYVnSAbwBQVVfeXFMTXVsajZzLTk1QnpQdFhfVWpPQk1rYjFleVhmRU1UMTI4MS02TERFU3VhdklpeUVBQkpkTTV2WGtFMjhRWW43MTU1VnB2VXBzS1dITjR1VnJrbmdWSkg2TFI5OE4yWG1vNEN3bTF5RUgzNm1kbXJCdENpSlpGYVdPbVdCUHAxZzJlMTNfZnBVcWhSWHdMMk9nYWhtWTdPN2dTV3R1MzFLdmpjMWpONnZCYWJJWGI4SElvT1BsbHA?oc=5",
+   "id": "d834631b96fcf96c",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "judicial"
+   ],
+   "method": "named in headline or summary (Google News)"
+  },
+  "3c19c801e955b9b7": {
+   "headline": "“Supreme Court Has Affirmed Sections 77(5)-(7) Of Electoral Act 2026” — INEC Reviews Judgment On Party Registers, Candidate Nominations",
+   "publisher": "TheNigeriaLawyer",
+   "date": "2026-10-06",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcHowYmxUQTNFTHltNWo4YlA0SVltaWhobkxyR0NrSnh6U2pBQ2ZSS1hScU90YjVUX3hJTkp0S2lCU2RfVy1pVnBSZ3FYdVNBOTZRa0EwQ0NvQ3JLUzZkWjBMZzV5X0QybURRTmxldG44dTVuNk5JRWVfcWNDQUZwLVpieFhpazBvb21Sb0lrcmp3ZTIxS0k4b1ZiNGNTRjZfYk5KeExYSWpGOFNWbW1UN255c1pnMUpNZ0N5Rk4tZlhWeDcyVUtEZWJoc2pXV1hLaUY3YTFBVVZkaVRkTDZ4VVJqQTRGOWh3Z1lyeFpB?oc=5",
+   "id": "3c19c801e955b9b7",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "judicial",
+    "reform"
+   ],
+   "method": "named in headline or summary (Google News)"
+  },
+  "3f7da366e1fb57a8": {
+   "headline": "Electoral Act: S’Court ruling unsettles PDP, opposition candidates",
+   "publisher": "Vanguard News",
+   "date": "2026-09-28",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXhYVi1lelUwWElRSDIxNmdxUGxqYUc3WGFOakhycTJ1YjYzMm9YQy0wcEY0OEZ3VUtXTzJJVWJOZ3FVSGN1ZmxRWXRIbHpKN2NrQmNSanpmR3RUNnU2X3dwSDhzRHl2eU9YbVMzRVh0NGY4QlFmUTNrMFlKX1JxM3JacGIwOFl6MzRiTjVEOE9meTQxZ3JlYVd6bnVXSnFaWlHSAacBQVVfeXFMT3M2aWNlWXhRQXFib1JHMW9KWWxSWGdnRGgxbGNMT3N4Wjh3QWc3X24xelR5ODg1UlkyTTVxZ2dxR0JELTYwMVRoSGJaVm5WaXpBd1FKQVVOTHl6TW1iaGJYTDFYUkJWTW42VFdvTnQ1MmVHMzJrb3FMZDR0TXdSbVEtZ1R4X3BpYjZGY0YyZWVDWUk1a3d5azdXckNoZWFsMUZDU0RUajA?oc=5",
+   "id": "3f7da366e1fb57a8",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "judicial"
+   ],
+   "method": "named in headline or summary (Google News)"
+  },
+  "0d1fda8d3d2c8ffb": {
+   "headline": "Will Electoral Disputes Leave Voters in Nigeria, Kenya Paying the Price?",
+   "publisher": "Development Diaries",
+   "date": "2026-11-08",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUHVQQjUtNGVpajBpdE5RU2NIRUM0WndUc1hxbGJWWGktR00yWUFtSXllMDhrTzNHaXNZbmlZUUNCNXVvWm9SNHFRdFVsWmhRQnhKNjZYZXJ3dEdybFdpWWhoYm00VGJFSTVZbzJfdXNZd25lWURQeWdlV2lEM1lXX3JmN3ZHMnN0bzlfZkZHRGtQUnhCUFI2ZFVsel9kSzZQR3NVcQ?oc=5",
+   "id": "0d1fda8d3d2c8ffb",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "26538d018acd9ebf": {
+   "headline": "Electoral Act: No conflict between Sections 77(7), 85 — Itodo",
+   "publisher": "Vanguard News",
+   "date": "2026-09-30",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRVEwM19rMnM0WmRuUzlJZkxVUXRoQmdPZTB3ZFNLWGNGYW1yTjdQMExSMnctRGpvakRwLUFrZUVvNElCMUlqWHlUcmVoYkktRk5FWFlGenZYbHZkUGxyZDkzY1FHeDBYZUV5MmdpMW5CZzRhcHp0TmdQOEdROWpZVjNEYUQxc0Q3bTIxSW1zX2FoUkJ1MFVJ0gGcAUFVX3lxTE9NVU5kUDZYU0d0NXFSQW9kNGRTYVhXNU1XYUNCdTZ5cElKb2Y0ZnA1ZVhpUDc5WFUxcmFvSjZEXzZaejIxei1BUU5wcC1fcFJWMVV2ZlNFeXdQaE1wSkZMUmdLX2hyM3BablNkUE9feHFYSEpjMGhLbExOc1NCenpJbHNCMG1PeHdMbFpkVzBuSzNnNHpESWFKR1J5SA?oc=5",
+   "id": "26538d018acd9ebf",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in headline or summary (Google News)"
+  },
+  "a644d9a9883ff306": {
+   "headline": "2027 will test clarity of Nigeria’s legal framework on electoral justice – INEC",
+   "publisher": "Vanguard News",
+   "date": "2026-11-09",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcU1XWm1MMFUzbWVWRmRhMURkUDlYVU9rRTkzQlc5U09hX1dBcmRUbnR3VkQtNTItTXFnR1FuLXhPNm9ycmVLLU42QTE4VE1MZXFYUUFsNkJ5TnlKT1VQaHdtZVJCcUd5ZlJEWXowOUUxcTdxMEdGUEE0NXVjSEdEaHZRcnhiNDNiZ0RIVW9GOFVJNk92cDl6d29ieU9PSHlfOFdSeUlaVXhGUnRHUlE4SFZ1ONIBuAFBVV95cUxQWjdpUURVdnlxdldmaTVBNnVndTE2bHRWOF9LUy0ta2pWZUxReUNxb2hGeHBqWWM3c1FxazlGRE5MQUlYb3hmY1pHc3lNWnlRaDFLRF9BQlJ6OWplM1I0cUFJTlV2NlhoM2xhOFVwRFlqbFJPTllCaFBqMEhnX0s5YUdjMnVwWVZlZzRHMVJnN25fYWJxUUNyMUZCbENhMlJGejVOSzR1SEktdUtwSDMzOFBTcEkxNlRa?oc=5",
+   "id": "a644d9a9883ff306",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "judicial"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "935daf93c2e603cb": {
+   "headline": "Nigeria voters’ register now stands at 103 million – INEC",
+   "publisher": "Vanguard News",
+   "date": "2026-10-05",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFpYc2QzZ3VrNmxTR2o2THI0THdIbG9tT2lpM1VFVXJXTE8xZWptSHJkbEl1T3RsWGlfQW4zTkxMVThvU0c4NmNpQy1BTDZvWXM5eTVObnNaUng2bWRnNGhxYkx0RDR4dUZCanBFc1lmenY4WmI3d0Nfam5yb1UyN3ZMYnphSGNwOWpVUUZzVlpYQXBfMGfSAZsBQVVfeXFMT2F3SFgyQ2FlWkw4bGNjdlotSEI2SFAtbmZBRnRhTWVTdm9majlLRlhFVFc1ZlhoV0V0TnJiNGlvRjhEUWFSdWh2UzBCdXNlMk1Ea2g2Ymw1N1ZEbHN1VERuaWh3bnFjNE51UUZ3ZEtvaGVqcHRqYkhzakMyczFqN0ptVUdNNWpMRkNiRF9ZY2k2ZGlSaWsyRXd6bWM?oc=5",
+   "id": "935daf93c2e603cb",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "c79191b0549ec368": {
+   "headline": "“Supreme Court Restores Sections 77(5), (6), (7) And 84(2) Of Electoral Act” — Questions Remain Over Application To Primaries Already Concluded",
+   "publisher": "TheNigeriaLawyer",
+   "date": "2026-09-27",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPX2JScDVqZlptLTdrX0tZVlZ1LUhfTkRJMFMtNVdzQnB0Njg5VHVxT3V2UUk1Q1FsOVVCODhEV3A3T2std3hUUmFEZlRvd2FwZFhyY1B0WWZyd3BjZ3VDZDlTWXExbU9mbi1oczQyUkRPTEpyTVNQMVBFbkIxLTFrVkZZU01hNFNXdlUwR29hbW9HM1h6SkJ5bnhheV9KWkJlRml0WTFHNE1PN01jekF0c01iYThKemJNdmtVSTRoclV0TGlUaUZqNFNsWVNpSk8yLS1PRVhLZTJxQXExUzBpZlZGbGhNTXFsVnJOci1WTmw?oc=5",
+   "id": "c79191b0549ec368",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "judicial"
+   ],
+   "method": "named in headline or summary (Google News)"
+  },
+  "3e76cffd6944c6b1": {
+   "headline": "S’Court ruling: Tension as INEC keeps affected candidates guessing",
+   "publisher": "Vanguard News",
+   "date": "2026-10-05",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3E5dlFSVHh4dExhWV9YVzB6TUFqd3VtXzBFa3Z0RjNyVU5Pem1rc2ROMUpvVWl3NHZyTzQ5MUhPUVVodjh5U1c1a2tJVDJndHVrN0lxRE1iQXloZGViNUFUM1YzSk9idVk2cV9ZdkZ5RnVWeHU3YnlkaGNhVkRWbnRXUUdIazkzc00yZUx5NGlaU0prQXpQamVwZWI0RTZpTC040gGoAUFVX3lxTE5ab3liOGpOYkJyaWdOanBnX29lSXpZY3d3YlVGTDBoQU1OYTFocENLSHFlZTJIYVkzaUYwSVB6SnJnUmk3dE1qVkNJMUFSc3Mtd29YcWM0QmFNTENYdjZNVkFlZThaUFJzOFhoaC1pNGVfRDBOQ1YtUWlRRElVR3pEbFFDT3huTVEtMkNkVXdJR3E1bFNkSzVMLVc5LUI1WllaT05uenNmbg?oc=5",
+   "id": "3e76cffd6944c6b1",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "judicial"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "a69c4bd1a99f085a": {
+   "headline": "“Political Parties Must Comply With Membership Register, Nomination Requirements” — Supreme Court Reverses Court Of Appeal Judgment Ahead Of 2027",
+   "publisher": "TheNigeriaLawyer",
+   "date": "2026-09-24",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPbHVPdjhhbXp3dFk2NjJGOHBMMThNUVZXV3NmRVIyTjM4V081VkxHa0NtMV9MTWdDOXBQMjlZNDBaaE5EV0JhWHV0QmJ0clBGcktkdmVPbUYyZmFaYTFRV0pZNGltUENsUHQ0Sm5iT05sLTF0dTV4SGZQMGlIUE8yMzc2cTJmWWc5ZThnTnB2cUJPUjhDamhidHNFYzRKX1Joa2JtcDNpRkRhekJzMEt2Z1p6WkF5QmxMaGJlZU04X25IS3k4aldQZDZOS3lzWnRzZTdNWTdTV1p4S2hDeWFyLWNqczNQWXo4NXkzUlhiaTEtQlVZYTFWZ0VrUWItbjA?oc=5",
+   "id": "a69c4bd1a99f085a",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "judicial"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "a8485a657d2fc57d": {
+   "headline": "2027 Elections: SERAP Urges INEC To Publish Political Donation Limits, Party Finances",
+   "publisher": "Channels Television",
+   "date": "2026-08-23",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV0RJbXV4Sm03WFRMdDRNaUFvVUc3T2h3OWJCMVZrU3p6cUhDSEF6cHo4T0hXQTBBMUxVZE9TdlMtclEyU2w4M2tKclJNbUZLZG9paGw4VUFHY3AteUtKc2E1T01EUjdIU1pMMGJvM3hGTDg4Vm85VzFEUmpsdVdacEtQN3ZNUDlsWmVhbFpKUnZRdG51Z2dOOUZnT0NwdFgtVXRvSGxwV0taWWRPdFFQS2xhLVZwek1lMUdjWGVvNA?oc=5",
+   "id": "a8485a657d2fc57d",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
+  },
+  "a222a476c5eb7394": {
+   "headline": "2027: INEC threatens ₦10m fine, 12-month jail term for abusive campaign",
+   "publisher": "Vanguard News",
+   "date": "2026-09-08",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRE4zXzdXWG82aFFhU3FacHIxQ18yU3BVampDMHotVnlyLXlTcnNZUUd3RGp1YVdYVXhDWDdpQk8wOFA3S0xMYUZUclZibk91VVZhbFVZR0ZaVS1wWFFjSVctcjQ2LUk4QktLRTIyYWw3ekJ0REdDaDRrS2J1dEZ3YTZ3Q1lRZVc1ak5raWtsdTN1S0U4X29YZVBQNGNlRUh4RnJpb0V5VkR1Y1Y3OGlpUUIzYzhqMU5rM2xNMENMa9IBxAFBVV95cUxPc2pUYVRrUWd2S01FWGZwMnQyOU1CWlNWbk5PS256R2FOUXVoUVpNR29VajBQUVh1ai16TzVnS3VRRGVjWGgtZlN0dGRaVVVoNFMyeWYzeldXZGJ3UnJORDB2YjI0Sl9iZktidjVuaUk1Qy1IbGl6UmxrTldzb1cyRnNIenR2dHFJT0xxUDh4cXRvVWdXR1Bhd0V4bmpxWE9DXzR1WHpiQ1g0UkNrUUFiQUdxMkQzWlFTREo3d0NhRl9QYVdr?oc=5",
+   "id": "a222a476c5eb7394",
+   "law_id": "electoral-act-2026-8e61e",
+   "section": null,
+   "kinds": [
+    "general"
+   ],
+   "method": "named in article text (search match) (Google News)"
   }
  },
- "cursor": 400,
+ "cursor": 480,
  "history": {},
  "review_pending": {}
 }

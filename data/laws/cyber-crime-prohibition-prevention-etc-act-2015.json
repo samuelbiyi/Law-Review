@@ -1,15 +1,19 @@
 {
  "id": "cyber-crime-prohibition-prevention-etc-act-2015",
- "title": "Cyber Crime (Prohibition,Prevention,etc) Act, 2015",
+ "title": "Cybercrimes (Prohibition, Prevention, etc.) Act 2015",
  "cap": null,
  "collection": "Federal Act",
  "jurisdiction": "Federal",
  "year": 2015,
- "status": "Status not verified",
+ "status": "In force, as amended by the Cybercrimes (Prohibition, Prevention, etc.) (Amendment) Act 2024",
  "sources": [
   {
    "name": "Official PDF (PLAC)",
    "url": "https://placng.org/i/wp-content/uploads/2019/12/CyberCrime_ProhibitionPreventionetc_Act_2015.pdf"
+  },
+  {
+   "name": "Nigeria Governors' Forum repository",
+   "url": "http://ngfrepository.org.ng:8080/jspui/bitstream/123456789/7552/1/CyberCrime__Prohibition_Prevention_etc__Act__2024.pdf"
   }
  ],
  "text_hash": "0e20edd76f727367",

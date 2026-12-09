@@ -1,4 +1,4 @@
-=== run Wed Dec  9 18:47:51 UTC 2026 ===
+=== run Wed Dec  9 21:23:04 UTC 2026 ===
 66 years of CPI
 
 
@@ -27,10 +27,10 @@ NigeriaLII legislation 0
 LEAP/FAOLEX 214
 inventory: 1661 distinct titles, 1577 acquired, 84 not yet acquired
 inventory texts: +0 acquired
-cannot identify image file '/tmp/tmpogrgigjo/a.pdf'
-Input file is a file: /tmp/ocrmypdf.io.ehuqcfbz/origin
+cannot identify image file '/tmp/tmp_bd8nh1s/a.pdf'
+Input file is a file: /tmp/ocrmypdf.io.60_878lx/origin
 UnsupportedImageFormatError
-OCR unavailable/failed Command '['ocrmypdf', '--force-ocr', '-q', '/tmp/tmpogrgigjo/a.pdf', '/tmp/tmpogrgigjo/a.pdf.o.pdf']' returned non-zero exit status 2.
+OCR unavailable/failed Command '['ocrmypdf', '--force-ocr', '-q', '/tmp/tmp_bd8nh1s/a.pdf', '/tmp/tmp_bd8nh1s/a.pdf.o.pdf']' returned non-zero exit status 2.
 priority text did not parse: https://pre.cac.gov.ng/assets/images/CAMA-NOTE%20FINAL-FULL-VERSION.pdf
 priority fetch failed https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/112593/NGA112593.pdf GET failed https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/112593/NGA112593.pdf: 403 Clien
 priority fetch failed https://p4h.world/app/uploads/2024/06/Nigeria-National-Health-Insurance-Act.x80726.pdf GET failed https://p4h.world/app/uploads/2024/06/Nigeria-National-Health-Insurance-Act.x80726.pdf: 4
@@ -62,12 +62,12 @@ list failed NGNIC 1 GET failed https://nigerialii.org/judgments/NGNIC/?page=1&so
 list failed NGTAT 1 GET failed https://nigerialii.org/judgments/NGTAT/?page=1&sort=-date: 403 Client Error: Forbidden for url: https://nigerialii.org/judgments/NGTAT/?page=1&sort=-date
 cases: +0, total 0
 news source failed gdelt ('"Administration of Criminal Justice Act"',) GET failed https://api.gdeltproject.org/api/v2/doc/doc?query=%22Administration%20of%20Criminal%20Jus
-news source failed gdelt ('"ACJA"',) GET failed https://api.gdeltproject.org/api/v2/doc/doc?query=%22ACJA%22%20sourcecountry:NI&mode=artl
+news source failed gdelt ('"ACJA"',) Expecting value: line 1 column 1 (char 0)
 news source failed wordpress ('premiumtimesng.com',) syntax error: line 1, column 0
 news source failed wordpress ('punchng.com',) GET failed https://punchng.com/?s=%22Administration%20of%20Criminal%20Justice%20Act%22&feed=rss2: 40
 news source failed wordpress ('thecable.ng',) GET failed https://thecable.ng/?s=%22Administration%20of%20Criminal%20Justice%20Act%22&feed=rss2: 40
 news source failed wordpress ('guardian.ng',) GET failed https://guardian.ng/?s=%22Administration%20of%20Criminal%20Justice%20Act%22&feed=rss2: 40
-news source failed wordpress ('businessday.ng',) mismatched tag: line 33, column 3
+news source failed wordpress ('businessday.ng',) GET failed https://businessday.ng/?s=%22Administration%20of%20Criminal%20Justice%20Act%22&feed=rss2:
 news source failed wordpress ('fij.ng',) not well-formed (invalid token): line 28, column 86
 news source failed wordpress ('vanguardngr.com',) GET failed https://vanguardngr.com/?s=%22Administration%20of%20Criminal%20Justice%20Act%22&feed=rss2
 news source failed wordpress ('sunnewsonline.com',) GET failed https://sunnewsonline.com/?s=%22Administration%20of%20Criminal%20Justice%20Act%22&feed=rs
@@ -98,7 +98,7 @@ news source failed wordpress ('premiumtimesng.com',) syntax error: line 1, colum
 news source failed wordpress ('punchng.com',) GET failed https://punchng.com/?s=%22BOFIA%22&feed=rss2: 403 Client Error: Forbidden for url: https:
 news source failed wordpress ('thecable.ng',) GET failed https://thecable.ng/?s=%22BOFIA%22&feed=rss2: 403 Client Error: Forbidden for url: https:
 news source failed wordpress ('guardian.ng',) GET failed https://guardian.ng/?s=%22BOFIA%22&feed=rss2: 403 Client Error: Forbidden for url: https:
-news source failed wordpress ('businessday.ng',) mismatched tag: line 33, column 3
+news source failed wordpress ('businessday.ng',) GET failed https://businessday.ng/?s=%22BOFIA%22&feed=rss2: HTTPSConnectionPool(host='businessday.ng
 news source failed wordpress ('fij.ng',) not well-formed (invalid token): line 28, column 86
 news source failed wordpress ('vanguardngr.com',) GET failed https://vanguardngr.com/?s=%22BOFIA%22&feed=rss2: 403 Client Error: Forbidden for url: ht
 news source failed wordpress ('sunnewsonline.com',) GET failed https://sunnewsonline.com/?s=%22BOFIA%22&feed=rss2: 403 Client Error: Forbidden for url: 
@@ -108,12 +108,11 @@ news source failed wordpress ('humanglemedia.com',) GET failed https://humanglem
 news source failed wordpress ('techcabal.com',) GET failed https://techcabal.com/?s=%22BOFIA%22&feed=rss2: 403 Client Error: Forbidden for url: http
 news source failed wordpress ('nairametrics.com',) GET failed https://nairametrics.com/?s=%22BOFIA%22&feed=rss2: 403 Client Error: Forbidden for url: h
 news source failed wordpress ('thenationonlineng.net',) GET failed https://thenationonlineng.net/?s=%22BOFIA%22&feed=rss2: 403 Client Error: Forbidden for u
-news source failed gdelt ('"Child Rights Act"',) GET failed https://api.gdeltproject.org/api/v2/doc/doc?query=%22Child%20Rights%20Act%22%20sourcecoun
 news source failed wordpress ('premiumtimesng.com',) syntax error: line 1, column 0
 news source failed wordpress ('punchng.com',) GET failed https://punchng.com/?s=%22Child%20Rights%20Act%22&feed=rss2: 403 Client Error: Forbidden 
 news source failed wordpress ('thecable.ng',) GET failed https://thecable.ng/?s=%22Child%20Rights%20Act%22&feed=rss2: 403 Client Error: Forbidden 
 news source failed wordpress ('guardian.ng',) GET failed https://guardian.ng/?s=%22Child%20Rights%20Act%22&feed=rss2: 403 Client Error: Forbidden 
-news source failed wordpress ('businessday.ng',) mismatched tag: line 33, column 3
+news source failed wordpress ('businessday.ng',) GET failed https://businessday.ng/?s=%22Child%20Rights%20Act%22&feed=rss2: HTTPSConnectionPool(host=
 news source failed wordpress ('fij.ng',) not well-formed (invalid token): line 28, column 86
 news source failed wordpress ('vanguardngr.com',) GET failed https://vanguardngr.com/?s=%22Child%20Rights%20Act%22&feed=rss2: 403 Client Error: Forbid
 news source failed wordpress ('sunnewsonline.com',) GET failed https://sunnewsonline.com/?s=%22Child%20Rights%20Act%22&feed=rss2: 403 Client Error: Forb
@@ -123,11 +122,12 @@ news source failed wordpress ('humanglemedia.com',) GET failed https://humanglem
 news source failed wordpress ('techcabal.com',) GET failed https://techcabal.com/?s=%22Child%20Rights%20Act%22&feed=rss2: 403 Client Error: Forbidde
 news source failed wordpress ('nairametrics.com',) GET failed https://nairametrics.com/?s=%22Child%20Rights%20Act%22&feed=rss2: 403 Client Error: Forbi
 news source failed wordpress ('thenationonlineng.net',) GET failed https://thenationonlineng.net/?s=%22Child%20Rights%20Act%22&feed=rss2: 403 Client Error: 
+news source failed gdelt ('"Code of Conduct Bureau and Tribunal Act"',) GET failed https://api.gdeltproject.org/api/v2/doc/doc?query=%22Code%20of%20Conduct%20Bureau%20and%2
 news source failed wordpress ('premiumtimesng.com',) syntax error: line 1, column 0
 news source failed wordpress ('punchng.com',) GET failed https://punchng.com/?s=%22Code%20of%20Conduct%20Bureau%20and%20Tribunal%20Act%22&feed=rss
 news source failed wordpress ('thecable.ng',) GET failed https://thecable.ng/?s=%22Code%20of%20Conduct%20Bureau%20and%20Tribunal%20Act%22&feed=rss
 news source failed wordpress ('guardian.ng',) GET failed https://guardian.ng/?s=%22Code%20of%20Conduct%20Bureau%20and%20Tribunal%20Act%22&feed=rss
-news source failed wordpress ('businessday.ng',) mismatched tag: line 33, column 3
+news source failed wordpress ('businessday.ng',) GET failed https://businessday.ng/?s=%22Code%20of%20Conduct%20Bureau%20and%20Tribunal%20Act%22&feed=
 news source failed wordpress ('fij.ng',) not well-formed (invalid token): line 28, column 86
 news source failed wordpress ('vanguardngr.com',) GET failed https://vanguardngr.com/?s=%22Code%20of%20Conduct%20Bureau%20and%20Tribunal%20Act%22&feed
 news source failed wordpress ('sunnewsonline.com',) GET failed https://sunnewsonline.com/?s=%22Code%20of%20Conduct%20Bureau%20and%20Tribunal%20Act%22&fe
@@ -142,21 +142,7 @@ news source failed wordpress ('premiumtimesng.com',) syntax error: line 1, colum
 news source failed wordpress ('punchng.com',) GET failed https://punchng.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden f
 news source failed wordpress ('thecable.ng',) GET failed https://thecable.ng/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden f
 news source failed wordpress ('guardian.ng',) GET failed https://guardian.ng/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden f
-news source failed wordpress ('businessday.ng',) mismatched tag: line 33, column 3
-news source failed wordpress ('fij.ng',) not well-formed (invalid token): line 28, column 86
-news source failed wordpress ('vanguardngr.com',) GET failed https://vanguardngr.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidd
-news source failed wordpress ('sunnewsonline.com',) GET failed https://sunnewsonline.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbi
-news source failed wordpress ('leadership.ng',) GET failed https://leadership.ng/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden
-news source failed wordpress ('tribuneonlineng.com',) undefined entity: line 38, column 0
-news source failed wordpress ('humanglemedia.com',) GET failed https://humanglemedia.com/?s=%221999%20Constitution%22&feed=rss2: HTTP 429
-news source failed wordpress ('techcabal.com',) GET failed https://techcabal.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden
-news source failed wordpress ('nairametrics.com',) GET failed https://nairametrics.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbid
-news source failed wordpress ('thenationonlineng.net',) GET failed https://thenationonlineng.net/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: F
-news source failed wordpress ('premiumtimesng.com',) syntax error: line 1, column 0
-news source failed wordpress ('punchng.com',) GET failed https://punchng.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden f
-news source failed wordpress ('thecable.ng',) GET failed https://thecable.ng/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden f
-news source failed wordpress ('guardian.ng',) GET failed https://guardian.ng/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden f
-news source failed wordpress ('businessday.ng',) mismatched tag: line 33, column 3
+news source failed wordpress ('businessday.ng',) GET failed https://businessday.ng/?s=%221999%20Constitution%22&feed=rss2: HTTPSConnectionPool(host='
 news source failed wordpress ('fij.ng',) not well-formed (invalid token): line 28, column 86
 news source failed wordpress ('vanguardngr.com',) GET failed https://vanguardngr.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidd
 news source failed wordpress ('sunnewsonline.com',) GET failed https://sunnewsonline.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbi
@@ -171,7 +157,7 @@ news source failed wordpress ('premiumtimesng.com',) syntax error: line 1, colum
 news source failed wordpress ('punchng.com',) GET failed https://punchng.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden f
 news source failed wordpress ('thecable.ng',) GET failed https://thecable.ng/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden f
 news source failed wordpress ('guardian.ng',) GET failed https://guardian.ng/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden f
-news source failed wordpress ('businessday.ng',) mismatched tag: line 33, column 3
+news source failed wordpress ('businessday.ng',) GET failed https://businessday.ng/?s=%221999%20Constitution%22&feed=rss2: HTTPSConnectionPool(host='
 news source failed wordpress ('fij.ng',) not well-formed (invalid token): line 28, column 86
 news source failed wordpress ('vanguardngr.com',) GET failed https://vanguardngr.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidd
 news source failed wordpress ('sunnewsonline.com',) GET failed https://sunnewsonline.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbi
@@ -181,12 +167,27 @@ news source failed wordpress ('humanglemedia.com',) GET failed https://humanglem
 news source failed wordpress ('techcabal.com',) GET failed https://techcabal.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden
 news source failed wordpress ('nairametrics.com',) GET failed https://nairametrics.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbid
 news source failed wordpress ('thenationonlineng.net',) GET failed https://thenationonlineng.net/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: F
-news source failed gdelt ('"ICPC Act"',) GET failed https://api.gdeltproject.org/api/v2/doc/doc?query=%22ICPC%20Act%22%20sourcecountry:NI&mod
+news source failed gdelt ('"1999 Constitution"',) GET failed https://api.gdeltproject.org/api/v2/doc/doc?query=%221999%20Constitution%22%20sourcecount
+news source failed wordpress ('premiumtimesng.com',) syntax error: line 1, column 0
+news source failed wordpress ('punchng.com',) GET failed https://punchng.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden f
+news source failed wordpress ('thecable.ng',) GET failed https://thecable.ng/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden f
+news source failed wordpress ('guardian.ng',) GET failed https://guardian.ng/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden f
+news source failed wordpress ('businessday.ng',) GET failed https://businessday.ng/?s=%221999%20Constitution%22&feed=rss2: HTTPSConnectionPool(host='
+news source failed wordpress ('fij.ng',) not well-formed (invalid token): line 28, column 86
+news source failed wordpress ('vanguardngr.com',) GET failed https://vanguardngr.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidd
+news source failed wordpress ('sunnewsonline.com',) GET failed https://sunnewsonline.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbi
+news source failed wordpress ('leadership.ng',) GET failed https://leadership.ng/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden
+news source failed wordpress ('tribuneonlineng.com',) undefined entity: line 38, column 0
+news source failed wordpress ('humanglemedia.com',) GET failed https://humanglemedia.com/?s=%221999%20Constitution%22&feed=rss2: HTTP 429
+news source failed wordpress ('techcabal.com',) GET failed https://techcabal.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbidden
+news source failed wordpress ('nairametrics.com',) GET failed https://nairametrics.com/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: Forbid
+news source failed wordpress ('thenationonlineng.net',) GET failed https://thenationonlineng.net/?s=%221999%20Constitution%22&feed=rss2: 403 Client Error: F
+news source failed gdelt ('"Corrupt Practices and Other Related Offences Act"',) GET failed https://api.gdeltproject.org/api/v2/doc/doc?query=%22Corrupt%20Practices%20and%20Other%20
 news source failed wordpress ('premiumtimesng.com',) syntax error: line 1, column 0
 news source failed wordpress ('punchng.com',) GET failed https://punchng.com/?s=%22ICPC%20Act%22&feed=rss2: 403 Client Error: Forbidden for url: h
 news source failed wordpress ('thecable.ng',) GET failed https://thecable.ng/?s=%22ICPC%20Act%22&feed=rss2: 403 Client Error: Forbidden for url: h
 news source failed wordpress ('guardian.ng',) GET failed https://guardian.ng/?s=%22ICPC%20Act%22&feed=rss2: 403 Client Error: Forbidden for url: h
-news source failed wordpress ('businessday.ng',) mismatched tag: line 33, column 3
+news source failed wordpress ('businessday.ng',) GET failed https://businessday.ng/?s=%22ICPC%20Act%22&feed=rss2: HTTPSConnectionPool(host='businessd
 news source failed wordpress ('fij.ng',) not well-formed (invalid token): line 28, column 86
 news source failed wordpress ('vanguardngr.com',) GET failed https://vanguardngr.com/?s=%22ICPC%20Act%22&feed=rss2: 403 Client Error: Forbidden for ur
 news source failed wordpress ('sunnewsonline.com',) GET failed https://sunnewsonline.com/?s=%22ICPC%20Act%22&feed=rss2: 403 Client Error: Forbidden for 
@@ -202,7 +203,7 @@ news source failed wordpress ('premiumtimesng.com',) syntax error: line 1, colum
 news source failed wordpress ('punchng.com',) GET failed https://punchng.com/?s=%22Criminal%20Code%20Act%22&feed=rss2: 403 Client Error: Forbidden
 news source failed wordpress ('thecable.ng',) GET failed https://thecable.ng/?s=%22Criminal%20Code%20Act%22&feed=rss2: 403 Client Error: Forbidden
 news source failed wordpress ('guardian.ng',) GET failed https://guardian.ng/?s=%22Criminal%20Code%20Act%22&feed=rss2: 403 Client Error: Forbidden
-news source failed wordpress ('businessday.ng',) mismatched tag: line 33, column 3
+news source failed wordpress ('businessday.ng',) GET failed https://businessday.ng/?s=%22Criminal%20Code%20Act%22&feed=rss2: HTTPSConnectionPool(host
 news source failed wordpress ('fij.ng',) not well-formed (invalid token): line 28, column 86
 news source failed wordpress ('vanguardngr.com',) GET failed https://vanguardngr.com/?s=%22Criminal%20Code%20Act%22&feed=rss2: 403 Client Error: Forbi
 news source failed wordpress ('sunnewsonline.com',) GET failed https://sunnewsonline.com/?s=%22Criminal%20Code%20Act%22&feed=rss2: 403 Client Error: For
@@ -212,12 +213,13 @@ news source failed wordpress ('humanglemedia.com',) GET failed https://humanglem
 news source failed wordpress ('techcabal.com',) GET failed https://techcabal.com/?s=%22Criminal%20Code%20Act%22&feed=rss2: 403 Client Error: Forbidd
 news source failed wordpress ('nairametrics.com',) GET failed https://nairametrics.com/?s=%22Criminal%20Code%20Act%22&feed=rss2: 403 Client Error: Forb
 news source failed wordpress ('thenationonlineng.net',) GET failed https://thenationonlineng.net/?s=%22Criminal%20Code%20Act%22&feed=rss2: 403 Client Error:
+news source failed gdelt ('"EFCC Act"',) GET failed https://api.gdeltproject.org/api/v2/doc/doc?query=%22EFCC%20Act%22%20sourcecountry:NI&mod
 news source failed gdelt ('"Economic and Financial Crimes Commission Act"',) GET failed https://api.gdeltproject.org/api/v2/doc/doc?query=%22Economic%20and%20Financial%20Crimes%
 news source failed wordpress ('premiumtimesng.com',) syntax error: line 1, column 0
 news source failed wordpress ('punchng.com',) GET failed https://punchng.com/?s=%22EFCC%20Act%22&feed=rss2: 403 Client Error: Forbidden for url: h
 news source failed wordpress ('thecable.ng',) GET failed https://thecable.ng/?s=%22EFCC%20Act%22&feed=rss2: 403 Client Error: Forbidden for url: h
 news source failed wordpress ('guardian.ng',) GET failed https://guardian.ng/?s=%22EFCC%20Act%22&feed=rss2: 403 Client Error: Forbidden for url: h
-news source failed wordpress ('businessday.ng',) mismatched tag: line 33, column 3
+news source failed wordpress ('businessday.ng',) GET failed https://businessday.ng/?s=%22EFCC%20Act%22&feed=rss2: HTTPSConnectionPool(host='businessd
 news source failed wordpress ('fij.ng',) not well-formed (invalid token): line 28, column 86
 news source failed wordpress ('vanguardngr.com',) GET failed https://vanguardngr.com/?s=%22EFCC%20Act%22&feed=rss2: 403 Client Error: Forbidden for ur
 news source failed wordpress ('sunnewsonline.com',) GET failed https://sunnewsonline.com/?s=%22EFCC%20Act%22&feed=rss2: 403 Client Error: Forbidden for 
@@ -227,34 +229,22 @@ news source failed wordpress ('humanglemedia.com',) GET failed https://humanglem
 news source failed wordpress ('techcabal.com',) GET failed https://techcabal.com/?s=%22EFCC%20Act%22&feed=rss2: 403 Client Error: Forbidden for url:
 news source failed wordpress ('nairametrics.com',) GET failed https://nairametrics.com/?s=%22EFCC%20Act%22&feed=rss2: 403 Client Error: Forbidden for u
 news source failed wordpress ('thenationonlineng.net',) GET failed https://thenationonlineng.net/?s=%22EFCC%20Act%22&feed=rss2: 403 Client Error: Forbidden 
+news source failed gdelt ('"Electoral Act 2026"',) GET failed https://api.gdeltproject.org/api/v2/doc/doc?query=%22Electoral%20Act%202026%22%20sourceco
+news source failed gdelt ('"Electoral Act"',) GET failed https://api.gdeltproject.org/api/v2/doc/doc?query=%22Electoral%20Act%22%20sourcecountry:N
 news source failed wordpress ('premiumtimesng.com',) syntax error: line 1, column 0
 news source failed wordpress ('punchng.com',) GET failed https://punchng.com/?s=%22Electoral%20Act%202026%22&feed=rss2: 403 Client Error: Forbidde
 news source failed wordpress ('thecable.ng',) GET failed https://thecable.ng/?s=%22Electoral%20Act%202026%22&feed=rss2: 403 Client Error: Forbidde
 news source failed wordpress ('guardian.ng',) GET failed https://guardian.ng/?s=%22Electoral%20Act%202026%22&feed=rss2: 403 Client Error: Forbidde
-news source failed wordpress ('businessday.ng',) mismatched tag: line 33, column 3
+news source failed wordpress ('businessday.ng',) GET failed https://businessday.ng/?s=%22Electoral%20Act%202026%22&feed=rss2: HTTPSConnectionPool(hos
 news source failed wordpress ('fij.ng',) not well-formed (invalid token): line 28, column 86
 news source failed wordpress ('vanguardngr.com',) GET failed https://vanguardngr.com/?s=%22Electoral%20Act%202026%22&feed=rss2: 403 Client Error: Forb
 news source failed wordpress ('sunnewsonline.com',) GET failed https://sunnewsonline.com/?s=%22Electoral%20Act%202026%22&feed=rss2: 403 Client Error: Fo
-news: +166, total 2146, 40.1 min
-dedupe: 2 duplicate records merged
+news source failed wordpress ('leadership.ng',) GET failed https://leadership.ng/?s=%22Electoral%20Act%202026%22&feed=rss2: 403 Client Error: Forbid
+news source failed wordpress ('tribuneonlineng.com',) undefined entity: line 38, column 0
+news source failed wordpress ('humanglemedia.com',) GET failed https://humanglemedia.com/?s=%22Electoral%20Act%202026%22&feed=rss2: HTTP 429
+news source failed wordpress ('techcabal.com',) GET failed https://techcabal.com/?s=%22Electoral%20Act%202026%22&feed=rss2: 403 Client Error: Forbid
+news source failed wordpress ('nairametrics.com',) GET failed https://nairametrics.com/?s=%22Electoral%20Act%202026%22&feed=rss2: 403 Client Error: For
+news: +62, total 2205, 40.2 min
+dedupe: 3 duplicate records merged
 repeal notes applied: 3
 reparse: 0 laws re-split with more sections
-=== analysis Wed Dec  9 20:05:58 UTC 2026 ===
-3997 candidate findings
-[('broken_xref', 955), ('unresolved_law', 460), ('text_slip', 420), ('eroded_penalty', 337), ('unused_definition', 284), ('colonial_era', 249), ('other', 204), ('old_instrument', 170), ('obsolete_currency', 133), ('unfettered_discretion', 114), ('spent_deadline', 85), ('gender_bias', 64), ('death_penalty', 60), ('military_era', 58), ('pre_action_notice', 56), ('vague_offence', 50), ('immunity', 37), ('warrantless_power', 33), ('fine_excessive', 31), ('reverse_burden', 27), ('drafting_error', 27), ('suspicion_arrest', 22), ('corporal_punishment', 19), ('flagrante_arrest', 19), ('reasonable_suspicion', 13), ('obsolete_body', 11), ('hard_labour', 9), ('arrestable_offence', 9), ('clashing_authorities', 9), ('inter_law_conflict', 8), ('ouster', 7), ('short_limitation', 3), ('goodfaith_immunity', 3), ('contradiction', 3), ('disproportionate_penalty', 2), ('rights_conflict', 2), ('excessive_delegation', 2), ('ultra_vires', 1), ('privacy_intrusion', 1)]
-15334 edges Counter({'ref_internal': 5941, 'uses_term': 5250, 'ref_external': 4143})
-321 powers [('licensing', 105), ('rule_making', 61), ('designation', 46), ('search_entry', 40), ('sanctions', 22), ('property', 21), ('information', 15), ('liberty', 11)]
-[('Minister (as designated in the Act)', 46), ('President', 20), ('State Governors', 15), ('Investments and Securities (Commission)', 13), ('Download the Full Investment and Securities ,  pdf • 1.4 MB (Commission)', 13), ('INVESTMENT-AND-SECURITIES-ACT-NIGERIA- (1) pdf • 2.4 MB September 11 (Commission)', 13), ('Companies Income Tax (Board)', 6), ('Nigeria Police', 5), ('Commissioner', 5), ('Hydrocarbon Oil Refineries (Board)', 4), ('Nigeria Customs Service , no. 35 of', 4), ('Pharmacy Council of Nigeria', 4), ('Nigerian Communications (Commission)', 4), ('Excise Control of Distillation (Board)', 3), ('NATIONAL IDENTITY MANAGEMENT COMMISSION ACT,  LICENCING OF THE FRONTEND SERVICES OF THE NATIONAL IDENTITY MANAGEMENT COMMISSION, REGULATIONS', 3)]
-amendment links to 109 provisions; unmatched amending Acts: 35
-plain: +0 results
-obligations: +0 results
-glossary: submitted 9 requests
-glossary: +1 results
-deep read: 0 passages still to read across all laws; deep read: 0 findings added; 2000 passages read so far
-conflicts: 0 conflicts between laws added; 1053 pairs read so far
-Counter({'candidate': 2525, 'rejected': 789, 'r1_confirmed': 380, 'cross_checked': 206, 'disputed': 97})
-news review: submitted 300 reports
-news review: +206; 653 reports assessed
-fixes: +0; 22 issues have a suggested change
-impacts: +0; 1 provisions analysed so far
-backfill: cases_more=False inventory_remaining=0 deep_remaining=0 repositories_more=False chain=0 continue=False
