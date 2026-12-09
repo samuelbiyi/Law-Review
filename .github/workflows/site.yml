@@ -1,0 +1,41 @@
+name: Site
+# Fast path: when only the site's design, pages or functions change, rebuild from the data already in the repo and
+# deploy in minutes, without waiting for the next full audit run.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "pipeline/build_site.py"
+      - "pipeline/design.py"
+      - "pipeline/seo.py"
+      - "netlify/**"
+      - "netlify.toml"
+      - "assets/**"
+  workflow_dispatch:
+
+concurrency:
+  group: site
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: f64b6063-2baa-4cf7-bb1a-6177daae9296
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: pip install -q -r requirements.txt && npm install --no-audit --no-fund --silent
+      - name: Build site
+        run: python pipeline/build_site.py
+      - name: Deploy to Netlify
+        if: env.NETLIFY_AUTH_TOKEN != ''
+        run: npx -y netlify-cli@latest deploy --prod --dir site --functions netlify/functions --message "Site $(git log -1 --format=%h)"
