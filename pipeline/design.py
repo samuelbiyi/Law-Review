@@ -504,6 +504,7 @@ CSS5 = """
 .srcs{margin-top:16px}.src{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--edge)}.src b{font:600 12px var(--sans);color:var(--acc);background:var(--acc2);border-radius:6px;padding:2px 7px}
 .src .meta a{color:var(--red)!important}
 .typing::after{content:"▍";animation:blink 1s steps(1) infinite;color:var(--acc)}@keyframes blink{50%{opacity:0}}
+.snip{margin-top:8px;font-family:"Newsreader",Georgia,serif;font-size:14.5px;line-height:1.5;color:var(--ink2);border-left:2px solid var(--line2);padding-left:10px}.snip mark{background:color-mix(in srgb,var(--acc) 22%,transparent);color:var(--ink);border-radius:3px;padding:0 2px}.item .meta a.pill{color:var(--ink2)!important}
 """
 
 INTERACT_JS = """<script>

@@ -410,12 +410,30 @@ def headline(f):
     return f"{f['label']}"
 
 
+def excerpt(f, n=170):
+    """Short excerpt of the provision around the problem words, with those words marked."""
+    q = re.sub(r"\s+", " ", f.get("quote") or "").strip()
+    if not q:
+        return ""
+    m = (f.get("match") or "").strip()
+    i = q.lower().find(m.lower()) if m else -1
+    if i < 0:
+        out = e(q[:n]) + ("…" if len(q) > n else "")
+    else:
+        a = max(0, i - (n - len(m)) // 2)
+        b = min(len(q), a + max(n, len(m)))
+        out = ("…" if a else "") + e(q[a:i]) + f"<mark>{e(q[i:i + len(m)])}</mark>" + e(q[i + len(m):b]) + ("…" if b < len(q) else "")
+    return f'<p class="snip">{out}</p>'
+
+
 def item(f, r):
     u = f["scores"]["urgency"]
     lab, cls = STATUS[f["status"]]
-    where = f"{f['law_title']}" + (f", {secl(f['section'], f['law_id'])}" if f["section"] else "") + (f" and {f.get('other_law_title')}, {secl(f.get('other_section'))}" if f.get("other_law") else "")
-    return f"""<div class="item"><div class="sc {urg_cls(u)}" title="Reform priority, provisional, out of 10">Priority {u:g}</div><div>
-<h3><a href="{r}findings/{f['id']}.html">{e(headline(f))}</a></h3><div class="meta"><span class="pill {cls}">{lab}</span>{e(where)}</div></div></div>"""
+    loc = f"{f['law_title']}" + (f", {secl(f['section'], f['law_id'])}" if f["section"] else "") + (f" and {f.get('other_law_title')}, {secl(f.get('other_section'))}" if f.get("other_law") else "")
+    specific = (f.get("review") or {}).get("headline")
+    title, sub = (specific, loc) if specific else (loc, f["label"])
+    return f"""<div class="item"><div class="sc {urg_cls(u)}" title="Reform priority, out of 10">{u:g}</div><div>
+<h3><a href="{r}findings/{f['id']}.html">{e(title)}</a></h3><div class="meta"><span class="pill {cls}">{lab}</span>{e(sub)}</div>{excerpt(f)}</div></div>"""
 
 
 
@@ -818,7 +836,13 @@ def main():
             CODE_LAWS.add(lid)
     ALLF = [f for f in load_json(DATA / "findings.json", []) if f["status"] in LIVE and f["law_id"] in reg]
     F = [f for f in ALLF if f.get("kind", "issue") == "issue"]
-    NEWS = sorted(load_json(DATA / "news.json", {"articles": {}})["articles"].values(), key=lambda a: a.get("date") or "", reverse=True)
+    MERGED = load_json(DATA / "merged_ids.json", {})
+    NEWS = []
+    for a in load_json(DATA / "news.json", {"articles": {}})["articles"].values():
+        a["law_id"] = MERGED.get(a.get("law_id"), a.get("law_id"))
+        if a["law_id"] in reg:  # skip reports about records merged away or dropped
+            NEWS.append(a)
+    NEWS.sort(key=lambda a: a.get("date") or "", reverse=True)
     CASES = load_json(DATA / "cases.json", {"cases": {}})["cases"]
     attention(F, NEWS, CASES)
     feat_by_sec = defaultdict(list)
@@ -1096,21 +1120,43 @@ if(p.get('q'))q.value=p.get('q');q.oninput=f;f();if(d||p.get('q'))document.getEl
               "spent_deadline": "{n} deadline{s} that have already passed", "fine_excessive": "{n} fine{s} that may be disproportionate", "broken_xref": "{n} reference{s} to sections that do not exist", "unused_definition": "{n} defined term{s} never used",
               "unresolved_law": "Refers to laws we do not yet hold", "old_instrument": "Cites Decrees and Ordinances by their old form", "hard_labour": "Still provides for hard labour", "text_slip": "Drafting slips"}
 
+    SHORT = {"unfettered_discretion": "Open-ended discretion", "eroded_penalty": "Fines too low today", "unresolved_law": "Refs to missing laws",
+             "reverse_burden": "Reversed burden of proof", "warrantless_power": "Without a warrant", "immunity": "Immunity from suit",
+             "spent_deadline": "Deadlines passed", "broken_xref": "Broken cross-references", "vague_offence": "Vague offences",
+             "unused_definition": "Unused definitions", "death_penalty": "Death penalty", "old_instrument": "Old Decree references",
+             "military_era": "Military-era bodies", "fine_excessive": "Possibly excessive fines", "corporal_punishment": "Whipping or caning", "colonial_era": "Colonial institutions"}
+
     def cluster_card(key, fs, r):
         cat, lid = key
-        top = max(x["scores"]["urgency"] for x in fs)
+        fs = sorted(fs, key=lambda x: -x["scores"]["urgency"])
+        top = fs[0]["scores"]["urgency"]
         n = len(fs)
-        secs = ", ".join(secl(x["section"], lid) for x in fs[:4] if x["section"]) + ("…" if n > 4 else "")
-        return f"""<div class="item"><div class="sc {urg_cls(top)}">Priority {top:g}</div><div><h3><a href="{r}findings/{fs[0]['id']}.html">{e(reg[lid]['title'])}: {e(PHRASE.get(cat, CATS[cat][0]).format(n=n, s='' if n == 1 else 's'))}</a></h3>
-<div class="meta"><span class="pill {STATUS[fs[0]['status']][1]}">{STATUS[fs[0]['status']][0]}</span>{e(secs)}</div></div></div>"""
+        secs = ", ".join(f'<a href="{r}findings/{x["id"]}.html">{e(secl(x["section"], lid))}</a>' for x in fs[:6] if x["section"]) + (f" +{n - 6}" if n > 6 else "")
+        return f"""<div class="item"><div class="sc {urg_cls(top)}" title="Reform priority, out of 10">{top:g}</div><div><h3><a href="{r}findings/{fs[0]['id']}.html">{e(reg[lid]['title'])}: {e(PHRASE.get(cat, CATS[cat][0]).format(n=n, s='' if n == 1 else 's'))}</a></h3>
+<div class="meta"><a class="pill" href="{r}issues/{cat}.html">{e(SHORT.get(cat, CATS[cat][0]))}</a>{secs}</div>{excerpt(fs[0])}</div></div>"""
+
+    def ckey(kv):
+        fs = kv[1]
+        return (-max(x["scores"]["urgency"] for x in fs), -max(x["scores"].get("attention", 0) for x in fs), -len(fs))
 
     cat_rows = "".join(f'<div><a href="#{c}">{e(CATS[c][0])}</a><span class="b" style="width:{min(100, 100 * len(v) / max(len(x) for x in by_cat.values())):.0f}%"></span><span>{len(v)}</span></div>'
                        for c, v in sorted(by_cat.items(), key=lambda kv: -len(kv[1])))
-    cat_secs = "".join(f'<h2 id="{c}">{e(CATS[c][0])} <span class="meta">({len(v)})</span></h2>' + "".join(item(f, "../") for f in v[:12]) + f'<p><a href="../issues/{c}.html">Every law with this issue ({law_count[c]}) →</a></p>' for c, v in sorted(by_cat.items(), key=lambda kv: -max(x["scores"]["urgency"] for x in kv[1])))
+    bands = (("high", "High", lambda u: u >= 7, 30), ("medium", "Medium", lambda u: 5 <= u < 7, 25), ("low", "Low", lambda u: u < 5, 15))
+    band_html, chips = "", ""
+    for k, lab, ok, lim in bands:
+        cs = sorted(((key, fs) for key, fs in clusters.items() if ok(max(x["scores"]["urgency"] for x in fs))), key=ckey)
+        if not cs:
+            continue
+        nprov = sum(len(fs) for _, fs in cs)
+        chips += f'<a class="chip" href="#{k}">{lab} <b>{nprov:,}</b></a>'
+        band_html += (f'<h2 id="{k}">{lab} priority <span class="meta">{nprov:,} provisions in {len({key[1] for key, _ in cs}):,} laws</span></h2>'
+                      + "".join(cluster_card(key, fs, "../") for key, fs in cs[:lim])
+                      + (f'<p class="meta" style="margin-top:10px">{len(cs) - lim:,} more groups. Browse by issue below.</p>' if len(cs) > lim else ""))
     (SITE / "findings" / "index.html").write_text(page("Findings", f"""<p class="kick">Findings</p><h1>What needs fixing</h1>
-<p class="lede">{len(checked)} have been machine cross-checked; the rest are machine-detected and awaiting review.</p>
-{''.join(f'<h2 id="{k}">{lab} priority <span class="meta">({len(fs_):,})</span></h2>' + ''.join(item(f, "../") for f in fs_[:20]) for k, lab, fs_ in (("high", "High", [f for f in F if f["scores"]["urgency"] >= 7]), ("medium", "Medium", [f for f in F if 5 <= f["scores"]["urgency"] < 7]), ("low", "Low", [f for f in F if f["scores"]["urgency"] < 5])))}
-<h2>By issue</h2><div class="grid3">{''.join(issue_card(c, '../') for c in sorted(by_cat, key=lambda c: -law_count[c])[:12])}</div><p style="margin-top:12px"><a href="../issues/index.html">All {len(by_cat)} issue types →</a></p>{cat_secs}""", 1, "Findings"))
+<p class="lede">{len(checked)} have been machine cross-checked; the rest are machine-detected and awaiting review. Grouped by law and issue.</p>
+<div class="chips" style="justify-content:flex-start">{chips}<a class="chip" href="#issues">By issue</a></div>
+{band_html}
+<h2 id="issues">By issue</h2><div class="grid3">{''.join(issue_card(c, '../') for c in sorted(by_cat, key=lambda c: -law_count[c]))}</div>""", 1, "Findings"))
 
     # ---------- home ----------
     hist = Counter((reg[f["law_id"]].get("year") or 0) // 10 * 10 for f in F if reg[f["law_id"]].get("year"))
@@ -1135,11 +1181,6 @@ if(p.get('q'))q.value=p.get('q');q.oninput=f;f();if(d||p.get('q'))document.getEl
              ("edit", "Impact simulator", "Change a section and see what else breaks.", "reform/simulator.html"),
              ("map", "One country, different laws", "How the states treat the same issue.", "intelligence.html#states"),
              ("news", "Law in the news", "Reporting linked to the laws it is about.", "news.html")]
-    SHORT = {"unfettered_discretion": "Open-ended discretion", "eroded_penalty": "Fines too low today", "unresolved_law": "Refs to missing laws",
-             "reverse_burden": "Reversed burden of proof", "warrantless_power": "Without a warrant", "immunity": "Immunity from suit",
-             "spent_deadline": "Deadlines passed", "broken_xref": "Broken cross-references", "vague_offence": "Vague offences",
-             "unused_definition": "Unused definitions", "death_penalty": "Death penalty", "old_instrument": "Old Decree references",
-             "military_era": "Military-era bodies", "fine_excessive": "Possibly excessive fines", "corporal_punishment": "Whipping or caning", "colonial_era": "Colonial institutions"}
     pri = Counter("High" if f["scores"]["urgency"] >= 7 else "Medium" if f["scores"]["urgency"] >= 5 else "Low" for f in F)
     INVh = load_json(DATA / "inventory.json", {"items": {}})["items"]
     known = len(INVh) or len(reg)

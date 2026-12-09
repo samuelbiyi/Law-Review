@@ -1,7 +1,7 @@
 """Re-split every law with the current parser and keep the result where it finds more real sections.
 Uses the saved source text where we have it, otherwise the text we already hold."""
 import collections, difflib, math, re
-from common import LAWS, RAW, load_json, save_json, registry, save_registry, sha
+from common import DATA, LAWS, RAW, load_json, save_json, registry, save_registry, sha
 from parse import parse_sections, quality
 
 
@@ -30,6 +30,7 @@ def dedupe(reg):
         if v.get("text_hash") and v.get("sections", 0) >= 2:
             groups[v["text_hash"]].append(k)
     gone = 0
+    merged = load_json(DATA / "merged_ids.json", {}) if (DATA / "merged_ids.json").exists() else {}
     for ids in groups.values():
         if len(ids) < 2:
             continue
@@ -45,6 +46,7 @@ def dedupe(reg):
                     reg[keep]["status"] = law["status"] = reg[k].get("status", "In force")
                 save_json(LAWS / f"{keep}.json", law)
                 del reg[k]
+                merged[k] = keep
                 (LAWS / f"{k}.json").unlink(missing_ok=True)
                 gone += 1
     for k, v in reg.items():
@@ -55,6 +57,8 @@ def dedupe(reg):
             if law:
                 law["title"] = clean
                 save_json(LAWS / f"{k}.json", law)
+    if gone:
+        save_json(DATA / "merged_ids.json", merged)
     print(f"dedupe: {gone} duplicate records merged")
 
 
