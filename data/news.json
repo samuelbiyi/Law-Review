@@ -31816,7 +31816,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "1a5902573d1006f3": {
    "headline": "Nigeria : Tinubu Working Vacation Not Known to Law - SANs",
@@ -31855,7 +31858,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "c1a91f5b2223dbfe": {
    "headline": "Nigerian Newspapers : 10 things you need to know Tuesday morning",
@@ -40947,7 +40953,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "fd4461a873829995": {
    "headline": "Nigeria cant afford to gamble with power sector Shettima",
@@ -44041,7 +44050,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "39f38761bbddaad2": {
    "headline": "Heed CBN Warning On Election Spending",
@@ -44296,7 +44308,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (GDELT)"
+   "method": "named in article text (search match) (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "80a4eb94aeee7bf9": {
    "headline": "2027 : Obi Ex - Ally , Tanko , Leads SDP Presidential Campaign",
@@ -46283,7 +46298,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "8d2b5bace49cda60": {
    "headline": "Electoral Act: Disband INEC over Appeal Court judgment —Gbenga Hashim",

@@ -9753,6 +9753,14 @@
    0.6
   ],
   [
+   "border-communities-development-agency-establishment-etc-act",
+   "23",
+   "border-communities-development-agency-establishment-etc-act",
+   "1",
+   "uses_term",
+   0.6
+  ],
+  [
    "border-communities-development-agency-establishment-etc-amendment-act-2006",
    "2",
    "border-communities-development-agency-establishment-etc-amendment-act-2006",
@@ -29885,6 +29893,14 @@
    "114",
    "electoral-act-2010",
    "116",
+   "ref_internal",
+   0.9
+  ],
+  [
+   "electoral-act-2010",
+   "115B",
+   "electoral-act-2010",
+   "115",
    "ref_internal",
    0.9
   ],
@@ -64722,19 +64738,19 @@
   ],
   [
    "national-human-rights-commission-act-cap-n46",
+   "2",
+   "oaths-act-cap-o1",
+   null,
+   "ref_external",
+   0.7
+  ],
+  [
+   "national-human-rights-commission-act-cap-n46",
    "5",
    "constitution-of-the-federal-republic-of-nigeria-1999",
    null,
    "ref_external",
    0.8
-  ],
-  [
-   "national-human-rights-commission-act-cap-n46",
-   "14",
-   "trustee-investments-act-cap-t22",
-   null,
-   "ref_external",
-   0.7
   ],
   [
    "national-human-rights-commission-act-cap-n46",
@@ -64746,19 +64762,11 @@
   ],
   [
    "national-human-rights-commission-act-cap-n46",
-   "19",
-   "national-human-rights-commission-act-cap-n46",
-   "1",
-   "ref_internal",
-   0.9
-  ],
-  [
-   "national-human-rights-commission-act-cap-n46",
-   "19",
-   "national-human-rights-commission-act-cap-n46",
-   "2",
-   "ref_internal",
-   0.9
+   "18",
+   "public-officers-protection-act-cap-p41",
+   null,
+   "ref_external",
+   0.7
   ],
   [
    "national-human-rights-commission-act-cap-n46",
@@ -93137,6 +93145,22 @@
    0.8
   ],
   [
+   "pension-rights-of-judges-act",
+   "3",
+   "pension-rights-of-judges-act",
+   "4",
+   "uses_term",
+   0.6
+  ],
+  [
+   "pension-rights-of-judges-act",
+   "4",
+   "constitution-of-the-federal-republic-of-nigeria-1999",
+   null,
+   "ref_external",
+   0.8
+  ],
+  [
    "pension-rights-of-judges-amendment-act-2017-2017",
    "1",
    "pension-rights-of-judges-act",
@@ -97986,14 +98010,6 @@
   ],
   [
    "produce-enforcement-of-export-standards-act-cap-p32",
-   "Sch.2",
-   "produce-enforcement-of-export-standards-act-cap-p32",
-   "2",
-   "uses_term",
-   0.6
-  ],
-  [
-   "produce-enforcement-of-export-standards-act-cap-p32",
    "Sch.13",
    "produce-enforcement-of-export-standards-act-cap-p32",
    "2",
@@ -98027,6 +98043,14 @@
   [
    "produce-enforcement-of-export-standards-act-cap-p32",
    "Sch.18",
+   "produce-enforcement-of-export-standards-act-cap-p32",
+   "2",
+   "uses_term",
+   0.6
+  ],
+  [
+   "produce-enforcement-of-export-standards-act-cap-p32",
+   "Sch.2",
    "produce-enforcement-of-export-standards-act-cap-p32",
    "2",
    "uses_term",
@@ -124916,7 +124940,9 @@
   "national-honours-act-cap-n43": {},
   "national-hospital-for-women-and-children-abuja-establishment-etc-act-cap-n44": {},
   "national-housing-fund-act-cap-n45": {},
-  "national-human-rights-commission-act-cap-n46": {},
+  "national-human-rights-commission-act-cap-n46": {
+   "Oath": "2"
+  },
   "national-human-rights-commission-amendment-act-2010-2010": {
    "Oath": "3"
   },
@@ -126227,7 +126253,10 @@
   "pension-reform-act-2004-2004-act-no-2": {},
   "pension-reform-act-2004-2f55b": {},
   "pension-reform-act-2014": {},
-  "pension-rights-of-judges-act": {},
+  "pension-rights-of-judges-act": {
+   "judicial officer": "4",
+   "Constitution": "4"
+  },
   "pension-rights-of-judges-amendment-act-2017-2017": {
    "judicial officer": "2"
   },
@@ -131723,7 +131752,8 @@
    "Insurance Act"
   ],
   "national-human-rights-commission-act-cap-n46": [
-   "Pensions Act"
+   "Pensions Act",
+   "Trustees Investments Act"
   ],
   "national-human-rights-commission-amendment-act-2010-2010": [
    "N46 Law",
