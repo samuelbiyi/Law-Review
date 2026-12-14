@@ -1,0 +1,96 @@
+{
+ "id": "ncc-draft-sop-framework-for-the-protection-of-fibre-infrastructure-in-nigeria-consultation-paper",
+ "title": "Draft SoP Framework for the Protection of Fibre Infrastructure in Nigeria Consultation Paper (NCC)",
+ "cap": null,
+ "collection": "Framework (NCC)",
+ "jurisdiction": "Federal",
+ "year": 2026,
+ "status": "Issued by the Nigerian Communications Commission",
+ "regulator": "NCC",
+ "instrument": "Framework",
+ "sources": [
+  {
+   "name": "Nigerian Communications Commission website",
+   "url": "https://ncc.gov.ng/sites/default/files/2026-12/Draft-SoP-Framework-for-the-Protection-of-Fibre-Infrastructure-in-Nigeria.pdf"
+  }
+ ],
+ "text_hash": "be0996885bdea19b",
+ "sections": [
+  {
+   "num": "1",
+   "heading": "Damage to installed fiber optic infrastructure has remained a",
+   "text": "significant threat to the Federal Government’s digital transformation\nobjectives. Pursuant to the Designation and Protection of Critical National\nInformation Infrastructure Order 2024 (Federal Republic of Nigeria Official\nGazette No 107 dated 25 June 2024 Vol 111) which designates\ntelecommunications infrastructure as Critical National Information\nInfrastructure (CNII), this sector-wide guideline provides practical, risk-\nbased framework that clearly defines the roles, responsibilities and actions\nrequired of all operators within the telecommunications sector before,\nduring and after construction and other excavation activities that may affect\nlaid fiber optic infrastructure. Its objective is to strengthen coordination,\nprevent avoidable fiber damage and enhance the resilience and continuity of\nNigeria’s telecommunications infrastructure.\nLEGAL BASIS\nThis Framework is issued pursuant to the Critical National Information\nInfrastructure Order 2024, which is derived from the Cybercrimes\n(Prohibition, Prevention etc.) Act 2024. This Framework shall be mandatory\nfor all persons and entities to whom it applies.\nPURPOSE"
+  },
+  {
+   "num": "2",
+   "heading": "To establish a uniform procedure/guideline for preventing damage to",
+   "text": "telecommunications fiber optic infrastructure during road construction,\ndrainage works, bridge construction, water pipeline installation, sewer works\nand all other excavation activities.\nSCOPE"
+  },
+  {
+   "num": "3",
+   "heading": "This Framework applies to:",
+   "text": "a. All telecommunications operators.\nb. Fibre infrastructure companies.\n\nc. Tower companies.\nd. Contractors engaged by operators.\ne. Federal, State and Local Government Ministries, Departments and\nAgencies (MDAs) undertaking or supervising road construction or\nexcavation works.\nf. Utility providers, including electricity, water, gas and sewer infrastructure\nproviders.\ng. Property developers and private infrastructure developers.\nh. Any person, organization or entity carrying out excavation, trenching,\ndrilling, piling, road construction or any other ground-disturbing activity\ncapable of affecting buried telecommunications infrastructure.\nPHASE 1 – NOTIFICATION AND ACTIVATION"
+  },
+  {
+   "num": "4",
+   "heading": "Every project owner, contractor, developer, utility provider body,",
+   "text": "organization, State and Federal government, ministry, department and\nagency or other proposing to undertake excavation, trenching, road\nconstruction or any other ground-disturbing activity within or in close\nproximity to existing telecommunications fiber infrastructure shall notify the\naffected telecommunications operator(s) prior to commencement of the\nworks at least thirty (30) days prior to commencement of work except in\nurgent matters bordering on national security and public interest which shall\nrequire more expedient timelines and measures as shall be determined by\nONSA/NCC . Upon receiving this notice, the operators that have fiber that\nmay be affected along the route shall:\na. Register the project.\nb. Assign a Fiber Protection Engineer (site engineer).\nc. Notify Operations Headquarters.\nd. Notify the Regional Operations Manager.\ne. Identify the exact fiber route affected.\nf. Obtain engineering drawings of the planned project (if\n\nfeasible).\ng. Open a Protection File for the project.\n\nPHASE 2 – PRELIMINARY RISK ASSESSMENT"
+  },
+  {
+   "num": "5",
+   "heading": "The assigned Fiber Protection Engineer (site engineer) shall conduct a",
+   "text": "desktop assessment to determine:\na. Distance between excavation and fiber.\nb. Type of construction.\nc. Excavation depth.\nd. Machinery to be used.\ne. Soil condition.\nf. Existing duct protection.\ng. Availability of spare ducts.\nh. Network redundancy.\ni. Criticality of the route.\nj. Classify the risk.\nRisk shall be classified as:\nLow Risk\nMedium Risk\nHigh Risk\nCritical Risk\nPHASE 3 – JOINT SITE INSPECTION"
+  },
+  {
+   "num": "6",
+   "heading": "The assigned Fiber Protection Officer (site engineer), in liaising with",
+   "text": "operators’ operations HQ and relevant stakeholders shall within seven (7)\ndays call for a joint inspection and submit an inspection report involving the\nfollowing:\na. Operator.\nb. Construction contractor.\n\nc. Project consultant.\nd. Supervising government agency.\ne. NSCDC (where necessary).\n\nThe inspection shall determine:\nActual fiber position – use of Ground Penetration Radar (GPR) etc. Buried\ndepth.\nSoil condition.\nSafe working distance.\nExisting markers.\nPotential conflict areas.\n\nExcept on matters of national security or public interest, conflicting issues\nwhich cannot be resolved are to be escalated within twenty four (24) hours to\nState NCSDC office by the Fiber Protection Engineer, to the NCC and ONSA\nwithin Seventy Two (72) hours by operators Operations Headquarters for\nprompt intervention on completion/submission of the site inspection report\nmentioned above..\nUpon completion of the joint site inspection, a Joint Site Inspection Report\nshall be prepared and signed by all participating stakeholders.\n\nThe report shall include:\n\na. an attendance register;\n\nb. photographs of the inspection;\n\nc. GPS coordinates of the fibre route;\n\nd. engineering observations;\n\ne. agreed protection measures;\n\nf. identified risks; and\n\ng. any unresolved issues requiring escalation.\n\nThe report shall form part of the Protection File maintained for the project.\n\nPHASE 4 – ENGINEERING DECISION"
+  },
+  {
+   "num": "7",
+   "heading": "Following inspection, the Fiber Protection Officer shall determine",
+   "text": "the appropriate protection option.\nOption A – Fiber can remain in-situ\nApplicable where: Checklist guide\ni. Adequate clearance exists.\nii. Excavation will not undermine the fiber.\niii. No heavy compaction directly above fiber.\niv. Existing protection is sufficient.\n\nProtection measures:\ni. Install warning tape.\nii. Install temporary markers.\niii.Hand excavation within safety corridor.\niv. Continuous operator supervision.\nOption B – Additional Protection Required\nWhere excavation is close but relocation is unnecessary.\nSafeguard measures:\ni. Determination of exact cable route – The Fiber Protection Officer\nshall conduct electromagnetic cable locations if tracer wires were installed,\nground penetrating radar survey (GPR), or other options to detect and\naccurately locate buried fiber optic cables along the planned excavation\nroute.\n\nii. Mapping of exact cable route – Following the determination of exact\ncable route, the Fiber Protection Officer shall map the fiber disposition\nalong the planned excavation route.\niii. Positive Exposure of the Fiber - The Fiber Protection Officer shall\ncarefully expose the fiber by Hydrovac extraction (vacuum excavation where\navailable), hand digging/excavation etc. to accurately determine its alignment\nand depth before commencement of mechanical excavation.\niv. Escalation due to lack of adequate care by excavator – Where the\ndepth of the fiber optic cable has been exposed and the contractor\n(excavator) is observed not exercising adequate care (imminent threat of cut\nor on the first cut), the matter shall be escalated immediately to the State\nNSCDC and operator’s operations HQ for appropriate intervention not later\nthan one (1) hour after discovery.\nv. Verify the availability of existing reserve ducts before considering\ntemporary relocation.\nvi. Ensure all protection measures comply with applicable NCC technical\nstandards and relevant ITU-T Recommendations.\n\nOption C – Temporary Relocation\nTemporary relocation shall only be adopted where in-situ protection is not\ntechnically feasible. It shall apply where:\ni. Fiber lies directly within excavation envelop.\nii. Within bridge construction.\niii. Above drainage crossing.\niv. Road widening.\nv. Heavy machinery will pass directly over fiber.\nvi. Excavation depth exceeds fiber depth.\nor as may be determined by the NCC.\n\nTemporary relocation shall include:\ni. Alternative routing.\nii. Temporary reinforced duct installation. Service migration.\niii. Testing before cutover.\niv. Restoration after completion.\nOption D – Permanent Diversion\nApplicable where the original route cannot be retained. Compliance\nwith industry (NCC) standard practice.\nMANDATORY PRE EXCAVATION REQUIREMENTS\n\nThere shall be evidence of the following before mechanical excavation begins:\na. Route verification certificate\nb. Risk assessment certificate\nc. Joint inspection certificate/report.\nd. Emergency contact details.\n\nGENERAL GUIDELINES ESCALATION"
+  },
+  {
+   "num": "8",
+   "heading": "Immediate escalation shall occur where:",
+   "text": "i. Contractor refuses coordination.\nii. Contractor commences excavation without notice.\niii. Multiple fiber routes affected/threatened.\niv. National backbone involved.\nv. Public safety threatened (disruption to emergency responses,\nhospitals and security, banking and payment failures).\nvi. Risk of nationwide service disruption.\nvii. Access denied to operator.\nviii. And any other reason as may be deemed fit for escalation by ONSA/NCC.\n\nGOVERNMENT ENGAGEMENT"
+  },
+  {
+   "num": "9",
+   "heading": "Where cooperation is inadequate, the operator shall immediately",
+   "text": "notify:\ni. Appropriate State NSCDC Command (where the project is\nlocated).\nii. NCC.\niii. Federal or State Ministry supervising the project.\niv. Project Engineer.\nv. Operators shall contact the NSCDC Command with jurisdiction over\nthe project location, not the location of their regional office.\nvi. Intervention requests should be submitted within 12 hours of\nidentifying the need to above mentioned institutions. More so, within 24\nhours to ONSA from NSCDC, NCC etc. if necessary.\n\nSITE SUPERVISION"
+  },
+  {
+   "num": "10",
+   "heading": "Operator representative shall remain on site during:",
+   "text": "i. Trial pits.\nii. Mechanical excavation near fiber.\niii. Crossing works.\niv. Fiber exposure.\nv. Relocation.\nvi. Backfilling.\nvii. It is prohibited to undertake hand excavation, mechanical excavation,\ntrenching or other ground disturbing activities within the prescribed one (1)\nmeter protection buffer of fiber optic infrastructure unless the work is\ncarried out under the direct supervision of a designated Fiber Protection\nOfficer. The designated Fiber Protection Officer shall remain physically\npresent throughout the excavation activities. Furthermore, the Fiber\nProtection Officer shall ensure that the fiber route has been positively\nidentified, verify that all prescribed protective measure(s) have been\nimplemented and have the authority to immediately suspend the work where\n\nthere is a risk of damage to the fiber optic infrastructure.\nThe Fiber Protection Officer shall order for temporary suspension of\nexcavation where immediate danger to fiber exists to review options.\n\nINCIDENT RESPONSE"
+  },
+  {
+   "num": "11",
+   "heading": "If fiber is damaged:",
+   "text": "Immediate actions:\ni. The Fiber Protection Officer is to request\nsupervisor to stop excavation immediately.\nii. Secure the damaged fiber.\niii. Notify Network Operations Centre.\niv. Notify Regional Management.\nv. Notify NSCDC.\nvi. Notify NCC where required.\nvii. Dispatch restoration team.\nviii. Document evidence.\nix. Record GPS coordinates.\nx. Estimate service impact.\n\nRESTORATION\n\nRESTORATION SLA\nSN ACTIVITY TARGET TIME\n(a) (b) (c)\n1 Restoration Not later than 30 minutes of incidence\ncommencement\n\n2 Temporary restoration 2 hours\n3 Permanent restoration 24 hours"
+  },
+  {
+   "num": "12",
+   "heading": "following repairs:",
+   "text": "i. Test fiber attenuation.\nii. Restore redundancy.\niii. Update GIS records.\niv. Replace route markers.\nv. Close incident report.\nvi. Any other additional requirements as may be considered necessary by\nONSA/NCC.\nPOST-PROJECT REVIEW"
+  },
+  {
+   "num": "13",
+   "heading": "The operator shall install updated fiber route markers where applicable",
+   "text": "for future awareness. Furthermore, within seven days after project\ncompletion:\ni. Review lessons learnt.\nii. Update route records.\niii. Update risk register.\niv. Recommend permanent improvements.\nv. Submit post project reviews to NCC and ONSA\n\nMINIMUM COMPETENCY REQUIREMENTS"
+  },
+  {
+   "num": "14",
+   "heading": "Every operator shall designate a Fiber Protection Coordinator",
+   "text": "responsible for:\ni. Maintaining an up-to-date contact directory for all State NSCDC\nCommands and relevant NCC offices.\nii. Training field engineers on this Guideline while conducting periodic\ndrills.\niii. Ensuring timely preparation and dispatch of intervention\nrequests.\niv. Maintaining a database of fiber routes, high-risk construction\nzones, and ongoing excavation projects.\nv. Coordinating with construction companies\nensure protection measures are implemented.\n\nIn the event of an update of competency requirements, the operator shall still be\nobligated to ensure compliance.\n\nESCALATION MATRIX\nSN RISK LEVEL ACTION REQUIRED\n(a) (b) (c)\n1 Low risk Site manager manages\n2 Medium risk Notify regional manager\n3 High risk Notify operators headquarters\n4 Critical risk Immediate notification to NSCDC\nand NCC\n\nRESPONSE TIME TARGET/ REQUIREMENT\nSN ACTIVITY TARGET TIME\n(a) (b) (c)\n1 Register project Within 24 hours upon notice of any\nplanned excavation within or near fiber\nroute\n2 Assign engineer 24 hours\n3 Site inspection 48 hours\n4 Engineering decision 72 hours\n5 Intervention request Within 12 hours of identifying need\n6 Emergency response to Immediate\nfiber damage\n7 Incident report Within 12 hours\n8 Post-project review Within 7 days of project completion\n\nGUIDELINE COMPLIANCE INDICATORS\nSN KPI'S\n1 100% notification before excavation\n\n2 Joint inspection completed within 48 hours of notification\n\n3 Zero avoidable fibre cuts due to construction activities\n\n4 95% restoration within SLA\n\nCONCLUSION"
+  },
+  {
+   "num": "15",
+   "heading": "This Frameowrk addresses the operational shortcomings observed",
+   "text": "within the sector by clearly defining who acts, when they act, what decision\nthey must make, when to escalate, and whom to contact. It shifts operators\nfrom being passive observers of fiber cuts to proactive managers of\ninfrastructure protection, consistent with the objectives of the CNII Order\n2024. However, nothing in this Guideline shall be construed as relieving\noperators of their duties to adopt any additional precautionary measures\nbeyond those expressly provided herein, when necessary to ensure the\nprotection of fiber optics infrastructure during construction and related\nactivities. This approved Industry Code of Practice on Fiber Protection\nDuring Excavation, Road Construction and related activities shall be\ndisseminated to all relevant employees of the operators and appropriate\ntraining shall be provided to staff whose responsibilities involve working in\nproximity to fiber optic infrastructure.\n\nPage 15 of 15"
+  }
+ ],
+ "parser": 2
+}

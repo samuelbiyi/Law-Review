@@ -250,6 +250,7 @@
    "https://sec.gov.ng/for-investors/keep-track-of-circulars/sec-corporate-governance-guideline-and-revised-form-01/",
    "https://sec.gov.ng/for-investors/keep-track-of-circulars/sec-financial-statements-duly-audited-over-the-years/",
    "https://sec.gov.ng/for-investors/keep-track-of-circulars/sec-nigeria-constitutes-regulatory-incubation-advisory-committee-to-strengthen-governance-of-digital-asset-innovation/",
+   "https://sec.gov.ng/for-investors/keep-track-of-circulars/sec-nigeria-grants-approvals-to-digital-asset-exchanges-and-other-virtual-asset-service-providers/",
    "https://sec.gov.ng/for-investors/keep-track-of-circulars/sec-nigeria-launches-regulatory-hub-for-stronger-oversight-and-inter-agency-correspondence/",
    "https://sec.gov.ng/for-investors/keep-track-of-circulars/sec-nigeria-takes-over-leadership-of-the-west-africa-securities-regulators-association-wasra/",
    "https://sec.gov.ng/for-investors/keep-track-of-circulars/sec-nse-streamline-listing-process-to-encourage-more-listings/",
@@ -2532,6 +2533,12 @@
   },
   "https://nitda.gov.ng/wp-content/uploads/2020/11/PIA-Registration-Forms-Final1.pdf": {
    "lid": "nitda-public-internet-access"
+  },
+  "https://sec.gov.ng/for-investors/keep-track-of-circulars/sec-nigeria-grants-approvals-to-digital-asset-exchanges-and-other-virtual-asset-service-providers/": {
+   "lid": "sec-sec-nigeria-grants-approvals-to-digital-asset-exchanges-and-other-virtual-asset-service-providers-publishe"
+  },
+  "https://ncc.gov.ng/sites/default/files/2026-12/Draft-SoP-Framework-for-the-Protection-of-Fibre-Infrastructure-in-Nigeria.pdf": {
+   "lid": "ncc-draft-sop-framework-for-the-protection-of-fibre-infrastructure-in-nigeria-consultation-paper-c9964"
   }
  },
  "queue": {

@@ -8149,6 +8149,20 @@
   "regulator": "NCC",
   "instrument": "Regulations"
  },
+ "ncc-draft-sop-framework-for-the-protection-of-fibre-infrastructure-in-nigeria-consultation-paper": {
+  "title": "Draft SoP Framework for the Protection of Fibre Infrastructure in Nigeria Consultation Paper (NCC)",
+  "cap": null,
+  "collection": "Framework (NCC)",
+  "jurisdiction": "Federal",
+  "year": 2026,
+  "status": "Issued by the Nigerian Communications Commission",
+  "text_hash": "be0996885bdea19b",
+  "sections": 15,
+  "origin": "regulator:NCC",
+  "source_url": "https://ncc.gov.ng/sites/default/files/2026-12/Draft-SoP-Framework-for-the-Protection-of-Fibre-Infrastructure-in-Nigeria.pdf",
+  "regulator": "NCC",
+  "instrument": "Framework"
+ },
  "ncc-draft-spectrum-roadmap-for-the-communications-sector-2025-to-2030": {
   "title": "Draft Spectrum Roadmap for the Communications Sector 2025 to 2030 (NCC)",
   "cap": null,
@@ -18097,6 +18111,20 @@
   "sections": 1,
   "origin": "regulator:SEC",
   "source_url": "https://sec.gov.ng/for-investors/keep-track-of-circulars/sec-nigeria-constitutes-regulatory-incubation-advisory-committee-to-strengthen-governance-of-digital-asset-innovation/",
+  "regulator": "SEC",
+  "instrument": "Circular"
+ },
+ "sec-sec-nigeria-grants-approvals-to-digital-asset-exchanges-and-other-virtual-asset-service-providers-publishe": {
+  "title": "SEC NIGERIA Grants Approvals To Digital Asset Exchanges And Other Virtual Asset Service Providers Published: December 11, 2026",
+  "cap": null,
+  "collection": "Circular (SEC)",
+  "jurisdiction": "Federal",
+  "year": 2026,
+  "status": "Issued by the Securities and Exchange Commission",
+  "text_hash": "7ea2c2481f38c246",
+  "sections": 1,
+  "origin": "regulator:SEC",
+  "source_url": "https://sec.gov.ng/for-investors/keep-track-of-circulars/sec-nigeria-grants-approvals-to-digital-asset-exchanges-and-other-virtual-asset-service-providers/",
   "regulator": "SEC",
   "instrument": "Circular"
  },
