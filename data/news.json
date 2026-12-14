@@ -3146,7 +3146,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "585b66a85f83a40d": {
    "headline": "Police arraign man for allegedly kidnapping , killing victims",
@@ -19647,7 +19650,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "06eae50b629ebe4c": {
    "headline": "Media , ICPC strengthen partnership against maritime corrupti",
@@ -30068,7 +30074,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ff42a41e08bd83dc": {
    "headline": "FCC lifts suspension on Customs recruitment training",
@@ -31165,7 +31174,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ac2e426af54e13da": {
    "headline": "Ogun assembly passes state police bill",
@@ -38725,7 +38737,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Bing News)"
+   "method": "named in headline or summary (Bing News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "7b57442cea861673": {
    "headline": "New Electoral Act: CSOs want INEC to set new dates for 2023 general elections",
@@ -40875,7 +40890,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ba9532a9b364e478": {
    "headline": "VP Shettima To States : End Reliance On FG , Take Control Of Your Own Electricity Now",
@@ -42656,7 +42674,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "bdd834f467de12c4": {
    "headline": "Gathering of Opposition Parties Against Tinubu and APC : What Is the Real Agenda ? - By Tochukwu Jimo Obi",
@@ -44134,7 +44155,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "8cfb6bc3d6e2d23f": {
    "headline": "Omo - Agege rejects judgment nullifying senatorial ticket , vows to appeal",
@@ -44324,7 +44348,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (GDELT)"
+   "method": "named in article text (GDELT)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "b9479ab62d031a4f": {
    "headline": "SDP candidate faults Fintiri over campaign billboard restric",
@@ -46340,7 +46367,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "64dcd2a463491c02": {
    "headline": "Human Rights Day 2026: Nigeria Cannot Enforce The Law Through Institutions That Disregard It, By Okechukwu Nwanguma",
@@ -46353,7 +46383,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "dbe9b86df9139304": {
    "headline": "FG to strengthen Human Rights Commission, review Justice System – Fagbemi",
@@ -46512,7 +46545,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "b7bf3421c9fd4a09": {
    "headline": "Further reform of criminal justice law, constitution amendment pull stakeholders",
@@ -46683,7 +46719,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "f28feb67f70ee7a7": {
    "headline": "‘Eradication of Torture, Needs Collaboration of All Stakeholders’",
@@ -46709,7 +46748,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "fd8732cb15743aa0": {
    "headline": "FG working to end torture in Nigeria, says Solicitor-General",
@@ -46761,7 +46803,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "c6e695f0cd0a6ac4": {
    "headline": "A general introduction to the banking regulatory regime in Nigeria",
@@ -46866,7 +46911,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "e932a6c85fd2430f": {
    "headline": "Redefining AML Compliance: Understanding CBN’s Baseline Standards ForcAutomated AML Solutions For Financial Institutions",
@@ -46879,7 +46927,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "2914d1a848dc8755": {
    "headline": "Keystone Bank assures customers of smooth operations under new CEO",
@@ -46892,7 +46943,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "c7160f13cee80599": {
    "headline": "CBN appoints Acting MD/CEO of Keystone Bank, reassures customers, others",
@@ -46905,7 +46959,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "58037357a5fc4662": {
    "headline": "CBN appoints Murtala Mohammed as Acting MD/CEO of Keystone Bank",
@@ -46918,7 +46975,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "e69cab664a5e0fe1": {
    "headline": "CBN Revokes Licences Of 46 Microfinance Banks Over Regulatory Violations, Insolvency",
@@ -46983,7 +47043,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "71070fa65b225a2e": {
    "headline": "Nigeria Strengthens Child Protection Through Proposed Legal Reforms",
@@ -46996,7 +47059,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "9bf406b5d0981de1": {
    "headline": "Delta Child Activist Aghogho Files Application For ECOWAS Court’s Leave To Expand Case Against Nigeria",
@@ -47389,7 +47455,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "ca0d9a7c0758536b": {
    "headline": "Tinubu has signed state police into the constitution for the first time since 1999",
@@ -47887,7 +47956,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "772e15a3e2483fe2": {
    "headline": "Yusuf’s Campaign Violates Electoral Act",
@@ -47900,7 +47972,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "bb5c1c399dfaee7f": {
    "headline": "Dangote, BUA, others flout Electoral Act with billions in donations to Kano governor",
@@ -47913,7 +47988,10 @@
    "kinds": [
     "reform"
    ],
-   "method": "named in headline or summary (Google News)"
+   "method": "named in headline or summary (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "4abe7982f2ad0f3f": {
    "headline": "Violation Of Electoral Act — Court Voids Nominations Of Chinyeaka Ohaa, Other NDC Candidates In Enugu, Orders Fresh Primaries",
@@ -47939,7 +48017,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "208d204ff1afe653": {
    "headline": "IGP threatens politicians, supporters with prosecution over electoral offences",
@@ -48004,7 +48085,10 @@
    "kinds": [
     "general"
    ],
-   "method": "named in article text (search match) (Google News)"
+   "method": "named in article text (search match) (Google News)",
+   "review": {
+    "skipped": "report not readable"
+   }
   },
   "2cde3a866c50639a": {
    "headline": "APC Tells INEC to Enforce Supreme Court Ruling On Party Membership Registers",

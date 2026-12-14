@@ -108449,6 +108449,14 @@
    0.7
   ],
   [
+   "sec-sec-nigeria-grants-approvals-to-digital-asset-exchanges-and-other-virtual-asset-service-providers-publishe",
+   "1",
+   "investments-and-securities-act-2007-2007",
+   null,
+   "ref_external",
+   0.7
+  ],
+  [
    "sec-sec-nigeria-takes-over-leadership-of-the-west-africa-securities-regulators-association-wasra-published-jun",
    "1",
    "investments-and-securities-act-2007-2007",
@@ -125407,6 +125415,7 @@
   "ncc-draft-licensing-regulations-2025": {},
   "ncc-draft-numbering-plan-regulations-2023-draft-regulations-related-to-numbering-in-nigeria-under-the-nigerian": {},
   "ncc-draft-quality-of-service-regulations-2023-draft-quality-of-service-regulations-for-the-nigerian-communicat": {},
+  "ncc-draft-sop-framework-for-the-protection-of-fibre-infrastructure-in-nigeria-consultation-paper": {},
   "ncc-draft-spectrum-roadmap-for-the-communications-sector-2025-to-2030": {},
   "ncc-emerging-technologies-competition-2019-list-of-project-proposals-submitted-for-the-emerging-technologies-c": {},
   "ncc-emf-health-implication-of-the-mounting-of-telecomunications-mast-pdf": {},
@@ -127004,6 +127013,7 @@
   },
   "sec-sec-ng-approved-major-ammendments-to-rules-dec-1-v": {},
   "sec-sec-nigeria-constitutes-regulatory-incubation-advisory-committee-to-strengthen-governance-of-digital-asset": {},
+  "sec-sec-nigeria-grants-approvals-to-digital-asset-exchanges-and-other-virtual-asset-service-providers-publishe": {},
   "sec-sec-nigeria-takes-over-leadership-of-the-west-africa-securities-regulators-association-wasra-published-jun": {},
   "sec-sec-reorganizes-for-efficiency-published-january-16-2017": {},
   "sec-sec-statement-on-digital-assets-and-their-classification-and-treatment-of-september-11-2020": {
@@ -132347,6 +132357,9 @@
   "ncc-draft-quality-of-service-regulations-2023-draft-quality-of-service-regulations-for-the-nigerian-communicat": [
    "PDP Context Act",
    "Received Signal Code"
+  ],
+  "ncc-draft-sop-framework-for-the-protection-of-fibre-infrastructure-in-nigeria-consultation-paper": [
+   "Industry Code"
   ],
   "ncc-draft-spectrum-roadmap-for-the-communications-sector-2025-to-2030": [
    "Corrective Act",
