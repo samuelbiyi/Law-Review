@@ -95216,84 +95216,6 @@
   "kind": "issue"
  },
  {
-  "id": "d732b915ed79a727",
-  "law_id": "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011",
-  "law_title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011)",
-  "section": "2",
-  "section_heading": "In this Law: • l I",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“physicaldevelcpment” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "1a8961a9a77884df",
-  "law_id": "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011",
-  "law_title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011)",
-  "section": "2",
-  "section_heading": "In this Law: • l I",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“industrial -development” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "0279c521a6e796af",
-  "law_id": "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011",
-  "law_title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011)",
-  "section": "2",
-  "section_heading": "In this Law: • l I",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“regionalptan” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "65e773d631e2708b",
   "law_id": "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011",
   "law_title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011)",
@@ -95346,6 +95268,84 @@
   "kind": "issue"
  },
  {
+  "id": "d732b915ed79a727",
+  "law_id": "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011",
+  "law_title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011)",
+  "section": "2",
+  "section_heading": "In this Law: • l I",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“physicaldevelcpment” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "0279c521a6e796af",
+  "law_id": "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011",
+  "law_title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011)",
+  "section": "2",
+  "section_heading": "In this Law: • l I",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“regionalptan” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "1a8961a9a77884df",
+  "law_id": "a-law-to-establish-the-katsina-state-urban-and-regional-planning-board-and-for-connected-matters-law-no-2-of-2011",
+  "law_title": "A Law to Establish the Katsina State Urban and Regional Planning Board and for Connected Matters (Law No. 2 of 2011)",
+  "section": "2",
+  "section_heading": "In this Law: • l I",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“industrial -development” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "b367d37831596fd0",
   "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
   "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
@@ -95355,6 +95355,58 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“sanitary landfill” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "be538474668f5669",
+  "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
+  "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
+  "section": "2",
+  "section_heading": "In this Law, unless the context otherwise requires -",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“contaminant” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "6303fd450c4977a2",
+  "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
+  "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
+  "section": "2",
+  "section_heading": "In this Law, unless the context otherwise requires -",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“secured landfill” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -95424,84 +95476,6 @@
   "kind": "issue"
  },
  {
-  "id": "907387792243f45c",
-  "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
-  "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
-  "section": "2",
-  "section_heading": "In this Law, unless the context otherwise requires -",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“open dump” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "6303fd450c4977a2",
-  "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
-  "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
-  "section": "2",
-  "section_heading": "In this Law, unless the context otherwise requires -",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“secured landfill” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "be538474668f5669",
-  "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
-  "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
-  "section": "2",
-  "section_heading": "In this Law, unless the context otherwise requires -",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“contaminant” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "850b75e63aeb42f9",
   "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
   "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
@@ -95511,6 +95485,32 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“air pollution” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "907387792243f45c",
+  "law_id": "abia-state-environmental-protection-agency-law-chapter-11-1994",
+  "law_title": "Abia State Environmental Protection Agency Law, Chapter 11, 1994",
+  "section": "2",
+  "section_heading": "In this Law, unless the context otherwise requires -",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“open dump” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -95563,58 +95563,6 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“Commissioner” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "1285e5d42b353eba",
-  "law_id": "anambra-state-water-corporation-law-chapter-150-of-1976",
-  "law_title": "Anambra State Water Corporation Law, Chapter 150 of 1976",
-  "section": "2",
-  "section_heading": "In this Law-                                                             Interpretation.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“the Corporation” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "37d4c606b580d5f2",
-  "law_id": "anambra-state-water-corporation-law-chapter-150-of-1976",
-  "law_title": "Anambra State Water Corporation Law, Chapter 150 of 1976",
-  "section": "2",
-  "section_heading": "In this Law-                                                             Interpretation.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“domestic supply” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -95710,15 +95658,15 @@
   "kind": "issue"
  },
  {
-  "id": "27a3acdffdf40899",
-  "law_id": "business-facilitation-miscellaneous-provisions-act-no-5-of-2022",
-  "law_title": "Business Facilitation (Miscellaneous Provisions) Act, no. 5 of 2022",
-  "section": "10",
-  "section_heading": "Section 222 of the Principal Act is amended by inserting in subsection",
+  "id": "37d4c606b580d5f2",
+  "law_id": "anambra-state-water-corporation-law-chapter-150-of-1976",
+  "law_title": "Anambra State Water Corporation Law, Chapter 150 of 1976",
+  "section": "2",
+  "section_heading": "In this Law-                                                             Interpretation.",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“financial instruments” is defined in section 10 but not used anywhere else in the Act.",
+  "quote": "“domestic supply” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -95736,15 +95684,15 @@
   "kind": "issue"
  },
  {
-  "id": "b8d7f89e9fc8b9aa",
-  "law_id": "business-facilitation-miscellaneous-provisions-act-no-5-of-2022",
-  "law_title": "Business Facilitation (Miscellaneous Provisions) Act, no. 5 of 2022",
-  "section": "10",
-  "section_heading": "Section 222 of the Principal Act is amended by inserting in subsection",
+  "id": "1285e5d42b353eba",
+  "law_id": "anambra-state-water-corporation-law-chapter-150-of-1976",
+  "law_title": "Anambra State Water Corporation Law, Chapter 150 of 1976",
+  "section": "2",
+  "section_heading": "In this Law-                                                             Interpretation.",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“financial collateral” is defined in section 10 but not used anywhere else in the Act.",
+  "quote": "“the Corporation” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -95788,6 +95736,32 @@
   "kind": "issue"
  },
  {
+  "id": "27a3acdffdf40899",
+  "law_id": "business-facilitation-miscellaneous-provisions-act-no-5-of-2022",
+  "law_title": "Business Facilitation (Miscellaneous Provisions) Act, no. 5 of 2022",
+  "section": "10",
+  "section_heading": "Section 222 of the Principal Act is amended by inserting in subsection",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“financial instruments” is defined in section 10 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "55f7036fa53116f5",
   "law_id": "business-facilitation-miscellaneous-provisions-act-no-5-of-2022",
   "law_title": "Business Facilitation (Miscellaneous Provisions) Act, no. 5 of 2022",
@@ -95797,6 +95771,32 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“security interest” is defined in section 10 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "b8d7f89e9fc8b9aa",
+  "law_id": "business-facilitation-miscellaneous-provisions-act-no-5-of-2022",
+  "law_title": "Business Facilitation (Miscellaneous Provisions) Act, no. 5 of 2022",
+  "section": "10",
+  "section_heading": "Section 222 of the Principal Act is amended by inserting in subsection",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“financial collateral” is defined in section 10 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -95892,32 +95892,6 @@
   "kind": "issue"
  },
  {
-  "id": "e67b1d9020238d9a",
-  "law_id": "corrupt-practices-and-other-related-offences-act-cap-c31",
-  "law_title": "Corrupt Practices and Other Related Offences Act",
-  "section": "2",
-  "section_heading": "In this Act,",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Financial Institution” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "1054d5a4411c8f60",
   "law_id": "corrupt-practices-and-other-related-offences-act-cap-c31",
   "law_title": "Corrupt Practices and Other Related Offences Act",
@@ -95927,58 +95901,6 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“Money Instrument” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "0ed0b10ce831897d",
-  "law_id": "corrupt-practices-and-other-related-offences-act-cap-c31",
-  "law_title": "Corrupt Practices and Other Related Offences Act",
-  "section": "2",
-  "section_heading": "In this Act,",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Misappropriation” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "8f9a14ba4d925709",
-  "law_id": "corrupt-practices-and-other-related-offences-act-cap-c31",
-  "law_title": "Corrupt Practices and Other Related Offences Act",
-  "section": "2",
-  "section_heading": "In this Act,",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Local Government” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -96022,6 +95944,58 @@
   "kind": "issue"
  },
  {
+  "id": "e67b1d9020238d9a",
+  "law_id": "corrupt-practices-and-other-related-offences-act-cap-c31",
+  "law_title": "Corrupt Practices and Other Related Offences Act",
+  "section": "2",
+  "section_heading": "In this Act,",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Financial Institution” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "8f9a14ba4d925709",
+  "law_id": "corrupt-practices-and-other-related-offences-act-cap-c31",
+  "law_title": "Corrupt Practices and Other Related Offences Act",
+  "section": "2",
+  "section_heading": "In this Act,",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Local Government” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "2a659914b1b15a94",
   "law_id": "corrupt-practices-and-other-related-offences-act-cap-c31",
   "law_title": "Corrupt Practices and Other Related Offences Act",
@@ -96048,7 +96022,7 @@
   "kind": "issue"
  },
  {
-  "id": "fc7087175465b125",
+  "id": "0ed0b10ce831897d",
   "law_id": "corrupt-practices-and-other-related-offences-act-cap-c31",
   "law_title": "Corrupt Practices and Other Related Offences Act",
   "section": "2",
@@ -96056,7 +96030,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“s book” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“Misappropriation” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -96100,15 +96074,15 @@
   "kind": "issue"
  },
  {
-  "id": "46ae9c0d2a61c784",
-  "law_id": "counterfeit-and-fake-drugs-and-unwholesome-processed-foods-miscellaneous-provisions-act-cap-c34",
-  "law_title": "Counterfeit and Fake Drugs and Unwholesome Processed Foods Miscellaneous Provisions Act",
+  "id": "fc7087175465b125",
+  "law_id": "corrupt-practices-and-other-related-offences-act-cap-c31",
+  "law_title": "Corrupt Practices and Other Related Offences Act",
   "section": "2",
-  "section_heading": "Prohibition of sale, etc., of drugs or poisons in certain premises or places",
+  "section_heading": "In this Act,",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“appropriate authority” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“s book” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -96126,15 +96100,15 @@
   "kind": "issue"
  },
  {
-  "id": "af751380848f27df",
+  "id": "46ae9c0d2a61c784",
   "law_id": "counterfeit-and-fake-drugs-and-unwholesome-processed-foods-miscellaneous-provisions-act-cap-c34",
   "law_title": "Counterfeit and Fake Drugs and Unwholesome Processed Foods Miscellaneous Provisions Act",
-  "section": "12",
-  "section_heading": "Interpretation",
+  "section": "2",
+  "section_heading": "Prohibition of sale, etc., of drugs or poisons in certain premises or places",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Law enforcement officer” is defined in section 12 but not used anywhere else in the Act.",
+  "quote": "“appropriate authority” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -96187,6 +96161,32 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“Unwholesomeprocessed food product” is defined in section 12 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "af751380848f27df",
+  "law_id": "counterfeit-and-fake-drugs-and-unwholesome-processed-foods-miscellaneous-provisions-act-cap-c34",
+  "law_title": "Counterfeit and Fake Drugs and Unwholesome Processed Foods Miscellaneous Provisions Act",
+  "section": "12",
+  "section_heading": "Interpretation",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Law enforcement officer” is defined in section 12 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -96282,7 +96282,7 @@
   "kind": "issue"
  },
  {
-  "id": "76d6ce26b3baee9f",
+  "id": "182c092a843e761b",
   "law_id": "drugs-and-related-products-registration-regulations-2021-s-i-no-64-of-2021",
   "law_title": "Drugs and Related Products (Registration) Regulations, 2021. S.I. no. 64 of 2021",
   "section": "18",
@@ -96290,7 +96290,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Generic or Common name” is defined in section 18 but not used anywhere else in the Act.",
+  "quote": "“Fixed Dose Combination product” is defined in section 18 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -96308,7 +96308,7 @@
   "kind": "issue"
  },
  {
-  "id": "182c092a843e761b",
+  "id": "76d6ce26b3baee9f",
   "law_id": "drugs-and-related-products-registration-regulations-2021-s-i-no-64-of-2021",
   "law_title": "Drugs and Related Products (Registration) Regulations, 2021. S.I. no. 64 of 2021",
   "section": "18",
@@ -96316,7 +96316,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Fixed Dose Combination product” is defined in section 18 but not used anywhere else in the Act.",
+  "quote": "“Generic or Common name” is defined in section 18 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -96412,32 +96412,6 @@
   "kind": "issue"
  },
  {
-  "id": "12c9383c8d1ae9d3",
-  "law_id": "enugu-state-rural-development-authority-law",
-  "law_title": "Enugu State Rural Development Authority Law",
-  "section": "2",
-  "section_heading": "(1) In this Law -",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“social organization” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "8f50b5e796ebcc81",
   "law_id": "enugu-state-rural-development-authority-law",
   "law_title": "Enugu State Rural Development Authority Law",
@@ -96464,15 +96438,15 @@
   "kind": "issue"
  },
  {
-  "id": "0cb0089c15945d6d",
-  "law_id": "enugu-state-water-corporation-law",
-  "law_title": "Enugu State Water Corporation Law",
+  "id": "12c9383c8d1ae9d3",
+  "law_id": "enugu-state-rural-development-authority-law",
+  "law_title": "Enugu State Rural Development Authority Law",
   "section": "2",
-  "section_heading": "In this Law - Interpretation.",
+  "section_heading": "(1) In this Law -",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Executive Council” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“social organization” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -96516,6 +96490,32 @@
   "kind": "issue"
  },
  {
+  "id": "0cb0089c15945d6d",
+  "law_id": "enugu-state-water-corporation-law",
+  "law_title": "Enugu State Water Corporation Law",
+  "section": "2",
+  "section_heading": "In this Law - Interpretation.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Executive Council” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "7a7851bd3a9758f2",
   "law_id": "environmental-impact-assessment-procedures-and-charges-regulations-statutory-instrument-no-109-of-2021",
   "law_title": "Environmental Impact Assessment Procedures and Charges Regulations, Statutory Instrument no. 109 of 2021",
@@ -96542,6 +96542,32 @@
   "kind": "issue"
  },
  {
+  "id": "51fe24ba7db5349b",
+  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
+  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
+  "section": "2",
+  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“operator” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "635fe02e78d99060",
   "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
   "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
@@ -96551,58 +96577,6 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“water of the State” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "f4a6cfd353d6de9d",
-  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
-  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
-  "section": "2",
-  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“effluent limitation” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "f187d176b3429ded",
-  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
-  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
-  "section": "2",
-  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“disposal” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -96672,6 +96646,32 @@
   "kind": "issue"
  },
  {
+  "id": "f4a6cfd353d6de9d",
+  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
+  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
+  "section": "2",
+  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“effluent limitation” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "abf1d66ed9b2bb9e",
   "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
   "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
@@ -96681,6 +96681,32 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“new source” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "f187d176b3429ded",
+  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
+  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
+  "section": "2",
+  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“disposal” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -96724,32 +96750,6 @@
   "kind": "issue"
  },
  {
-  "id": "51fe24ba7db5349b",
-  "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
-  "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
-  "section": "2",
-  "section_heading": "In this Edict, unless the context otherwise requires:­          Interpreta­",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“operator” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "f4a526374999d5d5",
   "law_id": "environmental-protection-agency-law-chapter-51-of-1991",
   "law_title": "Environmental Protection Agency Law, Chapter 51 of 1991",
@@ -96776,7 +96776,7 @@
   "kind": "issue"
  },
  {
-  "id": "fbb0554eba90e572",
+  "id": "fc9e078fb905c2a0",
   "law_id": "export-incentives-and-miscellaneous-provisions-act-cap-e19",
   "law_title": "Export Incentives and Miscellaneous Provisions Act",
   "section": "12",
@@ -96784,7 +96784,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Manufacturedexporter” is defined in section 12 but not used anywhere else in the Act.",
+  "quote": "“Exportableproducts” is defined in section 12 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -96802,7 +96802,7 @@
   "kind": "issue"
  },
  {
-  "id": "fc9e078fb905c2a0",
+  "id": "fbb0554eba90e572",
   "law_id": "export-incentives-and-miscellaneous-provisions-act-cap-e19",
   "law_title": "Export Incentives and Miscellaneous Provisions Act",
   "section": "12",
@@ -96810,7 +96810,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Exportableproducts” is defined in section 12 but not used anywhere else in the Act.",
+  "quote": "“Manufacturedexporter” is defined in section 12 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -97010,58 +97010,6 @@
   "kind": "issue"
  },
  {
-  "id": "3a125a1ba4680981",
-  "law_id": "food-irradiation-regulations-2021-s-i-no-69-of-2021",
-  "law_title": "Food Irradiation Regulations 2021. S.I. no. 69 of 2021",
-  "section": "20",
-  "section_heading": "In these Regulations— Interpretation.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Domestic consumption” is defined in section 20 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "ea787fed4a924314",
-  "law_id": "food-irradiation-regulations-2021-s-i-no-69-of-2021",
-  "law_title": "Food Irradiation Regulations 2021. S.I. no. 69 of 2021",
-  "section": "20",
-  "section_heading": "In these Regulations— Interpretation.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Main Ingredient” is defined in section 20 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "c266c9eb9bfcd475",
   "law_id": "food-irradiation-regulations-2021-s-i-no-69-of-2021",
   "law_title": "Food Irradiation Regulations 2021. S.I. no. 69 of 2021",
@@ -97114,6 +97062,58 @@
   "kind": "issue"
  },
  {
+  "id": "3a125a1ba4680981",
+  "law_id": "food-irradiation-regulations-2021-s-i-no-69-of-2021",
+  "law_title": "Food Irradiation Regulations 2021. S.I. no. 69 of 2021",
+  "section": "20",
+  "section_heading": "In these Regulations— Interpretation.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Domestic consumption” is defined in section 20 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "ea787fed4a924314",
+  "law_id": "food-irradiation-regulations-2021-s-i-no-69-of-2021",
+  "law_title": "Food Irradiation Regulations 2021. S.I. no. 69 of 2021",
+  "section": "20",
+  "section_heading": "In these Regulations— Interpretation.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Main Ingredient” is defined in section 20 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "16f13b1297ca4e33",
   "law_id": "food-irradiation-regulations-2021-s-i-no-69-of-2021",
   "law_title": "Food Irradiation Regulations 2021. S.I. no. 69 of 2021",
@@ -97123,58 +97123,6 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“Licensing of Facility” is defined in section 20 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "daa9e8182c8467e9",
-  "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
-  "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
-  "section": "2",
-  "section_heading": "In this Law-                                                            I n1cq.1rclal ion.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“working plan” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "093e3a8ca3d45226",
-  "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
-  "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
-  "section": "2",
-  "section_heading": "In this Law-                                                            I n1cq.1rclal ion.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“protected minor forest produce” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -97244,7 +97192,7 @@
   "kind": "issue"
  },
  {
-  "id": "5073de3ffee3bf55",
+  "id": "daa9e8182c8467e9",
   "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
   "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
   "section": "2",
@@ -97252,33 +97200,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Assistant Conservator” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "fd27cc9bd861db2f",
-  "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
-  "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
-  "section": "2",
-  "section_heading": "In this Law-                                                            I n1cq.1rclal ion.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“to take minor forest produce” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“working plan” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -97322,6 +97244,58 @@
   "kind": "issue"
  },
  {
+  "id": "fd27cc9bd861db2f",
+  "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
+  "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
+  "section": "2",
+  "section_heading": "In this Law-                                                            I n1cq.1rclal ion.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“to take minor forest produce” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "093e3a8ca3d45226",
+  "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
+  "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
+  "section": "2",
+  "section_heading": "In this Law-                                                            I n1cq.1rclal ion.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“protected minor forest produce” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "e73a61c2207aac75",
   "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
   "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
@@ -97331,6 +97305,32 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“communal lands” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "5073de3ffee3bf55",
+  "law_id": "forest-law-chapter-49-e-r-n-no-41-of-1955",
+  "law_title": "Forest Law, Chapter 49, E.R.N. no. 41 of 1955",
+  "section": "2",
+  "section_heading": "In this Law-                                                            I n1cq.1rclal ion.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Assistant Conservator” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -97374,7 +97374,7 @@
   "kind": "issue"
  },
  {
-  "id": "5a13dba1f89bcdb1",
+  "id": "ac73d44a76eafc3f",
   "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
   "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
   "section": "60",
@@ -97382,33 +97382,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“base minimum capital” is defined in section 60 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "f0d80abbc2ee8d15",
-  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
-  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
-  "section": "60",
-  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“insider trading” is defined in section 60 but not used anywhere else in the Act.",
+  "quote": "“control” is defined in section 60 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -97452,7 +97426,7 @@
   "kind": "issue"
  },
  {
-  "id": "3c27af0b604e3134",
+  "id": "bd6444eb69aa7287",
   "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
   "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
   "section": "60",
@@ -97460,319 +97434,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“intra-day contract” is defined in section 60 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "d3034c365eaf542f",
-  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
-  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
-  "section": "60",
-  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“company board” is defined in section 60 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "f9a1066c06303663",
-  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
-  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
-  "section": "60",
-  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“day-ahead contract” is defined in section 60 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "89d28ddb6e447aa1",
-  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
-  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
-  "section": "60",
-  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“proprietary member” is defined in section 60 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "ac73d44a76eafc3f",
-  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
-  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
-  "section": "60",
-  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“control” is defined in section 60 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "19f8e5e89804678e",
-  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
-  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
-  "section": "60",
-  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“market or gas market” is defined in section 60 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "6b42d2f9f2276cc6",
-  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
-  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
-  "section": "60",
-  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Million British Thermal Units or MMBTU” is defined in section 60 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "b2d0f8978fbc43e5",
-  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
-  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
-  "section": "60",
-  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“automated audit trail” is defined in section 60 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "a29bd99aab0615b6",
-  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
-  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
-  "section": "60",
-  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Network Code” is defined in section 60 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "f66171ab93dfdaa9",
-  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
-  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
-  "section": "60",
-  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“trading and clearing member” is defined in section 60 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "b74c29ed9e52fa40",
-  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
-  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
-  "section": "60",
-  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“transaction period” is defined in section 60 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "4dbace7303e22174",
-  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
-  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
-  "section": "60",
-  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“gas aggregator” is defined in section 60 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "d9e5677137a2083c",
-  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
-  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
-  "section": "60",
-  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“company” is defined in section 60 but not used anywhere else in the Act.",
+  "quote": "“safe liquid investment” is defined in section 60 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -97816,6 +97478,84 @@
   "kind": "issue"
  },
  {
+  "id": "4dbace7303e22174",
+  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
+  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
+  "section": "60",
+  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“gas aggregator” is defined in section 60 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "89d28ddb6e447aa1",
+  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
+  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
+  "section": "60",
+  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“proprietary member” is defined in section 60 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "d3034c365eaf542f",
+  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
+  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
+  "section": "60",
+  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“company board” is defined in section 60 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "82b573f3777e3c54",
   "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
   "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
@@ -97825,6 +97565,136 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“net worth” is defined in section 60 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "f0d80abbc2ee8d15",
+  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
+  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
+  "section": "60",
+  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“insider trading” is defined in section 60 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "b2d0f8978fbc43e5",
+  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
+  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
+  "section": "60",
+  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“automated audit trail” is defined in section 60 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "f9a1066c06303663",
+  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
+  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
+  "section": "60",
+  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“day-ahead contract” is defined in section 60 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "19f8e5e89804678e",
+  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
+  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
+  "section": "60",
+  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“market or gas market” is defined in section 60 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "a29bd99aab0615b6",
+  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
+  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
+  "section": "60",
+  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Network Code” is defined in section 60 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -97868,6 +97738,136 @@
   "kind": "issue"
  },
  {
+  "id": "f66171ab93dfdaa9",
+  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
+  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
+  "section": "60",
+  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“trading and clearing member” is defined in section 60 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "5a13dba1f89bcdb1",
+  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
+  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
+  "section": "60",
+  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“base minimum capital” is defined in section 60 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "b74c29ed9e52fa40",
+  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
+  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
+  "section": "60",
+  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“transaction period” is defined in section 60 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "6b42d2f9f2276cc6",
+  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
+  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
+  "section": "60",
+  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Million British Thermal Units or MMBTU” is defined in section 60 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "3c27af0b604e3134",
+  "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
+  "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
+  "section": "60",
+  "section_heading": "Parties to a gas supply, purchase and transportation agreement in",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“intra-day contract” is defined in section 60 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "7bfee0f9e4250c8a",
   "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
   "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
@@ -97894,7 +97894,7 @@
   "kind": "issue"
  },
  {
-  "id": "bd6444eb69aa7287",
+  "id": "d9e5677137a2083c",
   "law_id": "gas-trading-and-settlement-regulations-statutory-instrument-no-12-of-2023",
   "law_title": "Gas Trading and Settlement Regulations, Statutory Instrument no. 12 of 2023",
   "section": "60",
@@ -97902,7 +97902,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“safe liquid investment” is defined in section 60 but not used anywhere else in the Act.",
+  "quote": "“company” is defined in section 60 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -97972,7 +97972,7 @@
   "kind": "issue"
  },
  {
-  "id": "b1dcef106b894fc7",
+  "id": "5b14be568ea850ca",
   "law_id": "kaduna-state-community-and-social-development-agency-law-no-4-0f-2020",
   "law_title": "Kaduna State Community and Social Development Agency Law, No. 4 0f 2020",
   "section": "3",
@@ -97980,7 +97980,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Operations Manual” is defined in section 3 but not used anywhere else in the Act.",
+  "quote": "“Stakeholder” is defined in section 3 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -97998,7 +97998,7 @@
   "kind": "issue"
  },
  {
-  "id": "5b14be568ea850ca",
+  "id": "20604194e3f294d6",
   "law_id": "kaduna-state-community-and-social-development-agency-law-no-4-0f-2020",
   "law_title": "Kaduna State Community and Social Development Agency Law, No. 4 0f 2020",
   "section": "3",
@@ -98006,7 +98006,33 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Stakeholder” is defined in section 3 but not used anywhere else in the Act.",
+  "quote": "“Social fund” is defined in section 3 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "b1dcef106b894fc7",
+  "law_id": "kaduna-state-community-and-social-development-agency-law-no-4-0f-2020",
+  "law_title": "Kaduna State Community and Social Development Agency Law, No. 4 0f 2020",
+  "section": "3",
+  "section_heading": "In this Law, .unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Operations Manual” is defined in section 3 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -98076,15 +98102,15 @@
   "kind": "issue"
  },
  {
-  "id": "20604194e3f294d6",
-  "law_id": "kaduna-state-community-and-social-development-agency-law-no-4-0f-2020",
-  "law_title": "Kaduna State Community and Social Development Agency Law, No. 4 0f 2020",
-  "section": "3",
-  "section_heading": "In this Law, .unless the context otherwise requires:",
+  "id": "216745155c1ce116",
+  "law_id": "land-instruments-preparation-and-registration-law-chapter-75-of-1917",
+  "law_title": "Land Instruments (Preparation and Registration) Law, chapter 75 of 1917",
+  "section": "2",
+  "section_heading": "In this u1w-",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Social fund” is defined in section 3 but not used anywhere else in the Act.",
+  "quote": "“local juclgnwnt” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -98111,32 +98137,6 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“office” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "216745155c1ce116",
-  "law_id": "land-instruments-preparation-and-registration-law-chapter-75-of-1917",
-  "law_title": "Land Instruments (Preparation and Registration) Law, chapter 75 of 1917",
-  "section": "2",
-  "section_heading": "In this u1w-",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“local juclgnwnt” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -98232,7 +98232,7 @@
   "kind": "issue"
  },
  {
-  "id": "fbb0c7a6aaec2f69",
+  "id": "d4e9a8f90af87aad",
   "law_id": "money-laundering-prohibition-act-amended-2012",
   "law_title": "MONEY LAUNDERING PROHIBITION ACT (AMENDED) 2012",
   "section": "13",
@@ -98240,7 +98240,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“beneficiary” is defined in section 13 but not used anywhere else in the Act.",
+  "quote": "“competent authority” is defined in section 13 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -98258,7 +98258,7 @@
   "kind": "issue"
  },
  {
-  "id": "d4e9a8f90af87aad",
+  "id": "fbb0c7a6aaec2f69",
   "law_id": "money-laundering-prohibition-act-amended-2012",
   "law_title": "MONEY LAUNDERING PROHIBITION ACT (AMENDED) 2012",
   "section": "13",
@@ -98266,7 +98266,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“competent authority” is defined in section 13 but not used anywhere else in the Act.",
+  "quote": "“beneficiary” is defined in section 13 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -98388,32 +98388,6 @@
   "kind": "issue"
  },
  {
-  "id": "5f34d941a32c5307",
-  "law_id": "national-crop-varieties-and-livestock-breeds-registration-etc-act-cap-n27",
-  "law_title": "National Crop Varieties and Livestock Breeds Registration etc. Act",
-  "section": "10",
-  "section_heading": "Interpretation",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Crop variety and livestock breed” is defined in section 10 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "bcfebc131284a40e",
   "law_id": "national-crop-varieties-and-livestock-breeds-registration-etc-act-cap-n27",
   "law_title": "National Crop Varieties and Livestock Breeds Registration etc. Act",
@@ -98440,847 +98414,15 @@
   "kind": "issue"
  },
  {
-  "id": "dc14ed5fb2221acc",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "id": "5f34d941a32c5307",
+  "law_id": "national-crop-varieties-and-livestock-breeds-registration-etc-act-cap-n27",
+  "law_title": "National Crop Varieties and Livestock Breeds Registration etc. Act",
+  "section": "10",
+  "section_heading": "Interpretation",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Toxic Chemical” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "073749799f00ec0e",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Waste Generator” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "e1d26b37d2c38bdb",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Small scale business” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "974b583b39ad544b",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Holder” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "932197e3d80f6acb",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Construction and demolition debris” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "d84aa4db07169b29",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Fly-tipping” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "e6b79ae40107c674",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Leaf and yard waste” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "04e772cd3f7f8967",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Biodegradable substance” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "53c1c577406b8a0f",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Incinerator” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "5bae394837612c7c",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Special products” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "9f0193c81c896332",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Private event” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "adc2576b8a55ca00",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Large-scale developments” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "2b612fbc08def268",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Occupants” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "26d6f924f1fe0884",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Vehicles” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "25e96bc4575f3d71",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Reprocessing” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "14ce8aa0c1bcb916",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Sludge” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "1b611c5cf32ccd01",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Waste processing” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "52abc0227f46e044",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Recycling of waste” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "6989620c7481c9e5",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Waste handling” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "1c755d491fc5f681",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Commercial distribution” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "e7331ab5dd8c8253",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Medium Scale Business” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "d89bd128000e722b",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Waste management” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "706e2b21a1bee9ee",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Packaging waste” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "7103905e1fea8926",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Waste recycling” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "e438d509469acef3",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Waste Recovery” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "e0057046fc958ff1",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Waste Manager” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "81722c5ab1e61616",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Applicant” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "a46616525f2e8ba5",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Compost” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "fad9973cb3011a73",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Sanitary landfill” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "65bd12ce106ef580",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Composting” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "14f8cc5f1d855eec",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Backyard composting” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "1dc299098e75eb40",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Community waste” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "51fa228bf03982fa",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Industry Stewardship Agreement” is defined in section 106 but not used anywhere else in the Act.",
+  "quote": "“Crop variety and livestock breed” is defined in section 10 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -99324,7 +98466,7 @@
   "kind": "issue"
  },
  {
-  "id": "1e3598151c0eeb1a",
+  "id": "04e772cd3f7f8967",
   "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
   "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
   "section": "106",
@@ -99332,293 +98474,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Scarp” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "f601c01affc786d3",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Waste treatment” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "953d70488543c6aa",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Waste Management Facility” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "0fdd1fc2ae94a66a",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Plastic bread wrapping” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "c5de9a4b905a397e",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Authorized agent” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "e21803e5765c957b",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Natural Environment” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "0a621ad7e2a3545e",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Municipal Solid Waste” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "941671a39a212c9e",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Large Scale Business” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "a026d2a0d0cc98d4",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Designated dumpsite” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "0782d6d9c1ce977c",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Litter” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "cd715b9a03dd27c4",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Segregation” is defined in section 106 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "5fe47909612aebb4",
-  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
-  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
-  "section": "106",
-  "section_heading": "In these Regulations, unless the context otherwise requires:",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“trade” is defined in section 106 but not used anywhere else in the Act.",
+  "quote": "“Biodegradable substance” is defined in section 106 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -99662,7 +98518,1151 @@
   "kind": "issue"
  },
  {
-  "id": "a0c9a39d6d9ff7c6",
+  "id": "1e3598151c0eeb1a",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Scarp” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "5bae394837612c7c",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Special products” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "14ce8aa0c1bcb916",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Sludge” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "adc2576b8a55ca00",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Large-scale developments” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "1dc299098e75eb40",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Community waste” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "e1d26b37d2c38bdb",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Small scale business” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "a026d2a0d0cc98d4",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Designated dumpsite” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "dc14ed5fb2221acc",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Toxic Chemical” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "9f0193c81c896332",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Private event” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "974b583b39ad544b",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Holder” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "2b612fbc08def268",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Occupants” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "932197e3d80f6acb",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Construction and demolition debris” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "0a621ad7e2a3545e",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Municipal Solid Waste” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "25e96bc4575f3d71",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Reprocessing” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "14f8cc5f1d855eec",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Backyard composting” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "1c755d491fc5f681",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Commercial distribution” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "e438d509469acef3",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Waste Recovery” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "c5de9a4b905a397e",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Authorized agent” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "706e2b21a1bee9ee",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Packaging waste” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "953d70488543c6aa",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Waste Management Facility” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "e21803e5765c957b",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Natural Environment” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "26d6f924f1fe0884",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Vehicles” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "941671a39a212c9e",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Large Scale Business” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "d84aa4db07169b29",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Fly-tipping” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "5fe47909612aebb4",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“trade” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "65bd12ce106ef580",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Composting” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "51fa228bf03982fa",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Industry Stewardship Agreement” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "a46616525f2e8ba5",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Compost” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "073749799f00ec0e",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Waste Generator” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "0fdd1fc2ae94a66a",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Plastic bread wrapping” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "81722c5ab1e61616",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Applicant” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "cd715b9a03dd27c4",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Segregation” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "0782d6d9c1ce977c",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Litter” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "e0057046fc958ff1",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Waste Manager” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "e7331ab5dd8c8253",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Medium Scale Business” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "52abc0227f46e044",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Recycling of waste” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "e6b79ae40107c674",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Leaf and yard waste” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "6989620c7481c9e5",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Waste handling” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "53c1c577406b8a0f",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Incinerator” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "d89bd128000e722b",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Waste management” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "f601c01affc786d3",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Waste treatment” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "7103905e1fea8926",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Waste recycling” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "fad9973cb3011a73",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Sanitary landfill” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "1b611c5cf32ccd01",
+  "law_id": "national-environmental-sanitation-and-wastes-control-regulations-2009",
+  "law_title": "National Environmental (Sanitation and Wastes Control) Regulations, 2009",
+  "section": "106",
+  "section_heading": "In these Regulations, unless the context otherwise requires:",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Waste processing” is defined in section 106 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "cfc242d4f5534f80",
   "law_id": "national-identity-management-commission-act-2007-licencing-of-the-frontend-services-of-the-national-identity-management-",
   "law_title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 LICENCING OF THE FRONTEND SERVICES OF THE NATIONAL IDENTITY MANAGEMENT COMMISSION, REGULATIONS, 2017",
   "section": "15",
@@ -99670,7 +99670,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Slip” is defined in section 15 but not used anywhere else in the Act.",
+  "quote": "“Identity Verification” is defined in section 15 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -99766,6 +99766,58 @@
   "kind": "issue"
  },
  {
+  "id": "156d65872dc0e40a",
+  "law_id": "national-identity-management-commission-act-2007-licencing-of-the-frontend-services-of-the-national-identity-management-",
+  "law_title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 LICENCING OF THE FRONTEND SERVICES OF THE NATIONAL IDENTITY MANAGEMENT COMMISSION, REGULATIONS, 2017",
+  "section": "15",
+  "section_heading": "In these Regulations— Interpretations.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Identity Verification Service” is defined in section 15 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "a0c9a39d6d9ff7c6",
+  "law_id": "national-identity-management-commission-act-2007-licencing-of-the-frontend-services-of-the-national-identity-management-",
+  "law_title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 LICENCING OF THE FRONTEND SERVICES OF THE NATIONAL IDENTITY MANAGEMENT COMMISSION, REGULATIONS, 2017",
+  "section": "15",
+  "section_heading": "In these Regulations— Interpretations.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Slip” is defined in section 15 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "7df22efd2ef860f3",
   "law_id": "national-identity-management-commission-act-2007-licencing-of-the-frontend-services-of-the-national-identity-management-",
   "law_title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 LICENCING OF THE FRONTEND SERVICES OF THE NATIONAL IDENTITY MANAGEMENT COMMISSION, REGULATIONS, 2017",
@@ -99792,41 +99844,15 @@
   "kind": "issue"
  },
  {
-  "id": "cfc242d4f5534f80",
-  "law_id": "national-identity-management-commission-act-2007-licencing-of-the-frontend-services-of-the-national-identity-management-",
-  "law_title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 LICENCING OF THE FRONTEND SERVICES OF THE NATIONAL IDENTITY MANAGEMENT COMMISSION, REGULATIONS, 2017",
-  "section": "15",
-  "section_heading": "In these Regulations— Interpretations.",
+  "id": "269acbb2bc95dafc",
+  "law_id": "national-intelligence-agency-pensions-establishment-act-2017",
+  "law_title": "National Intelligence Agency Pensions Establishment Act 2017",
+  "section": "14",
+  "section_heading": "In this Act",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Identity Verification” is defined in section 15 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "156d65872dc0e40a",
-  "law_id": "national-identity-management-commission-act-2007-licencing-of-the-frontend-services-of-the-national-identity-management-",
-  "law_title": "NATIONAL IDENTITY MANAGEMENT COMMISSION ACT, 2007 LICENCING OF THE FRONTEND SERVICES OF THE NATIONAL IDENTITY MANAGEMENT COMMISSION, REGULATIONS, 2017",
-  "section": "15",
-  "section_heading": "In these Regulations— Interpretations.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Identity Verification Service” is defined in section 15 but not used anywhere else in the Act.",
+  "quote": "“lodging” is defined in section 14 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -99896,32 +99922,6 @@
   "kind": "issue"
  },
  {
-  "id": "269acbb2bc95dafc",
-  "law_id": "national-intelligence-agency-pensions-establishment-act-2017",
-  "law_title": "National Intelligence Agency Pensions Establishment Act 2017",
-  "section": "14",
-  "section_heading": "In this Act",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“lodging” is defined in section 14 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "c88873ebe336afd0",
   "law_id": "national-intelligence-agency-pensions-establishment-act-2017",
   "law_title": "National Intelligence Agency Pensions Establishment Act 2017",
@@ -99974,7 +99974,7 @@
   "kind": "issue"
  },
  {
-  "id": "45ee85d972b4dcba",
+  "id": "e771e58abb3652e7",
   "law_id": "national-strategic-stocks-regulations-statutory-instrument-no-13-of-2023",
   "law_title": "National Strategic Stocks Regulations, Statutory Instrument no. 13 of 2023",
   "section": "21",
@@ -99982,7 +99982,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“shortage” is defined in section 21 but not used anywhere else in the Act.",
+  "quote": "“drawdown” is defined in section 21 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -100000,7 +100000,7 @@
   "kind": "issue"
  },
  {
-  "id": "e771e58abb3652e7",
+  "id": "45ee85d972b4dcba",
   "law_id": "national-strategic-stocks-regulations-statutory-instrument-no-13-of-2023",
   "law_title": "National Strategic Stocks Regulations, Statutory Instrument no. 13 of 2023",
   "section": "21",
@@ -100008,7 +100008,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“drawdown” is defined in section 21 but not used anywhere else in the Act.",
+  "quote": "“shortage” is defined in section 21 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -100052,7 +100052,7 @@
   "kind": "issue"
  },
  {
-  "id": "8ba2657b6d72a9b1",
+  "id": "1f942cd0acf32c70",
   "law_id": "ncc-consultation-guidelines-of-the-nigerian-communications-commission-2007-guidelines-related-to-consultations",
   "law_title": "Consultation Guidelines of the Nigerian Communications Commission (2007) Guidelines related to consultations issued by the Nigerian Communications Commission in 2007 under the Nigerian Communications  (NCC)",
   "section": "1",
@@ -100060,7 +100060,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Notice” is defined in section 1 but not used anywhere else in the Act.",
+  "quote": "“Regulatory instruments” is defined in section 1 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -100078,7 +100078,7 @@
   "kind": "issue"
  },
  {
-  "id": "1f942cd0acf32c70",
+  "id": "8ba2657b6d72a9b1",
   "law_id": "ncc-consultation-guidelines-of-the-nigerian-communications-commission-2007-guidelines-related-to-consultations",
   "law_title": "Consultation Guidelines of the Nigerian Communications Commission (2007) Guidelines related to consultations issued by the Nigerian Communications Commission in 2007 under the Nigerian Communications  (NCC)",
   "section": "1",
@@ -100086,7 +100086,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Regulatory instruments” is defined in section 1 but not used anywhere else in the Act.",
+  "quote": "“Notice” is defined in section 1 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -100182,6 +100182,32 @@
   "kind": "issue"
  },
  {
+  "id": "5c7b30e97b8af04a",
+  "law_id": "ncc-guidelines-on-short-code-operations-in-nigeria-2023-guidelines-on-shortcode-operation-in-nigeria-for-the-y",
+  "law_title": "Guidelines on Short Code Operations in Nigeria 2023 Guidelines on Shortcode Operation in Nigeria for the year 2023. Short Code(s) Nigeria 2023 Regulations Guidelines (NCC)",
+  "section": "15",
+  "section_heading": "Interpretation",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Network Service Provider” is defined in section 15 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "12001b6d4ecb188d",
   "law_id": "ncc-guidelines-on-short-code-operations-in-nigeria-2023-guidelines-on-shortcode-operation-in-nigeria-for-the-y",
   "law_title": "Guidelines on Short Code Operations in Nigeria 2023 Guidelines on Shortcode Operation in Nigeria for the year 2023. Short Code(s) Nigeria 2023 Regulations Guidelines (NCC)",
@@ -100234,7 +100260,7 @@
   "kind": "issue"
  },
  {
-  "id": "8c2498d65b125d8f",
+  "id": "aa36ed71927171b1",
   "law_id": "ncc-guidelines-on-short-code-operations-in-nigeria-2023-guidelines-on-shortcode-operation-in-nigeria-for-the-y",
   "law_title": "Guidelines on Short Code Operations in Nigeria 2023 Guidelines on Shortcode Operation in Nigeria for the year 2023. Short Code(s) Nigeria 2023 Regulations Guidelines (NCC)",
   "section": "15",
@@ -100242,33 +100268,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Application Service Provider” is defined in section 15 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "5c7b30e97b8af04a",
-  "law_id": "ncc-guidelines-on-short-code-operations-in-nigeria-2023-guidelines-on-shortcode-operation-in-nigeria-for-the-y",
-  "law_title": "Guidelines on Short Code Operations in Nigeria 2023 Guidelines on Shortcode Operation in Nigeria for the year 2023. Short Code(s) Nigeria 2023 Regulations Guidelines (NCC)",
-  "section": "15",
-  "section_heading": "Interpretation",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Network Service Provider” is defined in section 15 but not used anywhere else in the Act.",
+  "quote": "“Subscription Medium” is defined in section 15 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -100312,7 +100312,7 @@
   "kind": "issue"
  },
  {
-  "id": "aa36ed71927171b1",
+  "id": "8c2498d65b125d8f",
   "law_id": "ncc-guidelines-on-short-code-operations-in-nigeria-2023-guidelines-on-shortcode-operation-in-nigeria-for-the-y",
   "law_title": "Guidelines on Short Code Operations in Nigeria 2023 Guidelines on Shortcode Operation in Nigeria for the year 2023. Short Code(s) Nigeria 2023 Regulations Guidelines (NCC)",
   "section": "15",
@@ -100320,7 +100320,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Subscription Medium” is defined in section 15 but not used anywhere else in the Act.",
+  "quote": "“Application Service Provider” is defined in section 15 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -100347,58 +100347,6 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“Court of Superior Records” is defined in section 12 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "1f5ffb468c8333de",
-  "law_id": "niger-state-fiscal-responbility-law",
-  "law_title": "Niger State Fiscal Responbility Law",
-  "section": "2",
-  "section_heading": "In this law, except the context otherwise requires",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“sustainable level” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "f89fa1b37711f50b",
-  "law_id": "niger-state-fiscal-responbility-law",
-  "law_title": "Niger State Fiscal Responbility Law",
-  "section": "2",
-  "section_heading": "In this law, except the context otherwise requires",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“tax revenue projects” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -100468,7 +100416,7 @@
   "kind": "issue"
  },
  {
-  "id": "ddf80398ce12edac",
+  "id": "e1ad4ce3c2b0a375",
   "law_id": "niger-state-fiscal-responbility-law",
   "law_title": "Niger State Fiscal Responbility Law",
   "section": "2",
@@ -100476,7 +100424,33 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Refinancing of debt securities” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“fiscal risk appendex” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "f89fa1b37711f50b",
+  "law_id": "niger-state-fiscal-responbility-law",
+  "law_title": "Niger State Fiscal Responbility Law",
+  "section": "2",
+  "section_heading": "In this law, except the context otherwise requires",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“tax revenue projects” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -100520,7 +100494,7 @@
   "kind": "issue"
  },
  {
-  "id": "e1ad4ce3c2b0a375",
+  "id": "ddf80398ce12edac",
   "law_id": "niger-state-fiscal-responbility-law",
   "law_title": "Niger State Fiscal Responbility Law",
   "section": "2",
@@ -100528,33 +100502,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“fiscal risk appendex” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "955fd6a0753a1f5b",
-  "law_id": "niger-state-fiscal-responbility-law",
-  "law_title": "Niger State Fiscal Responbility Law",
-  "section": "2",
-  "section_heading": "In this law, except the context otherwise requires",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Rederence commodity price” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“Refinancing of debt securities” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -100581,6 +100529,58 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“Tax expenditure projections” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "1f5ffb468c8333de",
+  "law_id": "niger-state-fiscal-responbility-law",
+  "law_title": "Niger State Fiscal Responbility Law",
+  "section": "2",
+  "section_heading": "In this law, except the context otherwise requires",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“sustainable level” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "955fd6a0753a1f5b",
+  "law_id": "niger-state-fiscal-responbility-law",
+  "law_title": "Niger State Fiscal Responbility Law",
+  "section": "2",
+  "section_heading": "In this law, except the context otherwise requires",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Rederence commodity price” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -100676,6 +100676,32 @@
   "kind": "issue"
  },
  {
+  "id": "5b14959ffc9f6457",
+  "law_id": "oil-palm-development-agency-law-a-s-n-no-9-of-1989-chapter-99",
+  "law_title": "Oil Palm Development Agency Law, A.S.N. no. 9 of 1989, Chapter 99",
+  "section": "2",
+  "section_heading": "ln this Law unk.,, 1hc context otht.:rwisc requircs-",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Chairman” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "a1cc3c5b07dd1033",
   "law_id": "oil-palm-development-agency-law-a-s-n-no-9-of-1989-chapter-99",
   "law_title": "Oil Palm Development Agency Law, A.S.N. no. 9 of 1989, Chapter 99",
@@ -100711,32 +100737,6 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“State” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "5b14959ffc9f6457",
-  "law_id": "oil-palm-development-agency-law-a-s-n-no-9-of-1989-chapter-99",
-  "law_title": "Oil Palm Development Agency Law, A.S.N. no. 9 of 1989, Chapter 99",
-  "section": "2",
-  "section_heading": "ln this Law unk.,, 1hc context otht.:rwisc requircs-",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Chairman” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -100884,7 +100884,7 @@
   "kind": "issue"
  },
  {
-  "id": "deae7fa6dc8f3657",
+  "id": "7f9026580ab65fca",
   "law_id": "pesticide-registration-regulations-2021-s-i-no-83-of-2021",
   "law_title": "Pesticide Registration Regulations 2021. S.I. no. 83 of 2021",
   "section": "17",
@@ -100892,7 +100892,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Tolerance Level” is defined in section 17 but not used anywhere else in the Act.",
+  "quote": "“Container” is defined in section 17 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -100936,7 +100936,7 @@
   "kind": "issue"
  },
  {
-  "id": "7f9026580ab65fca",
+  "id": "deae7fa6dc8f3657",
   "law_id": "pesticide-registration-regulations-2021-s-i-no-83-of-2021",
   "law_title": "Pesticide Registration Regulations 2021. S.I. no. 83 of 2021",
   "section": "17",
@@ -100944,7 +100944,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Container” is defined in section 17 but not used anywhere else in the Act.",
+  "quote": "“Tolerance Level” is defined in section 17 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -101040,7 +101040,7 @@
   "kind": "issue"
  },
  {
-  "id": "72cc08881671a739",
+  "id": "9d802bbefac60705",
   "law_id": "produce-enforcement-of-export-standards-act-cap-p32",
   "law_title": "Produce Enforcement of Export Standards Act",
   "section": "2",
@@ -101048,33 +101048,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“buyer” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "73c2bbfd40734e61",
-  "law_id": "produce-enforcement-of-export-standards-act-cap-p32",
-  "law_title": "Produce Enforcement of Export Standards Act",
-  "section": "2",
-  "section_heading": "Interpretation",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“licensing authority” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“sell” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -101144,7 +101118,7 @@
   "kind": "issue"
  },
  {
-  "id": "8b25edf4de7e3adf",
+  "id": "73c2bbfd40734e61",
   "law_id": "produce-enforcement-of-export-standards-act-cap-p32",
   "law_title": "Produce Enforcement of Export Standards Act",
   "section": "2",
@@ -101152,7 +101126,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“licensed buying agent” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“licensing authority” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -101170,7 +101144,7 @@
   "kind": "issue"
  },
  {
-  "id": "9d802bbefac60705",
+  "id": "72cc08881671a739",
   "law_id": "produce-enforcement-of-export-standards-act-cap-p32",
   "law_title": "Produce Enforcement of Export Standards Act",
   "section": "2",
@@ -101178,7 +101152,33 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“sell” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“buyer” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "8b25edf4de7e3adf",
+  "law_id": "produce-enforcement-of-export-standards-act-cap-p32",
+  "law_title": "Produce Enforcement of Export Standards Act",
+  "section": "2",
+  "section_heading": "Interpretation",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“licensed buying agent” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -101378,6 +101378,110 @@
   "kind": "issue"
  },
  {
+  "id": "885fc7b0e041521e",
+  "law_id": "sec-approved-rules-on-credit-enhancement-facility-providers-g9yubf1",
+  "law_title": "APPROVED RULES ON CREDIT ENHANCEMENT FACILITY PROVIDERS g9yubf1 (SEC)",
+  "section": "2",
+  "section_heading": "Definitions",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“subordinated capital” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "1b03a2eb366ff315",
+  "law_id": "sec-approved-rules-on-credit-enhancement-facility-providers-g9yubf1",
+  "law_title": "APPROVED RULES ON CREDIT ENHANCEMENT FACILITY PROVIDERS g9yubf1 (SEC)",
+  "section": "2",
+  "section_heading": "Definitions",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“eligible risk-sharing arrangements” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "5ace3c4a0edcf142",
+  "law_id": "sec-approved-rules-on-credit-enhancement-facility-providers-g9yubf1",
+  "law_title": "APPROVED RULES ON CREDIT ENHANCEMENT FACILITY PROVIDERS g9yubf1 (SEC)",
+  "section": "2",
+  "section_heading": "Definitions",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“paid-in equity” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "de2609f356b96e12",
+  "law_id": "sec-approved-rules-on-credit-enhancement-facility-providers-g9yubf1",
+  "law_title": "APPROVED RULES ON CREDIT ENHANCEMENT FACILITY PROVIDERS g9yubf1 (SEC)",
+  "section": "2",
+  "section_heading": "Definitions",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Non-funded” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "076e53aa65130c20",
   "law_id": "sec-approved-rules-on-credit-enhancement-facility-providers-g9yubf1",
   "law_title": "APPROVED RULES ON CREDIT ENHANCEMENT FACILITY PROVIDERS g9yubf1 (SEC)",
@@ -101430,84 +101534,6 @@
   "kind": "issue"
  },
  {
-  "id": "de2609f356b96e12",
-  "law_id": "sec-approved-rules-on-credit-enhancement-facility-providers-g9yubf1",
-  "law_title": "APPROVED RULES ON CREDIT ENHANCEMENT FACILITY PROVIDERS g9yubf1 (SEC)",
-  "section": "2",
-  "section_heading": "Definitions",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Non-funded” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "5ace3c4a0edcf142",
-  "law_id": "sec-approved-rules-on-credit-enhancement-facility-providers-g9yubf1",
-  "law_title": "APPROVED RULES ON CREDIT ENHANCEMENT FACILITY PROVIDERS g9yubf1 (SEC)",
-  "section": "2",
-  "section_heading": "Definitions",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“paid-in equity” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "1b03a2eb366ff315",
-  "law_id": "sec-approved-rules-on-credit-enhancement-facility-providers-g9yubf1",
-  "law_title": "APPROVED RULES ON CREDIT ENHANCEMENT FACILITY PROVIDERS g9yubf1 (SEC)",
-  "section": "2",
-  "section_heading": "Definitions",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“eligible risk-sharing arrangements” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "46f6ce598af31f3a",
   "law_id": "sec-approved-rules-on-credit-enhancement-facility-providers-g9yubf1",
   "law_title": "APPROVED RULES ON CREDIT ENHANCEMENT FACILITY PROVIDERS g9yubf1 (SEC)",
@@ -101517,32 +101543,6 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“Total qualifying capital” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "885fc7b0e041521e",
-  "law_id": "sec-approved-rules-on-credit-enhancement-facility-providers-g9yubf1",
-  "law_title": "APPROVED RULES ON CREDIT ENHANCEMENT FACILITY PROVIDERS g9yubf1 (SEC)",
-  "section": "2",
-  "section_heading": "Definitions",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“subordinated capital” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -101664,6 +101664,32 @@
   "kind": "issue"
  },
  {
+  "id": "4df199976032fbad",
+  "law_id": "sec-executed-rules-dec-4",
+  "law_title": "Executed Rules Dec 4 (SEC)",
+  "section": "1",
+  "section_heading": "Definition of Terms",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Asset-Backed Commercial Paper” is defined in section 1 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "b253b053c5d3d1f9",
   "law_id": "sec-executed-rules-dec-4",
   "law_title": "Executed Rules Dec 4 (SEC)",
@@ -101699,32 +101725,6 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“Issuing and Placing Agent or IPA” is defined in section 1 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "4df199976032fbad",
-  "law_id": "sec-executed-rules-dec-4",
-  "law_title": "Executed Rules Dec 4 (SEC)",
-  "section": "1",
-  "section_heading": "Definition of Terms",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Asset-Backed Commercial Paper” is defined in section 1 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -101820,32 +101820,6 @@
   "kind": "issue"
  },
  {
-  "id": "9b888a5d94fc0d29",
-  "law_id": "sec-rules-for-exposure-july-6-1",
-  "law_title": "Rules for Exposure July 6 1 (SEC)",
-  "section": "131",
-  "section_heading": "Identification of quotation",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“inter-dealer quotation system” is defined in section 131 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "01e9f5bd421ed244",
   "law_id": "sec-rules-for-exposure-july-6-1",
   "law_title": "Rules for Exposure July 6 1 (SEC)",
@@ -101898,15 +101872,15 @@
   "kind": "issue"
  },
  {
-  "id": "46c21b267d48a778",
-  "law_id": "sec-rules-on-infrastructure-funds-foreign-collective-investment-schemes-and-sundry-amendments-may-12-2014",
-  "law_title": "Rules on Infrastructure Funds, Foreign Collective Investment Schemes and Sundry Amendments - May 12, 2014 (SEC)",
-  "section": "1",
-  "section_heading": "DEFINITION",
+  "id": "9b888a5d94fc0d29",
+  "law_id": "sec-rules-for-exposure-july-6-1",
+  "law_title": "Rules for Exposure July 6 1 (SEC)",
+  "section": "131",
+  "section_heading": "Identification of quotation",
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“Other Permissible Assets” is defined in section 1 but not used anywhere else in the Act.",
+  "quote": "“inter-dealer quotation system” is defined in section 131 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -101976,6 +101950,32 @@
   "kind": "issue"
  },
  {
+  "id": "46c21b267d48a778",
+  "law_id": "sec-rules-on-infrastructure-funds-foreign-collective-investment-schemes-and-sundry-amendments-may-12-2014",
+  "law_title": "Rules on Infrastructure Funds, Foreign Collective Investment Schemes and Sundry Amendments - May 12, 2014 (SEC)",
+  "section": "1",
+  "section_heading": "DEFINITION",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Other Permissible Assets” is defined in section 1 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "0bd9dd5622f778b3",
   "law_id": "sec-sec-statement-on-digital-assets-and-their-classification-and-treatment-of-september-11-2020",
   "law_title": "SEC Statement on Digital Assets and their Classification and Treatment of September 11, 2020",
@@ -102028,6 +102028,32 @@
   "kind": "issue"
  },
  {
+  "id": "1f848b9ae2e3e73a",
+  "law_id": "state-electricity-law-template",
+  "law_title": "State Electricity Law Template",
+  "section": "3",
+  "section_heading": "(1) In this Bill, unless the context otherwise requires – “Act” means the",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“Intra-state electricity market” is defined in section 3 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "71fc513009bce1e5",
   "law_id": "state-electricity-law-template",
   "law_title": "State Electricity Law Template",
@@ -102063,32 +102089,6 @@
   "label": "Defined term never used in the Act",
   "detail": "",
   "quote": "“Complaints” is defined in section 3 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "1f848b9ae2e3e73a",
-  "law_id": "state-electricity-law-template",
-  "law_title": "State Electricity Law Template",
-  "section": "3",
-  "section_heading": "(1) In this Bill, unless the context otherwise requires – “Act” means the",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“Intra-state electricity market” is defined in section 3 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -102288,7 +102288,7 @@
   "kind": "issue"
  },
  {
-  "id": "da5fb7b94e970de9",
+  "id": "2acf27f9df6942e8",
   "law_id": "town-and-country-planning-law-chapter-136-of-1946",
   "law_title": "Town and Country Planning Law, Chapter 136 of 1946",
   "section": "2",
@@ -102296,7 +102296,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“existing building” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“the Authority” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -102340,7 +102340,7 @@
   "kind": "issue"
  },
  {
-  "id": "2acf27f9df6942e8",
+  "id": "da5fb7b94e970de9",
   "law_id": "town-and-country-planning-law-chapter-136-of-1946",
   "law_title": "Town and Country Planning Law, Chapter 136 of 1946",
   "section": "2",
@@ -102348,7 +102348,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“the Authority” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“existing building” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -102418,58 +102418,6 @@
   "kind": "issue"
  },
  {
-  "id": "003f47feb46d3a0e",
-  "law_id": "water-board-law-chapter-142-of-1992",
-  "law_title": "Water Board Law, chapter 142 of 1992",
-  "section": "2",
-  "section_heading": "In this Law, unless the context otherwise requires:-          tion.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“catchment area” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
-  "id": "7d7b4528b41fd776",
-  "law_id": "water-board-law-chapter-142-of-1992",
-  "law_title": "Water Board Law, chapter 142 of 1992",
-  "section": "2",
-  "section_heading": "In this Law, unless the context otherwise requires:-          tion.",
-  "category": "unused_definition",
-  "label": "Defined term never used in the Act",
-  "detail": "",
-  "quote": "“public supply” is defined in section 2 but not used anywhere else in the Act.",
-  "match": null,
-  "offence": false,
-  "scores": {
-   "consequence": 2,
-   "abuse_risk": 1,
-   "vagueness": 2,
-   "obsolescence": 3,
-   "urgency": 1.8
-  },
-  "method": "mechanical",
-  "checks": {
-   "detected": true
-  },
-  "status": "candidate",
-  "kind": "issue"
- },
- {
   "id": "09a0dc43bef53322",
   "law_id": "water-board-law-chapter-142-of-1992",
   "law_title": "Water Board Law, chapter 142 of 1992",
@@ -102522,6 +102470,58 @@
   "kind": "issue"
  },
  {
+  "id": "759fb49ae3e661ad",
+  "law_id": "water-board-law-chapter-142-of-1992",
+  "law_title": "Water Board Law, chapter 142 of 1992",
+  "section": "2",
+  "section_heading": "In this Law, unless the context otherwise requires:-          tion.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“dwelling house” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
+  "id": "003f47feb46d3a0e",
+  "law_id": "water-board-law-chapter-142-of-1992",
+  "law_title": "Water Board Law, chapter 142 of 1992",
+  "section": "2",
+  "section_heading": "In this Law, unless the context otherwise requires:-          tion.",
+  "category": "unused_definition",
+  "label": "Defined term never used in the Act",
+  "detail": "",
+  "quote": "“catchment area” is defined in section 2 but not used anywhere else in the Act.",
+  "match": null,
+  "offence": false,
+  "scores": {
+   "consequence": 2,
+   "abuse_risk": 1,
+   "vagueness": 2,
+   "obsolescence": 3,
+   "urgency": 1.8
+  },
+  "method": "mechanical",
+  "checks": {
+   "detected": true
+  },
+  "status": "candidate",
+  "kind": "issue"
+ },
+ {
   "id": "f5a468154bd9ad73",
   "law_id": "water-board-law-chapter-142-of-1992",
   "law_title": "Water Board Law, chapter 142 of 1992",
@@ -102548,7 +102548,7 @@
   "kind": "issue"
  },
  {
-  "id": "fd70b40cd074dd2e",
+  "id": "7d7b4528b41fd776",
   "law_id": "water-board-law-chapter-142-of-1992",
   "law_title": "Water Board Law, chapter 142 of 1992",
   "section": "2",
@@ -102556,7 +102556,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“private supply” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“public supply” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
@@ -102574,7 +102574,7 @@
   "kind": "issue"
  },
  {
-  "id": "759fb49ae3e661ad",
+  "id": "fd70b40cd074dd2e",
   "law_id": "water-board-law-chapter-142-of-1992",
   "law_title": "Water Board Law, chapter 142 of 1992",
   "section": "2",
@@ -102582,7 +102582,7 @@
   "category": "unused_definition",
   "label": "Defined term never used in the Act",
   "detail": "",
-  "quote": "“dwelling house” is defined in section 2 but not used anywhere else in the Act.",
+  "quote": "“private supply” is defined in section 2 but not used anywhere else in the Act.",
   "match": null,
   "offence": false,
   "scores": {
