@@ -416,10 +416,36 @@
   ],
   "NITDA": [
    "https://nitda.gov.ng/",
+   "https://nitda.gov.ng/documents/framework-and-guidelines-for-ict-adoption-in-tertiary",
+   "https://nitda.gov.ng/documents/framework-and-guidelines-for-public-internet-access",
+   "https://nitda.gov.ng/documents/framework-and-guidelines-for-the-use-of-social-media-platforms",
+   "https://nitda.gov.ng/documents/government-network-infrastructure-baseline-and-audit-guideline",
+   "https://nitda.gov.ng/documents/guidelines-for-clearance-of-information-technology-projects-by",
+   "https://nitda.gov.ng/documents/guidelines-for-licensing-it-projects-clearance-compliance",
+   "https://nitda.gov.ng/documents/guidelines-for-registration-of-ict-service-providers-and",
+   "https://nitda.gov.ng/documents/national-cloud-technical-guideline",
+   "https://nitda.gov.ng/documents/national-digital-infrastructure-assurance-framework",
+   "https://nitda.gov.ng/documents/national-digital-literacy-framework",
+   "https://nitda.gov.ng/documents/national-guideline-for-cloud-computing-in-nigeria",
+   "https://nitda.gov.ng/documents/national-regulatory-guideline-for-electronic-invoicing-in",
+   "https://nitda.gov.ng/documents/national-software-development-guideline",
+   "https://nitda.gov.ng/documents/national-software-testing-guideline",
+   "https://nitda.gov.ng/documents/ndpr-implementation-framework",
+   "https://nitda.gov.ng/documents/nigeria-data-protection-regulation-2019",
+   "https://nitda.gov.ng/documents/nigeria-e-government-interoperability-framework-ne-gif",
+   "https://nitda.gov.ng/documents/nitda-public-key-infrastructure-regulations",
+   "https://nitda.gov.ng/documents/software-testing-organisations-licensing-guideline",
+   "https://nitda.gov.ng/documents/standards-and-guidelines-for-government-websites-version-3",
+   "https://nitda.gov.ng/documents/standards-for-data-interoperability",
+   "https://nitda.gov.ng/documents/the-rule-making-process-regulation-of-nitda",
    "https://nitda.gov.ng/draft-regulatory-instruments/",
    "https://nitda.gov.ng/draft-regulatory-instruments/\"https:/nitda.gov.ng/contact/",
+   "https://nitda.gov.ng/regulations",
    "https://nitda.gov.ng/regulations/",
    "https://nitda.gov.ng/regulations/\"https:/nitda.gov.ng/contact/",
+   "https://nitda.gov.ng/regulations/archive",
+   "https://nitda.gov.ng/regulations/drafts",
+   "https://nitda.gov.ng/regulations/faq",
    "https://nitda.gov.ng/sdm_downloads/national-software-development-guideline/",
    "https://nitda.gov.ng/sdm_downloads/national-software-development-guideline/\"https:/nitda.gov.ng/contact/",
    "https://nitda.gov.ng/sdm_downloads/national-software-testing-guideline/",
@@ -2539,6 +2565,102 @@
   },
   "https://ncc.gov.ng/sites/default/files/2026-12/Draft-SoP-Framework-for-the-Protection-of-Fibre-Infrastructure-in-Nigeria.pdf": {
    "lid": "ncc-draft-sop-framework-for-the-protection-of-fibre-infrastructure-in-nigeria-consultation-paper-c9964"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2026/05/Guidelines_for_Clearance_of_Information_Technology_Projects_by_FPIs_2026_signed.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2026/05/Guideline-for-Licensing-IT-Projects-Clearance-Compliance-Assurance-Firms_Signed.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2026/08/NATIONAL-GUIDELINE-FOR-CLOUD-COMPUTING-IN-NIGERIA-2026_Final.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2026/08/NATIONAL-CLOUD-TECHNICAL-GUIDELINE-2026_-Final.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2026/08/NATIONAL-DIGITAL-INFRASTRUCTURE-ASSURANCE-FRAMEWORK-2026_Final.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2026/03/NATIONAL-REGULATORY-GUIDELINE-FOR-ELECTRONIC-INVOICING-IN-NIGERIA-2025-Updated.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2026/08/NITDA26-CLOUD-INV-STRATEGY-2025-FN-1.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2024/03/NIGERIA-STARTUP-ACT-2022-Final-Publication.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2022/10/APPROVED-NITDA-CODE-OF-PRACTIVE-FOR-INTERACTIVE-COMPUTER-SERVICE-PLATFORMS-INTERNET-INTERMEDIARIES-2022-002.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2023/07/Policy-National_Digital_Economy_Policy_and_Strategy.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2020/06/NATIONAL-OUTSOURCING-STRATEGY-2020-DRAFT.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2020/11/The-Rule-Making-Process-Regulation-of-NITDA1.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2020/11/NITDA-ACT-2007-2019-Edition1.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2026/04/Government-Network-Infrastructure-Baseline-and-Audit-Guideline-for-Federal-Public-Institutions.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2026/08/National-Software-Development-Guideline-Signed.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2026/08/National-Software-Testing-Guideline-Signed.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2026/08/Software-Testing-Organisations-Licensing-Guideline-Signed.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2023/07/Digital-Literacy-Framework.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2020/11/FrameworkAndGuidelinesForPublicInternetAccessPIA1.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2020/11/GuidelinesForRegistrationServiceProviders-311.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2020/11/Ne-GIFFinal1.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2020/11/FGICTDTIfinal.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2020/11/FrameworkAndGuidelinesForTheUseOfSocialMediaPlatformsInPublicInstitutions1.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2021/04/Nigerian-Government-Enterprise-Architecture.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2023/05/National-Blockchain-Policy.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2020/11/govng-mil_ng-Domain-Management-Policy.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2021/05/National-Policy-for-the-Promotion-of-Indigenous-Content-2.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2021/06/StandardsGuidelinesforGovtWebsitesV321.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2020/11/DATA-INTEROPERABILITY-STANDARDS11.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2021/01/NDPR-Implementation-Framework.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2020/11/NigeriaDataProtectionRegulation11.pdf": {
+   "failed": "no text"
+  },
+  "https://nitda.gov.ng/wp-content/uploads/2020/11/NITDA-Public-Key-Infrastructure-Regulations-Final-Draft11.pdf": {
+   "failed": "no text"
   }
  },
  "queue": {
