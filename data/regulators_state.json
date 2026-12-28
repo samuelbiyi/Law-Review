@@ -161,6 +161,7 @@
    "https://sec.gov.ng/for-investors/keep-track-of-circulars/notice-to-all-capital-market-operators-cmos-for-renewal-of-2023-registration/",
    "https://sec.gov.ng/for-investors/keep-track-of-circulars/notice-to-all-capital-market-operators-cmos-on-2022-renewal-of-registration/",
    "https://sec.gov.ng/for-investors/keep-track-of-circulars/notice-to-all-capital-market-operators-cmos-on-2024-renewal-of-registration/",
+   "https://sec.gov.ng/for-investors/keep-track-of-circulars/notice-to-all-capital-market-operators-cmos-on-2027-renewal-of-registration/",
    "https://sec.gov.ng/for-investors/keep-track-of-circulars/notice-to-all-capital-market-operators-on-2026-renewal-registration/",
    "https://sec.gov.ng/for-investors/keep-track-of-circulars/notice-to-all-issuers-and-issuing-houses/",
    "https://sec.gov.ng/for-investors/keep-track-of-circulars/notice-to-the-public-on-crowdyvest-halal-fund/",
@@ -356,12 +357,16 @@
    "https://naicom.gov.ng/category/guidelines/",
    "https://naicom.gov.ng/category/guidelines/page/2/",
    "https://naicom.gov.ng/category/guidelines/page/3/",
+   "https://naicom.gov.ng/category/publications/",
    "https://naicom.gov.ng/category/publications/annual-publications/",
    "https://naicom.gov.ng/category/publications/annual-publications/page/2/",
+   "https://naicom.gov.ng/category/publications?page=1",
+   "https://naicom.gov.ng/category/publications?page=2",
    "https://naicom.gov.ng/guidelines/",
    "https://naicom.gov.ng/media-and-publications",
    "https://naicom.gov.ng/media-and-publications/",
    "https://naicom.gov.ng/naicom-circulars/",
+   "https://naicom.gov.ng/naicom-publications",
    "https://naicom.gov.ng/privacy-policy-2/",
    "https://naicom.gov.ng/wp-content/uploads/2025/04/CIRCULAR-MARYAM-02.jpeg",
    "https://naicom.gov.ng/wp-content/uploads/2025/05/Guideline-for-Insurance-of-Government-Assets-2.pdf ",
@@ -2661,6 +2666,51 @@
   },
   "https://nitda.gov.ng/wp-content/uploads/2020/11/NITDA-Public-Key-Infrastructure-Regulations-Final-Draft11.pdf": {
    "failed": "no text"
+  },
+  "https://sec.gov.ng/for-investors/keep-track-of-circulars/notice-to-all-capital-market-operators-cmos-on-2027-renewal-of-registration/": {
+   "lid": "sec-notice-to-all-capital-market-operators-cmos-on-2027-renewal-of-registration-published-december-23-2026"
+  },
+  "https://naicom.gov.ng/media/2025/10/NIGERIA-INDUSTRY-INSURANCE_052600.pdf": {
+   "lid": "naicom-nigeria-industry-insurance-5-6-8c055"
+  },
+  "https://naicom.gov.ng/media/2026/05/NAICOM-SLA.pdf": {
+   "lid": "naicom-service-level-agreement-2a24b"
+  },
+  "https://naicom.gov.ng/media/2026/07/Annual-Statistical-Market-Report-2012.pdf": {
+   "lid": "naicom-continue-reading"
+  },
+  "https://naicom.gov.ng/media/2026/07/Annual-Statistical-Market-Report-2013.pdf": {
+   "lid": "naicom-continue-reading-8bfac"
+  },
+  "https://naicom.gov.ng/media/2026/07/Annual-Statistical-Market-Report-2014.pdf": {
+   "lid": "naicom-continue-reading-af541"
+  },
+  "https://naicom.gov.ng/media/2026/07/Annual-Statistical-Market-Report-2015.pdf": {
+   "lid": "naicom-continue-reading-db5ef"
+  },
+  "https://naicom.gov.ng/media/2026/07/Annual-Statistical-Market-Report-2016.pdf": {
+   "lid": "naicom-continue-reading-debf6"
+  },
+  "https://naicom.gov.ng/media/2026/07/Annual-Statistical-Market-Report-2017.pdf": {
+   "lid": "naicom-continue-reading-47ecc"
+  },
+  "https://naicom.gov.ng/media/2026/07/Annual-Statistical-Market-Report-2018.pdf": {
+   "lid": "naicom-continue-reading-fe44b"
+  },
+  "https://naicom.gov.ng/media/2026/07/Annual-Statistical-Market-Report-2019.pdf": {
+   "lid": "naicom-continue-reading-12491"
+  },
+  "https://naicom.gov.ng/media/2026/07/Annual-Statistical-Market-Report-2020.pdf": {
+   "lid": "naicom-continue-reading-5d950"
+  },
+  "https://naicom.gov.ng/media/2026/07/Annual-Statistical-Market-Report-2021.pdf": {
+   "lid": "naicom-continue-reading-9918a"
+  },
+  "https://naicom.gov.ng/media/2026/07/Annual-Statistical-Market-Report-2022.pdf": {
+   "lid": "naicom-continue-reading-f397f"
+  },
+  "https://naicom.gov.ng/media/2026/07/Annual-Statistical-Market-Report-2024.pdf": {
+   "lid": "naicom-continue-reading-a3cd4"
   }
  },
  "queue": {
